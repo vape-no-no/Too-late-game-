@@ -30,15 +30,20 @@ Hierarchy:
                         Name: null
                         Projection: Perspective
                         Slot: 80b3fe82-0408-4b6f-bf18-36b81c9d4f6a
-                    ca3e7a5c012aff45b1d7e89014bd58cf: !TooLate.BasicCameraController,TooLate.Game
+                    ca3e7a5c012aff45b1d7e89014bd58cf: !TooLate.PlayerController,TooLate.Game
                         Id: dd2f813a-8728-4cc4-b676-af5e99c92fb4
-                        Gamepad: false
-                        KeyboardMovementSpeed: {X: 5.0, Y: 5.0, Z: 5.0}
-                        TouchMovementSpeed: {X: 0.7, Y: 0.7, Z: 0.3}
-                        SpeedFactor: 5.0
-                        KeyboardRotationSpeed: {X: 3.0, Y: 3.0}
-                        MouseRotationSpeed: {X: 1.0, Y: 1.0}
-                        TouchRotationSpeed: {X: 1.0, Y: 0.7}
+                        WalkSpeed: 3.5
+                        RunSpeed: 6.0
+                        JumpSpeed: 4.5
+                        MouseSensitivity: 0.003
+                        EyeHeight: 1.6
+                        SpawnPosition: {X: 100.0, Y: 0.1, Z: 0.0}
+                    4f1c2a9e7b3d4e5f8a6b0c1d2e3f4a5b: !TooLate.RoomBuilder,TooLate.Game
+                        Id: 8b2e5d17-3c4a-4f60-9a71-5e6d7c8b9a01
+                        RoomSize: {X: 30.0, Y: 3.0, Z: 20.0}
+                        Center: {X: 100.0, Y: 0.0, Z: 0.0}
+                        WallThickness: 0.3
+                        BuildCeiling: false
         -   Entity:
                 Id: 0dd5c444-7e9e-44a7-a1fe-1ad27a63f49f
                 Name: Aura01
