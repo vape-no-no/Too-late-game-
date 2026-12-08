@@ -37,12 +37,23 @@ Hierarchy:
                         Slot: 80b3fe82-0408-4b6f-bf18-36b81c9d4f6a
                     ca3e7a5c012aff45b1d7e89014bd58cf: !TooLate.PlayerController,TooLate.Game
                         Id: dd2f813a-8728-4cc4-b676-af5e99c92fb4
-                        WalkSpeed: 3.5
-                        RunSpeed: 6.0
+                        WalkSpeed: 2.0
+                        RunSpeed: 4.5
                         JumpSpeed: 4.5
                         MouseSensitivity: 0.003
-                        EyeHeight: 1.6
+                        EyeHeight: 1.7
+                        CameraForwardOffset: 0.0
                         SpawnPosition: {X: 100.0, Y: 0.1, Z: 0.0}
+                        BodyModel: f68ea240-695a-4de5-9884-60d77544fcd6:Models/mannequinModel
+                        ArmsModel: a2ee43dd-1239-4930-bd7c-6017bb263391:Models/mannequinHandModel
+                        IdleAnimation: 5f286f7e-7d38-44cf-9bc1-3aad7be4f0fa:Animations/Idle
+                        WalkAnimation: 9d61b261-66aa-40ed-88ed-3cc448f890c0:Animations/Walk
+                        RunAnimation: 448ca260-c8b7-4f63-9bf6-e58a5970a830:Animations/Run
+                        JumpStartAnimation: 8e192377-a8d5-4e4d-8b88-21f921be0683:Animations/Jump_Start
+                        JumpLoopAnimation: 94d6acea-a230-438d-83b3-b99c99a41a53:Animations/Jump_Loop
+                        JumpEndAnimation: f5d57cf5-c062-4e82-abcc-3ca315f86363:Animations/Jump_End
+                        ArmsIdleAnimation: 75e70d0e-0b33-45f6-a18a-c6d65109fb34:Animations/Gun_Idle
+                        ArmsRunAnimation: 6917eb15-cd27-453c-838c-1ddc6efc7983:Animations/Gun_Run
         -   Entity:
                 Id: 0dd5c444-7e9e-44a7-a1fe-1ad27a63f49f
                 Name: Aura01
