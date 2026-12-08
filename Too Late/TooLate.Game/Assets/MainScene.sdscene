@@ -14,6 +14,11 @@ Hierarchy:
         - ref!! a0c41f1b-fe95-463f-89d5-79e07f0cd3a2
         - ref!! 66e063d1-137f-4c0e-a6ee-b561b5124732
         - ref!! f5b3e6b1-0cc1-4e17-bda2-9de380088273
+        - ref!! 4ac9dfce-ca7d-48e9-95c5-c871358bb742
+        - ref!! 3648162d-ec47-4210-9dcc-8cffdc794a9c
+        - ref!! 8bba1842-819b-41bd-992b-80871fedea04
+        - ref!! e05ee965-9028-4928-a21c-eee220f2616c
+        - ref!! c15d7302-aa5d-40d1-a0f0-bfcd68831b23
     Parts:
         -   Entity:
                 Id: 06ca722b-dd6c-45fd-b83d-ba6d0e1c3acc
@@ -21,7 +26,7 @@ Hierarchy:
                 Components:
                     36b359e68b0290ee214d73ef7f738119: !TransformComponent
                         Id: 1c121ec9-8d06-497f-93b1-0bf028b714a9
-                        Position: {X: 2.6, Y: 0.6, Z: -1.0}
+                        Position: {X: 100.0, Y: 1.6, Z: 0.0}
                         Rotation: {X: 0.0, Y: 0.82903755, Z: 0.0, W: 0.5591929}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -38,12 +43,6 @@ Hierarchy:
                         MouseSensitivity: 0.003
                         EyeHeight: 1.6
                         SpawnPosition: {X: 100.0, Y: 0.1, Z: 0.0}
-                    4f1c2a9e7b3d4e5f8a6b0c1d2e3f4a5b: !TooLate.RoomBuilder,TooLate.Game
-                        Id: 8b2e5d17-3c4a-4f60-9a71-5e6d7c8b9a01
-                        RoomSize: {X: 30.0, Y: 3.0, Z: 20.0}
-                        Center: {X: 100.0, Y: 0.0, Z: 0.0}
-                        WallThickness: 0.3
-                        BuildCeiling: false
         -   Entity:
                 Id: 0dd5c444-7e9e-44a7-a1fe-1ad27a63f49f
                 Name: Aura01
@@ -122,23 +121,6 @@ Hierarchy:
                         Id: 7ec8a75c-1471-4846-9179-bdfa80086317
                         Model: efeb72e3-bc54-454f-8c0f-e6bf359fe4bb:box
                         Materials: {}
-                    be95026ed57a06f56824cf0d99c2c06e: !RigidbodyComponent
-                        Id: 5c7781f5-ea40-4c3f-87c0-4d7a592d101e
-                        CanSleep: false
-                        Restitution: 0.0
-                        Friction: 0.5
-                        RollingFriction: 0.0
-                        CcdMotionThreshold: 0.0
-                        CcdSweptSphereRadius: 0.0
-                        IsTrigger: false
-                        IsKinematic: false
-                        Mass: 1.0
-                        LinearDamping: 0.0
-                        AngularDamping: 0.0
-                        OverrideGravity: true
-                        Gravity: {X: 0.0, Y: 0.0, Z: 0.0}
-                        NodeName: null
-                        ColliderShapes: {}
         -   Entity:
                 Id: a1e540ec-3b69-4622-b7b2-e157ba165236
                 Name: Skybox
@@ -212,3 +194,153 @@ Hierarchy:
                                 ComputeTransmittance: false
                                 BiasParameters: {}
                         Intensity: 20.0
+        -   Entity:
+                Id: 4ac9dfce-ca7d-48e9-95c5-c871358bb742
+                Name: Room Floor
+                Components:
+                    3868e8ef93de4d3a95b6489758d8fcf4: !TransformComponent
+                        Id: 06f3c40d-cb2d-4592-afbc-6d0cb0caf903
+                        Position: {X: 100.0, Y: -0.15, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 30.0, Y: 0.3, Z: 20.0}
+                        Children: {}
+                    71d795dd10a042a590a0e9924dec8d2a: !ModelComponent
+                        Id: b7b91a8a-e0a7-40ae-a9b9-e0c99b0baf89
+                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
+                        Materials: {}
+                    63cdc8adc56c485fb65c5fc014dedfc2: !StaticColliderComponent
+                        Id: 1ffdd66c-0eff-4dfa-b190-4cbdb9407578
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            b527468073334e2083f716eaadd40a0a: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 3648162d-ec47-4210-9dcc-8cffdc794a9c
+                Name: Room Wall North
+                Components:
+                    740ac39a29414cbaa884eea0a2c35cd6: !TransformComponent
+                        Id: 745f9245-b903-47e8-bbe2-9548f557d702
+                        Position: {X: 100.0, Y: 1.5, Z: -10.15}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 30.6, Y: 3.0, Z: 0.3}
+                        Children: {}
+                    89a9bb1514fd4760b1c77dd245a33987: !ModelComponent
+                        Id: fc74c757-3676-4e64-94ee-933ebd260516
+                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
+                        Materials: {}
+                    fa3c9a7dfe8b4422a328b4cb8403dc8e: !StaticColliderComponent
+                        Id: b72d681e-6880-4d69-a905-98db24f0cbaa
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            b2d0dec1c88c450890ddcb2de2e04c92: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 8bba1842-819b-41bd-992b-80871fedea04
+                Name: Room Wall South
+                Components:
+                    3a12b43bbb804f4cbccc0e4e1672aa22: !TransformComponent
+                        Id: 6e843ed9-b26d-4634-a335-a1718ea0dbfc
+                        Position: {X: 100.0, Y: 1.5, Z: 10.15}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 30.6, Y: 3.0, Z: 0.3}
+                        Children: {}
+                    5bf0f4ae6bfa4b6fa0901826d010717a: !ModelComponent
+                        Id: 27ecb45b-7811-4aaf-b018-ce0d90d426db
+                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
+                        Materials: {}
+                    87b7cc7c38ef40e49c3ed0db55e8dc8a: !StaticColliderComponent
+                        Id: ac317755-fb65-4459-86d6-9f6460582d64
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            f2000c40cb554a8b9b6574a4f1a68831: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: e05ee965-9028-4928-a21c-eee220f2616c
+                Name: Room Wall West
+                Components:
+                    c1b7ab41e5454bee844ebd06e82b7b4e: !TransformComponent
+                        Id: dcc2b4f8-36a0-4976-9b13-c667efbe09bb
+                        Position: {X: 84.85, Y: 1.5, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 0.3, Y: 3.0, Z: 20.0}
+                        Children: {}
+                    af5b2e5feb7945e5bcbb3f2362485de2: !ModelComponent
+                        Id: 784496fc-fbdb-4a99-bc8f-0bdee24a45ae
+                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
+                        Materials: {}
+                    bb4ac118f03a4f76976bd7fd8cf6f790: !StaticColliderComponent
+                        Id: 586ea32d-567e-4c16-aa89-e41b836d95cd
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            005def1e122940cbbdc8c26761f2324b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: c15d7302-aa5d-40d1-a0f0-bfcd68831b23
+                Name: Room Wall East
+                Components:
+                    7ca34ef0c33d4664a26834b5485b6418: !TransformComponent
+                        Id: 2b8cfbd1-0e1a-48a8-ad01-24c6b96ba26f
+                        Position: {X: 115.15, Y: 1.5, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 0.3, Y: 3.0, Z: 20.0}
+                        Children: {}
+                    0ed1d84129f9449aa2a99cac7e7687d4: !ModelComponent
+                        Id: 40eb33e6-e7d4-4f89-8785-97e9a3cf3e13
+                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
+                        Materials: {}
+                    3c68d8e380544dc4b72ec0aa739f585b: !StaticColliderComponent
+                        Id: ec0e6c6e-32ff-40ab-9eaa-1b7a7c284acb
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            3303b667485e4e919c2dc89e5068bc90: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
