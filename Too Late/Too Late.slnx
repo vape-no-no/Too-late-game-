@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TooLate.Game/TooLate.Game.csproj" />
+  <Project Path="TooLate.Windows/TooLate.Windows.csproj" DefaultStartup="true" />
+</Solution>

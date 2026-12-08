@@ -1,0 +1,209 @@
+!SceneAsset
+Id: 76e0fbd7-a4a5-4cc5-8480-54cf00d13ee9
+SerializedVersion: {Stride: 3.1.0.1}
+Tags: []
+ChildrenIds: []
+Offset: {X: 0.0, Y: 0.0, Z: 0.0}
+Hierarchy:
+    RootParts:
+        - ref!! 06ca722b-dd6c-45fd-b83d-ba6d0e1c3acc
+        - ref!! fb8dabfa-04f9-4eae-ab9d-f03c1a1d68b1
+        - ref!! a1e540ec-3b69-4622-b7b2-e157ba165236
+        - ref!! 0eacf531-f0f9-4ca7-afa7-4e3bdea0029f
+        - ref!! c5317029-b3b9-487c-8f67-0a80da20ff39
+        - ref!! a0c41f1b-fe95-463f-89d5-79e07f0cd3a2
+        - ref!! 66e063d1-137f-4c0e-a6ee-b561b5124732
+        - ref!! f5b3e6b1-0cc1-4e17-bda2-9de380088273
+    Parts:
+        -   Entity:
+                Id: 06ca722b-dd6c-45fd-b83d-ba6d0e1c3acc
+                Name: Camera
+                Components:
+                    36b359e68b0290ee214d73ef7f738119: !TransformComponent
+                        Id: 1c121ec9-8d06-497f-93b1-0bf028b714a9
+                        Position: {X: 2.6, Y: 0.6, Z: -1.0}
+                        Rotation: {X: 0.0, Y: 0.82903755, Z: 0.0, W: 0.5591929}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    b726fc1f69cda6d15dd325f4bcba02c6: !CameraComponent
+                        Id: 0cf254ea-9c36-46a8-9a1c-7198cc9962dd
+                        Name: null
+                        Projection: Perspective
+                        Slot: 80b3fe82-0408-4b6f-bf18-36b81c9d4f6a
+                    ca3e7a5c012aff45b1d7e89014bd58cf: !TooLate.BasicCameraController,TooLate.Game
+                        Id: dd2f813a-8728-4cc4-b676-af5e99c92fb4
+                        Gamepad: false
+                        KeyboardMovementSpeed: {X: 5.0, Y: 5.0, Z: 5.0}
+                        TouchMovementSpeed: {X: 0.7, Y: 0.7, Z: 0.3}
+                        SpeedFactor: 5.0
+                        KeyboardRotationSpeed: {X: 3.0, Y: 3.0}
+                        MouseRotationSpeed: {X: 1.0, Y: 1.0}
+                        TouchRotationSpeed: {X: 1.0, Y: 0.7}
+        -   Entity:
+                Id: 0dd5c444-7e9e-44a7-a1fe-1ad27a63f49f
+                Name: Aura01
+                Components:
+                    d250e9d2755b0cd9618cc49b6b26634c: !TransformComponent
+                        Id: b52cb040-82ac-4967-84ba-d7981a7d7332
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    96002a12af96d7b33dc021dbc9bfa4db: !SpriteComponent
+                        Id: 9026c6ce-ea4c-4b66-bcab-09859a269f95
+                        SpriteProvider: !SpriteFromTexture
+                            Texture: ca6ebc41-c296-47ba-b009-4ed9429d2844:Textures/Aura01
+                            Center: {X: 0.0, Y: 0.0}
+                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+        -   Entity:
+                Id: 0eacf531-f0f9-4ca7-afa7-4e3bdea0029f
+                Name: Ground
+                Components:
+                    d5c7ca36f804083db3f15ac9ab641c02: !TransformComponent
+                        Id: 6c2c0a21-7fd2-43e6-a863-23416f6fc375
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children:
+                            52e0c2145953176a05e8ba95eaf79088: ref!! 7c454b0b-03d3-43e6-96a2-d746bf6688cd
+                    deb336a23085d13904bc8d091ff606d6: !ModelComponent
+                        Id: e2c27703-d59c-418a-998d-5a54a3547396
+                        Model: 4078b016-dab8-4110-9c31-66d7a287f741:Ground
+                        Materials: {}
+        -   Entity:
+                Id: 615fd053-6ee1-47b7-bd29-669ece43d0ae
+                Name: Gradation01
+                Components:
+                    b06734a14ca58932f2bdadacb49626e9: !TransformComponent
+                        Id: 7c454b0b-03d3-43e6-96a2-d746bf6688cd
+                        Position: {X: -1.433279, Y: 0.25644442, Z: 0.84157395}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 2.0, Y: -2.0, Z: 30.0}
+                        Children: {}
+                    3f6c8592bf50b8740b977f74b071c507: !SpriteComponent
+                        Id: 6dc948df-5917-4ddb-88e7-2ef16020c8d4
+                        SpriteProvider: !SpriteFromTexture
+                            Texture: da9b119e-ce87-4f7b-a4cc-2e93b158f137:Textures/Gradation01
+                            Center: {X: 0.0, Y: 0.0}
+                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+                        Sampler: AnisotropicClamp
+        -   Entity:
+                Id: 66e063d1-137f-4c0e-a6ee-b561b5124732
+                Name: Skybox texture
+                Components:
+                    71ffd508c59f6169f5f0a8da538c2a5c: !TransformComponent
+                        Id: 2f06c489-e0e8-48ad-aaf7-716907095605
+                        Position: {X: 7.249542, Y: -4.509798, Z: 2.6784563}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    de89313dc28670440edb8b45de129c03: !SpriteComponent
+                        Id: e43a0673-7b9f-4247-b518-61144d3c30a4
+                        SpriteProvider: !SpriteFromTexture
+                            Texture: 6473946e-c55d-4b2e-8501-da42f88c4ef9:Skybox texture
+                            Center: {X: 0.0, Y: 0.0}
+                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+        -   Entity:
+                Id: a0c41f1b-fe95-463f-89d5-79e07f0cd3a2
+                Name: box
+                Components:
+                    54abac0c7e81a3bcd9cda89e032dea5f: !TransformComponent
+                        Id: 634819f0-64a1-44bc-9a38-de3c6fe24ba5
+                        Position: {X: 0.010280371, Y: -0.0043210746, Z: 1.4878627}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    d193478becc209ee12bbfe92a4a70b30: !ModelComponent
+                        Id: 7ec8a75c-1471-4846-9179-bdfa80086317
+                        Model: efeb72e3-bc54-454f-8c0f-e6bf359fe4bb:box
+                        Materials: {}
+                    be95026ed57a06f56824cf0d99c2c06e: !RigidbodyComponent
+                        Id: 5c7781f5-ea40-4c3f-87c0-4d7a592d101e
+                        CanSleep: false
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        IsKinematic: false
+                        Mass: 1.0
+                        LinearDamping: 0.0
+                        AngularDamping: 0.0
+                        OverrideGravity: true
+                        Gravity: {X: 0.0, Y: 0.0, Z: 0.0}
+                        NodeName: null
+                        ColliderShapes: {}
+        -   Entity:
+                Id: a1e540ec-3b69-4622-b7b2-e157ba165236
+                Name: Skybox
+                Components:
+                    206c788bf63948dea65f1aa997f4c95f: !TransformComponent
+                        Id: fb367a49-30ba-486f-9e02-d3cc0161df3c
+                        Position: {X: 0.0, Y: 2.0, Z: -2.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    50ab9d07393b0d80a6cff9ffb3104e4a: !BackgroundComponent
+                        Id: 34124b60-de41-4170-97ff-3794c7f52b3f
+                        Texture: 6473946e-c55d-4b2e-8501-da42f88c4ef9:Skybox texture
+                    5733ca1e623fcf399f389e2b0e7c54ec: !LightComponent
+                        Id: 1f55d507-f609-4620-a17f-edae5a1c875b
+                        Type: !LightSkybox
+                            Skybox: cef98ef5-7420-4f85-9e0e-4c666d505b4e:Skybox
+        -   Entity:
+                Id: c5317029-b3b9-487c-8f67-0a80da20ff39
+                Name: Sphere
+                Components:
+                    2d1d22ce4d18e913447be67497aeb7e7: !TransformComponent
+                        Id: ad026815-22ce-4571-98d7-f7d11ca419e9
+                        Position: {X: 0.0, Y: 0.5, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children:
+                            259ef7ae53dce312fbfa54e197131c70: ref!! b52cb040-82ac-4967-84ba-d7981a7d7332
+                    2bc6cbcb769b386cc620e7fd8d6de816: !ModelComponent
+                        Id: 09e61d75-f398-4ef3-a76c-b09a1020a3a6
+                        Model: 19aa6ef5-83e3-471d-98fd-1254284804bd:Sphere
+                        Materials: {}
+        -   Entity:
+                Id: f5b3e6b1-0cc1-4e17-bda2-9de380088273
+                Name: SMO001_3
+                Components:
+                    273fbf754fb1287e0b40fe1f95ddfc0e: !TransformComponent
+                        Id: 1d934ec5-87f5-4e33-aed6-9b18c777bccb
+                        Position: {X: 0.20775676, Y: 0.92332363, Z: 1.6687676}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    ceb9e209dcf59a63f6279f7f8f5a7941: !SpriteComponent
+                        Id: 2f611ca7-8c5c-4dfe-9e89-5c8ef97040f0
+                        SpriteProvider: !SpriteFromTexture
+                            Texture: 8dbe2382-769c-45fe-9604-98c5ae5c434c:Textures/SMO001_3
+                            Center: {X: 0.0, Y: 0.0}
+                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+        -   Entity:
+                Id: fb8dabfa-04f9-4eae-ab9d-f03c1a1d68b1
+                Name: Directional light
+                Components:
+                    a3294146fd186c7e2c4ba3f89c23bda9: !TransformComponent
+                        Id: be00baa1-9671-41cd-a17f-ec78b5694d60
+                        Position: {X: 0.0, Y: 2.0, Z: 0.0}
+                        Rotation: {X: 1.131334E-08, Y: -0.9659258, Z: -0.25881904, W: -4.222196E-08}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    1392ba253a6ff62041052ab2bd43f031: !LightComponent
+                        Id: d13576c5-21a1-41ad-a038-263e2cfdd019
+                        Type: !LightDirectional
+                            Color: !ColorRgbProvider
+                                Value: {R: 1.0, G: 1.0, B: 1.0}
+                            Shadow:
+                                Enabled: true
+                                Filter: !LightShadowMapFilterTypePcf
+                                    FilterSize: Filter5x5
+                                Size: Large
+                                DepthRange: {}
+                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
+                                ComputeTransmittance: false
+                                BiasParameters: {}
+                        Intensity: 20.0
