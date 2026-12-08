@@ -49,9 +49,6 @@ Hierarchy:
                         IdleAnimation: 5f286f7e-7d38-44cf-9bc1-3aad7be4f0fa:Animations/Idle
                         WalkAnimation: 9d61b261-66aa-40ed-88ed-3cc448f890c0:Animations/Walk
                         RunAnimation: 448ca260-c8b7-4f63-9bf6-e58a5970a830:Animations/Run
-                        JumpStartAnimation: 8e192377-a8d5-4e4d-8b88-21f921be0683:Animations/Jump_Start
-                        JumpLoopAnimation: 94d6acea-a230-438d-83b3-b99c99a41a53:Animations/Jump_Loop
-                        JumpEndAnimation: f5d57cf5-c062-4e82-abcc-3ca315f86363:Animations/Jump_End
                         ArmsIdleAnimation: 75e70d0e-0b33-45f6-a18a-c6d65109fb34:Animations/Gun_Idle
                         ArmsRunAnimation: 6917eb15-cd27-453c-838c-1ddc6efc7983:Animations/Gun_Run
         -   Entity:

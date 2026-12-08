@@ -16,7 +16,7 @@ namespace TooLate;
 /// <summary>
 /// First-person player. Put this on the Camera entity.
 ///  - Capsule character body with collisions (created at runtime).
-///  - Full-body mannequin (legs/feet/torso visible when you look down) with Idle/Walk/Run/Jump animations.
+///  - Mannequin legs and feet (visible when you look down) with Idle/Walk/Run animations.
 ///  - First-person arms rig with Gun_Idle/Gun_Run animations, holding a procedural flashlight with a spot light.
 /// Controls: WASD move, mouse look, Shift run, Space jump, Esc release mouse, click to recapture.
 /// </summary>
@@ -39,9 +39,6 @@ public class PlayerController : SyncScript
     public AnimationClip IdleAnimation { get; set; }
     public AnimationClip WalkAnimation { get; set; }
     public AnimationClip RunAnimation { get; set; }
-    public AnimationClip JumpStartAnimation { get; set; }
-    public AnimationClip JumpLoopAnimation { get; set; }
-    public AnimationClip JumpEndAnimation { get; set; }
     public AnimationClip ArmsIdleAnimation { get; set; }
     public AnimationClip ArmsRunAnimation { get; set; }
 
@@ -50,17 +47,19 @@ public class PlayerController : SyncScript
     /// <summary>The mannequin FBX faces +Z, Stride's forward is -Z, so it is turned 180 degrees. Auto-corrected at startup.</summary>
     public float FacingYawOffsetDegrees { get; set; } = 180f;
     /// <summary>Offset of the first-person arms from the camera (camera space: +X right, +Y up, -Z forward).</summary>
-    public Vector3 ArmsOffset { get; set; } = Vector3.Zero;
+    public Vector3 ArmsOffset { get; set; } = new Vector3(0f, 0.1f, 0f);
     public string FlashlightBoneName { get; set; } = "CATRigRArmPalm";
     /// <summary>Flashlight position relative to the right palm (aim space: -Z is forward).</summary>
     public Vector3 FlashlightOffset { get; set; } = new Vector3(0f, 0f, -0.08f);
     public float FlashlightIntensity { get; set; } = 40f;
+    /// <summary>Vertical field of view in degrees.</summary>
+    public float FieldOfView { get; set; } = 70f;
     /// <summary>Walk animation plays at normal speed when moving this fast (m/s).</summary>
     public float WalkAnimationReferenceSpeed { get; set; } = 1.4f;
     /// <summary>Run animation plays at normal speed when moving this fast (m/s).</summary>
     public float RunAnimationReferenceSpeed { get; set; } = 4.0f;
 
-    private enum BodyState { Idle, Walk, Run, JumpStart, JumpLoop, JumpEnd }
+    private enum BodyState { Idle, Walk, Run }
 
     private Entity body;
     private CharacterComponent character;
@@ -69,7 +68,6 @@ public class PlayerController : SyncScript
     private AnimationComponent bodyAnim;
     private PlayingAnimation bodyPlaying;
     private BodyState bodyState = BodyState.Idle;
-    private float stateTime;
     private float airTime;
 
     private Entity armsEntity;
@@ -85,6 +83,7 @@ public class PlayerController : SyncScript
     private bool mouseCaptured;
 
     private float baseYaw;
+    private float headFallbackOffset;
     private bool facingChecked;
     private float facingTimer;
 
@@ -92,6 +91,9 @@ public class PlayerController : SyncScript
     public override void Start()
     {
         baseYaw = MathUtil.DegreesToRadians(FacingYawOffsetDegrees);
+
+        var camera = Entity.Get<CameraComponent>();
+        if (camera != null) camera.VerticalFieldOfView = FieldOfView;
 
         BuildCharacter();
         BuildBody();
@@ -134,10 +136,25 @@ public class PlayerController : SyncScript
             return;
         }
 
-        // The first-person arms rig draws the arms, so remove the arm and hand meshes from the full body.
-        var hidden = BodyModel.Meshes.Where(m => m.Name == "arm" || m.Name == "hand").ToList();
-        foreach (var mesh in hidden) BodyModel.Meshes.Remove(mesh);
-        Log.Info($"PlayerController: hid {hidden.Count} arm/hand meshes on the body model.");
+        // First person: only the legs of the body are drawn. The head, torso and arms are removed so they
+        // can't block the view (the first-person arms rig draws the arms).
+        // Meshes are matched by name; Stride may add the material name, so match "lower" anywhere in it.
+        Log.Info("PlayerController: body meshes = " + string.Join(", ", BodyModel.Meshes.Select(m => m.Name ?? "<null>")));
+        var legs = BodyModel.Meshes
+            .Where(m => m.Name != null && m.Name.IndexOf("lower", StringComparison.OrdinalIgnoreCase) >= 0)
+            .ToList();
+        if (legs.Count > 0)
+        {
+            var hidden = BodyModel.Meshes.Where(m => !legs.Contains(m)).ToList();
+            foreach (var mesh in hidden) BodyModel.Meshes.Remove(mesh);
+            Log.Info($"PlayerController: kept {legs.Count} leg meshes, hid {hidden.Count} others.");
+        }
+        else
+        {
+            // Names did not match: stay outside the head instead so it is behind the camera.
+            headFallbackOffset = 0.16f;
+            Log.Warning("PlayerController: could not find the legs mesh by name, moving the camera in front of the head instead.");
+        }
 
         bodyModelEntity = new Entity("Player Body Model");
         bodyModelEntity.Transform.Scale = new Vector3(BodyScale);
@@ -147,9 +164,6 @@ public class PlayerController : SyncScript
         AddClip(bodyAnim, "Idle", IdleAnimation);
         AddClip(bodyAnim, "Walk", WalkAnimation);
         AddClip(bodyAnim, "Run", RunAnimation);
-        AddClip(bodyAnim, "JumpStart", JumpStartAnimation);
-        AddClip(bodyAnim, "JumpLoop", JumpLoopAnimation);
-        AddClip(bodyAnim, "JumpEnd", JumpEndAnimation);
         bodyModelEntity.Add(bodyAnim);
 
         Entity.Scene.Entities.Add(bodyModelEntity);
@@ -230,7 +244,7 @@ public class PlayerController : SyncScript
 
         if (mouseCaptured)
         {
-            var delta = Input.MouseDelta;
+            var delta = Input.AbsoluteMouseDelta; // pixels (MouseDelta is a 0..1 fraction of the window)
             yaw -= delta.X * MouseSensitivity;
             pitch = MathUtil.Clamp(pitch - delta.Y * MouseSensitivity, -1.4f, 1.4f);
         }
@@ -253,11 +267,9 @@ public class PlayerController : SyncScript
         character.Orientation = yawRotation;
 
         var grounded = character.IsGrounded;
-        var jumped = false;
         if (Input.IsKeyPressed(Keys.Space) && grounded)
         {
             character.Jump();
-            jumped = true;
         }
 
         var horizontalSpeed = velocity.Length();
@@ -265,17 +277,17 @@ public class PlayerController : SyncScript
         // Camera sits at the eyes of the body
         var cameraPosition = body.Transform.Position
                              + new Vector3(0f, EyeHeight, 0f)
-                             + Vector3.Transform(new Vector3(0f, 0f, -CameraForwardOffset), yawRotation);
+                             + Vector3.Transform(new Vector3(0f, 0f, -(CameraForwardOffset + headFallbackOffset)), yawRotation);
         Entity.Transform.Position = cameraPosition;
         Entity.Transform.Rotation = viewRotation;
 
-        UpdateBody(yawRotation, grounded, jumped, horizontalSpeed, running, dt);
+        UpdateBody(yawRotation, grounded, horizontalSpeed, running, dt);
         UpdateArms(cameraPosition, viewRotation, grounded, horizontalSpeed);
         UpdateFlashlight(cameraPosition, viewRotation);
         CheckFacing(cameraPosition, yawRotation, dt);
     }
 
-    private void UpdateBody(Quaternion yawRotation, bool grounded, bool jumped, float horizontalSpeed, bool running, float dt)
+    private void UpdateBody(Quaternion yawRotation, bool grounded, float horizontalSpeed, bool running, float dt)
     {
         if (bodyModelEntity == null) return;
 
@@ -283,27 +295,13 @@ public class PlayerController : SyncScript
         bodyModelEntity.Transform.Position = body.Transform.Position;
         bodyModelEntity.Transform.Rotation = Quaternion.RotationY(baseYaw) * yawRotation;
 
-        stateTime += dt;
         if (grounded) airTime = 0f; else airTime += dt;
 
-        var inJump = bodyState == BodyState.JumpStart || bodyState == BodyState.JumpLoop;
-
-        if (jumped)
+        // The Jump_* clips move the whole mannequin up and tuck the legs to chest height, which leaves the
+        // camera view, and the character body already jumps by physics. So legs just stay neutral in the air.
+        if (!grounded && airTime > 0.1f)
         {
-            SetBodyState(BodyState.JumpStart);
-        }
-        else if (inJump)
-        {
-            if (grounded && stateTime > 0.15f) SetBodyState(BodyState.JumpEnd);
-            else if (bodyState == BodyState.JumpStart && stateTime >= 0.25f) SetBodyState(BodyState.JumpLoop);
-        }
-        else if (!grounded && airTime > 0.15f && bodyState != BodyState.JumpEnd)
-        {
-            SetBodyState(BodyState.JumpLoop); // walked off an edge
-        }
-        else if (bodyState == BodyState.JumpEnd && stateTime < 0.3f)
-        {
-            // let the landing finish
+            SetBodyState(BodyState.Idle);
         }
         else
         {
@@ -326,15 +324,11 @@ public class PlayerController : SyncScript
     {
         if (state == bodyState) return;
         bodyState = state;
-        stateTime = 0f;
 
         var name = state switch
         {
             BodyState.Walk => "Walk",
             BodyState.Run => "Run",
-            BodyState.JumpStart => "JumpStart",
-            BodyState.JumpLoop => "JumpLoop",
-            BodyState.JumpEnd => "JumpEnd",
             _ => "Idle",
         };
 
