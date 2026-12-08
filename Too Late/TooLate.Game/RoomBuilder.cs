@@ -64,7 +64,7 @@ public class RoomBuilder : StartupScript
         new ProceduralModelDescriptor(new CubeProceduralModel
         {
             Size = size,
-            MaterialInstance = new MaterialInstance(material),
+            MaterialInstance = { Material = material },
         }).GenerateModel(Services, model);
         entity.Add(new ModelComponent(model));
 
