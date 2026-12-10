@@ -1,0 +1,6 @@
+!Texture
+Id: 91389382-c189-4fbf-ac43-a3e4fe0a1bc3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Room/old_wood_floor/old_wood_floor_nor_gl_2k.jpg
+Type: !NormalMapTextureType {}

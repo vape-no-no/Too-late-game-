@@ -1,0 +1,9 @@
+!SpriteFont
+Id: 0b0e2c64-e304-4440-8d88-e54c188d7790
+SerializedVersion: {Stride: 2.1.0.0}
+Tags: []
+FontSource: !SystemFontProvider
+    FontName: Georgia
+    Style: Regular
+FontType: !RuntimeRasterizedSpriteFontType
+    Size: 72.0

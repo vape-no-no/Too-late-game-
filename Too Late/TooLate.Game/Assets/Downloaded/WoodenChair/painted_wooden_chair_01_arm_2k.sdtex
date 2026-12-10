@@ -1,0 +1,8 @@
+!Texture
+Id: 7d0aea69-5174-4caa-b5eb-0aaea344c0ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenChair/textures/painted_wooden_chair_01_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

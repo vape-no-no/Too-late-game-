@@ -1,0 +1,7 @@
+!Texture
+Id: 06287b6e-77be-4923-bad2-ccbe4ceea957
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenCrate/textures/wooden_crate_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

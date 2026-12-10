@@ -13,14 +13,14 @@ Attributes:
             Swizzle: null
     MicroSurface: !MaterialGlossinessMapFeature
         GlossinessMap: !ComputeFloat
-            Value: 0.5
+            Value: 0.2
     Diffuse: !MaterialDiffuseMapFeature
         DiffuseMap: !ComputeColor
             Value: {R: 0.11764706, G: 0.11764706, B: 0.11764706, A: 1.0}
     DiffuseModel: !MaterialDiffuseLambertModelFeature {}
     Specular: !MaterialMetalnessMapFeature
         MetalnessMap: !ComputeFloat
-            Value: 0.386792
+            Value: 0.05
     SpecularModel: !MaterialSpecularMicrofacetModelFeature
         Fresnel: !MaterialSpecularMicrofacetFresnelSchlick {}
         Visibility: !MaterialSpecularMicrofacetVisibilitySmithSchlickGGX {}

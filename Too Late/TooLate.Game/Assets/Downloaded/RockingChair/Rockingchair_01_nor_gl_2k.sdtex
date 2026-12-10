@@ -1,0 +1,7 @@
+!Texture
+Id: 6c188415-f105-4bd7-936a-6c88eef7c682
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RockingChair/textures/Rockingchair_01_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 16c1c4f1-14af-45d6-b4d2-c2659c60e76a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sofa/textures/Sofa_01_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

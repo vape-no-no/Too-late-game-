@@ -1,0 +1,15 @@
+!Model
+Id: bd09219e-e984-5534-ba98-3aa72de47687
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Room/Partition 0.15x3x3.4.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c3a68d3626535605a36e0d8e63186621:
+        Name: Surface
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+Modifiers: {}
+~SourceHashes:
+    4f2432d48830e63666bf8a0ff2d33d13~../../../Resources/Room/Partition 0.15x3x3.4.obj: 4ea24fadd11855052148fab5ac067082

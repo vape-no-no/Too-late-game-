@@ -3,9 +3,10 @@ Bin/
 obj/
 .stride-backup-*/
 .vs/
+.vscode/
 .idea/
 Cache/
 *.suo
-*.csproj.user
-*.sdpkg.user
+*.user
+*.userprefs
 *.log

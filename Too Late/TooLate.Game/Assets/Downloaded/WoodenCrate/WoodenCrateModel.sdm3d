@@ -1,0 +1,15 @@
+!Model
+Id: 4e7b30d0-f7d0-47a0-9471-811db25618e6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenCrate/WoodenCrate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c51c24c9cde647719fa76c24f8b0d8c5:
+        Name: wooden_crate_02
+        MaterialInstance:
+            Material: 6d285579-1495-435b-a4df-46f309dfb19a:Downloaded/WoodenCrate/wooden_crate_02
+Modifiers: {}
+~SourceHashes:
+    f54a0d3ae51d3ed6331c7259fe120f96~../../../Resources/Downloaded/WoodenCrate/WoodenCrate.obj: 3af8173ee6bb309eb99e32c8ac8188cd

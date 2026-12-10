@@ -1,0 +1,7 @@
+!Texture
+Id: 0f35bfb6-181f-460a-94f1-9db698513f94
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Bookshelf/textures/wooden_bookshelf_worn_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

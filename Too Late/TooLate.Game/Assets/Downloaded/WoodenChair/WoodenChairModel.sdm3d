@@ -1,0 +1,15 @@
+!Model
+Id: fccb935c-4963-4d3a-bfd7-56ecbb8adaac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenChair/WoodenChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7aaaf63824e94be9b75e0debe139d688:
+        Name: painted_wooden_chair_01
+        MaterialInstance:
+            Material: 379d7267-86e2-49f1-93c8-4ba7437933a2:Downloaded/WoodenChair/painted_wooden_chair_01
+Modifiers: {}
+~SourceHashes:
+    700208f141d06b26d0e2a477c5408c59~../../../Resources/Downloaded/WoodenChair/WoodenChair.obj: 29c3c6c335e6eb3164bec618060f1658

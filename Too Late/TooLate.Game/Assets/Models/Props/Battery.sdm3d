@@ -1,0 +1,24 @@
+!Model
+Id: 392f946e-feee-409f-938f-8da672104611
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Models/Props/Battery/Battery.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+ScaleImport: 2.5
+Materials:
+    a43f3fa893f843e58a2ad185122a754c:
+        Name: Body
+        MaterialInstance:
+            Material: 4cbb9bbc-255e-4562-9319-9c38ddd72999:Models/Props/Battery_Body
+    8bca1f8f0ad34b6b9f18e5bb7c4538b3:
+        Name: Label
+        MaterialInstance:
+            Material: 274056eb-e234-49b5-b1d2-5745ce129b20:Models/Props/Battery_Label (2)
+    c3fa7a0371594fd291c7a75ee7b1d992:
+        Name: Terminals
+        MaterialInstance:
+            Material: cd658d0d-4b8d-465f-a5b7-a7b1d5844c6f:Models/Props/Battery_Terminals
+Modifiers: {}
+~SourceHashes:
+    5b54c31def5d302c44a3865901b5ca27~../../../Resources/Models/Props/Battery/Battery.obj: 42e3eb0ce611ba0c45c494056850bd8c

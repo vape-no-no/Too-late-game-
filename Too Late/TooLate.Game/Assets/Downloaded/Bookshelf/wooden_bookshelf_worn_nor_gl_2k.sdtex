@@ -1,0 +1,7 @@
+!Texture
+Id: 55dd9ab8-86f7-4666-a68e-130c6ad7b292
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Bookshelf/textures/wooden_bookshelf_worn_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

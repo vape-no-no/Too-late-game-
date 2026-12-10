@@ -1,0 +1,9 @@
+newmtl Body
+Kd 0.03 0.03 0.03
+
+newmtl Label
+Kd 1 1 1
+
+newmtl Terminals
+Kd 0.8 0.8 0.8
+

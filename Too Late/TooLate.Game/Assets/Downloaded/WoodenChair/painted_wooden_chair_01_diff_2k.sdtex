@@ -1,0 +1,7 @@
+!Texture
+Id: 8e0923e8-2611-4faa-b553-70f66c3ab1ea
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenChair/textures/painted_wooden_chair_01_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

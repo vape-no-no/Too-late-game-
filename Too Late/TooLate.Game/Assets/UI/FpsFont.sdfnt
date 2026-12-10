@@ -1,0 +1,9 @@
+!SpriteFont
+Id: be9237a2-cb88-41e0-b0d5-dcbcca946cc2
+SerializedVersion: {Stride: 2.1.0.0}
+Tags: []
+FontSource: !SystemFontProvider
+    FontName: Consolas
+    Style: Bold
+FontType: !RuntimeRasterizedSpriteFontType
+    Size: 18.0

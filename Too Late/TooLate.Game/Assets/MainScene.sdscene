@@ -7,18 +7,121 @@ Offset: {X: 0.0, Y: 0.0, Z: 0.0}
 Hierarchy:
     RootParts:
         - ref!! 06ca722b-dd6c-45fd-b83d-ba6d0e1c3acc
-        - ref!! fb8dabfa-04f9-4eae-ab9d-f03c1a1d68b1
-        - ref!! a1e540ec-3b69-4622-b7b2-e157ba165236
-        - ref!! 0eacf531-f0f9-4ca7-afa7-4e3bdea0029f
-        - ref!! c5317029-b3b9-487c-8f67-0a80da20ff39
-        - ref!! a0c41f1b-fe95-463f-89d5-79e07f0cd3a2
-        - ref!! 66e063d1-137f-4c0e-a6ee-b561b5124732
-        - ref!! f5b3e6b1-0cc1-4e17-bda2-9de380088273
-        - ref!! 4ac9dfce-ca7d-48e9-95c5-c871358bb742
-        - ref!! 3648162d-ec47-4210-9dcc-8cffdc794a9c
-        - ref!! 8bba1842-819b-41bd-992b-80871fedea04
-        - ref!! e05ee965-9028-4928-a21c-eee220f2616c
-        - ref!! c15d7302-aa5d-40d1-a0f0-bfcd68831b23
+        - ref!! cdfc669c-d7b6-5b71-a53b-0804a3bbeb2e
+        - ref!! 9408c6c4-fab1-5131-84ea-dc812786b865
+        - ref!! 16c5709c-8bb2-534f-9256-9145ff8c07ff
+        - ref!! a82f45ad-73da-5497-b0f2-8c00f14489a1
+        - ref!! 90a0810c-0a68-5936-ad47-db644472b39f
+        - ref!! 5c7c31fd-b1c7-5ac5-8250-83ee24300f82
+        - ref!! e6bea959-8212-50a0-9d89-d748a370d435
+        - ref!! 82a58a52-2988-52e7-94db-69b1458f5e81
+        - ref!! b6f39422-c0fa-581d-9b6e-8630a3a63edb
+        - ref!! bb56de3a-af25-5263-a255-16e62ab9b1a4
+        - ref!! 0a2d113e-c988-526f-87ee-61a5038f7ac9
+        - ref!! 6db9bd3b-b3d3-5191-8dd0-c7c1296aca89
+        - ref!! 40ff4458-8412-5046-910e-17e8a0e00e42
+        - ref!! 89b7132e-b6be-5d73-a7c2-217e0db0eb6c
+        - ref!! 27b1ca7e-4281-51e4-ad11-9fb0ed493e26
+        - ref!! 12bd1a61-19c3-5e1a-be79-520b0b2ce44b
+        - ref!! 2ec51eda-612b-546b-a50a-2f69ecb8ad16
+        - ref!! 85bd352f-2ce1-5644-b01c-4f8cebd44c63
+        - ref!! 14c24010-f197-552b-8c6c-5150786f0d13
+        - ref!! 5e964176-f725-541b-970a-60191e997a09
+        - ref!! be2898cc-37dc-5ed9-90b3-2fd743e87a47
+        - ref!! 440065cd-a62e-5aba-913a-8a48c3bd6a2d
+        - ref!! bd8b37a8-fa52-5f2a-9073-96c22e71f71c
+        - ref!! 9728a742-adb4-5769-8cdd-ba2f4143801c
+        - ref!! 3a177b29-d7fa-53ee-bfa9-84bf13f1991d
+        - ref!! bd4bbe19-cd91-5523-9182-5b9f1498edf8
+        - ref!! 5d3a9fdd-dcc3-5263-8f6d-b51f8a1f2fdd
+        - ref!! 6884fc78-a4b1-5d2c-b74e-0393e35d4530
+        - ref!! 3816ca52-11da-5680-ad7e-404a28ec436a
+        - ref!! 916646ed-9da7-5c38-be11-b7a8d2fc49f4
+        - ref!! cfcfb233-ed3f-5cf6-b2b9-11302c92fbc0
+        - ref!! e32ba053-c061-5a72-8edd-31dc470d564e
+        - ref!! 4b3fba35-2b6b-5b22-a4c4-ef36c4f8645a
+        - ref!! e109a02b-5275-538d-8ddd-d766b2c163eb
+        - ref!! 0a105a61-047f-5c99-9664-67b67c3b6d0d
+        - ref!! d2bf9598-a973-5ae2-8b67-5f92749f0681
+        - ref!! eb32f608-b240-584f-b4c9-37f44745a0d4
+        - ref!! 89745e4d-7b40-5cda-8876-7c63bd3197a5
+        - ref!! 4361c39c-a39a-5527-9a0b-38590c220b92
+        - ref!! f1d5e370-268b-597a-8503-b0081b365656
+        - ref!! 53d1db24-fdac-5ce2-9874-4ea3c3acec2f
+        - ref!! 6bb186c9-1f19-50ab-a44e-4e783e5217e4
+        - ref!! 65cbe72b-acf7-54b5-9f8e-78c0a2693f10
+        - ref!! 8d533387-48bc-5468-ba5e-60e8838ca0d7
+        - ref!! aaf0e2e2-21a4-56b4-8260-e016de79e4ac
+        - ref!! aefe2dbf-16fe-5add-b0da-076bfebdb801
+        - ref!! 09e3e620-1dd2-57e5-a686-96395d91d79b
+        - ref!! c154e31e-775e-5a92-93cb-b7cbbc8e6f55
+        - ref!! ee838e68-b0b2-538a-b2bb-2100ad37dcdb
+        - ref!! 8906eb66-8738-55ff-9c3c-5a1b1a582b52
+        - ref!! e3cc5941-30a0-5436-9d34-580024ab8d98
+        - ref!! a10ce192-d82a-519c-aa4e-28d7f709f55f
+        - ref!! 27fd96d6-96e0-5c4b-a14e-43c0eca0acd8
+        - ref!! 561753a7-682d-5d7f-8b53-b26071619615
+        - ref!! d28fcac7-c695-5073-9174-0adc5ca6a902
+        - ref!! 48de62cb-178d-51c0-b934-f78b5c3eae8c
+        - ref!! 1c855b19-93b6-5683-99e4-e4e0a1bc0c0b
+        - ref!! ad9c48b0-0e9a-519f-afa2-055f330f3baa
+        - ref!! 17ae2083-20da-554b-ae61-eba2b15dd26a
+        - ref!! 0b37e3dc-8cdd-5218-9320-0b3242634af2
+        - ref!! fd62e647-2592-51c2-b357-b297267328bc
+        - ref!! c7c2ffa4-17a7-5f11-893a-81810643ce9b
+        - ref!! 9b83cc7b-ec1e-54a3-abe9-32f24e5b5a23
+        - ref!! b8f7ab11-6445-5549-84a0-b10917282a5b
+        - ref!! 3f708bc0-073b-55ea-a42b-7400a8dc281f
+        - ref!! f1bab3ed-4dcc-5402-9fd1-28ea1264c804
+        - ref!! 6ad6dba0-5b49-562b-865e-c0a7653de69b
+        - ref!! eaad2db2-c6dc-55ba-8050-f6d3e888c07e
+        - ref!! 4972f1f6-48c4-5e6c-a23b-6652949b5e6d
+        - ref!! dacedb41-f531-54a8-a870-cd0fba8f9e9c
+        - ref!! b96df422-e4c7-56f5-be0f-cedfe3bd067f
+        - ref!! 7d401c56-079a-5eb9-a25b-7057c19fc390
+        - ref!! d893ca82-fe35-57df-9fd0-8ee85f2ffd25
+        - ref!! 6d9ab22d-d89f-5951-8cc4-56e69312cd42
+        - ref!! 69fff654-0cf4-5fb8-958c-f773e71acced
+        - ref!! 1cb86cd1-0416-573c-9eb4-927fac8904e6
+        - ref!! 536639f7-98d5-59c9-8ae1-9f994cb81027
+        - ref!! 7dbdf157-94e8-5567-8ebf-35264bb2b726
+        - ref!! 44951a35-ccda-514a-adff-1d4743e61489
+        - ref!! 50f5a755-0409-5d0b-a315-1a2cf56523dd
+        - ref!! b31d72a3-229f-59ad-8fc3-c5633d07edf3
+        - ref!! c24f0b7e-b60d-5285-a99e-5b94cf8c7e7b
+        - ref!! c58c589a-1192-5b53-ba0b-02aa76c6df56
+        - ref!! 931b4c69-0f51-555a-9d28-6b05a67f6bc6
+        - ref!! a6df6e39-0739-5b7c-a50c-9c30c2e4a9e8
+        - ref!! 81f4dff5-3b8f-51e2-ab70-4e2980ab8e26
+        - ref!! f98dd153-830b-5284-bb78-3251e780a92b
+        - ref!! 1b08b60c-3214-57b1-bc1e-931f36ad13ab
+        - ref!! 64c45046-a9fc-5f52-a9ed-ef6839523df5
+        - ref!! 292cbb16-b00f-55fd-bb7b-a71853a058dc
+        - ref!! de490704-bec0-5afb-8054-6922deb51fd2
+        - ref!! 786803b4-72f3-5a70-97e7-088820453b8e
+        - ref!! 15ada187-e632-5a53-87a4-123a6efba17d
+        - ref!! 3b44ca1f-2b39-5561-8108-03a09971d915
+        - ref!! f947abe6-5e11-54e0-98ab-6a011fe0396c
+        - ref!! ecdc0665-2469-5be1-8139-b530d009de29
+        - ref!! 2d2f6239-548e-5ac7-bd55-553298095a4f
+        - ref!! c10cad1c-8915-55bc-a35f-140a2baa0e31
+        - ref!! 0f790b27-fd9e-5ef6-b1e9-8e82acdf631c
+        - ref!! 55ba9304-1aa6-5640-800f-066578f00ae4
+        - ref!! c66547f0-0881-5f53-86d6-523a4a09387a
+        - ref!! 59def2fc-325b-5c73-9d08-c0ed9ebd46f8
+        - ref!! 0734a00b-9631-5e58-824e-3fcbec94581f
+        - ref!! 87960598-7175-5c38-955d-84b6bfb4bbab
+        - ref!! 87babe42-faea-59c7-bc28-f31ade100012
+        - ref!! ae6e1f35-eeb8-5336-8f27-bac2d8be9977
+        - ref!! 371c4f1f-b9be-5a6a-8b50-f525dd22089e
+        - ref!! bcf4afd5-1c58-58aa-96c8-41762038b0e2
+        - ref!! cd8abc5d-0b90-5b39-8a0d-8c8b73f91921
+        - ref!! fe06bc34-3f02-51d9-815f-fda0b215f0ce
+        - ref!! f33a0a9f-4050-56c9-ae12-d008ee7247a7
+        - ref!! 11c5778f-21b6-5ab0-be58-94339c0f3b78
+        - ref!! 83f1fe7b-10da-50c4-a093-4c5c94f8823b
+        - ref!! 88c6166a-e96b-5cda-8dc0-f57d6878ca4d
+        - ref!! 6efcd25f-4da9-50af-bf11-f5cc917de0c6
     Parts:
         -   Entity:
                 Id: 06ca722b-dd6c-45fd-b83d-ba6d0e1c3acc
@@ -49,175 +152,116 @@ Hierarchy:
                         IdleAnimation: 5f286f7e-7d38-44cf-9bc1-3aad7be4f0fa:Animations/Idle
                         WalkAnimation: 9d61b261-66aa-40ed-88ed-3cc448f890c0:Animations/Walk
                         RunAnimation: 448ca260-c8b7-4f63-9bf6-e58a5970a830:Animations/Run
+                        JumpStartAnimation: 8e192377-a8d5-4e4d-8b88-21f921be0683:Animations/Jump_Start
+                        JumpLoopAnimation: 94d6acea-a230-438d-83b3-b99c99a41a53:Animations/Jump_Loop
+                        JumpEndAnimation: f5d57cf5-c062-4e82-abcc-3ca315f86363:Animations/Jump_End
                         ArmsIdleAnimation: 75e70d0e-0b33-45f6-a18a-c6d65109fb34:Animations/Gun_Idle
                         ArmsRunAnimation: 6917eb15-cd27-453c-838c-1ddc6efc7983:Animations/Gun_Run
+                        BodyScale: 1.0
+                        BodyBackOffset: 0.45
+                        ArmsOffset: {X: 0.0, Y: -0.06, Z: 0.04}
+                        RightHandPosition: {X: 0.17, Y: -0.21, Z: -0.37}
+                        LeftHandPosition: {X: -0.23, Y: -0.25, Z: -0.35}
+                        RightHandBoneName: CATRigRArmPalm
+                        FieldOfView: 70.0
+                        WalkAnimationReferenceSpeed: 1.4
+                        RunAnimationReferenceSpeed: 4.0
+                        ArmsBobAmount: 1.0
+                        RightHandBackDirection: {X: 0.35, Y: -0.9, Z: 0.25}
+                    950cc8bffcb44a2e9d06fb1fce6a8c93: !TooLate.Flashlight,TooLate.Game
+                        Id: fabbb820-3eef-45ea-bd5e-082890ef4d71
+                        Priority: 10
+                        BatteryDuration: 180.0
+                        LowBatteryDimming: 0.4
+                        FlickerTime: 20.0
+                        Cookie: e6ba1184-9cb3-45bd-a49f-d7f4df5aae60:Textures/Flashlight/FlashlightCookie
+                        Intensity: 240.0
+                        LightColor: {R: 1.0, G: 0.92, B: 0.81}
+                        LowBatteryColor: {R: 1.0, G: 0.68, B: 0.42}
+                        AngleInner: 24.0
+                        AngleOuter: 50.0
+                        Range: 24.0
+                        ShadowMapSize: XLarge
+                        ShadowFilterSize: Filter7x7
+                        ShadowDepthBias: 0.004
+                        ShadowNormalOffset: 3.0
+                        HandFillIntensity: 0.03
+                        LensGlow: 6.0
+                        DarkVisionIntensity: 0.22
+                        DarkVisionRange: 3.5
+                        DarkVisionDelay: 0.75
+                        DarkVisionFadeIn: 4.0
+                        DarkVisionColor: {R: 0.55, G: 0.65, B: 1.0}
+                        LightShafts: true
+                        LightShaftDensity: 0.0003
+                        LightShaftSamples: 24
+                        LightShaftStart: 1.2
+                        LightShaftEnd: 12.0
+                        HandOffset: {X: 0.0, Y: 0.0, Z: -0.014}
+                        FallbackOffset: {X: 0.2, Y: -0.22, Z: -0.4}
+                        AimDistance: 4.0
+                    fff89ca1e89d4486937295b1153b6134: !TooLate.GameManager,TooLate.Game
+                        Id: 24d1120e-a902-406d-b637-0593b1bc820b
+                        Priority: 20
+                        BatteryModel: 392f946e-feee-409f-938f-8da672104611:Models/Props/Battery
+                        Font: 61c58d33-dcdc-41e9-a0ee-e69869637f69:UI/HudFont
+                        TitleFont: 0b0e2c64-e304-4440-8d88-e54c188d7790:UI/TitleFont
+                        FpsFont: null
+                        DarkTimeLimit: 15.0
+                        PickupDistance: 2.4
+                        PickupAngle: 3.0
+                        PickupBoxSize: 0.12
+                        BatterySpotPrefix: Battery Spot
+                        IntroDuration: 6.0
+                        GlintIntensity: 0.6
+                        GlintRadius: 0.06
         -   Entity:
-                Id: 0dd5c444-7e9e-44a7-a1fe-1ad27a63f49f
-                Name: Aura01
+                Id: 0734a00b-9631-5e58-824e-3fcbec94581f
+                Name: Battery Spot 36
                 Components:
-                    d250e9d2755b0cd9618cc49b6b26634c: !TransformComponent
-                        Id: b52cb040-82ac-4967-84ba-d7981a7d7332
-                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                    1d5883e29ca657ccb191e3ce0a4fcd74: !TransformComponent
+                        Id: e05d90db-5b08-55b8-b484-18632e695777
+                        Position: {X: 92.10265, Y: 0.65, Z: -2.0034242}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    96002a12af96d7b33dc021dbc9bfa4db: !SpriteComponent
-                        Id: 9026c6ce-ea4c-4b66-bcab-09859a269f95
-                        SpriteProvider: !SpriteFromTexture
-                            Texture: ca6ebc41-c296-47ba-b009-4ed9429d2844:Textures/Aura01
-                            Center: {X: 0.0, Y: 0.0}
-                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
         -   Entity:
-                Id: 0eacf531-f0f9-4ca7-afa7-4e3bdea0029f
-                Name: Ground
+                Id: 09e3e620-1dd2-57e5-a686-96395d91d79b
+                Name: Battery Spot 11
                 Components:
-                    d5c7ca36f804083db3f15ac9ab641c02: !TransformComponent
-                        Id: 6c2c0a21-7fd2-43e6-a863-23416f6fc375
-                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
-                        Children:
-                            52e0c2145953176a05e8ba95eaf79088: ref!! 7c454b0b-03d3-43e6-96a2-d746bf6688cd
-                    deb336a23085d13904bc8d091ff606d6: !ModelComponent
-                        Id: e2c27703-d59c-418a-998d-5a54a3547396
-                        Model: 4078b016-dab8-4110-9c31-66d7a287f741:Ground
-                        Materials: {}
-        -   Entity:
-                Id: 615fd053-6ee1-47b7-bd29-669ece43d0ae
-                Name: Gradation01
-                Components:
-                    b06734a14ca58932f2bdadacb49626e9: !TransformComponent
-                        Id: 7c454b0b-03d3-43e6-96a2-d746bf6688cd
-                        Position: {X: -1.433279, Y: 0.25644442, Z: 0.84157395}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 2.0, Y: -2.0, Z: 30.0}
-                        Children: {}
-                    3f6c8592bf50b8740b977f74b071c507: !SpriteComponent
-                        Id: 6dc948df-5917-4ddb-88e7-2ef16020c8d4
-                        SpriteProvider: !SpriteFromTexture
-                            Texture: da9b119e-ce87-4f7b-a4cc-2e93b158f137:Textures/Gradation01
-                            Center: {X: 0.0, Y: 0.0}
-                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
-                        Sampler: AnisotropicClamp
-        -   Entity:
-                Id: 66e063d1-137f-4c0e-a6ee-b561b5124732
-                Name: Skybox texture
-                Components:
-                    71ffd508c59f6169f5f0a8da538c2a5c: !TransformComponent
-                        Id: 2f06c489-e0e8-48ad-aaf7-716907095605
-                        Position: {X: 7.249542, Y: -4.509798, Z: 2.6784563}
+                    d32c035c7621528fb151ceccdeb45d06: !TransformComponent
+                        Id: e8d65f0c-7239-5660-8dd8-2538356de443
+                        Position: {X: 106.33, Y: 0.0, Z: -5.352859}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    de89313dc28670440edb8b45de129c03: !SpriteComponent
-                        Id: e43a0673-7b9f-4247-b518-61144d3c30a4
-                        SpriteProvider: !SpriteFromTexture
-                            Texture: 6473946e-c55d-4b2e-8501-da42f88c4ef9:Skybox texture
-                            Center: {X: 0.0, Y: 0.0}
-                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
         -   Entity:
-                Id: a0c41f1b-fe95-463f-89d5-79e07f0cd3a2
-                Name: box
+                Id: 0a105a61-047f-5c99-9664-67b67c3b6d0d
+                Name: Battery Spot 07
                 Components:
-                    54abac0c7e81a3bcd9cda89e032dea5f: !TransformComponent
-                        Id: 634819f0-64a1-44bc-9a38-de3c6fe24ba5
-                        Position: {X: 0.010280371, Y: -0.0043210746, Z: 1.4878627}
+                    2c8b0828eb825ca492ba80c42ceb26d8: !TransformComponent
+                        Id: 9bca646e-ebfc-5f07-ae0b-1d4fb734c378
+                        Position: {X: 96.95, Y: 0.45, Z: -2.9269693}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    d193478becc209ee12bbfe92a4a70b30: !ModelComponent
-                        Id: 7ec8a75c-1471-4846-9179-bdfa80086317
-                        Model: efeb72e3-bc54-454f-8c0f-e6bf359fe4bb:box
-                        Materials: {}
         -   Entity:
-                Id: a1e540ec-3b69-4622-b7b2-e157ba165236
-                Name: Skybox
+                Id: 0a2d113e-c988-526f-87ee-61a5038f7ac9
+                Name: Shelf A Back
                 Components:
-                    206c788bf63948dea65f1aa997f4c95f: !TransformComponent
-                        Id: fb367a49-30ba-486f-9e02-d3cc0161df3c
-                        Position: {X: 0.0, Y: 2.0, Z: -2.0}
+                    c344e10396eb538b8ef482cf641b0709: !TransformComponent
+                        Id: 41ed41b6-b5c3-5867-ad12-b783d980c17b
+                        Position: {X: 94.0, Y: 0.925, Z: -5.97}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    50ab9d07393b0d80a6cff9ffb3104e4a: !BackgroundComponent
-                        Id: 34124b60-de41-4170-97ff-3794c7f52b3f
-                        Texture: 6473946e-c55d-4b2e-8501-da42f88c4ef9:Skybox texture
-                    5733ca1e623fcf399f389e2b0e7c54ec: !LightComponent
-                        Id: 1f55d507-f609-4620-a17f-edae5a1c875b
-                        Type: !LightSkybox
-                            Skybox: cef98ef5-7420-4f85-9e0e-4c666d505b4e:Skybox
-        -   Entity:
-                Id: c5317029-b3b9-487c-8f67-0a80da20ff39
-                Name: Sphere
-                Components:
-                    2d1d22ce4d18e913447be67497aeb7e7: !TransformComponent
-                        Id: ad026815-22ce-4571-98d7-f7d11ca419e9
-                        Position: {X: 0.0, Y: 0.5, Z: 0.0}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
-                        Children:
-                            259ef7ae53dce312fbfa54e197131c70: ref!! b52cb040-82ac-4967-84ba-d7981a7d7332
-                    2bc6cbcb769b386cc620e7fd8d6de816: !ModelComponent
-                        Id: 09e61d75-f398-4ef3-a76c-b09a1020a3a6
-                        Model: 19aa6ef5-83e3-471d-98fd-1254284804bd:Sphere
-                        Materials: {}
-        -   Entity:
-                Id: f5b3e6b1-0cc1-4e17-bda2-9de380088273
-                Name: SMO001_3
-                Components:
-                    273fbf754fb1287e0b40fe1f95ddfc0e: !TransformComponent
-                        Id: 1d934ec5-87f5-4e33-aed6-9b18c777bccb
-                        Position: {X: 0.20775676, Y: 0.92332363, Z: 1.6687676}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
-                        Children: {}
-                    ceb9e209dcf59a63f6279f7f8f5a7941: !SpriteComponent
-                        Id: 2f611ca7-8c5c-4dfe-9e89-5c8ef97040f0
-                        SpriteProvider: !SpriteFromTexture
-                            Texture: 8dbe2382-769c-45fe-9604-98c5ae5c434c:Textures/SMO001_3
-                            Center: {X: 0.0, Y: 0.0}
-                        Color: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
-        -   Entity:
-                Id: fb8dabfa-04f9-4eae-ab9d-f03c1a1d68b1
-                Name: Directional light
-                Components:
-                    a3294146fd186c7e2c4ba3f89c23bda9: !TransformComponent
-                        Id: be00baa1-9671-41cd-a17f-ec78b5694d60
-                        Position: {X: 0.0, Y: 2.0, Z: 0.0}
-                        Rotation: {X: 1.131334E-08, Y: -0.9659258, Z: -0.25881904, W: -4.222196E-08}
-                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
-                        Children: {}
-                    1392ba253a6ff62041052ab2bd43f031: !LightComponent
-                        Id: d13576c5-21a1-41ad-a038-263e2cfdd019
-                        Type: !LightDirectional
-                            Color: !ColorRgbProvider
-                                Value: {R: 1.0, G: 1.0, B: 1.0}
-                            Shadow:
-                                Enabled: true
-                                Filter: !LightShadowMapFilterTypePcf
-                                    FilterSize: Filter5x5
-                                Size: Large
-                                DepthRange: {}
-                                PartitionMode: !LightDirectionalShadowMap.PartitionLogarithmic {}
-                                ComputeTransmittance: false
-                                BiasParameters: {}
-                        Intensity: 20.0
-        -   Entity:
-                Id: 4ac9dfce-ca7d-48e9-95c5-c871358bb742
-                Name: Room Floor
-                Components:
-                    3868e8ef93de4d3a95b6489758d8fcf4: !TransformComponent
-                        Id: 06f3c40d-cb2d-4592-afbc-6d0cb0caf903
-                        Position: {X: 100.0, Y: -0.15, Z: 0.0}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 30.0, Y: 0.3, Z: 20.0}
-                        Children: {}
-                    71d795dd10a042a590a0e9924dec8d2a: !ModelComponent
-                        Id: b7b91a8a-e0a7-40ae-a9b9-e0c99b0baf89
-                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
-                        Materials: {}
-                    63cdc8adc56c485fb65c5fc014dedfc2: !StaticColliderComponent
-                        Id: 1ffdd66c-0eff-4dfa-b190-4cbdb9407578
+                    360d81307ec255a8a9ce149cd7bfe9a4: !ModelComponent
+                        Id: 81ff0da7-e1bb-5b7e-8397-5513375b0547
+                        Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
+                        Materials:
+                            70172786c6205a62b19222eec0cc27b2~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    d1e488025b88529c8ebd6639ac665554: !StaticColliderComponent
+                        Id: 5d27c34e-372d-5b73-ad9c-a7484ee857f8
                         CanSleep: true
                         Restitution: 0.0
                         Friction: 0.5
@@ -227,27 +271,28 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            b527468073334e2083f716eaadd40a0a: !BoxColliderShapeDesc
+                            09daf674186758eaaa9b548b313a64f1: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                Size: {X: 1.12, Y: 1.85, Z: 0.02}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
-                Id: 3648162d-ec47-4210-9dcc-8cffdc794a9c
-                Name: Room Wall North
+                Id: 0b37e3dc-8cdd-5218-9320-0b3242634af2
+                Name: Crate Middle 2
                 Components:
-                    740ac39a29414cbaa884eea0a2c35cd6: !TransformComponent
-                        Id: 745f9245-b903-47e8-bbe2-9548f557d702
-                        Position: {X: 100.0, Y: 1.5, Z: -10.15}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 30.6, Y: 3.0, Z: 0.3}
+                    991b80cb19705e7ab6edf9851415772b: !TransformComponent
+                        Id: 487941df-bd22-5b2c-93e6-be2733ecfd91
+                        Position: {X: 99.9, Y: 0.25, Z: 3.9}
+                        Rotation: {X: 0.0, Y: 0.173648, Z: 0.0, W: 0.984808}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    89a9bb1514fd4760b1c77dd245a33987: !ModelComponent
-                        Id: fc74c757-3676-4e64-94ee-933ebd260516
-                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
-                        Materials: {}
-                    fa3c9a7dfe8b4422a328b4cb8403dc8e: !StaticColliderComponent
-                        Id: b72d681e-6880-4d69-a905-98db24f0cbaa
+                    96f80f7ed96d517e822b82c9e9e4af02: !ModelComponent
+                        Id: f166a34b-2bcf-5148-830d-f09c2f3b039c
+                        Model: 873f03f0-fddc-5fe6-b57c-5af40e6ed734:Room/Models/Box 0.5x0.5x0.5
+                        Materials:
+                            9814a52bb91359a9aafce349474c29dd~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    055ce3a7ab1b57adb81c7ca3f6ecaa8b: !StaticColliderComponent
+                        Id: 558585a3-598e-5f4a-abee-46f6be7b739a
                         CanSleep: true
                         Restitution: 0.0
                         Friction: 0.5
@@ -257,27 +302,28 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            b2d0dec1c88c450890ddcb2de2e04c92: !BoxColliderShapeDesc
+                            47bc2598415a54ce9b4f8731d9d5f891: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                Size: {X: 0.5, Y: 0.5, Z: 0.5}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
-                Id: 8bba1842-819b-41bd-992b-80871fedea04
-                Name: Room Wall South
+                Id: 0f790b27-fd9e-5ef6-b1e9-8e82acdf631c
+                Name: Shelf B Board 2
                 Components:
-                    3a12b43bbb804f4cbccc0e4e1672aa22: !TransformComponent
-                        Id: 6e843ed9-b26d-4634-a335-a1718ea0dbfc
-                        Position: {X: 100.0, Y: 1.5, Z: 10.15}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 30.6, Y: 3.0, Z: 0.3}
+                    13decbd0a2ed567fb612f86524da9178: !TransformComponent
+                        Id: c4668cc6-8f5d-543a-9abd-d30adb3ba72c
+                        Position: {X: 92.23, Y: 0.635, Z: -1.5}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    5bf0f4ae6bfa4b6fa0901826d010717a: !ModelComponent
-                        Id: 27ecb45b-7811-4aaf-b018-ce0d90d426db
-                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
-                        Materials: {}
-                    87b7cc7c38ef40e49c3ed0db55e8dc8a: !StaticColliderComponent
-                        Id: ac317755-fb65-4459-86d6-9f6460582d64
+                    4d4a5fcdfae550ebb26796841f285496: !ModelComponent
+                        Id: 138a539d-f904-5485-8d83-e3b9fbb72d48
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            b13e97d53c695a5ebe37939dff754898~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    c905bcf2f3095712bcd455c0a87fc4a8: !StaticColliderComponent
+                        Id: fef317b4-bd2f-5526-b500-91c808158beb
                         CanSleep: true
                         Restitution: 0.0
                         Friction: 0.5
@@ -287,27 +333,869 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            f2000c40cb554a8b9b6574a4f1a68831: !BoxColliderShapeDesc
+                            beb3fe9b76fa5e31824a0037c24abb09: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 11c5778f-21b6-5ab0-be58-94339c0f3b78
+                Name: Shelf D Board 3
+                Components:
+                    f3f4466722f15053826aa41cc9ff66e6: !TransformComponent
+                        Id: 49c0aaf2-250a-5d10-9f21-0ce7b9e4900c
+                        Position: {X: 102.77, Y: 1.185, Z: 4.3}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    d05c046f845350ceb4a46ffc9c375190: !ModelComponent
+                        Id: e407da8e-00c9-5755-ad9d-5fbfceef8fbe
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            9627de340cd35793b7bc1f98cd3ecea5~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    45266f1a2ccc5210a7fab21a23dff9ad: !StaticColliderComponent
+                        Id: a6e9447f-ac1a-52da-b907-75edb99d2a4f
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            376ae73667585b41b55d9ef6143ba528: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 12bd1a61-19c3-5e1a-be79-520b0b2ce44b
+                Name: Shelf C Side 1
+                Components:
+                    0247225be07651f08b0ddafbf347f092: !TransformComponent
+                        Id: d1fc3954-bc17-5c2c-9056-b4713abcbb64
+                        Position: {X: 94.84, Y: 0.925, Z: -5.78}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    54fa2bbc7af558bc9b55be50e19f30e9: !ModelComponent
+                        Id: dff793ad-b8f2-5b86-8762-9a8e28f600e5
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            368d3e551ebf58e69238446602ef3dd4~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    ffc23dd3aaab5fefb6732039c1102d84: !StaticColliderComponent
+                        Id: 91a2942c-44b8-5d0b-8f7a-41f33e84c038
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            7d092c6860ff556ea0a1da74fbcd50fc: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 14c24010-f197-552b-8c6c-5150786f0d13
+                Name: Shelf C Board 1
+                Components:
+                    c013f301f8b25f9cb7b62ffb91abbaef: !TransformComponent
+                        Id: c2ae3b71-fb63-54fc-828a-30f1ed92ae08
+                        Position: {X: 95.42, Y: 0.085, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    3c52a1a9342a5f3c9866551d8c8974af: !ModelComponent
+                        Id: 3eddee51-ff43-5943-bd4f-8bc5d25a76f1
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            ec34c427a0245d9f8abfb343266dffe3~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    347cacca3b3458faac46e31cad925019: !StaticColliderComponent
+                        Id: dd88215f-7b19-5139-a4a0-e0031abcca3d
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            7b43f1bf75b3533ba2bbe3910447f229: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 15ada187-e632-5a53-87a4-123a6efba17d
+                Name: Battery Spot 34
+                Components:
+                    13683847314d55cdac9c7b81687c89c7: !TransformComponent
+                        Id: 9cd1d2f5-75df-51dd-9516-d9415f318d82
+                        Position: {X: 92.304474, Y: 0.9, Z: 1.9498625}
+                        Rotation: {X: 0.3249609, Y: -0.01987546, Z: 0.057722528, W: 0.943755}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 16c5709c-8bb2-534f-9256-9145ff8c07ff
+                Name: Room Ceiling
+                Components:
+                    5fb20e7435415ad2b599f496fb5750b3: !TransformComponent
+                        Id: 9f7ff8bc-6320-524d-b610-bb65ce9df122
+                        Position: {X: 100.0, Y: 3.15, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    3929669e6cec5e42854b18fd73b18336: !ModelComponent
+                        Id: ea0ec020-b72d-5f5d-af72-e2eeae1e4d8a
+                        Model: f7c415c8-0867-51b1-aa42-817ab9e4b4a5:Room/Room Ceiling
+                        Materials: {}
+                    8df3b060bf3359188424812775c6c1e6: !StaticColliderComponent
+                        Id: 2fa6d0ca-66fc-5d14-a5d8-976289e6ca7a
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            fc5fc8fbfe125053b793e7d6d8506c55: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 16.0, Y: 0.3, Z: 12.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 17ae2083-20da-554b-ae61-eba2b15dd26a
+                Name: Crate Middle 1
+                Components:
+                    d00bfa298f015d57b0ac98d57247a744: !TransformComponent
+                        Id: 5bcef8ab-aeff-5464-a82f-b81bbc68a271
+                        Position: {X: 99.0, Y: 0.35, Z: 3.6}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    184ed10055cd5fbfbf440f57a72f097b: !ModelComponent
+                        Id: 17d8ce7e-e6ed-58e3-a49f-d28776caeecf
+                        Model: 80d65a6a-3b98-5564-8bf0-c894b2e2845a:Room/Models/Box 0.7x0.7x0.7
+                        Materials:
+                            11c66ab3571e52bbb1dcddc85472fec0~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    11c7453266de5976a6f2ed24a3d65851: !StaticColliderComponent
+                        Id: 0d408e7d-f04c-5cac-ba38-08cb0f090093
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            9984796f7c4552969ba36e4563b42b4f: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.7, Y: 0.7, Z: 0.7}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 1b08b60c-3214-57b1-bc1e-931f36ad13ab
+                Name: Cardboard Box 4
+                Components:
+                    4929c238acd258b2a2f410ac7d91803a: !TransformComponent
+                        Id: de2c74a5-c142-5314-b127-6c972d53ba69
+                        Position: {X: 92.35, Y: 0.342, Z: 5.6}
+                        Rotation: {X: 0.0, Y: 0.21644, Z: 0.0, W: 0.976296}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    5d3c187a1e725ec9822b10b2387381b2: !ModelComponent
+                        Id: 25b6edf4-d27c-5349-b594-f300b42ab152
+                        Model: 8bd2d924-2149-407d-9356-b488db93f8e5:Downloaded/CardboardBox/CardboardBoxModel
+                        Materials: {}
+                    d047addf8910521ca31c08920ed58742: !StaticColliderComponent
+                        Id: 9bc4dc34-3dde-5fba-b525-c61ad1b4db4b
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            7b320bdad8c55182aa62b9c1396598dd: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.387, Y: 0.342, Z: 0.516}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 1c855b19-93b6-5683-99e4-e4e0a1bc0c0b
+                Name: Crate Near Pillar
+                Components:
+                    3e83aa94513d5afeb418e2262d21c9a5: !TransformComponent
+                        Id: 9e35f14d-f5fb-5c68-b769-ad13f540ce21
+                        Position: {X: 104.85, Y: 0.5, Z: -1.0}
+                        Rotation: {X: 0.0, Y: 0.087156, Z: 0.0, W: 0.996195}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    c0456f24593153a3a70acd9bcb44d2ca: !ModelComponent
+                        Id: 573e1d1f-efa6-5c53-8df7-d4eb2f30e3d8
+                        Model: e3e6512e-f871-5e22-a32f-766783fcd221:Room/Models/Box 1x1x1
+                        Materials:
+                            357cf159cf1159afaeaa63fb4d2e2675~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    285a86ffd7b751038c6b71f98155b3c8: !StaticColliderComponent
+                        Id: bb719fe4-546e-549c-918e-7d38df90f531
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            7ae6d5de20be5045b9f468078e58ddb1: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 1.0, Y: 1.0, Z: 1.0}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
-                Id: e05ee965-9028-4928-a21c-eee220f2616c
+                Id: 1cb86cd1-0416-573c-9eb4-927fac8904e6
+                Name: Battery Spot 25
+                Components:
+                    a0d3735e27ec505bbd01bb0021eaaf33: !TransformComponent
+                        Id: 06714cbe-792c-5e5d-9e27-94b93e209c82
+                        Position: {X: 103.83572, Y: 0.34024265, Z: 3.3652732}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 27b1ca7e-4281-51e4-ad11-9fb0ed493e26
+                Name: Shelf A Board 4
+                Components:
+                    e6c43f4ec2025a2d8a9e60c030e7d73d: !TransformComponent
+                        Id: a0292bd2-f026-56ed-be45-61f5356cd32d
+                        Position: {X: 94.0, Y: 1.735, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    3eff49f8e67b592bb03cf28a3c82262c: !ModelComponent
+                        Id: 06658a4c-2819-5c82-af5f-dfff6fd88110
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            8e456f044427550e82b1288055a59298~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    5e19149e313953f2816a500dde83bb52: !StaticColliderComponent
+                        Id: 0282a303-e933-5c1b-a2d0-22bcadb3fc8f
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            9f3cff38e53250688c5dbc64cb9b7dac: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 27fd96d6-96e0-5c4b-a14e-43c0eca0acd8
+                Name: Battery Spot 14
+                Components:
+                    8a67b2e038195400a8e9418e6a247dcf: !TransformComponent
+                        Id: cf13a979-a741-5469-b45c-d96c0d77ed9c
+                        Position: {X: 107.88353, Y: 1.45, Z: -2.2949083}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 292cbb16-b00f-55fd-bb7b-a71853a058dc
+                Name: Battery Spot 33
+                Components:
+                    a33e675aef4a5faf956b194e73f836bf: !TransformComponent
+                        Id: e2e25315-5f17-5131-90fa-70c0aa2d2169
+                        Position: {X: 92.03113, Y: 0.012509982, Z: 5.537784}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 2d2f6239-548e-5ac7-bd55-553298095a4f
+                Name: Shelf B Back
+                Components:
+                    b7ab8e64e88a571382215d8ce332a40d: !TransformComponent
+                        Id: 19af58f3-864e-53a9-b543-ca49406e34a7
+                        Position: {X: 92.03, Y: 0.925, Z: -1.5}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    f000cb4e9f68559fbbc5a82d5ecfe512: !ModelComponent
+                        Id: eef8d9d8-d6f1-52d2-a8c1-6d995a97ed85
+                        Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
+                        Materials:
+                            a32777614b1252e4a7f2f6408d21b8b9~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    5bd8f45f9fd550fe946bd943b2736b21: !StaticColliderComponent
+                        Id: 394290f3-1bc3-54da-9b62-a8625cd13e65
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            05814886f2305b06ad238209d3878a45: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 1.85, Z: 0.02}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 2ec51eda-612b-546b-a50a-2f69ecb8ad16
+                Name: Shelf C Side 2
+                Components:
+                    f2a5b54127bd52d3b84818084b9a8d60: !TransformComponent
+                        Id: 1a03e6ca-7985-50cf-803f-1d261158b37c
+                        Position: {X: 96.0, Y: 0.925, Z: -5.78}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    edd515088fd059f59787d01995b91e64: !ModelComponent
+                        Id: 549bf3f2-91b9-58c7-a97e-dfed1d476d26
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            1e4ae43e8add5921b7fdb451420d086c~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    aa65964c2e0b54efae2c704af1eb54dd: !StaticColliderComponent
+                        Id: fe7033fb-1af2-5e48-ab9b-b897193db3eb
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            ab1109301d6354b493942fa74af012ac: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 371c4f1f-b9be-5a6a-8b50-f525dd22089e
+                Name: Shelf D Side 1
+                Components:
+                    435ad44b8ae95d4eb1bd1776f84b38d8: !TransformComponent
+                        Id: c137aab6-062b-553c-9e57-e589a6d4c0b3
+                        Position: {X: 102.78, Y: 0.925, Z: 3.72}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e52eee828d925fa49ac164984188f0fb: !ModelComponent
+                        Id: 9e1d8ebc-cb37-5ce4-ad80-77521b224587
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            bf96a88d9da15261941bb4451ef6c1a9~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    ed2043f9e1f855c3bad3a55d3f18a243: !StaticColliderComponent
+                        Id: c01b6bb4-a6fa-5b9b-801a-0d95732c2df2
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            f6b0235a03af597da2c7c3ef9d0d0578: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 3816ca52-11da-5680-ad7e-404a28ec436a
+                Name: Battery Spot 03
+                Components:
+                    862b2e063d195b98869a5ab0b7346644: !TransformComponent
+                        Id: c75bf173-88df-5eaa-8e58-3c81170a84b0
+                        Position: {X: 94.71, Y: 0.0, Z: -5.872398}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 3a177b29-d7fa-53ee-bfa9-84bf13f1991d
+                Name: Shelf C Clutter 1
+                Components:
+                    cb880093898257d590168cf36a3ea2d5: !TransformComponent
+                        Id: 733e9ac5-027d-5dca-af2b-0f614c875be8
+                        Position: {X: 95.2, Y: 0.28, Z: -5.78}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    674855fd60cb5d828bd8d19b774bae44: !ModelComponent
+                        Id: 0b9ff4f7-a668-522e-a57c-b25571b381b0
+                        Model: 2a7d0e02-8423-544a-969e-e54e9d752fd4:Room/Models/Box 0.5x0.36x0.32
+                        Materials:
+                            5c2d3c97905b3c029f55587ae2c633d2~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                    3330d2cc40e85a41a37ff2628ed3e33d: !StaticColliderComponent
+                        Id: 37fee140-56a0-500c-8152-6f0924b7de21
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            5804c5a5b3645ef19b37bbb2c1f65d68: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.5, Y: 0.36, Z: 0.32}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 3b44ca1f-2b39-5561-8108-03a09971d915
+                Name: Battery Spot 35
+                Components:
+                    d6695c7a3dd858fc85247991d50555d1: !TransformComponent
+                        Id: f5a8ec9c-5b19-52ea-8de4-1a0630aa83ef
+                        Position: {X: 92.1148, Y: 0.0, Z: 2.369428}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 3f708bc0-073b-55ea-a42b-7400a8dc281f
+                Name: Old Bed
+                Components:
+                    93fb9c2ca46b5fe298a59bed7d4bcd68: !TransformComponent
+                        Id: 8d2f1e03-b605-55ce-b1a9-19f9cf3f4a82
+                        Position: {X: 107.45, Y: 0.0, Z: 4.9}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    38600a1992385052a09ac465031b5796: !ModelComponent
+                        Id: b9213d87-07ff-5f58-bd5d-b3a05b67862d
+                        Model: 1c487f6b-4650-4c09-82aa-2b72d5f9ded7:Downloaded/OldBed/OldBedModel
+                        Materials: {}
+                    6116b9d4dd5a528793b68eb991799857: !StaticColliderComponent
+                        Id: 364ed6ff-d8eb-5f71-a5a8-c4da8d8ea9c3
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            f6f000f955155ba7b7ac127e3456df1a: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.05, Y: 0.38, Z: 0.05}
+                                LocalOffset: {X: -0.4275, Y: 0.19, Z: -0.975}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            d3d7d37307be59be8dd6cab689deee29: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.05, Y: 0.38, Z: 0.05}
+                                LocalOffset: {X: -0.4275, Y: 0.19, Z: 0.975}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            298a29e02b9d5d029062663a485cb3b4: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.05, Y: 0.38, Z: 0.05}
+                                LocalOffset: {X: 0.4275, Y: 0.19, Z: -0.975}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            cc0470e71d5b5b708cc183992b872fd8: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.05, Y: 0.38, Z: 0.05}
+                                LocalOffset: {X: 0.4275, Y: 0.19, Z: 0.975}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f4fa326b264f58e387b473260c208c23: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.905, Y: 0.11, Z: 2.0}
+                                LocalOffset: {X: 0.0, Y: 0.435, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            47c2e9c1694b5963ab2cd11687438751: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.905, Y: 1.202, Z: 0.06}
+                                LocalOffset: {X: 0.0, Y: 0.601, Z: -0.97}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            fda71424d7325dad8af3146a7b81b0f7: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.905, Y: 0.95, Z: 0.06}
+                                LocalOffset: {X: 0.0, Y: 0.475, Z: 0.97}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 40ff4458-8412-5046-910e-17e8a0e00e42
+                Name: Shelf A Board 2
+                Components:
+                    108f15a47b3656f7b667cf2a29ccee52: !TransformComponent
+                        Id: 3d83dc67-b616-5d3a-8ad1-8f729bccc00d
+                        Position: {X: 94.0, Y: 0.635, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    db8fe2d53cf952cf8b7065d506193b32: !ModelComponent
+                        Id: 84c77353-9768-517d-a21e-dd19926bb018
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            df27496b2a8a5bf6ac004c0ac81f0045~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    087a0b522d8450a1a06d3d45a52d1c4a: !StaticColliderComponent
+                        Id: 1b49443a-103f-52cf-873a-c7c85fb3ad80
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e4da16f809e25bbc9ef7dd94b1688e76: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 4361c39c-a39a-5527-9a0b-38590c220b92
+                Name: Pallet Crate 2
+                Components:
+                    fdacf6d178d75f2e90961ab93a94fc32: !TransformComponent
+                        Id: 5e558923-bca3-5519-8d34-9eba66c37b3a
+                        Position: {X: 101.55, Y: 0.37, Z: -5.35}
+                        Rotation: {X: 0.0, Y: 0.087156, Z: 0.0, W: 0.996195}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    0e78e538c92556bb98485a9ff10a080e: !ModelComponent
+                        Id: b61a4022-d092-5a8b-a18a-89e54f58feb2
+                        Model: 873f03f0-fddc-5fe6-b57c-5af40e6ed734:Room/Models/Box 0.5x0.5x0.5
+                        Materials:
+                            d309a37a8fab5e01a8c52caa0cccfed9~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    f9ee4a8c6c905346a7d09f3dc660e38f: !StaticColliderComponent
+                        Id: 51785beb-0400-5db1-95b1-6b8c6beaf3da
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            8d1a9b177d005324820914d0fa76651e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.5, Y: 0.5, Z: 0.5}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 440065cd-a62e-5aba-913a-8a48c3bd6a2d
+                Name: Shelf C Board 4
+                Components:
+                    b87fbea2fa2b5b4da92f64c947f35ebb: !TransformComponent
+                        Id: 9c694224-eb05-5a22-b310-5452bd4068e9
+                        Position: {X: 95.42, Y: 1.735, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    a9e127cab2875b28961b9c8f36b21606: !ModelComponent
+                        Id: bee642f9-2785-510e-a953-4109f005579c
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            b230a1a684c05a52997bd84232ee9b55~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    a9e2c6604f155262a83fda50c6c7bbf2: !StaticColliderComponent
+                        Id: 243cfd63-286b-5cdf-a83a-57f18919d102
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            0fc5ccb5fc045cddb5c75e82cf31deb0: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 44951a35-ccda-514a-adff-1d4743e61489
+                Name: Battery Spot 27
+                Components:
+                    3c7053619d3b542389981d2d98f25abc: !TransformComponent
+                        Id: 9bf6ba8c-b7e4-59a9-b205-0e5ab84ca4bf
+                        Position: {X: 95.54432, Y: 0.0, Z: 5.9178534}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 48de62cb-178d-51c0-b934-f78b5c3eae8c
+                Name: Pillar 2
+                Components:
+                    e31e3a3cb9a45f60b140ac9a761dcac9: !TransformComponent
+                        Id: ed4740c5-17d7-5f05-b195-709d2b4de7c7
+                        Position: {X: 96.0, Y: 1.5, Z: 2.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    b470b8be2175513b8a84b07c264e575c: !ModelComponent
+                        Id: 349e0baa-00aa-5d90-8299-f8f7f246bdc8
+                        Model: 07fbc60d-f11c-5f13-82c9-da5f14f785bf:Room/Models/Pillar 0.4x3x0.4
+                        Materials:
+                            33fa8d9d2e6456d8b3c858b7028b57f7~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                    1d1eddd93c6f51d6832df2cfe8fb9bcd: !StaticColliderComponent
+                        Id: 0c0bfbf3-96cd-5a04-9749-e759bf551119
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            560ba837d0b05688a5edd82cf9a23d62: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.4, Y: 3.0, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 4972f1f6-48c4-5e6c-a23b-6652949b5e6d
+                Name: Battery Spot 21
+                Components:
+                    2e7468fbed625d4caa157327e8369459: !TransformComponent
+                        Id: 70789dbc-0872-5537-a17f-d035e1a713b0
+                        Position: {X: 105.61976, Y: 0.75, Z: 5.602225}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 4b3fba35-2b6b-5b22-a4c4-ef36c4f8645a
+                Name: Battery Spot 06
+                Components:
+                    4b9b8651b23b59eebe59c62e8dfb5d38: !TransformComponent
+                        Id: ff7e4ae1-8c57-5e14-8c79-9189ba582bab
+                        Position: {X: 96.89872, Y: 0.0, Z: -3.9766383}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 50f5a755-0409-5d0b-a315-1a2cf56523dd
+                Name: Coffee Table
+                Components:
+                    98fe2658ae5851cca6e1449c0061a17d: !TransformComponent
+                        Id: dcb24867-4ae3-5cad-bc0f-d6f36ccea09a
+                        Position: {X: 95.0, Y: 0.225, Z: 4.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    6b7e826945cb5d7fb89de499a90edfc9: !ModelComponent
+                        Id: 59dff7be-d4e7-5a52-b679-ca2eeec4cf94
+                        Model: 64563b8e-36b9-5927-b3ce-021d6f80c125:Room/Models/Table 1x0.45x0.5
+                        Materials:
+                            31c75f5c178f55c5acf68de888962f50~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    da5ae603c09f521caab058dced626000: !StaticColliderComponent
+                        Id: 153550b5-eced-519a-8e80-f73a777843fa
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e02264a00b0753c9ac8ca45f76d41507: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.0, Y: 0.04, Z: 0.5}
+                                LocalOffset: {X: 0.0, Y: 0.205, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            13665a8e91fd5931a53b886d0b3f3be3: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.41, Z: 0.06}
+                                LocalOffset: {X: -0.45, Y: -0.02, Z: -0.2}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            3ed6706c246a5a3c8249870d5c938cd6: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.41, Z: 0.06}
+                                LocalOffset: {X: -0.45, Y: -0.02, Z: 0.2}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            8d6b04ee38e55954a509f60e3fdd642b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.41, Z: 0.06}
+                                LocalOffset: {X: 0.45, Y: -0.02, Z: -0.2}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f156735eacab5ea49fffa5e57294c6dc: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.41, Z: 0.06}
+                                LocalOffset: {X: 0.45, Y: -0.02, Z: 0.2}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 536639f7-98d5-59c9-8ae1-9f994cb81027
+                Name: Sofa
+                Components:
+                    f2ecc4268d285867a01253f39975d708: !TransformComponent
+                        Id: aae60fa0-b1d9-581b-b80f-31fdb0bf0075
+                        Position: {X: 95.0, Y: 0.0, Z: 5.602354}
+                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    194eef183478572db2ddeb5b888b1525: !ModelComponent
+                        Id: 2f9b08f0-cb7e-58b0-bad8-ad9934dbdefd
+                        Model: 341c4a15-df53-4bd5-a2de-3af798c50e03:Downloaded/Sofa/SofaModel
+                        Materials: {}
+                    694e28c2dfdc572a9870f24d491f3a41: !StaticColliderComponent
+                        Id: 8bf2f4f8-cb85-5a91-8e2c-b0730f002c67
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            91c19b1bdcf85cb2b93655368ba9b948: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.572, Y: 0.38, Z: 0.658}
+                                LocalOffset: {X: 0.0, Y: 0.19, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            8ad5ba284ba956ccaa4ec0da91274d6b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.572, Y: 0.797, Z: 0.2}
+                                LocalOffset: {X: 0.0, Y: 0.3985, Z: -0.229}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            2da1822a221d5743905385596def4df5: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.12, Y: 0.6, Z: 0.658}
+                                LocalOffset: {X: -0.726, Y: 0.3, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            0099849a429c5abaadbb712cac90ffda: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.12, Y: 0.6, Z: 0.658}
+                                LocalOffset: {X: 0.726, Y: 0.3, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 53d1db24-fdac-5ce2-9874-4ea3c3acec2f
+                Name: Sideboard
+                Components:
+                    0fabb785dced5a6aaa2f8cb1af60c003: !TransformComponent
+                        Id: 8558adbc-be33-5325-8752-1f216dbe3509
+                        Position: {X: 103.3, Y: 0.0, Z: -5.69}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    798e4e5ba1fa5f28812b4c9b9aff2831: !ModelComponent
+                        Id: 3d3e3cd6-559a-5c53-9d9f-d149a18aaa98
+                        Model: 5f848d53-83f8-42ec-ad1b-f4a3c7bfd622:Downloaded/Sideboard/SideboardModel
+                        Materials: {}
+                    46b75101288f56719a6faac0e96b274f: !StaticColliderComponent
+                        Id: bb5af6b0-3b0e-5293-85be-8b3640f913a7
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            4b170913144c5904950d37978b9689b3: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.327, Y: 0.83, Z: 0.575}
+                                LocalOffset: {X: 0.0, Y: 0.415, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 55ba9304-1aa6-5640-800f-066578f00ae4
+                Name: Shelf B Board 3
+                Components:
+                    6e9c61ed4d24527488ed33b53cf7565c: !TransformComponent
+                        Id: 4a518c6c-f642-5540-8aee-5e2400200e42
+                        Position: {X: 92.23, Y: 1.185, Z: -1.5}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    b9515e7d506b52a3b59852ace8f163e2: !ModelComponent
+                        Id: 05b28aaf-b8d5-5c8b-afcf-9f12ed3e2e86
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            1d6d2a48a28953888db5297c1db3c94f~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    1018ff30be5a5d8fb0a56ff559091f74: !StaticColliderComponent
+                        Id: 4599e2e2-40ed-56b8-9c9b-37d7effe8584
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            a4323d5078c051ec9a68b8f2542fa461: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 561753a7-682d-5d7f-8b53-b26071619615
+                Name: Battery Spot 15
+                Components:
+                    93655826b8bc5117b0a720ac227462af: !TransformComponent
+                        Id: b8566bae-aa79-5be8-962b-e2dc6ca6d0c8
+                        Position: {X: 107.862015, Y: 0.0, Z: -3.8239295}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 59def2fc-325b-5c73-9d08-c0ed9ebd46f8
+                Name: Shelf B Clutter
+                Components:
+                    f5f5a55005a256108b1f50161c9ff539: !TransformComponent
+                        Id: 5e3da008-5b53-5835-88ee-de9bb6e1c900
+                        Position: {X: 92.25, Y: 1.34, Z: -1.8}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    089a9653e3025d20a3e831899160c137: !ModelComponent
+                        Id: 563404d3-0c40-5643-b14b-9b96777e0bb7
+                        Model: 7e4c5750-8d69-57e7-b5fe-60e233acd086:Room/Models/Box 0.3x0.28x0.4
+                        Materials:
+                            04509772a24d5cf9b05fdd101567fded~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    9365415a8b3b5c3e9de5c206464ce31a: !StaticColliderComponent
+                        Id: 221d7544-ca9f-573a-914f-20c4379a904b
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            94c21f8feeae5895aff4758797632ab6: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.3, Y: 0.28, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 5c7c31fd-b1c7-5ac5-8250-83ee24300f82
                 Name: Room Wall West
                 Components:
-                    c1b7ab41e5454bee844ebd06e82b7b4e: !TransformComponent
-                        Id: dcc2b4f8-36a0-4976-9b13-c667efbe09bb
-                        Position: {X: 84.85, Y: 1.5, Z: 0.0}
+                    f19927ac959c5f50a7591dc984a1eb5f: !TransformComponent
+                        Id: f174e9f0-c879-5665-8ba8-be08e0fc1a64
+                        Position: {X: 91.85, Y: 1.5, Z: 0.0}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 0.3, Y: 3.0, Z: 20.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    af5b2e5feb7945e5bcbb3f2362485de2: !ModelComponent
-                        Id: 784496fc-fbdb-4a99-bc8f-0bdee24a45ae
-                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
+                    917dd69e3d0d5be4906c950e92fff9ed: !ModelComponent
+                        Id: bcf7d6bc-05fe-524e-aee6-bef97a52aecb
+                        Model: 92a142d8-a4d8-5f54-8cd7-dd46f1267dab:Room/Room Wall Short
                         Materials: {}
-                    bb4ac118f03a4f76976bd7fd8cf6f790: !StaticColliderComponent
-                        Id: 586ea32d-567e-4c16-aa89-e41b836d95cd
+                    c954c5dc194f5483ad25199ac63afbba: !StaticColliderComponent
+                        Id: 3d7f5ddb-9e20-53c1-a0a6-3a681e9e7017
                         CanSleep: true
                         Restitution: 0.0
                         Friction: 0.5
@@ -317,27 +1205,38 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            005def1e122940cbbdc8c26761f2324b: !BoxColliderShapeDesc
+                            e195228053ed523e9eb6327a15040fac: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                Size: {X: 0.3, Y: 3.0, Z: 12.0}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
-                Id: c15d7302-aa5d-40d1-a0f0-bfcd68831b23
-                Name: Room Wall East
+                Id: 5d3a9fdd-dcc3-5263-8f6d-b51f8a1f2fdd
+                Name: Battery Spot 01
                 Components:
-                    7ca34ef0c33d4664a26834b5485b6418: !TransformComponent
-                        Id: 2b8cfbd1-0e1a-48a8-ad01-24c6b96ba26f
-                        Position: {X: 115.15, Y: 1.5, Z: 0.0}
+                    5ee37f24d94059f4a16db18c71b472c6: !TransformComponent
+                        Id: 24c83c35-141c-5d99-9e69-b13a3d20bd58
+                        Position: {X: 93.51079, Y: 0.65, Z: -5.8348846}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 0.3, Y: 3.0, Z: 20.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
-                    0ed1d84129f9449aa2a99cac7e7687d4: !ModelComponent
-                        Id: 40eb33e6-e7d4-4f89-8785-97e9a3cf3e13
-                        Model: c2d1514b-7e6d-4ba0-bfd5-f77e4b3f242e:Room Cube
-                        Materials: {}
-                    3c68d8e380544dc4b72ec0aa739f585b: !StaticColliderComponent
-                        Id: ec0e6c6e-32ff-40ab-9eaa-1b7a7c284acb
+        -   Entity:
+                Id: 5e964176-f725-541b-970a-60191e997a09
+                Name: Shelf C Board 2
+                Components:
+                    48ad1cdd72225fc8b58c7517248d90af: !TransformComponent
+                        Id: 52568b2d-4cfb-5195-8d11-fd30baf38b86
+                        Position: {X: 95.42, Y: 0.635, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    2dd29763d9065c66a54a14b0a0072588: !ModelComponent
+                        Id: b2ca1b80-6f5f-5c45-ae48-495b3f91c86a
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            29126b424e4f53afa6a58a7f89c9bb64~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    5795ca25d7f350d8a3d65de362666d42: !StaticColliderComponent
+                        Id: bd0920d6-9a69-56f6-b3c6-b36bfd2ce9bf
                         CanSleep: true
                         Restitution: 0.0
                         Friction: 0.5
@@ -347,8 +1246,1930 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            3303b667485e4e919c2dc89e5068bc90: !BoxColliderShapeDesc
+                            4a3eca0b88c35c78bcbb4ea466232423: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.0, Y: 1.0, Z: 1.0}
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 64c45046-a9fc-5f52-a9ed-ef6839523df5
+                Name: Cardboard Box 5
+                Components:
+                    f0e0547236fb59509b79fbc45552cbfa: !TransformComponent
+                        Id: 9ad1a8d6-8543-52eb-9c6c-cbd6a738e9ba
+                        Position: {X: 92.6, Y: 0.0, Z: 4.85}
+                        Rotation: {X: 0.0, Y: 0.642788, Z: 0.0, W: 0.766044}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    a1e20860c93f540f9a32faf655c54193: !ModelComponent
+                        Id: 7b21751b-5cb5-55be-a9f9-d911eac5326e
+                        Model: 8bd2d924-2149-407d-9356-b488db93f8e5:Downloaded/CardboardBox/CardboardBoxModel
+                        Materials: {}
+                    d9b5eba4d1335e4797f15614032581f3: !StaticColliderComponent
+                        Id: ef160ff5-850e-519d-b2de-8bf590a40622
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            2ce854016e7f50d580918e3b94d500ec: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.387, Y: 0.342, Z: 0.516}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 65cbe72b-acf7-54b5-9f8e-78c0a2693f10
+                Name: Battery Spot 10
+                Components:
+                    255f1f1651aa5ddc8456d0c78db4f835: !TransformComponent
+                        Id: e389032c-5d4f-5284-8e4e-a6f64703b8a9
+                        Position: {X: 102.59641, Y: 0.0, Z: -5.8863735}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 6884fc78-a4b1-5d2c-b74e-0393e35d4530
+                Name: Battery Spot 02
+                Components:
+                    85f57e0cdd6c56d190b387f45f4ac503: !TransformComponent
+                        Id: efa1c94e-729f-5c60-87ea-f3840ab60408
+                        Position: {X: 94.465904, Y: 0.1, Z: -5.818287}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 69fff654-0cf4-5fb8-958c-f773e71acced
+                Name: Cardboard Box 2
+                Components:
+                    30ca81b9ecec55178795df32be76f810: !TransformComponent
+                        Id: 70c604f7-fec9-52e8-bbaf-f1d2ea1bbde3
+                        Position: {X: 103.75, Y: 0.0, Z: 3.2}
+                        Rotation: {X: 0.0, Y: -0.087156, Z: 0.0, W: 0.996195}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    028ebc53f53451f694f9eba80732b16f: !ModelComponent
+                        Id: 84a79c60-9d95-5f96-a4f3-1e3bf7925d70
+                        Model: 8bd2d924-2149-407d-9356-b488db93f8e5:Downloaded/CardboardBox/CardboardBoxModel
+                        Materials: {}
+                    29b317742f6250eba32c52684ee25e33: !StaticColliderComponent
+                        Id: 1f1bb4a8-f280-5f97-88fd-adb6d4957c39
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            2497c6739c585904b84ba5a586128802: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.387, Y: 0.342, Z: 0.516}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 6ad6dba0-5b49-562b-865e-c0a7653de69b
+                Name: Battery Spot 20
+                Components:
+                    f1f730c0a64f5350b4f7f0bcf88121c8: !TransformComponent
+                        Id: edc28725-1652-5289-a797-7232ea13c76c
+                        Position: {X: 107.61126, Y: 0.49, Z: 5.62708}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 6bb186c9-1f19-50ab-a44e-4e783e5217e4
+                Name: Battery Spot 09
+                Components:
+                    a5c84f5ca8065a84a97825ea7ac133eb: !TransformComponent
+                        Id: 5c7cf132-d6fb-581c-9e7c-e552fa15ae12
+                        Position: {X: 103.7, Y: 0.83, Z: -5.8251276}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 6d9ab22d-d89f-5951-8cc4-56e69312cd42
+                Name: Battery Spot 24
+                Components:
+                    ecce0dbba3e95599859637c42c558a19: !TransformComponent
+                        Id: 4b71c4f4-ab57-5992-9fb5-a524eb74affb
+                        Position: {X: 104.7, Y: 0.464, Z: 3.1}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 6db9bd3b-b3d3-5191-8dd0-c7c1296aca89
+                Name: Shelf A Board 1
+                Components:
+                    1c789b13ebf05951a83570cfb3bf27df: !TransformComponent
+                        Id: 87e487fe-40d5-5a91-8477-1a48751a49f7
+                        Position: {X: 94.0, Y: 0.085, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    c482250aaa9e5777ba196c0cb8c0438e: !ModelComponent
+                        Id: 450025d6-a777-54de-b0cf-34f368009ed9
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            4287fb0b83fb5e56a510030077fabd0f~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    1a9535e408725d32b8587664acc237d3: !StaticColliderComponent
+                        Id: 0201851d-a670-5841-93d9-9eafd559127c
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            0c5d209af4b1500fb7ceddebe03755f7: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 6efcd25f-4da9-50af-bf11-f5cc917de0c6
+                Name: Battery Spot 38
+                Components:
+                    92fe4917ecd75c9786c947b8a89c0ae9: !TransformComponent
+                        Id: 00a87851-fd62-5dad-ab96-740eb17f659a
+                        Position: {X: 102.84615, Y: 1.2, Z: 3.8216803}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 786803b4-72f3-5a70-97e7-088820453b8e
+                Name: Workbench Toolbox
+                Components:
+                    b77dbd2e9ab955e4ad9d2894ffb15863: !TransformComponent
+                        Id: 95f0891e-6469-54ac-b25e-8dbdd5d638f8
+                        Position: {X: 92.35, Y: 1.0, Z: 2.3}
+                        Rotation: {X: 0.0, Y: 0.043619, Z: 0.0, W: 0.999048}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    044841b16264591fb4a06546a527e3b6: !ModelComponent
+                        Id: 73682def-31b7-50f7-9c1c-04d521a69b3d
+                        Model: 5858f91d-cf84-596b-a657-9bc2be9c3e26:Room/Models/Box 0.3x0.2x0.5
+                        Materials:
+                            98357b2c50f65fd887d433230cdee535~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                    0881b7d28ca55298886a13d712b67c03: !StaticColliderComponent
+                        Id: 973173fe-7849-5f3f-a224-6f92e97773ab
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            2b95f4d190ba5b51bf740f15e02c26e5: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.3, Y: 0.2, Z: 0.5}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 7d401c56-079a-5eb9-a25b-7057c19fc390
+                Name: Battery Spot 23
+                Components:
+                    dc0d0f2cbe475436aa84301ef91a8c29: !TransformComponent
+                        Id: 66d2ee94-d5b2-5827-9486-dff086a5a8c1
+                        Position: {X: 103.27352, Y: 0.9, Z: 5.686811}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 7dbdf157-94e8-5567-8ebf-35264bb2b726
+                Name: Battery Spot 26
+                Components:
+                    3658d6672dcf539cb4b35ab4cb97c99d: !TransformComponent
+                        Id: 364b1cb4-70be-5f70-8e39-4a4b218712ba
+                        Position: {X: 94.55, Y: 0.38, Z: 5.4705358}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 81f4dff5-3b8f-51e2-ab70-4e2980ab8e26
+                Name: Battery Spot 32
+                Components:
+                    56129ada34e95f12a354561bc36fe592: !TransformComponent
+                        Id: f999b4eb-b314-5753-96eb-d96b3a75a354
+                        Position: {X: 99.91241, Y: 1.66, Z: 5.5368075}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 82a58a52-2988-52e7-94db-69b1458f5e81
+                Name: Room Partition
+                Components:
+                    47f554bfb2355dd7839d6e911b930452: !TransformComponent
+                        Id: 2348d6eb-08a2-5856-b5f1-71147288dee8
+                        Position: {X: 103.075, Y: 1.5, Z: 4.3}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    60362db32e575bcb86c6f31a2208676b: !ModelComponent
+                        Id: 2ae81829-3f8f-5ffe-8742-7b9ee560953d
+                        Model: bd09219e-e984-5534-ba98-3aa72de47687:Room/Models/Partition 0.15x3x3.4
+                        Materials: {}
+                    3aaf84f594bc5579ab92700e8577b1fa: !StaticColliderComponent
+                        Id: 7008fb79-fd58-50a3-ada3-44834cefe15a
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            d6b0ab58ff0d57b08a4d43687089c067: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.15, Y: 3.0, Z: 3.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 83f1fe7b-10da-50c4-a093-4c5c94f8823b
+                Name: Shelf D Board 4
+                Components:
+                    4dff8eb0d0b258faa94ed0954ff43234: !TransformComponent
+                        Id: 9295a2d2-199f-526d-901b-57ab5c116145
+                        Position: {X: 102.77, Y: 1.735, Z: 4.3}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    7848907b03d35340a4c7e7550debd661: !ModelComponent
+                        Id: 2247e231-c692-52d3-ae85-7adf98b118e8
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            a2d1404bf4495d3788e40fadced16fd3~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    5f72f311649a5a68bf3efdfac9e24823: !StaticColliderComponent
+                        Id: ad4bb933-1284-5df9-84e5-b2c0ccf5c55d
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            7c95aadc2360571d9d7a6f7d862d3e07: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 85bd352f-2ce1-5644-b01c-4f8cebd44c63
+                Name: Shelf C Back
+                Components:
+                    45e491915d135c94929c2e53abec5ebe: !TransformComponent
+                        Id: 55f85e68-fe50-55ed-993d-50473f0c73f0
+                        Position: {X: 95.42, Y: 0.925, Z: -5.97}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    665e6aa15412550d8fe51f6483a8350f: !ModelComponent
+                        Id: c63cd154-46f9-5144-9ef5-b96271937d46
+                        Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
+                        Materials:
+                            94ff90e7a82b521e95d1711f1bd8ff85~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    e71a85bf2e595fa6b1f074c5dc9104c8: !StaticColliderComponent
+                        Id: 186d86e2-6551-5f22-95e1-73cbc1a1fdc8
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            ede56df3cbc55605a7b1e613d3aa6708: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 1.85, Z: 0.02}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 87960598-7175-5c38-955d-84b6bfb4bbab
+                Name: Rocking Chair
+                Components:
+                    56502b836ba35e3595eb1c4b0ff80278: !TransformComponent
+                        Id: 1a2a1b9b-8751-5a4e-ba4c-e2a0dd0f922f
+                        Position: {X: 93.1, Y: 0.0, Z: -3.2}
+                        Rotation: {X: 0.0, Y: 0.573576, Z: 0.0, W: 0.819152}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    c1a750783cd85dc7bfb613f6fbb8cf17: !ModelComponent
+                        Id: b66c5349-de8b-5993-93b5-b1be65676eb6
+                        Model: 3ed4111e-e8ce-4d08-b9d3-c8edf362d249:Downloaded/RockingChair/RockingChairModel
+                        Materials: {}
+                    e06f470053965e7a8874703281ca001b: !StaticColliderComponent
+                        Id: 4ce42af1-d14b-5b9c-8f6a-4521459cd01e
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            abfd31e46b4e5030b1a8814a4f49c21c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.6, Y: 0.43, Z: 0.6}
+                                LocalOffset: {X: 0.0, Y: 0.215, Z: 0.05}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f1c210607b6d5398b33c92b9f70e8a86: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.6, Y: 0.565, Z: 0.12}
+                                LocalOffset: {X: 0.0, Y: 0.7125, Z: -0.3}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            16405fb31a815dcc9d7fec18cd33f3a9: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.27, Z: 0.6}
+                                LocalOffset: {X: -0.32, Y: 0.565, Z: 0.05}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f80efa3b658e50929dc2fd66d5019ae7: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.27, Z: 0.6}
+                                LocalOffset: {X: 0.32, Y: 0.565, Z: 0.05}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 87babe42-faea-59c7-bc28-f31ade100012
+                Name: Battery Spot 37
+                Components:
+                    74227c3b71c45007b02c59e89023b13a: !TransformComponent
+                        Id: f48e0510-2219-59fb-8201-c5d11de2b049
+                        Position: {X: 93.1202, Y: 0.43, Z: -3.212783}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 88c6166a-e96b-5cda-8dc0-f57d6878ca4d
+                Name: Shelf D Clutter
+                Components:
+                    6107332fc2115972b0d02fbb22b1e1bf: !TransformComponent
+                        Id: c22897b7-3684-55bb-9ec0-d0307c51eb8b
+                        Position: {X: 102.78, Y: 0.8, Z: 4.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    00fbb1b8d2235bc5a3f1e4a5948ceec8: !ModelComponent
+                        Id: f19f5bb2-6e72-5a63-b440-62600ce943e8
+                        Model: d17c18a9-1fd1-5394-8d77-7b6209253e53:Room/Models/Box 0.35x0.3x0.3
+                        Materials:
+                            b3ba2eca348557878232015fb4d63216~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                    d199df5c0a695d7494e104844fa4c2bf: !StaticColliderComponent
+                        Id: 0f81b5ff-dec6-56a2-be9c-be8df8f27f51
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            5b12492c2a7159f39485f5a231332af9: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.35, Y: 0.3, Z: 0.3}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 8906eb66-8738-55ff-9c3c-5a1b1a582b52
+                Name: Cardboard Box 1
+                Components:
+                    5c8cd30623cf5d73878d6e5d0d3ce6b7: !TransformComponent
+                        Id: 2d0e44ac-b9f2-5e2c-abad-8cf7162395a2
+                        Position: {X: 107.65, Y: 0.464, Z: -4.68}
+                        Rotation: {X: 0.0, Y: 0.069756, Z: 0.0, W: 0.997564}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    6af10fd452395b3391fd747601b690fe: !ModelComponent
+                        Id: 23ded295-3a26-58e9-8118-2a119acfd0fe
+                        Model: 8bd2d924-2149-407d-9356-b488db93f8e5:Downloaded/CardboardBox/CardboardBoxModel
+                        Materials: {}
+                    29c6ce44ea0854cc9c63593434a05971: !StaticColliderComponent
+                        Id: 23de0fbe-d07f-5f9e-b887-df08ebc054eb
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e298cc75836057f1b6bd06f449a0e275: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.387, Y: 0.342, Z: 0.516}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 89745e4d-7b40-5cda-8876-7c63bd3197a5
+                Name: Pallet Crate 1
+                Components:
+                    62b607dc3f9d5ed4ac5beba30e659f16: !TransformComponent
+                        Id: b5b268f5-baf6-5946-bf10-00b63b3d1f27
+                        Position: {X: 100.9, Y: 0.42, Z: -5.5}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    471cf1e05d0d5001b661ffab698fb9d8: !ModelComponent
+                        Id: 2ebc4a0b-5d85-587d-ae9d-2159301baf47
+                        Model: ba3de211-8763-5a3f-968d-9c3ff23c8b8f:Room/Models/Box 0.6x0.6x0.6
+                        Materials:
+                            4b35e0cd71905278b96c45c0ea0946dd~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    36cbade6059353dbb05a23cfd139794e: !StaticColliderComponent
+                        Id: a873a69a-3fc7-5a91-a686-e9f5441c3102
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            0b0d65d271905d3a88f5e007c8d0321e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.6, Y: 0.6, Z: 0.6}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 89b7132e-b6be-5d73-a7c2-217e0db0eb6c
+                Name: Shelf A Board 3
+                Components:
+                    ab6bd84e04505fbb97a638b7f6fdb99e: !TransformComponent
+                        Id: 69034c09-4ee3-59aa-821e-389b15029ce0
+                        Position: {X: 94.0, Y: 1.185, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    51dbeb8a3c3e5dbd810c73e80cef030b: !ModelComponent
+                        Id: e4a23df7-0341-5950-96c4-d2ceb5dde145
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            d168360b732c5956b3b5d86d660a2574~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    b3502b3e4b45505eb338de388e7904d8: !StaticColliderComponent
+                        Id: 454c3704-ceed-5b8a-86d9-7714bdd0089d
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            206f7229621f54b4bf6c3c1c64f92225: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 8d533387-48bc-5468-ba5e-60e8838ca0d7
+                Name: Crate 1
+                Components:
+                    34635f2b155d51cbb153da0a5664bb6f: !TransformComponent
+                        Id: 9cc8e2bc-3e05-5de4-b845-155e42bc52fb
+                        Position: {X: 106.9, Y: 0.4, Z: -5.35}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    91741fd7444d5290beb5a92d52a735df: !ModelComponent
+                        Id: fbb922c5-24e5-53e2-84f7-aefc6a77af1a
+                        Model: 6a279fe7-eeb1-5761-b345-f3d8de6e2610:Room/Models/Box 0.8x0.8x0.8
+                        Materials:
+                            1ba6f8d3a6cb5c2eb1c0307fa47fda9c~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    618bddfa924051768b5f226e6cd581a5: !StaticColliderComponent
+                        Id: d039f573-eefc-5ae0-bb32-8e5973a7c41e
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            7205acbb00545ab38dc5ffeac129b732: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.8, Y: 0.8, Z: 0.8}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 90a0810c-0a68-5936-ad47-db644472b39f
+                Name: Room Wall South
+                Components:
+                    3b320af69c8e5d69ac31bc3e5960c64e: !TransformComponent
+                        Id: e13789a7-3742-50e1-9f83-237ab8740bab
+                        Position: {X: 100.0, Y: 1.5, Z: 6.15}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9f2141a3412c51fba38d6a88b664be21: !ModelComponent
+                        Id: 4b0d82ea-86e4-5172-b8ff-1e5eb495ad32
+                        Model: f0bb91c7-db90-5767-815e-530adff4797c:Room/Room Wall Long
+                        Materials: {}
+                    32adfe9b511050a1ab2673f5479b7e3e: !StaticColliderComponent
+                        Id: 193a07d8-a846-5aab-8e97-08795da69e06
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            3773b00225d75505aa0b66c2c671990b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 16.6, Y: 3.0, Z: 0.3}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 916646ed-9da7-5c38-be11-b7a8d2fc49f4
+                Name: Battery Spot 04
+                Components:
+                    7637212d534e5de98f0391c4c9e1ef16: !TransformComponent
+                        Id: 2558dd1d-67e6-55f0-bb32-9eb917642864
+                        Position: {X: 94.933014, Y: 1.2, Z: -5.905837}
+                        Rotation: {X: 0.3007058, Y: 0.0, Z: 0.0, W: 0.95371693}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 931b4c69-0f51-555a-9d28-6b05a67f6bc6
+                Name: Battery Spot 30
+                Components:
+                    4cd09d78f5a6513b8e4fbd144717a772: !TransformComponent
+                        Id: 28f6891d-d14d-5fe5-a150-85e53f0bb953
+                        Position: {X: 99.95233, Y: 0.111917436, Z: 5.516978}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: 9408c6c4-fab1-5131-84ea-dc812786b865
+                Name: Room Floor
+                Components:
+                    73d3d9a09d635331af244144851ba844: !TransformComponent
+                        Id: 1d74566a-77bd-55ab-bd1c-26509741f2b3
+                        Position: {X: 100.0, Y: -0.15, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    de5fbc1a30eb55139ac8f1ff87a40e12: !ModelComponent
+                        Id: af495d21-1997-5685-acc1-1159086f083f
+                        Model: 7da1d49f-5e59-5202-b62e-7b1e644d5f9f:Room/Room Floor
+                        Materials: {}
+                    7739db58003e5f38bed7dfa13c5505e7: !StaticColliderComponent
+                        Id: 191fe1bf-7e8d-5c3f-aca5-c054141657f8
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            b6addf3dbf9b5c9fbfe59690434b0603: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 16.0, Y: 0.3, Z: 12.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 9728a742-adb4-5769-8cdd-ba2f4143801c
+                Name: Shelf A Clutter 2
+                Components:
+                    bf97be73069f57cda5ed92f3075c1c98: !TransformComponent
+                        Id: 174a1043-df26-5372-ad55-1fb44347a9f1
+                        Position: {X: 94.3, Y: 1.87, Z: -5.75}
+                        Rotation: {X: 0.0, Y: -0.043619, Z: 0.0, W: 0.999048}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    86e08b24ff475aceb20a1f690b4fae91: !ModelComponent
+                        Id: 95cb0976-b042-5d09-96df-daa8edba56c5
+                        Model: 46ea113a-9ead-5004-94e9-8d87f16d15b0:Room/Models/Box 0.45x0.24x0.3
+                        Materials:
+                            0040650e0b6e5796a47d74978d2c42f4~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                    10a0cf322c03508f8e059ff61fa46a0d: !StaticColliderComponent
+                        Id: 6444cd2a-dd15-5dc4-be30-20c973a01dd4
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            57cdd7950033598da1299e0479d13ccc: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.45, Y: 0.24, Z: 0.3}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: 9b83cc7b-ec1e-54a3-abe9-32f24e5b5a23
+                Name: Battery Spot 18
+                Components:
+                    21061c7d1b5553a28d7e2e70b88cc546: !TransformComponent
+                        Id: 1cdacce0-9ad5-56e6-b648-6d41b43724f5
+                        Position: {X: 102.15, Y: 0.746, Z: 2.0932837}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: a10ce192-d82a-519c-aa4e-28d7f709f55f
+                Name: Battery Spot 13
+                Components:
+                    de5f63b317145501af769f067c0109ad: !TransformComponent
+                        Id: 6978a03d-9541-503e-8d74-8e0ecebf7809
+                        Position: {X: 107.83998, Y: 1.13, Z: -1.763093}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: a6df6e39-0739-5b7c-a50c-9c30c2e4a9e8
+                Name: Battery Spot 31
+                Components:
+                    e26c84277fdd5069887b2b22c8072408: !TransformComponent
+                        Id: df660e30-8d88-5258-92d3-b4cf1f249ea4
+                        Position: {X: 101.05342, Y: 0.96, Z: 5.84}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: a82f45ad-73da-5497-b0f2-8c00f14489a1
+                Name: Room Wall North
+                Components:
+                    20e4296b3976570fb686cfa7e2ceb41e: !TransformComponent
+                        Id: 3ef7155d-673e-5e78-b8ac-b4bc42e02b72
+                        Position: {X: 100.0, Y: 1.5, Z: -6.15}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    7fd39ed518265c2fa5a7b2ba3cd38ee9: !ModelComponent
+                        Id: 65f9d1db-9593-5cf3-bb92-972cbec843ab
+                        Model: f0bb91c7-db90-5767-815e-530adff4797c:Room/Room Wall Long
+                        Materials: {}
+                    3f794f20ec6a560888a6e2de3a805954: !StaticColliderComponent
+                        Id: dfee6ce6-be2a-5cc1-a113-f4a19d212b64
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            aca9d08198da5dd2a86199e57ffdf55f: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 16.6, Y: 3.0, Z: 0.3}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: aaf0e2e2-21a4-56b4-8260-e016de79e4ac
+                Name: Crate 2
+                Components:
+                    7972209dba955f9f9b79985e58257231: !TransformComponent
+                        Id: 03b4396d-0829-5565-900d-ecf23df13c0c
+                        Position: {X: 105.8, Y: 0.35, Z: -5.3}
+                        Rotation: {X: 0.0, Y: 0.034899, Z: 0.0, W: 0.999391}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    bea434050dc659dd888f9c305e3ad850: !ModelComponent
+                        Id: a2d12d9d-a210-50a9-92a8-6a4aeb23ec9b
+                        Model: 80d65a6a-3b98-5564-8bf0-c894b2e2845a:Room/Models/Box 0.7x0.7x0.7
+                        Materials:
+                            941662950d165648bcd347f7a428ec88~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    1341b3c8bdc85aaa9796cbb7fb69aa8e: !StaticColliderComponent
+                        Id: ffe1c385-76dc-59c6-a8b1-756c39a0ae72
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            a7ae169b44e659d89e55cfbad20e617c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.7, Y: 0.7, Z: 0.7}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: ad9c48b0-0e9a-519f-afa2-055f330f3baa
+                Name: Battery Spot 16
+                Components:
+                    74a5e0eb96dc55ac91caf5695f23f6b0: !TransformComponent
+                        Id: 712481f9-fb94-5015-a579-266e1442ea6e
+                        Position: {X: 104.25954, Y: 0.0, Z: -1.5391881}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: ae6e1f35-eeb8-5336-8f27-bac2d8be9977
+                Name: Old Door
+                Components:
+                    86dc1232efe358879305665c8e3e967b: !TransformComponent
+                        Id: a3651757-15b8-5e0f-af93-ef015dc970cd
+                        Position: {X: 92.03, Y: 1.0, Z: -3.8}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9069bde7e8bf5d918df2297ec9f41111: !ModelComponent
+                        Id: 0b20d318-5586-5966-ac16-72583b894c8d
+                        Model: 18849717-a542-5084-bf0a-8e6272c38a50:Room/Models/Box 0.05x2x0.9
+                        Materials:
+                            9df970b32af75a77932086c9e99153a7~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    0f0075137f3a5e37aefe535bf82f3547: !StaticColliderComponent
+                        Id: 9abd5ac4-dd58-5b0b-8da5-b9920cf3d148
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            a2058985c37d5c8080c10d5e093dd4b5: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.05, Y: 2.0, Z: 0.9}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: aefe2dbf-16fe-5add-b0da-076bfebdb801
+                Name: Crate 3
+                Components:
+                    a5dea5fd910d5b7fa7b6f1699dbd7160: !TransformComponent
+                        Id: 6ec70c90-93b0-547a-816b-3c3317e30c89
+                        Position: {X: 106.9, Y: 1.1, Z: -5.35}
+                        Rotation: {X: 0.0, Y: 0.130526, Z: 0.0, W: 0.991445}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    6ba867786d785b549aceb4585e0f817c: !ModelComponent
+                        Id: 7339ee0f-48f1-5834-b6fc-ef0dba93d856
+                        Model: ba3de211-8763-5a3f-968d-9c3ff23c8b8f:Room/Models/Box 0.6x0.6x0.6
+                        Materials:
+                            49214988ed875a89bbcce9da6feac6d6~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    f9aa712f85aa583f9d494979e972f8f7: !StaticColliderComponent
+                        Id: 5c38ef89-099d-5b44-8e36-95297ed4addc
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            1f146ee842d550a480bcafa674733ac1: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.6, Y: 0.6, Z: 0.6}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: b31d72a3-229f-59ad-8fc3-c5633d07edf3
+                Name: Battery Spot 28
+                Components:
+                    270080b2f1195a16a808f55e0309e590: !TransformComponent
+                        Id: ebb3f064-ba78-53e7-848f-4a0115a03be6
+                        Position: {X: 94.8, Y: 0.45, Z: 4.2080374}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: b6f39422-c0fa-581d-9b6e-8630a3a63edb
+                Name: Shelf A Side 1
+                Components:
+                    efcf97255a855c62a0e67280042baf89: !TransformComponent
+                        Id: b1f91b97-5e34-59e8-a9b0-0b915b719db6
+                        Position: {X: 93.42, Y: 0.925, Z: -5.78}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    5d137c5f8425538ea3abf538ba8f6af6: !ModelComponent
+                        Id: 841c48c0-c76b-5f8e-a803-e5f6cce2af73
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            0476694ebc605d0a98532a3532e4bd34~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    766a79c6e90c5dc9a527e7647251154c: !StaticColliderComponent
+                        Id: c4e5ac7a-3d64-5b9f-a427-bbbafe3f9b73
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            e0cf8b2425945e499ae102d9e59cd7da: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: b8f7ab11-6445-5549-84a0-b10917282a5b
+                Name: Chair 3
+                Components:
+                    e085d6f149a45417b1d2e99d8c1d1053: !TransformComponent
+                        Id: 301ff905-0f89-5e6a-85fc-8d02853a5787
+                        Position: {X: 101.3, Y: 0.0, Z: 2.3}
+                        Rotation: {X: 0.0, Y: 0.766044, Z: 0.0, W: 0.642788}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9e636f9291025360bdac4fb89033f028: !ModelComponent
+                        Id: cb3177ca-218f-5231-b8d8-cdf99e698773
+                        Model: fccb935c-4963-4d3a-bfd7-56ecbb8adaac:Downloaded/WoodenChair/WoodenChairModel
+                        Materials: {}
+                    9498a281358d55caaf52525f8702c885: !StaticColliderComponent
+                        Id: 1c3ce224-3808-5b7e-8f44-464a1d7ddef0
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            0f5876d4e1805997b6c5d6fe6e9b3bef: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.432, Y: 0.45, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 0.225, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            a456fdb9fd0a5973a76e926fd65c54be: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.432, Y: 0.507, Z: 0.06}
+                                LocalOffset: {X: 0.0, Y: 0.7035, Z: -0.24}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: b96df422-e4c7-56f5-be0f-cedfe3bd067f
+                Name: Alcove Cabinet
+                Components:
+                    43d0264d7a4250a4bf16513a498c4aa5: !TransformComponent
+                        Id: c3533bb1-20c3-587d-9697-feb136c941a7
+                        Position: {X: 103.45, Y: 0.45, Z: 5.5}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    090ebc81b04a51ba9dadb2962caeb5c1: !ModelComponent
+                        Id: a0eae213-151e-5d0a-bbce-e7d5a712bd5f
+                        Model: 3ce05353-d1f5-5d40-bf55-4631166752d6:Room/Models/Box 0.5x0.9x0.5
+                        Materials:
+                            a6598a862a095ad497eb87b053786720~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                    c65a7e36ea3b54fe800fd2997d654a62: !StaticColliderComponent
+                        Id: 3e726064-9fe5-5f4a-a705-5387bae24902
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            759aff1a04c55e8f961388dd76c506ec: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.5, Y: 0.9, Z: 0.5}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: bb56de3a-af25-5263-a255-16e62ab9b1a4
+                Name: Shelf A Side 2
+                Components:
+                    6c7651ecf66957f8a421cbbedbcb97c9: !TransformComponent
+                        Id: 6b3e82e0-267d-50cf-afe0-7aee7bf5167d
+                        Position: {X: 94.58, Y: 0.925, Z: -5.78}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    fe0d62a7741b52c8aaa99b6a54e69f95: !ModelComponent
+                        Id: 179f7460-a438-55e4-83ef-70d8d8e49fcc
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            a1714b74b00853f390963104f42597c7~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    dfc5571fd7e95be0aa4ec9380605b3ee: !StaticColliderComponent
+                        Id: e6277c83-9d40-50b8-acf0-e7ed444fcbfe
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            17b9efd8ea1a5eed951a49a11f7a0eab: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: bcf4afd5-1c58-58aa-96c8-41762038b0e2
+                Name: Shelf D Side 2
+                Components:
+                    5690a26c8e23580f8914d09443aa3e26: !TransformComponent
+                        Id: c34797f8-c893-5b73-a9c6-c6148fba66ab
+                        Position: {X: 102.78, Y: 0.925, Z: 4.88}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    7ff2a5dc345257aa947a52481c0d9f85: !ModelComponent
+                        Id: 72e7dfe8-6a2a-54fb-81ad-0e0fee637b47
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            36d1bc30827356368b1cd145ff422c6c~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    9085acd6feab58f89b66148d4846f7f0: !StaticColliderComponent
+                        Id: bb2dc196-7f88-5305-95b5-191c674a4b06
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            0edb9883016154959550f27707451b24: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: bd4bbe19-cd91-5523-9182-5b9f1498edf8
+                Name: Shelf C Clutter 2
+                Components:
+                    f884695266b55a3f9b5a01cc35e3b9ce: !TransformComponent
+                        Id: a5889f18-ea20-5a68-9cc4-10129f767676
+                        Position: {X: 95.7, Y: 0.75, Z: -5.76}
+                        Rotation: {X: 0.0, Y: 0.104528, Z: 0.0, W: 0.994522}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    fb31006d71c6536f869333763c683434: !ModelComponent
+                        Id: 189aa61a-4c8b-5258-985f-c543d4bbb7b7
+                        Model: 948ec516-c7cf-58f0-adee-64cdcd842430:Room/Models/Box 0.3x0.2x0.25
+                        Materials:
+                            1d91b569313b5b5a8247b11533346c3f~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                    19b7076240db54d1a8ed8490fddfe122: !StaticColliderComponent
+                        Id: 6ec52724-ef92-52ac-a022-0cb90d281991
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            d9c3c8fcce645840a70cd90e81c2781c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.3, Y: 0.2, Z: 0.25}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: bd8b37a8-fa52-5f2a-9073-96c22e71f71c
+                Name: Shelf A Clutter 1
+                Components:
+                    edd6fffa696150fca2ece679c28dd594: !TransformComponent
+                        Id: 89c90b61-fb2e-544c-a6ca-6b2c7579670a
+                        Position: {X: 93.65, Y: 1.35, Z: -5.78}
+                        Rotation: {X: 0.0, Y: 0.069756, Z: 0.0, W: 0.997564}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    ccb1d436d2bf5a858acac4e7ea932d30: !ModelComponent
+                        Id: 1ad250b8-3d4f-56f9-8124-9990face09be
+                        Model: d17c18a9-1fd1-5394-8d77-7b6209253e53:Room/Models/Box 0.35x0.3x0.3
+                        Materials:
+                            4dd5787fd16f5d60ab2ee8880465e391~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    c44ca12be6ac531ebed70032bd5a83c6: !StaticColliderComponent
+                        Id: dbfd2724-418e-5cba-a409-5ddaafb4b333
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            48be05129191579085efcc5ae0ee8414: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.35, Y: 0.3, Z: 0.3}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: be2898cc-37dc-5ed9-90b3-2fd743e87a47
+                Name: Shelf C Board 3
+                Components:
+                    d0ad4413de4f5daa8d10cc1ce033da5a: !TransformComponent
+                        Id: e3a84f6a-9fea-5545-a703-159d08fa3d7b
+                        Position: {X: 95.42, Y: 1.185, Z: -5.77}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    b088606d1b865c9fa07214a2df1e9cfd: !ModelComponent
+                        Id: 67f1a5ce-8ebd-517a-b106-884782169a62
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            6626e63faab55770bde5bfc845679502~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    d73755d8f061589abd2cefd454fd8318: !StaticColliderComponent
+                        Id: 7e3526b6-08f4-5738-ad4b-c5e82fe369c4
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            ec98f937b77e5d77b51150aebf73b792: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: c10cad1c-8915-55bc-a35f-140a2baa0e31
+                Name: Shelf B Board 1
+                Components:
+                    7e108e1190c3530eba5331d3f289744d: !TransformComponent
+                        Id: db50efd8-5fea-5faa-8aba-58b2ede0b7a0
+                        Position: {X: 92.23, Y: 0.085, Z: -1.5}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    0272c1c30e9152a3810c73a003d5a016: !ModelComponent
+                        Id: 8bbb81c7-274b-55af-b421-cbe1f8f68a6b
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            aa1e22bc7310503d896dd6248ba6c35d~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    d4d66b218dfb5203b2beed8000da7014: !StaticColliderComponent
+                        Id: 7337e09e-224c-52cb-b15e-d3757d56bac8
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            d8e2de4bebbd573883b64d51211d4c25: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: c154e31e-775e-5a92-93cb-b7cbbc8e6f55
+                Name: Wooden Chest
+                Components:
+                    fca200729f1b5c9daa0fc35bf57d7968: !TransformComponent
+                        Id: bb2902bd-8cb6-5a21-991c-89a8596c5be5
+                        Position: {X: 107.65, Y: 0.0, Z: -4.4}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    f8198b5234025111be0c8d99cb8de465: !ModelComponent
+                        Id: 1dc96474-16dd-5122-8a32-bb7bd64096f6
+                        Model: 4e7b30d0-f7d0-47a0-9471-811db25618e6:Downloaded/WoodenCrate/WoodenCrateModel
+                        Materials: {}
+                    3582e7a10f615720a18ecaa3501d5c6c: !StaticColliderComponent
+                        Id: b1c205c3-aa9f-52f6-b1b4-7d32cc1de44b
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            f1d882f2a7ad5e7289bb38681a3cadb4: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.529, Y: 0.464, Z: 1.166}
+                                LocalOffset: {X: 0.0, Y: 0.232, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: c24f0b7e-b60d-5285-a99e-5b94cf8c7e7b
+                Name: Battery Spot 29
+                Components:
+                    35e2977401b75667ab6633c966fe9520: !TransformComponent
+                        Id: cc279f03-829d-5408-8e9a-5287a7525cbc
+                        Position: {X: 95.44079, Y: 0.0, Z: 4.1222167}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: c58c589a-1192-5b53-ba0b-02aa76c6df56
+                Name: Bookshelf
+                Components:
+                    c81ee172320e5c3ea2782eac3370a7d3: !TransformComponent
+                        Id: e81272f2-6b32-5ac2-b0fd-a8df653524b9
+                        Position: {X: 100.5, Y: 0.0, Z: 5.69}
+                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e21e69158ecc5eadbfc618bd54898e90: !ModelComponent
+                        Id: 9d345a23-b053-5053-a3d3-fdf9077978f0
+                        Model: c4e3ffd1-5fd3-418c-b968-f9b7435f0095:Downloaded/Bookshelf/BookshelfModel
+                        Materials: {}
+                    7cd41ec9205d5635bff851fd2c34a1bc: !StaticColliderComponent
+                        Id: 145184ee-d27b-5ea9-b4f0-f1f87b383bf8
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            d19a19d1819c5d26b17104a506abe75d: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.08, Y: 2.063, Z: 0.581}
+                                LocalOffset: {X: -0.647, Y: 1.0315, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            da2c69e8c10a54269752eed3b0a4fb4c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.08, Y: 2.063, Z: 0.581}
+                                LocalOffset: {X: 0.647, Y: 1.0315, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            b238d0410c7a5d9f86e164a6d22c831e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.374, Y: 0.05, Z: 0.581}
+                                LocalOffset: {X: 0.0, Y: 2.038, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            024648a5e48b5baa9bba2a056336ea4e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.374, Y: 0.11, Z: 0.581}
+                                LocalOffset: {X: 0.0, Y: 0.055, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            729aa0531f0d59429c5d0993c3ced204: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.214, Y: 0.03, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 0.375, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            09a554ea68cf5da2845267bd54f98126: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.214, Y: 0.03, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 0.655, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            cdfc5c5ec177587da4f76b2a305ab53c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.214, Y: 0.03, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 0.945, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            8f6b0cb551fd5bb481987f7e9aac147d: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.214, Y: 0.03, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 1.265, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            43561e4bfdcc547595555636eb2e411e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.214, Y: 0.03, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 1.645, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: c66547f0-0881-5f53-86d6-523a4a09387a
+                Name: Shelf B Board 4
+                Components:
+                    b6f22f47ff065c4c8966b6b2e11575e8: !TransformComponent
+                        Id: ee6fdff1-75d2-5f63-9358-30284d3150f2
+                        Position: {X: 92.23, Y: 1.735, Z: -1.5}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    e0048724cff657d3aa14ee171a75533a: !ModelComponent
+                        Id: 329fe41e-a6e2-5776-a5f3-45f1cfd2e192
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            47d877b816de5e61aed4699e5f0155da~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    f277c07d964e569b813b1cdae87e724c: !StaticColliderComponent
+                        Id: 04b94591-9300-515c-b043-a226974ad178
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            4e2eb393072258ef8e4c19f9acfc739d: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: c7c2ffa4-17a7-5f11-893a-81810643ce9b
+                Name: Round Table
+                Components:
+                    0723424b2f375469a1e9f66609de98dd: !TransformComponent
+                        Id: 6f0afcc2-df07-5e9e-a8ae-ca8da7ee520b
+                        Position: {X: 102.0, Y: 0.0, Z: 2.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    52e45010c2935ca8992371c2e63afde3: !ModelComponent
+                        Id: 73b06f57-0481-5e9d-b645-721ffe8c1c48
+                        Model: f9bbcdf3-2b8f-4193-ad7b-153fdd393a31:Downloaded/RoundTable/RoundTableModel
+                        Materials: {}
+                    4ce84e61f14953a79554dc21944223bd: !StaticColliderComponent
+                        Id: 41516e9c-2f8c-5513-a7fe-0740a5d51f57
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            bf80b31664ab5244994f0155ce03b7d9: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.796, Y: 0.746, Z: 0.796}
+                                LocalOffset: {X: 0.0, Y: 0.373, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: cd8abc5d-0b90-5b39-8a0d-8c8b73f91921
+                Name: Shelf D Back
+                Components:
+                    8315ff6d284c5a1f946d7ad9cd614098: !TransformComponent
+                        Id: cd12834d-c5fa-5efc-a560-9d751c13f4ab
+                        Position: {X: 102.97, Y: 0.925, Z: 4.3}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    200e4ff31229570c957760c7cc3996be: !ModelComponent
+                        Id: c0a2af45-3445-5862-9720-daac49bcdc77
+                        Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
+                        Materials:
+                            665b07a5301d595ba3927a485b3a7b1f~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    12483c9eb43f5122bd6862e5e304a58c: !StaticColliderComponent
+                        Id: a24226fe-2d6f-50a3-babd-0a2fd9633985
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            693a2ddb144d50d8b588ea42b57152b3: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 1.85, Z: 0.02}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: cdfc669c-d7b6-5b71-a53b-0804a3bbeb2e
+                Name: Ambient Light
+                Components:
+                    8217915d61fd5e479728fce00f24620b: !TransformComponent
+                        Id: 5f791746-152d-5345-ab6c-97a91d34e57a
+                        Position: {X: 100.0, Y: 2.5, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    d1cd9771af605f02b3cca450005ce1b9: !LightComponent
+                        Id: a93eca36-2944-5725-8fe8-49c03b7dcd4e
+                        Type: !LightAmbient
+                            Color: !ColorRgbProvider
+                                Value: {R: 0.55, G: 0.65, B: 1.0}
+                        Intensity: 0.004
+        -   Entity:
+                Id: cfcfb233-ed3f-5cf6-b2b9-11302c92fbc0
+                Name: Dining Table
+                Components:
+                    9fa1de86dc8558d3ac83fef29c5fffbc: !TransformComponent
+                        Id: 9283d257-76d7-5916-a2cb-da96df7d38c9
+                        Position: {X: 97.5, Y: 0.38, Z: -3.6}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    ea7e31a8a1ff564bba9ef9e1389e2ee4: !ModelComponent
+                        Id: efd4cbbd-cc9e-5aab-ad91-ffc13af0ea6e
+                        Model: 989de77f-d7e5-5d03-a82a-05ba2237c850:Room/Models/Table 1.6x0.76x0.9
+                        Materials:
+                            ccb23c3f8a865b53ab69255ab821d9be~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                    ad8b0706beb75bbf94ba43f3160edd1b: !StaticColliderComponent
+                        Id: 8788c390-031a-53c5-8d48-113a4d18376b
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            cc6d99c631f953fbba30c1a603910128: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.6, Y: 0.04, Z: 0.9}
+                                LocalOffset: {X: 0.0, Y: 0.36, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            e185ef7d6d2e5a02841c157a0a53a993: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.72, Z: 0.06}
+                                LocalOffset: {X: -0.75, Y: -0.02, Z: -0.4}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            357d15fcbdcc5eb4a4fa1fc3182e2696: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.72, Z: 0.06}
+                                LocalOffset: {X: -0.75, Y: -0.02, Z: 0.4}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            dec3f4e4100a56d884d358eb04e73d8c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.72, Z: 0.06}
+                                LocalOffset: {X: 0.75, Y: -0.02, Z: -0.4}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            533cb0060df25281bf47975b9322f28e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.72, Z: 0.06}
+                                LocalOffset: {X: 0.75, Y: -0.02, Z: 0.4}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: d28fcac7-c695-5073-9174-0adc5ca6a902
+                Name: Pillar 1
+                Components:
+                    1c32d91b49625e8ba94e5624bf4f0b1a: !TransformComponent
+                        Id: 4bc1053a-1e7d-5546-b7e7-84e7baa7f296
+                        Position: {X: 104.0, Y: 1.5, Z: -1.5}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    91956234998a5258bffd1e20c51c6d74: !ModelComponent
+                        Id: 758cc813-30a8-5c93-8940-9dc737cc03f8
+                        Model: 07fbc60d-f11c-5f13-82c9-da5f14f785bf:Room/Models/Pillar 0.4x3x0.4
+                        Materials:
+                            8f98674f22f35479833cdb97d4a87dfd~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                    29f5d501d8f452b280620c302d10368c: !StaticColliderComponent
+                        Id: aeda26c1-9e98-5277-9fc3-55356f7df73b
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            f599130acbf8535cb46553b52999db7f: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.4, Y: 3.0, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: d2bf9598-a973-5ae2-8b67-5f92749f0681
+                Name: Chair 2
+                Components:
+                    01dc744e6f5759e4ba433abfd60165c1: !TransformComponent
+                        Id: 2325795d-8691-5663-a789-83f5d2701e02
+                        Position: {X: 98.1, Y: 0.0, Z: -4.4}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    cf25a7b7ce465736b00f897d8693cd43: !ModelComponent
+                        Id: b5fae5aa-0e20-5492-8c9b-a2e14384666d
+                        Model: fccb935c-4963-4d3a-bfd7-56ecbb8adaac:Downloaded/WoodenChair/WoodenChairModel
+                        Materials: {}
+                    2f1b51cd03b252359b1307cbc3193eae: !StaticColliderComponent
+                        Id: 1ba85cc4-d4a4-5fd3-97d4-468b57668b77
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            90dd8fa894e050cbbb9c549892d151f2: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.432, Y: 0.45, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 0.225, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            303fc7995ebf5989b54fde6249a26722: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.432, Y: 0.507, Z: 0.06}
+                                LocalOffset: {X: 0.0, Y: 0.7035, Z: -0.24}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: d893ca82-fe35-57df-9fd0-8ee85f2ffd25
+                Name: Alcove Chest
+                Components:
+                    a6279a3ce0195906b5026425649eb437: !TransformComponent
+                        Id: ace7cc65-bac5-583a-bc9a-f44ab6e93461
+                        Position: {X: 105.0, Y: 0.0, Z: 3.1}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    9a2f7852062751fd9197406b5d32acf5: !ModelComponent
+                        Id: b0d3927a-dbbb-58fa-bf24-ae9b96f675b4
+                        Model: 4e7b30d0-f7d0-47a0-9471-811db25618e6:Downloaded/WoodenCrate/WoodenCrateModel
+                        Materials: {}
+                    570fb6ae4e9c51e39eccbda8d9d0e01a: !StaticColliderComponent
+                        Id: b8f81b1c-2c3e-58a4-a345-fb73de08a646
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            bc028256b3cb5220b71a576e32f24391: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.529, Y: 0.464, Z: 1.166}
+                                LocalOffset: {X: 0.0, Y: 0.232, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: dacedb41-f531-54a8-a870-cd0fba8f9e9c
+                Name: Battery Spot 22
+                Components:
+                    9630a67936f55a219abfbdaa57872993: !TransformComponent
+                        Id: 8ee901b1-ede0-5c48-8e7f-cab3147b493f
+                        Position: {X: 105.02998, Y: 0.0, Z: 5.8903933}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: de490704-bec0-5afb-8054-6922deb51fd2
+                Name: Workbench
+                Components:
+                    153ae19daddb582bad8b93d565430c5d: !TransformComponent
+                        Id: a4a25d81-9547-58d6-905f-fdd69c74b37f
+                        Position: {X: 92.4, Y: 0.45, Z: 1.7}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    8069036104765425a232df1de37c17d0: !ModelComponent
+                        Id: 767de549-24a6-5aee-a139-e26f9fec49b0
+                        Model: 534fda62-f203-5855-8cd5-28b07c208326:Room/Models/Table 0.7x0.9x1.8
+                        Materials:
+                            3e13ee27e50a5feb90b9225bd5dd1712~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    26246d91c1945778adf6e940499f39f7: !StaticColliderComponent
+                        Id: 9ba62cc2-9fda-5123-95d8-104b2c2d0f64
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            6e1463d3ac6256f8afae81fe128b0634: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.7, Y: 0.04, Z: 1.8}
+                                LocalOffset: {X: 0.0, Y: 0.43, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            29ae41a6de3b5cc591e923d670d63d1a: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.86, Z: 0.07}
+                                LocalOffset: {X: -0.295, Y: -0.02, Z: -0.845}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            20d503cdcffe54eeba00c2f3daa3665c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.86, Z: 0.07}
+                                LocalOffset: {X: -0.295, Y: -0.02, Z: 0.845}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            be6d5bb7f3cd5d9ebbb2573aecf1b124: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.86, Z: 0.07}
+                                LocalOffset: {X: 0.295, Y: -0.02, Z: -0.845}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            fe0c9878f97252049364fe04e957c428: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.86, Z: 0.07}
+                                LocalOffset: {X: 0.295, Y: -0.02, Z: 0.845}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: e109a02b-5275-538d-8ddd-d766b2c163eb
+                Name: Chair 1
+                Components:
+                    03bd7776bb2d5a3cbf2d7ec23ae96df5: !TransformComponent
+                        Id: 90033e7d-f35e-50c1-b347-f7e5a964488b
+                        Position: {X: 97.0, Y: 0.0, Z: -2.8}
+                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    f0c0f3f28a5b5294802baba3e4958fe9: !ModelComponent
+                        Id: a3afdc52-cc6e-5477-8af8-5da173061435
+                        Model: fccb935c-4963-4d3a-bfd7-56ecbb8adaac:Downloaded/WoodenChair/WoodenChairModel
+                        Materials: {}
+                    b1fb92f91be250f39b8255297e23621d: !StaticColliderComponent
+                        Id: 12e2d274-9d3b-56ef-bade-a8803823b6fe
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            1f1d2075efcf56478e80ba0eec0e3fd3: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.432, Y: 0.45, Z: 0.54}
+                                LocalOffset: {X: 0.0, Y: 0.225, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            0998e5cf2941505d862b6373cb73c616: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.432, Y: 0.507, Z: 0.06}
+                                LocalOffset: {X: 0.0, Y: 0.7035, Z: -0.24}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: e32ba053-c061-5a72-8edd-31dc470d564e
+                Name: Battery Spot 05
+                Components:
+                    72735f7ceda85bb2bc0cf4b3236dd3d2: !TransformComponent
+                        Id: 445f8167-a45a-5561-afb7-14a76f70da1e
+                        Position: {X: 97.28669, Y: 0.76, Z: -3.9502277}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: e3cc5941-30a0-5436-9d34-580024ab8d98
+                Name: Drawer Cabinet
+                Components:
+                    176ad5eb168056eb98e0cb4d0d286aad: !TransformComponent
+                        Id: 617950c9-5bac-5d33-b5cb-96b88d8f6fa6
+                        Position: {X: 107.736, Y: 0.0, Z: -1.8}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    5a89f51299645ba58efee3a6ad4895e5: !ModelComponent
+                        Id: db655e3a-5389-566d-9668-159e247b930a
+                        Model: d0ac556a-69f7-4893-9107-07ebf062c881:Downloaded/DrawerCabinet/DrawerCabinetModel
+                        Materials: {}
+                    0c0612473e0858ff8fb8d372bc5f94ba: !StaticColliderComponent
+                        Id: 1a827b28-6c18-59f7-b6a1-17f5a08fbe4d
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            bda667c880de5b7ab407f450947a6cce: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.141, Y: 1.13, Z: 0.488}
+                                LocalOffset: {X: 0.0, Y: 0.565, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            995e91b85e41513e809683f59fe3b132: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 0.751, Z: 0.04}
+                                LocalOffset: {X: -0.55, Y: 1.5055, Z: -0.22}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            c00744f88704578e903f68398bdceef2: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 0.751, Z: 0.04}
+                                LocalOffset: {X: -0.55, Y: 1.5055, Z: 0.22}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            fde60885fed35a34b50cdc8e828e73ee: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 0.751, Z: 0.04}
+                                LocalOffset: {X: 0.55, Y: 1.5055, Z: -0.22}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            74ad2245b29c530baa35bd7e31f19a69: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 0.751, Z: 0.04}
+                                LocalOffset: {X: 0.55, Y: 1.5055, Z: 0.22}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            029d13293f0f5b248281cc311a5dc3d7: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.08, Y: 0.03, Z: 0.43}
+                                LocalOffset: {X: 0.0, Y: 1.435, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            daed1d6bebd65dc5a3de689e14af4702: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.08, Y: 0.03, Z: 0.43}
+                                LocalOffset: {X: 0.0, Y: 1.745, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f2e828c5472a55b1bf2902f06b0c623b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.141, Y: 0.03, Z: 0.488}
+                                LocalOffset: {X: 0.0, Y: 1.866, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: e6bea959-8212-50a0-9d89-d748a370d435
+                Name: Room Wall East
+                Components:
+                    06db5f10e8e15a11ae7621d1db2801cf: !TransformComponent
+                        Id: 19b5848f-9b43-5532-9fdf-634982711e70
+                        Position: {X: 108.15, Y: 1.5, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    650e4f76cff35fc3abd8130adaf9e6e3: !ModelComponent
+                        Id: e4d99f17-50a0-528d-a4b4-d74807cf2949
+                        Model: 92a142d8-a4d8-5f54-8cd7-dd46f1267dab:Room/Room Wall Short
+                        Materials: {}
+                    c7c463bd04755beabf7b1297e15861fb: !StaticColliderComponent
+                        Id: faeed09e-fae8-508d-9bac-99bd8e2e916c
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            042fa37e44165edea3bc99b90477bf38: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.3, Y: 3.0, Z: 12.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: eaad2db2-c6dc-55ba-8050-f6d3e888c07e
+                Name: Alcove Desk
+                Components:
+                    f6e3792c0996582ea136b42b21209ca9: !TransformComponent
+                        Id: 1623dcb9-d57a-5f75-85db-392400f6172f
+                        Position: {X: 105.5, Y: 0.375, Z: 5.6}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    f23fe770f0905a0bbcd497be0c4072e8: !ModelComponent
+                        Id: 29249adc-753a-5deb-9c2b-277242e7c4c5
+                        Model: 9606a007-9214-560d-b4c6-5df8f8f8d01e:Room/Models/Table 1.2x0.75x0.6
+                        Materials:
+                            6a90c7009c085d26b7c241d772e42e47~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    ca9f7f8708465077a01afdbf5dbc5c83: !StaticColliderComponent
+                        Id: 9c53ecd5-7b2e-581c-a9c8-4b550ef9ce8a
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            9a7376579462538e961d4e8d76e3dd50: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.2, Y: 0.04, Z: 0.6}
+                                LocalOffset: {X: 0.0, Y: 0.355, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            a8366430daaa58b79ceb141ce8ac942e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.71, Z: 0.06}
+                                LocalOffset: {X: -0.55, Y: -0.02, Z: -0.25}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            a37e7a2649bc52349b89ba74d7df28ea: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.71, Z: 0.06}
+                                LocalOffset: {X: -0.55, Y: -0.02, Z: 0.25}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            ce30d9998b465db19fb1d082bc8db750: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.71, Z: 0.06}
+                                LocalOffset: {X: 0.55, Y: -0.02, Z: -0.25}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            2be6922aa5ab5618b417f16f1d95970f: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.06, Y: 0.71, Z: 0.06}
+                                LocalOffset: {X: 0.55, Y: -0.02, Z: 0.25}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: eb32f608-b240-584f-b4c9-37f44745a0d4
+                Name: Pallet
+                Components:
+                    602f3c71c64b51f785fdd2d59b6ebbd4: !TransformComponent
+                        Id: 2952f6c2-0b72-54a5-b494-9210e57d0f68
+                        Position: {X: 101.2, Y: 0.06, Z: -5.4}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    78172d768f4b50fc87640be9f10e7008: !ModelComponent
+                        Id: 737a8a2f-b5a0-5eac-bd1b-35220c8ae910
+                        Model: fa5327ea-dad2-54e9-b6b2-10fb78b465a2:Room/Models/Box 1.2x0.12x1
+                        Materials:
+                            2d990848bace55399441f018be46f704~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    6e4f3d2f8e475ae3a9889d18bdfe60f9: !StaticColliderComponent
+                        Id: 6a77ec9f-0c91-5cd3-b913-822751711cac
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            32314664456f5c90a204037035661b78: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.2, Y: 0.12, Z: 1.0}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: ecdc0665-2469-5be1-8139-b530d009de29
+                Name: Shelf B Side 2
+                Components:
+                    1675dd4dc4ee592fa4b972f214dd96d0: !TransformComponent
+                        Id: f4fac073-bc9a-5a76-b7fd-58379e5fa209
+                        Position: {X: 92.22, Y: 0.925, Z: -2.08}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    ef4dbd1a3e695a3bbd7cbe14fad12350: !ModelComponent
+                        Id: 7a432f60-8778-558e-a723-f032a27016cf
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            7ec90de329895b58b78edbf99ab9d415~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    ed151f898e3a51f9bd22b3bed79f5951: !StaticColliderComponent
+                        Id: 2c17c430-bcf8-5260-b330-a61839da48ac
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            ec3f184ad85b55d89a858bcdbf0f6a49: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: ee838e68-b0b2-538a-b2bb-2100ad37dcdb
+                Name: Battery Spot 12
+                Components:
+                    181d4472e1005457a223c8ab0f32ca1f: !TransformComponent
+                        Id: bf5e6dda-a4e2-5e0c-a7ba-c5664be4e2a0
+                        Position: {X: 107.91001, Y: 0.020143203, Z: -5.795574}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: f1bab3ed-4dcc-5402-9fd1-28ea1264c804
+                Name: Battery Spot 19
+                Components:
+                    6443c2b8f99857d484d635714d6e559e: !TransformComponent
+                        Id: 784f6909-a4dc-546d-9f18-27a9124928bb
+                        Position: {X: 107.34703, Y: 0.0, Z: 5.8538885}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: f1d5e370-268b-597a-8503-b0081b365656
+                Name: Battery Spot 08
+                Components:
+                    f9fec20748315ab0b829a6943955356b: !TransformComponent
+                        Id: 1e8e2e62-6ef5-56cb-bac8-55fc22dd6e48
+                        Position: {X: 101.26187, Y: 0.12, Z: -5.162032}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: f33a0a9f-4050-56c9-ae12-d008ee7247a7
+                Name: Shelf D Board 2
+                Components:
+                    13a41f9e532d5733a00f57af60894040: !TransformComponent
+                        Id: 443f257a-c586-508b-ba78-7f3ca9c54968
+                        Position: {X: 102.77, Y: 0.635, Z: 4.3}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    dcf48fbd197b528e8ab3ac9f7959fe1e: !ModelComponent
+                        Id: 1d0266df-f464-5ba3-81b3-aae0091d56f1
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            5b8137cc5d2a5a72a80fcaa5a2f7184e~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    2d3c776d1cac52b7b19b7bf074176cef: !StaticColliderComponent
+                        Id: 30dd6305-d80f-54cd-afea-2951ad6550c2
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            ce3fb3ee8be05bb886fdd513864e949f: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: f947abe6-5e11-54e0-98ab-6a011fe0396c
+                Name: Shelf B Side 1
+                Components:
+                    b66b291dc3905b89870ad0c24bcd38fc: !TransformComponent
+                        Id: a9cab0dc-e05d-572d-8ecc-f112f58ffbd8
+                        Position: {X: 92.22, Y: 0.925, Z: -0.92}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    f70a97f2aa7f5470a7d106ef3993078c: !ModelComponent
+                        Id: 1307df24-94c1-533f-a623-0d8439d965ee
+                        Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
+                        Materials:
+                            e07aaa44540c5d6884ea13c992894c14~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    d4752dcc90bb5ace897f5b5ce84a1f0a: !StaticColliderComponent
+                        Id: 5fccbcf8-6711-579b-8458-edbc97c3da6d
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            48aa692409fa58edbe0e243be5d3a14d: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.04, Y: 1.85, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: f98dd153-830b-5284-bb78-3251e780a92b
+                Name: Cardboard Box 3
+                Components:
+                    def6b8d8767a54629fcf421ffaf45983: !TransformComponent
+                        Id: f4bdb74f-5d0f-5b51-8a0e-898a0707bed9
+                        Position: {X: 92.35, Y: 0.0, Z: 5.6}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    75ae35163a795a65bfdc55932d4a6c2d: !ModelComponent
+                        Id: c6a12872-d87f-567d-84c0-3c1837be1897
+                        Model: 8bd2d924-2149-407d-9356-b488db93f8e5:Downloaded/CardboardBox/CardboardBoxModel
+                        Materials: {}
+                    feb03d58bdcd580c99994c545952a971: !StaticColliderComponent
+                        Id: 2451e463-947d-5419-ab25-e2311ba42fd3
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            80a82d8bcf565d6d88b07e9607623a3d: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.387, Y: 0.342, Z: 0.516}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+        -   Entity:
+                Id: fd62e647-2592-51c2-b357-b297267328bc
+                Name: Battery Spot 17
+                Components:
+                    1d887daf7cb4577c95533d236524195c: !TransformComponent
+                        Id: 047a4ade-3357-59f7-a25e-155b0c43cfa2
+                        Position: {X: 99.42512, Y: 0.0, Z: 3.856989}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+        -   Entity:
+                Id: fe06bc34-3f02-51d9-815f-fda0b215f0ce
+                Name: Shelf D Board 1
+                Components:
+                    93b288a410fb5cfabd6570b60a1cacf6: !TransformComponent
+                        Id: e5aaec2c-3fa6-5d7b-80da-fd86cae87f02
+                        Position: {X: 102.77, Y: 0.085, Z: 4.3}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    335eacee9b245609898f312e7aa98015: !ModelComponent
+                        Id: 37dd15b4-4f64-5784-bb81-738e0731d28c
+                        Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
+                        Materials:
+                            0afbbe770b845fb0a3d72f0022915955~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                    e7516ee67cf35e7ebac95d1981039528: !StaticColliderComponent
+                        Id: 09063156-965f-5df2-906d-d6d4e12231dd
+                        CanSleep: true
+                        Restitution: 0.0
+                        Friction: 0.5
+                        RollingFriction: 0.0
+                        CcdMotionThreshold: 0.0
+                        CcdSweptSphereRadius: 0.0
+                        IsTrigger: false
+                        AlwaysUpdateNaviMeshCache: false
+                        ColliderShapes:
+                            422df01be5fe5745bf9a627a4a31338d: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.12, Y: 0.03, Z: 0.38}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}

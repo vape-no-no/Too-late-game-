@@ -1,0 +1,7 @@
+!Texture
+Id: d05cc722-c64e-4eed-9637-11ea1c12220a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sofa/textures/Sofa_01_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

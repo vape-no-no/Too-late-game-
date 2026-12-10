@@ -1,0 +1,7 @@
+!Texture
+Id: a5af2eb2-c88e-4a5c-8e50-a2d869601b4a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBed/textures/old_bed_frame_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

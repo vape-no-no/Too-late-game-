@@ -37,8 +37,8 @@ Hierarchy:
                         Id: e35671fa-469e-4409-bf59-68bef22279b8
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            387afe59b23c1b43b5e1f97cc5fbe86e~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/iron_rust/iron_rust
-                            c260e6bb6d1b771f23251fd83f2a304b~1: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/iron_rust/iron_rust
+                            387afe59b23c1b43b5e1f97cc5fbe86e~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                            c260e6bb6d1b771f23251fd83f2a304b~1: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
         -   Entity:
                 Id: 626f9590-3e1a-44ec-95bf-cac0396a34f3
                 Name: IronPainted
@@ -53,8 +53,8 @@ Hierarchy:
                         Id: e725a85a-a18c-4cbc-8203-b7328c662e01
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            e1bfae03d0f02844924a5e3c32966231~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/iron_paint/iron_paint
-                            72014d04fef2f6420767427f7e5e2976~1: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/iron_paint/iron_paint
+                            e1bfae03d0f02844924a5e3c32966231~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                            72014d04fef2f6420767427f7e5e2976~1: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
         -   Entity:
                 Id: 65d8dc06-e08c-4f1c-9cb3-21c770954502
                 Name: Sky
@@ -88,8 +88,8 @@ Hierarchy:
                         Id: 0472142e-c8eb-428c-9cd5-3d921d068fc5
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            f6975bc0d55af84cb4444f4833ded355~0: fd20b4c6-2785-4f61-8ed4-1a185979f6e8:Materials/brick/brick
-                            00779038677254e69fc02915cd72e6c1~1: fd20b4c6-2785-4f61-8ed4-1a185979f6e8:Materials/brick/brick
+                            f6975bc0d55af84cb4444f4833ded355~0: fd20b4c6-2785-4f61-8ed4-1a185979f6e8:Materials/Brick/brick
+                            00779038677254e69fc02915cd72e6c1~1: fd20b4c6-2785-4f61-8ed4-1a185979f6e8:Materials/Brick/brick
         -   Entity:
                 Id: 7e49bb5a-d2df-4d88-8d02-e6d5cbe607f1
                 Name: RoughWood
@@ -104,8 +104,8 @@ Hierarchy:
                         Id: eb7808ee-bf11-44a9-8b56-2b4d8bd9707f
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            479d19c98806524b8729ca331755b7e2~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/wood_nongloss/wood_nongloss
-                            8fd623993c9f1fb05941c422caf2571a~1: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/wood_nongloss/wood_nongloss
+                            479d19c98806524b8729ca331755b7e2~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            8fd623993c9f1fb05941c422caf2571a~1: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
         -   Entity:
                 Id: 8690a1dd-6a49-4252-a0ec-2d3d6b6e390f
                 Name: PolishedWood
@@ -120,8 +120,8 @@ Hierarchy:
                         Id: 8e7896c6-d08b-497c-8828-6bcb1dea5264
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            b053605497a79d42967036f28fec1b86~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/wood_gloss/wood_gloss
-                            ee0a63d59527d249eca1f9d759e765a1~1: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/wood_gloss/wood_gloss
+                            b053605497a79d42967036f28fec1b86~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            ee0a63d59527d249eca1f9d759e765a1~1: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
         -   Entity:
                 Id: 86cb0337-070f-44c2-be1d-8f1551fd9953
                 Name: Camera
@@ -151,8 +151,8 @@ Hierarchy:
                         Id: 89f27fd0-a77a-4399-9ae0-57310ad5e616
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            3c21baf964538e4baebe0c669ffd9676~0: 9f9eba4e-0437-4f5a-bf2a-2a693a9b3220:Materials/rock/rock
-                            a1473ce7da2be54148638fbb5fab8261~1: 9f9eba4e-0437-4f5a-bf2a-2a693a9b3220:Materials/rock/rock
+                            3c21baf964538e4baebe0c669ffd9676~0: 9f9eba4e-0437-4f5a-bf2a-2a693a9b3220:Materials/Rock/rock
+                            a1473ce7da2be54148638fbb5fab8261~1: 9f9eba4e-0437-4f5a-bf2a-2a693a9b3220:Materials/Rock/rock
         -   Entity:
                 Id: 92e7a34f-e780-4a68-9dff-eb9431afb184
                 Name: Floor
@@ -181,8 +181,8 @@ Hierarchy:
                         Id: 96c364f2-4559-452e-a4cb-cef675fceb21
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            af0054a358f98840b7c14a4a02bee7bc~0: 4385df6f-2b72-4789-8fe0-3ad5e048d40b:Materials/rooftile/rooftile
-                            924bfe0b7ac4aa8bce53d13892ce7845~1: 4385df6f-2b72-4789-8fe0-3ad5e048d40b:Materials/rooftile/rooftile
+                            af0054a358f98840b7c14a4a02bee7bc~0: 4385df6f-2b72-4789-8fe0-3ad5e048d40b:Materials/Rooftile/rooftile
+                            924bfe0b7ac4aa8bce53d13892ce7845~1: 4385df6f-2b72-4789-8fe0-3ad5e048d40b:Materials/Rooftile/rooftile
         -   Entity:
                 Id: a50a9ef0-45ad-4ed5-9bf3-69ac7b18a749
                 Name: Iron
@@ -197,8 +197,8 @@ Hierarchy:
                         Id: fcb78806-8719-4ded-8e90-50ebed465459
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            550fa3f34aa4574c85d751067b543fb1~0: 2a1e2c7f-caad-45d4-b5c7-49377408d361:Materials/iron/iron
-                            d8fcde91b284d72ded13908a8edb1789~1: 2a1e2c7f-caad-45d4-b5c7-49377408d361:Materials/iron/iron
+                            550fa3f34aa4574c85d751067b543fb1~0: 2a1e2c7f-caad-45d4-b5c7-49377408d361:Materials/Iron/iron
+                            d8fcde91b284d72ded13908a8edb1789~1: 2a1e2c7f-caad-45d4-b5c7-49377408d361:Materials/Iron/iron
         -   Entity:
                 Id: ac38af2e-727c-4f00-bb7c-389ef0891681
                 Name: Marble
@@ -213,8 +213,8 @@ Hierarchy:
                         Id: 5a292482-1490-4f17-9816-12a6c3ed175b
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            3b94eb4d8e8b674abe06ecefda25ffe4~0: cd35da9f-c354-4748-a5ab-106e9ec000f8:Materials/marble/marble
-                            c02557a5dd4fea6881b9010b9a4b7845~1: cd35da9f-c354-4748-a5ab-106e9ec000f8:Materials/marble/marble
+                            3b94eb4d8e8b674abe06ecefda25ffe4~0: cd35da9f-c354-4748-a5ab-106e9ec000f8:Materials/Marble/marble
+                            c02557a5dd4fea6881b9010b9a4b7845~1: cd35da9f-c354-4748-a5ab-106e9ec000f8:Materials/Marble/marble
         -   Entity:
                 Id: e07f5bb9-20d2-4f50-9f33-fadb629c1307
                 Name: Silver
@@ -229,8 +229,8 @@ Hierarchy:
                         Id: 54a35249-2ede-4875-b0c7-2aa2eea8b71e
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            05d95f5e9e7f2941a3119e7e03a57600~0: b240330c-8a06-402e-8649-4df1734290e1:Materials/silver/silver
-                            493fe2a6843a75b0f3ddab75deb3a47c~1: b240330c-8a06-402e-8649-4df1734290e1:Materials/silver/silver
+                            05d95f5e9e7f2941a3119e7e03a57600~0: b240330c-8a06-402e-8649-4df1734290e1:Materials/Silver/silver
+                            493fe2a6843a75b0f3ddab75deb3a47c~1: b240330c-8a06-402e-8649-4df1734290e1:Materials/Silver/silver
         -   Entity:
                 Id: e5128c63-5bf1-4352-aaeb-30c07ec39bd7
                 Name: IronRusting
@@ -245,8 +245,8 @@ Hierarchy:
                         Id: 6fa1bf4a-f1dc-40d1-8d44-279dbe5b514e
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            77452ab917bf6d4391e83b0a8a931d34~0: fba4861b-534b-485b-bc22-1e947993de46:Materials/iron_rust_blend/iron_rust_blend
-                            ef0420fe57dd6d03e6b26961fa3b0e4c~1: fba4861b-534b-485b-bc22-1e947993de46:Materials/iron_rust_blend/iron_rust_blend
+                            77452ab917bf6d4391e83b0a8a931d34~0: fba4861b-534b-485b-bc22-1e947993de46:Materials/IronRustBlend/iron_rust_blend
+                            ef0420fe57dd6d03e6b26961fa3b0e4c~1: fba4861b-534b-485b-bc22-1e947993de46:Materials/IronRustBlend/iron_rust_blend
         -   Entity:
                 Id: f5477fc5-ee92-4e62-94fb-bae10af79436
                 Name: Gold
@@ -261,8 +261,8 @@ Hierarchy:
                         Id: 82df6fec-2fcd-4305-9f1c-7f52d7dcc8b7
                         Model: 9d36467c-19a7-47f1-b19a-0fdf407906dc:MaterialModel
                         Materials:
-                            2626a15959d1f546a7816ce23253b312~0: 1f54f1c3-95d4-4f06-8f39-ab71b4e70d6a:Materials/gold/gold
-                            f6aef075de88f0f1feeaa2f6342d5755~1: 1f54f1c3-95d4-4f06-8f39-ab71b4e70d6a:Materials/gold/gold
+                            2626a15959d1f546a7816ce23253b312~0: 1f54f1c3-95d4-4f06-8f39-ab71b4e70d6a:Materials/Gold/gold
+                            f6aef075de88f0f1feeaa2f6342d5755~1: 1f54f1c3-95d4-4f06-8f39-ab71b4e70d6a:Materials/Gold/gold
         -   Entity:
                 Id: fc5f8629-6d2d-4cf2-ab9c-4f644a1567e8
                 Name: Sunlight

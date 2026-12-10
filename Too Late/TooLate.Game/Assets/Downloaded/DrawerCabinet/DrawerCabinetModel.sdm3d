@@ -1,0 +1,15 @@
+!Model
+Id: d0ac556a-69f7-4893-9107-07ebf062c881
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DrawerCabinet/DrawerCabinet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e5239bbb7c604c4da9ecdda6b0a3b26e:
+        Name: drawer_cabinet
+        MaterialInstance:
+            Material: 2e6a87f6-1b60-4869-b6cf-ce83e5a8710b:Downloaded/DrawerCabinet/drawer_cabinet
+Modifiers: {}
+~SourceHashes:
+    44b9afdec4f47a41254a3c232742d7d2~../../../Resources/Downloaded/DrawerCabinet/DrawerCabinet.obj: acc759fc2d997057bfbdc4589928348d

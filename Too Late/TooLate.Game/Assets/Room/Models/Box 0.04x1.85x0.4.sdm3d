@@ -1,0 +1,15 @@
+!Model
+Id: 6ec83877-4bf2-5aee-8da7-944daeb54055
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Room/Box 0.04x1.85x0.4.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    218b04d33e2054d692ed1109cc8416fb:
+        Name: Surface
+        MaterialInstance:
+            Material: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+Modifiers: {}
+~SourceHashes:
+    c085e17d278e3a83ce4794b5e79afe08~../../../Resources/Room/Box 0.04x1.85x0.4.obj: 33d1a9d63427093a3916635faa019d96

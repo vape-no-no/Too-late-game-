@@ -1,0 +1,15 @@
+!Model
+Id: c4e3ffd1-5fd3-418c-b968-f9b7435f0095
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Bookshelf/Bookshelf.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f26780edc8664bb384a319409776ef50:
+        Name: wooden_bookshelf_worn
+        MaterialInstance:
+            Material: 8f17920c-6365-4fc0-933b-cd36b73e12c5:Downloaded/Bookshelf/wooden_bookshelf_worn
+Modifiers: {}
+~SourceHashes:
+    5bda8c6cf19f6e19755bff5bfcb06078~../../../Resources/Downloaded/Bookshelf/Bookshelf.obj: edfed0a8086a40cda39624063f0ed7a5

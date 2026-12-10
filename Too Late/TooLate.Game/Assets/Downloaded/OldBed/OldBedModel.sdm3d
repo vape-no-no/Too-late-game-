@@ -1,0 +1,15 @@
+!Model
+Id: 1c487f6b-4650-4c09-82aa-2b72d5f9ded7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBed/OldBed.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    93ad1fcd4c054689ae902003c8959b71:
+        Name: old_bed_frame
+        MaterialInstance:
+            Material: 433d81b2-0092-4414-afa3-d21efc83ab70:Downloaded/OldBed/old_bed_frame
+Modifiers: {}
+~SourceHashes:
+    5e65fd5b1f4729ca4c38cd5116aa2b81~../../../Resources/Downloaded/OldBed/OldBed.obj: a4d78313b15f741dba9ae85fc2789b2c

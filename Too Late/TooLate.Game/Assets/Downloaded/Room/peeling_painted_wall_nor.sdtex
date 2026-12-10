@@ -1,0 +1,6 @@
+!Texture
+Id: b969503d-daba-4d5e-a8a1-7e0ccd7c4998
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Room/peeling_painted_wall/peeling_painted_wall_nor_gl_2k.jpg
+Type: !NormalMapTextureType {}

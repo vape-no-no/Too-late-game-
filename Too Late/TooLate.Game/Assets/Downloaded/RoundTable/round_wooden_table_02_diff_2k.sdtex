@@ -1,0 +1,7 @@
+!Texture
+Id: 484d8594-11fc-4912-86d1-faec1a6d818c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundTable/textures/round_wooden_table_02_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

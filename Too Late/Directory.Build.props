@@ -1,0 +1,17 @@
+<Project>
+  <!--
+    SixLabors.ImageSharp 3.1.12 comes in through the Stride 4.4.3 packages, which use it to read this project's own
+    texture files when assets are built. The patched versions (3.2.0+) refuse to build in Release without a Six Labors
+    license key (free for projects under USD 1M revenue: https://sixlabors.com/pricing/). Until there is a key (then pin
+    SixLabors.ImageSharp 3.2.1+ and set SixLaborsLicenseKey) or Stride ships a patched version, these advisories are
+    marked as reviewed: the game never decodes images from untrusted sources.
+  -->
+  <ItemGroup>
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-gwg2-r3hj-4w44" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-j3p4-wp97-rph4" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-j9gm-c75j-xc9q" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-jjfr-hcj7-qf5w" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-v76p-62qx-wwq2" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-wmxv-xphr-5c9g" />
+  </ItemGroup>
+</Project>

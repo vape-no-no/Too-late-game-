@@ -1,0 +1,7 @@
+!Texture
+Id: 3160e61f-2687-47c1-817c-3fdce9637eeb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sideboard/textures/WoodenTable_03_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

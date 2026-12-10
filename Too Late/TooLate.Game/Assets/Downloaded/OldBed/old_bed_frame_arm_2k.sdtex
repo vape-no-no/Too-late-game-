@@ -1,0 +1,8 @@
+!Texture
+Id: d04981e9-ee2a-4785-a927-1c5b35a243ae
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBed/textures/old_bed_frame_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

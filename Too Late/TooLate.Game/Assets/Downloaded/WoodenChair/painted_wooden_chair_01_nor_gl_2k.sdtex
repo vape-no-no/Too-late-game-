@@ -1,0 +1,7 @@
+!Texture
+Id: f47e3fdb-644f-48f7-a3c0-7deda18e7dbe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenChair/textures/painted_wooden_chair_01_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

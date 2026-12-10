@@ -1,0 +1,7 @@
+!Texture
+Id: 4b6554f8-f662-427e-9922-d1fab737022a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBox/textures/cardboard_box_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

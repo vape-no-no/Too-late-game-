@@ -1,0 +1,7 @@
+!Texture
+Id: 78253f8e-56d5-4321-b2cf-f01a6c4836c8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Room/old_wood_floor/old_wood_floor_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -12,4 +12,9 @@
     <PackageReference Include="Stride.UI" Version="4.4.3" />
     <PackageReference Include="Stride.AssetCompiler" Version="4.4.3" IncludeAssets="build;buildTransitive" />
   </ItemGroup>
+  <ItemGroup>
+    <!-- Pin for a vulnerable transitive dependency of the Stride packages (NU1902/NU1903).
+         SixLabors.ImageSharp's advisories are handled in Directory.Build.props. -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="8.0.2" />
+  </ItemGroup>
 </Project>

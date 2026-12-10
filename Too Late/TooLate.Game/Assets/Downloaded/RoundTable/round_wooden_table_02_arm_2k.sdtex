@@ -1,0 +1,8 @@
+!Texture
+Id: 77dd5965-cd82-478c-a3a5-8d5d9a0970b5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundTable/textures/round_wooden_table_02_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

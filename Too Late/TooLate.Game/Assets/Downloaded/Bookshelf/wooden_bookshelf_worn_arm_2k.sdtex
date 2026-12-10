@@ -1,0 +1,8 @@
+!Texture
+Id: ac098615-1617-410f-93c0-1b6c9e0ac37a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Bookshelf/textures/wooden_bookshelf_worn_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

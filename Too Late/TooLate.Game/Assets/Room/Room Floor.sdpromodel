@@ -1,0 +1,12 @@
+!ProceduralModelAsset
+Id: 7da1d49f-5e59-5202-b62e-7b1e644d5f9f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Type: !CubeProceduralModel
+    Size: {X: 16.0, Y: 0.3, Z: 12.0}
+    Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+    UvScale: {X: 5.333333, Y: 4.0}
+    LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
+    NumberOfTextureCoordinates: 1
+    MaterialInstance:
+        Material: 11c4fa47-a16e-4994-8f25-001e3c0c8400:Materials/Room/RoomFloor

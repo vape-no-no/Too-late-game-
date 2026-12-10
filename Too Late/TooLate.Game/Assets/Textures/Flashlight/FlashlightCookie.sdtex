@@ -1,0 +1,9 @@
+!Texture
+Id: e6ba1184-9cb3-45bd-a49f-d7f4df5aae60
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Textures/Flashlight/FlashlightCookie.png
+IsCompressed: false
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+IsStreamable: false

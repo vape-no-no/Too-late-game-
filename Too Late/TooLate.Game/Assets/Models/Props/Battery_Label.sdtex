@@ -1,0 +1,7 @@
+!Texture
+Id: 20e91761-5714-404b-a6fc-f537b42ffb80
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Models/Props/Battery/Battery_Label.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

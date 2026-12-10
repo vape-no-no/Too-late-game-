@@ -1,0 +1,15 @@
+!Model
+Id: 341c4a15-df53-4bd5-a2de-3af798c50e03
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sofa/Sofa.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    42caf74374df4a35a44f5bb73ef0fe8a:
+        Name: Sofa_01
+        MaterialInstance:
+            Material: a6539790-9a2b-41f6-9264-fbd7ea2c9acd:Downloaded/Sofa/Sofa_01
+Modifiers: {}
+~SourceHashes:
+    3ba56d1bc01ff01957f532a59d9ecc7a~../../../Resources/Downloaded/Sofa/Sofa.obj: 78ac227011b43c9e48088873379a657a

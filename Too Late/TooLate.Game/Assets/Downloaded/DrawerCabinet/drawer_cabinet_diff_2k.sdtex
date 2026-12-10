@@ -1,0 +1,7 @@
+!Texture
+Id: 1567062a-85d0-4811-8308-fb62001e4600
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DrawerCabinet/textures/drawer_cabinet_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

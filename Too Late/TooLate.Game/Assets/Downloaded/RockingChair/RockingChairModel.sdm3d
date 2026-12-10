@@ -1,0 +1,15 @@
+!Model
+Id: 3ed4111e-e8ce-4d08-b9d3-c8edf362d249
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RockingChair/RockingChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    aaee71056e474adc9fe41de8077149a6:
+        Name: Rockingchair_01
+        MaterialInstance:
+            Material: 5b8d789e-febd-4361-baf9-e93cccb9966f:Downloaded/RockingChair/Rockingchair_01
+Modifiers: {}
+~SourceHashes:
+    eab927c5768f771dd71d81f2f511f9a7~../../../Resources/Downloaded/RockingChair/RockingChair.obj: 79a28639b0cc842c598653490ec917ff

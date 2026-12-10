@@ -1,0 +1,15 @@
+!Model
+Id: 07fbc60d-f11c-5f13-82c9-da5f14f785bf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Room/Pillar 0.4x3x0.4.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e735367e4d9657aa9d30b6a294b6dbbb:
+        Name: Surface
+        MaterialInstance:
+            Material: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+Modifiers: {}
+~SourceHashes:
+    bd8d108f5b2af9b13a379ebd506f1d93~../../../Resources/Room/Pillar 0.4x3x0.4.obj: 587124698bebbaaed83cf7c759855895

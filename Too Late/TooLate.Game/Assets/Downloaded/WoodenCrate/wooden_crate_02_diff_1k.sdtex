@@ -1,0 +1,7 @@
+!Texture
+Id: 8951b7f5-097e-4042-bd82-84adfd71175c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenCrate/textures/wooden_crate_02_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

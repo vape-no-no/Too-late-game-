@@ -1,0 +1,8 @@
+!Texture
+Id: 9fe3c0b3-6179-4861-b88a-5aa35035e095
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Room/peeling_painted_wall/peeling_painted_wall_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

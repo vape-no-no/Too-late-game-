@@ -1,0 +1,8 @@
+!Texture
+Id: 56291a3a-4f55-4a32-ac99-34d5f2775e3f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DrawerCabinet/textures/drawer_cabinet_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

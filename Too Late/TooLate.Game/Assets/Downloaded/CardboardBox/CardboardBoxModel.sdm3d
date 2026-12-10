@@ -1,0 +1,15 @@
+!Model
+Id: 8bd2d924-2149-407d-9356-b488db93f8e5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBox/CardboardBox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3162df174f1a4a2ca2957066974f6728:
+        Name: cardboard_box_01
+        MaterialInstance:
+            Material: 5a4df76c-bdd6-4fcf-9a39-c31e76a4cf4f:Downloaded/CardboardBox/cardboard_box_01
+Modifiers: {}
+~SourceHashes:
+    8474563a9385f333b9e7ca5c9fb98693~../../../Resources/Downloaded/CardboardBox/CardboardBox.obj: c248116d4a9d31d18714cee79d2dc42c

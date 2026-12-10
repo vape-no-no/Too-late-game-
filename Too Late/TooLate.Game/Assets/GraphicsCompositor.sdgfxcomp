@@ -2,7 +2,6 @@
 Id: 2dab4420-07c7-4a0a-8572-43b8ebb82d8d
 SerializedVersion: {Stride: 3.1.0.1}
 Tags: []
-Archetype: 823a81bf-bac0-4552-9267-aeed499c40df:/Stride.Engine/DefaultGraphicsCompositorLevel10
 Cameras:
     de2e75c3b2b23e54162686363f3f138e:
         Id: 80b3fe82-0408-4b6f-bf18-36b81c9d4f6a
@@ -38,6 +37,11 @@ RenderStages:
         Name: GBuffer
         EffectSlotName: GBuffer
         SortMode: !FrontToBackSortMode {}
+    75d1fec388664714b1ba79f8a9020a4e:
+        Id: 2ff084ef-1160-4752-8e7e-97f223de0ef3
+        Name: UI
+        EffectSlotName: Main
+        SortMode: !BackToFrontSortMode {}
 RenderFeatures:
     d8fb80b0e7995140a46bca8dc36ee8a2: !Stride.Rendering.MeshRenderFeature,Stride.Rendering
         RenderStageSelectors:
@@ -107,7 +111,7 @@ RenderFeatures:
     93933ad00d0c357d4915ad462cbfd04c: !Stride.Rendering.UI.UIRenderFeature,Stride.UI
         RenderStageSelectors:
             14a071694411235038a102ac3794bb4d: !Stride.Rendering.SimpleGroupToRenderStageSelector,Stride.Rendering
-                RenderStage: ref!! dd8d7455-5c43-48e3-a573-8b12b0008511
+                RenderStage: ref!! 2ff084ef-1160-4752-8e7e-97f223de0ef3
                 EffectName: Test
     9013eab3ea0ef6c98bf133b86c173d45: !Stride.Particles.Rendering.ParticleEmitterRenderFeature,Stride.Particles
         RenderStageSelectors:
@@ -121,8 +125,8 @@ SharedRenderers:
         Id: 1e8e5a8c-d60e-4874-bc9b-7c45735b455d
         Clear:
             Id: efabd9f0-c31f-41cd-9a7d-d8d2f0d85967
-            Color: {R: 0.40491876, G: 0.41189542, B: 0.43775, A: 1.0}
-        LightProbes: true
+            Color: {R: 0.0, G: 0.0, B: 0.0, A: 1.0}
+        LightProbes: false
         OpaqueRenderStage: ref!! 0395fbba-395c-4aaf-893f-d6733991e1ec
         TransparentRenderStage: ref!! dd8d7455-5c43-48e3-a573-8b12b0008511
         ShadowMapRenderStages:
@@ -131,7 +135,9 @@ SharedRenderers:
             5e059d4cc2db4ee8a1f28a40f4ac3ae8: ref!! be22b046-6552-4dab-b3d1-4a49ceb7aa8a
         GBufferRenderStage: ref!! 4a0f1ee3-d2b0-4a9f-8e72-21bb869c1ca7
         PostEffects: !PostProcessingEffects ref!! 75e64da4-88af-4c01-8489-2bfc9641443f
-        LightShafts: null
+        LightShafts: !LightShafts
+            LightBufferDownsampleLevel: 4
+            BoundingVolumeBufferDownsampleLevel: 8
         VRSettings:
             Enabled: false
             RequiredApis: {}
@@ -143,8 +149,8 @@ SharedRenderers:
         Id: a8167dc7-981e-4348-871b-758408bdb6cd
         Clear:
             Id: 430d527f-8b3b-4876-b910-dc4761493ce7
-            Color: {R: 0.40491876, G: 0.41189542, B: 0.43775, A: 1.0}
-        LightProbes: true
+            Color: {R: 0.0, G: 0.0, B: 0.0, A: 1.0}
+        LightProbes: false
         OpaqueRenderStage: ref!! 0395fbba-395c-4aaf-893f-d6733991e1ec
         TransparentRenderStage: ref!! dd8d7455-5c43-48e3-a573-8b12b0008511
         ShadowMapRenderStages:
@@ -175,7 +181,15 @@ SharedRenderers:
             FogStart: 10.0
             SkipBackground: false
         AmbientOcclusion:
-            Enabled: false
+            NumberOfSamples: 9
+            ParamProjScale: 0.5
+            ParamIntensity: 0.45
+            ParamBias: 0.02
+            ParamRadius: 0.6
+            NumberOfBounces: 2
+            BlurScale: 1.85
+            EdgeSharpness: 3.0
+            TempSize: Size0612
         LocalReflections:
             Enabled: false
             ResolvePassResolution: Full
@@ -184,22 +198,37 @@ SharedRenderers:
             Enabled: false
             DOFAreas: {X: 0.5, Y: 6.0, Z: 50.0, W: 200.0}
         BrightFilter:
-            Color: {R: 1.0, G: 1.0, B: 1.0}
+            Threshold: 4.0
+            Steepness: 1.5
+            Color: {R: 1.0, G: 0.95, B: 0.88}
         Bloom:
+            Radius: 8.0
+            Amount: 0.03
+            SigmaRatio: 3.5
             Distortion: {X: 1.0, Y: 1.0}
             Afterimage:
                 Enabled: false
         LightStreak:
+            Enabled: false
             Attenuation: 0.7
-        LensFlare: {}
+        LensFlare:
+            Enabled: false
         ColorTransforms:
             Transforms:
                 1e06f805f8b2e949a06c30d45fe413ef: !ToneMap
-                    Operator: !ToneMapHejl2Operator {}
+                    Operator: !ToneMapACESOperator {}
+                    AutoKeyValue: false
+                    AutoExposure: false
+                    Exposure: 0.0
+                    TemporalAdaptation: false
                 c57351444609d14ea258b3f511ec8a74: !FilmGrain
-                    Enabled: false
+                    Amount: 0.04
+                    GrainSize: 1.4
+                    Animate: true
+                    LuminanceFactor: 1.0
                 e86e22e9a5d65545b8b55fca26e0afee: !Vignetting
-                    Enabled: false
+                    Amount: 0.6
+                    Radius: 0.75
                     Color: {R: 0.0, G: 0.0, B: 0.0}
         Antialiasing: !FXAAEffect {}
     ee80a20a9bd99f2d70711114e15fe7ca: !Stride.Rendering.Compositing.DebugRenderer,Stride.Rendering
@@ -212,6 +241,9 @@ Game: !Stride.Rendering.Compositing.SceneCameraRenderer,Stride.Engine
         Id: 12e39e43-dc37-4a1b-980e-a65abc3a59d5
         Children:
             d39c5ddbf8b7d5ca02bafb6496b1cc3c: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine ref!! 1e8e5a8c-d60e-4874-bc9b-7c45735b455d
+            73815c2125ed4f8f9413017097ca04b0: !Stride.Rendering.Compositing.SingleStageRenderer,Stride.Rendering
+                Id: b0000d5b-2c0f-479e-999c-63cb4f113136
+                RenderStage: ref!! 2ff084ef-1160-4752-8e7e-97f223de0ef3
             01d338078e9b21121ead0868932613dd: !Stride.Rendering.Compositing.DebugRenderer,Stride.Rendering ref!! 03f9cde8-a455-4a66-9ec7-46454324427f
     RenderMask: All
 SingleView: !Stride.Rendering.Compositing.ForwardRenderer,Stride.Engine ref!! a8167dc7-981e-4348-871b-758408bdb6cd

@@ -1,0 +1,7 @@
+!Texture
+Id: 3b428663-19e0-4f65-8346-e903e6d20c7a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DrawerCabinet/textures/drawer_cabinet_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 2d26cad6-f5e3-4b79-8fc2-5e9f70a5721c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RockingChair/textures/Rockingchair_01_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false
