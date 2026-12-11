@@ -1,0 +1,6 @@
+!Texture
+Id: a081a5c8-dee0-41a0-966a-355fd6adb4d6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/concrete_wall_008/concrete_wall_008_nor_gl_2k.jpg
+Type: !NormalMapTextureType {}

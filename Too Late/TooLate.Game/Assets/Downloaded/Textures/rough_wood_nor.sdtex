@@ -1,0 +1,6 @@
+!Texture
+Id: 27ea84eb-d05b-4616-9d23-c6ff620bbf19
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rough_wood/rough_wood_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

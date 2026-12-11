@@ -1,0 +1,7 @@
+!Sound
+Id: 70f2819a-d805-4bc2-976b-db51ce6e5cb8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FlashlightHit3.ogg
+StreamFromDisk: false
+Spatialized: true

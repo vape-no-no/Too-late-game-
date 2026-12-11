@@ -1,0 +1,8 @@
+!Texture
+Id: e9daf9eb-74b8-4db6-8ad8-b38d7d37e205
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/old_planks_02/old_planks_02_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 455d410f-05e7-4725-9a60-738c0ed2ccbb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_planks_dirt/wood_planks_dirt_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,6 @@
+!Texture
+Id: f7c59ca4-f88c-4a3e-8349-0925576af71b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/plywood/plywood_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

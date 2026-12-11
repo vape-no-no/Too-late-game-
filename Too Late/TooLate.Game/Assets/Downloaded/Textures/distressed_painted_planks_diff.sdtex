@@ -1,0 +1,7 @@
+!Texture
+Id: a7f399a3-6c50-4835-8884-1e2cd6d498fb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/distressed_painted_planks/distressed_painted_planks_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

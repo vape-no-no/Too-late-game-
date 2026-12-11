@@ -1,0 +1,7 @@
+!Sound
+Id: 56f21b27-b09b-4f54-afda-2341592908d3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FloorThud1.ogg
+StreamFromDisk: false
+Spatialized: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 66e00538-4238-4281-a16f-335a9d9221f1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/dark_wood/dark_wood_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

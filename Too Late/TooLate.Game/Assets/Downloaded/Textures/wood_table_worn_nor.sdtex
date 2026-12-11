@@ -1,0 +1,6 @@
+!Texture
+Id: dcbd5293-7057-47cc-b9f4-7d9640e5f72b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_table_worn/wood_table_worn_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

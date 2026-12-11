@@ -1,0 +1,8 @@
+!Texture
+Id: a3bb33b6-d358-47a9-bf19-223bad9064bf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/blue_metal_plate/blue_metal_plate_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

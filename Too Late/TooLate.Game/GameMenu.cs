@@ -16,12 +16,14 @@ namespace TooLate;
 /// </summary>
 internal sealed class GameMenu
 {
-    public enum Screen { None, Main, Pause, Settings }
+    public enum Screen { None, Main, Difficulty, Pause, Settings, Keybinds, TutorialDone }
 
     private const float SliderWidth = 620f;
     private const float ThumbWidth = 10f;
     /// <summary>Extra grab area left/right of the FOV track so dragging past either end still reaches 60/90.</summary>
     private const float SliderPad = 30f;
+    /// <summary>Width of a key box on the keybinds screen.</summary>
+    private const float KeyBoxWidth = 240f;
 
     private static readonly Color Bone = new Color(226, 218, 196);
     private static readonly Color Dim = new Color(150, 144, 132);
@@ -37,16 +39,40 @@ internal sealed class GameMenu
         public Func<bool> IsSelected; // option buttons only
     }
 
+    private sealed class CheckBox
+    {
+        public Button Button;
+        public Border Frame;
+        public Border Tick;
+        public TextBlock Label;
+        public Func<bool> IsOn;
+    }
+
+    /// <summary>The box showing an action's key on the keybinds screen; click it, then press the new key.</summary>
+    private sealed class KeyBox
+    {
+        public GameAction Action;
+        public Button Button;
+        public Border Frame;
+        public TextBlock Label;
+    }
+
     private readonly SpriteFont font;
     private readonly GameOptions options;
     private readonly Action optionsChanged;
     private readonly List<MenuButton> buttons = new();
 
-    private readonly Border mainBackground;
     private readonly StackPanel mainContent;
+
+    // Main menu title: worn paint only visible where its own sweeping flashlight beam hits it.
+    private readonly MenuTitle title;
+
     private readonly Border pauseDim;
     private readonly Border pausePanel;
     private readonly Border settingsPanel;
+    private readonly Border keybindsPanel;
+    private readonly Border difficultyPanel;
+    private readonly Border tutorialDonePanel;
 
     private readonly Grid fovSlider;
     private readonly Border fovFill;
@@ -54,11 +80,12 @@ internal sealed class GameMenu
     private readonly TextBlock fovValue;
     private bool draggingFov;
 
-    // "Show FPS" checkbox
-    private readonly Button showFpsBox;
-    private readonly Border showFpsFrame;
-    private readonly Border showFpsTick;
-    private readonly TextBlock showFpsLabel;
+    // Checkboxes ("Show FPS", "Toggle crouch")
+    private readonly List<CheckBox> checkBoxes = new();
+
+    // Keybinds: one key box per action; capturing is the action waiting for its new key
+    private readonly List<KeyBox> keyBoxes = new();
+    private GameAction? capturing;
 
     /// <summary>Full-screen container for all menu screens; add it on top of the HUD.</summary>
     public UIElement Root { get; }
@@ -66,34 +93,77 @@ internal sealed class GameMenu
     /// <summary>True when the settings panel was opened from the pause overlay (Back returns there).</summary>
     public bool SettingsFromPause { get; private set; }
 
+    /// <param name="title">The main menu title; updated here while the main menu is shown.</param>
+    /// <param name="onStart">Starts a round at the difficulty just picked (<see cref="GameOptions.Difficulty"/>).</param>
+    /// <param name="onHowToPlay">Starts the "How to play" hallway.</param>
+    /// <param name="difficultyInfo">One line about a difficulty for its button (how long the light lasts...).</param>
     /// <param name="optionsChanged">Called after the player changed a setting in <paramref name="options"/>.</param>
-    public GameMenu(SpriteFont font, SpriteFont titleFont, GameOptions options, Action onStart, Action onResume,
-        Action onMainMenu, Action onQuit, Action optionsChanged)
+    public GameMenu(SpriteFont font, SpriteFont titleFont, MenuTitle title, GameOptions options, Action onStart,
+        Action onHowToPlay, Func<Difficulty, string> difficultyInfo, Action onResume, Action onMainMenu, Action onQuit,
+        Action optionsChanged)
     {
         this.font = font;
         this.options = options;
         this.optionsChanged = optionsChanged;
 
-        // ---- Main menu: plain, dark, like the end screens ----
-        var title = Text(titleFont, "TOO LATE", 130, Blood);
-        title.HorizontalAlignment = HorizontalAlignment.Center;
+        // ---- Main menu: a column on the left over the backdrop (camera on the floor next to the flickering flashlight) ----
+        this.title = title;
         var tagline = Text(font, "Find a hidden battery around the room before your flashlight goes out", 20, Dim);
-        tagline.HorizontalAlignment = HorizontalAlignment.Center;
-        tagline.Margin = new Thickness(0, 4, 0, 56);
+        tagline.Margin = new Thickness(8, 6, 0, 48);
         mainContent = new StackPanel
         {
             Orientation = Orientation.Vertical,
-            HorizontalAlignment = HorizontalAlignment.Center,
+            HorizontalAlignment = HorizontalAlignment.Left,
             VerticalAlignment = VerticalAlignment.Center,
+            Margin = new Thickness(80, 0, 0, 0),
             Children =
             {
-                title, tagline,
-                MainButton("Start Game", 30, onStart),
-                MainButton("Settings Menu", 30, () => ShowSettings(fromPause: false)),
-                MainButton("Quit", 30, onQuit),
+                title.Element, tagline,
+                SideButton("Start Game", () => Show(Screen.Difficulty)),
+                SideButton("How to Play", onHowToPlay),
+                SideButton("Settings Menu", () => ShowSettings(fromPause: false)),
+                SideButton("Quit", onQuit),
             },
         };
-        mainBackground = new Border { BackgroundColor = new Color(3, 3, 4), Visibility = Visibility.Collapsed };
+
+        // ---- Difficulty: picked every time a round is started from the main menu ----
+        var difficultyTitle = Text(titleFont, "DIFFICULTY", 44, Bone);
+        difficultyTitle.HorizontalAlignment = HorizontalAlignment.Center;
+        var difficultyHint = Text(font, "How long your flashlight lasts before the dark", 18, Faint);
+        difficultyHint.HorizontalAlignment = HorizontalAlignment.Center;
+        difficultyHint.Margin = new Thickness(0, 2, 0, 18);
+        var difficultyContent = new StackPanel
+        {
+            Orientation = Orientation.Vertical,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            Children = { difficultyTitle, difficultyHint },
+        };
+        foreach (var difficulty in new[] { Difficulty.Easy, Difficulty.Medium, Difficulty.Hard })
+        {
+            var choice = difficulty;
+            difficultyContent.Children.Add(DifficultyButton(choice.ToString(), difficultyInfo(choice), () =>
+            {
+                options.Difficulty = choice;
+                options.Save();
+                onStart();
+            }, () => options.Difficulty == choice));
+        }
+        var difficultyBack = MainButton("Back", 26, () => Show(Screen.Main));
+        difficultyBack.Margin = new Thickness(0, 12, 0, 0);
+        difficultyContent.Children.Add(difficultyBack);
+        difficultyPanel = Panel(560, difficultyContent);
+
+        // ---- After the "How to play" hallway ----
+        var doneTitle = Text(titleFont, "Nice job!", 44, Bone);
+        doneTitle.HorizontalAlignment = HorizontalAlignment.Center;
+        var doneText = Text(font, "Now in the main menu you can start your first round.", 22, Dim);
+        doneText.HorizontalAlignment = HorizontalAlignment.Center;
+        doneText.Margin = new Thickness(0, 10, 0, 26);
+        tutorialDonePanel = Panel(640, new StackPanel
+        {
+            Orientation = Orientation.Vertical,
+            Children = { doneTitle, doneText, MainButton("Back to the main menu", 26, onMainMenu) },
+        });
 
         // ---- Pause overlay: centered panel, the game stays visible (slightly dimmed) around it ----
         pauseDim = new Border { BackgroundColor = new Color(0, 0, 0, 110), Visibility = Visibility.Collapsed };
@@ -154,6 +224,7 @@ internal sealed class GameMenu
             Children = { fovTrack, fovFill, fovThumb },
         };
         fovSlider.TouchDown += (_, e) => { draggingFov = true; SetFovFromPointer(e); };
+        GameAudio.AddUiSounds(fovSlider);
         fovSlider.TouchMove += (_, e) => { if (draggingFov) SetFovFromPointer(e); };
         fovSlider.TouchUp += (_, _) => draggingFov = false;
 
@@ -176,39 +247,11 @@ internal sealed class GameMenu
         }
         var fpsRow = SettingRow("FPS limit", fpsChoices);
 
-        // "Show FPS" checkbox: a small box with a filled tick when on, the label next to it; the whole line toggles.
-        showFpsTick = new Border
-        {
-            Width = 10,
-            Height = 10,
-            HorizontalAlignment = HorizontalAlignment.Center,
-            VerticalAlignment = VerticalAlignment.Center,
-            BackgroundColor = Bone,
-        };
-        showFpsFrame = new Border
-        {
-            Width = 20,
-            Height = 20,
-            VerticalAlignment = VerticalAlignment.Center,
-            BorderThickness = new Thickness(2, 2, 2, 2),
-            BorderColor = Dim,
-            Content = showFpsTick,
-        };
-        showFpsLabel = Text(font, "Show FPS", 22, Dim);
-        showFpsLabel.VerticalAlignment = VerticalAlignment.Center;
-        showFpsLabel.Margin = new Thickness(12, 0, 0, 0);
-        showFpsBox = new Button
-        {
-            Content = new StackPanel { Orientation = Orientation.Horizontal, Children = { showFpsFrame, showFpsLabel } },
-            Padding = new Thickness(0, 6, 14, 6),
-            BackgroundColor = Color.Transparent,
-            HorizontalAlignment = HorizontalAlignment.Left,
-        };
-        showFpsBox.Click += (_, _) => SetShowFps(!options.ShowFps);
-        var showFpsRow = new Grid { Width = SliderWidth, Children = { showFpsBox } };
+        var showFpsRow = CheckBoxRow("Show FPS", () => options.ShowFps, () => SetShowFps(!options.ShowFps));
 
+        var keybinds = MainButton("Keybinds", 26, ShowKeybinds);
+        keybinds.Margin = new Thickness(0, 14, 0, 0);
         var back = MainButton("Back", 26, CloseSettings);
-        back.Margin = new Thickness(0, 20, 0, 0);
 
         settingsPanel = Panel(SliderWidth + 2f * SliderPad + 80f, new StackPanel
         {
@@ -219,38 +262,69 @@ internal sealed class GameMenu
                 settingsTitle,
                 fovHeader, fovSlider,
                 qualityRow, windowRow, fpsRow, showFpsRow,
-                back,
+                keybinds, back,
             },
         });
 
+        // ---- Keybinds: a key box per action, the crouch mode under them ----
+        var keybindsTitle = Text(titleFont, "KEYBINDS", 40, Bone);
+        keybindsTitle.HorizontalAlignment = HorizontalAlignment.Center;
+        var keybindsHint = Text(font, "Click a box, then press the new key. Esc cancels, and always pauses the game.", 17, Faint);
+        keybindsHint.HorizontalAlignment = HorizontalAlignment.Center;
+        keybindsHint.Margin = new Thickness(0, 2, 0, 14);
+        var keybindsContent = new StackPanel
+        {
+            Orientation = Orientation.Vertical,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            Children = { keybindsTitle, keybindsHint },
+        };
+        foreach (var (action, label, _) in Controls.Actions)
+            keybindsContent.Children.Add(KeyBindRow(action, label));
+        var toggleCrouchRow = CheckBoxRow("Toggle crouch (press to crouch, press again to stand up)",
+            () => options.ToggleCrouch, SetToggleCrouch);
+        toggleCrouchRow.Margin = new Thickness(0, 8, 0, 0);
+        var resetKeys = MainButton("Reset keys", 24, ResetKeys);
+        resetKeys.Margin = new Thickness(0, 12, 0, 0);
+        keybindsContent.Children.Add(toggleCrouchRow);
+        keybindsContent.Children.Add(resetKeys);
+        keybindsContent.Children.Add(MainButton("Back", 24, () => ShowSettings(SettingsFromPause)));
+        keybindsPanel = Panel(SliderWidth + 2f * SliderPad + 80f, keybindsContent);
+
         Root = new Grid
         {
-            Children = { mainBackground, mainContent, pauseDim, pausePanel, settingsPanel },
+            Children = { mainContent, pauseDim, pausePanel, settingsPanel, keybindsPanel, difficultyPanel, tutorialDonePanel },
         };
         Show(Screen.None);
     }
 
-    /// <summary>Shows the main menu, the pause overlay or nothing (settings: <see cref="ShowSettings"/>).</summary>
+    /// <summary>
+    /// Shows the main menu, the difficulty choice, the pause overlay, the end of the "How to play" hallway or nothing
+    /// (settings: <see cref="ShowSettings"/>).
+    /// </summary>
     public void Show(Screen screen)
     {
         Current = screen;
         draggingFov = false;
-        SetVisible(mainBackground, screen == Screen.Main);
+        capturing = null;
         SetVisible(mainContent, screen == Screen.Main);
-        SetVisible(pauseDim, screen == Screen.Pause);
+        SetVisible(pauseDim, screen is Screen.Pause or Screen.Difficulty or Screen.TutorialDone);
         SetVisible(pausePanel, screen == Screen.Pause);
         SetVisible(settingsPanel, false);
+        SetVisible(keybindsPanel, false);
+        SetVisible(difficultyPanel, screen == Screen.Difficulty);
+        SetVisible(tutorialDonePanel, screen == Screen.TutorialDone);
     }
 
     public void ShowSettings(bool fromPause)
     {
         Current = Screen.Settings;
         SettingsFromPause = fromPause;
-        SetVisible(mainBackground, !fromPause);
+        capturing = null;
         SetVisible(mainContent, false);
-        SetVisible(pauseDim, fromPause);
+        SetVisible(pauseDim, true); // the game or the menu backdrop stays visible, dimmed, around the panel
         SetVisible(pausePanel, false);
         SetVisible(settingsPanel, true);
+        SetVisible(keybindsPanel, false);
         RefreshFov();
     }
 
@@ -262,10 +336,52 @@ internal sealed class GameMenu
         Show(SettingsFromPause ? Screen.Pause : Screen.Main);
     }
 
-    /// <summary>Hover / selection styling; call every frame while a menu is open (only touches changed elements).</summary>
-    public void Update(InputManager input)
+    /// <summary>The keybinds screen, opened from the settings panel (Back returns there).</summary>
+    private void ShowKeybinds()
+    {
+        Current = Screen.Keybinds;
+        capturing = null;
+        SetVisible(settingsPanel, false);
+        SetVisible(keybindsPanel, true);
+        RefreshKeyBoxes();
+    }
+
+    /// <summary>
+    /// Esc in the menus: cancels a key capture, or goes back one screen (keybinds → settings → main menu / pause,
+    /// difficulty → main menu). False when there is nothing to go back from (the main menu or the pause overlay itself).
+    /// </summary>
+    public bool Back()
+    {
+        if (capturing != null)
+        {
+            capturing = null;
+            RefreshKeyBoxes();
+            return true;
+        }
+        switch (Current)
+        {
+            case Screen.Keybinds:
+                ShowSettings(SettingsFromPause);
+                return true;
+            case Screen.Difficulty:
+                Show(Screen.Main);
+                return true;
+            case Screen.Settings:
+                CloseSettings();
+                return true;
+            default:
+                return false;
+        }
+    }
+
+    /// <summary>
+    /// Hover / selection styling and the main menu title's beam; call every frame while a menu is open (only touches
+    /// changed elements).
+    /// </summary>
+    public void Update(InputManager input, float dt)
     {
         if (Current == Screen.None) return;
+        if (Current == Screen.Main) title.Update(dt);
         if (draggingFov && !input.IsMouseButtonDown(MouseButton.Left)) draggingFov = false; // released outside the slider
 
         foreach (var b in buttons)
@@ -281,14 +397,40 @@ internal sealed class GameMenu
             if (b.Underline.Visibility != underline) b.Underline.Visibility = underline;
         }
 
-        if (Current == Screen.Settings)
+        foreach (var c in checkBoxes)
         {
-            var hovered = showFpsBox.MouseOverState == MouseOverState.MouseOverElement;
-            var color = hovered || options.ShowFps ? Bone : Dim;
-            if (showFpsLabel.TextColor != color) showFpsLabel.TextColor = color;
-            if (showFpsFrame.BorderColor != color) showFpsFrame.BorderColor = color;
-            var tick = options.ShowFps ? Visibility.Visible : Visibility.Hidden;
-            if (showFpsTick.Visibility != tick) showFpsTick.Visibility = tick;
+            if (!IsShown(c.Button)) continue;
+            var on = c.IsOn();
+            var color = c.Button.MouseOverState == MouseOverState.MouseOverElement || on ? Bone : Dim;
+            if (c.Label.TextColor != color) c.Label.TextColor = color;
+            if (c.Frame.BorderColor != color) c.Frame.BorderColor = color;
+            var tick = on ? Visibility.Visible : Visibility.Hidden;
+            if (c.Tick.Visibility != tick) c.Tick.Visibility = tick;
+        }
+
+        if (Current == Screen.Keybinds)
+        {
+            // Waiting for a key: the first key pressed (Esc excepted, it cancels via Back) becomes the action's key.
+            if (capturing is { } action && input.HasPressedKeys)
+            {
+                foreach (var key in input.PressedKeys)
+                {
+                    if (key is Keys.Escape or Keys.None) continue;
+                    options.Bind(action, key);
+                    capturing = null;
+                    RefreshKeyBoxes();
+                    optionsChanged();
+                    break;
+                }
+            }
+
+            foreach (var box in keyBoxes)
+            {
+                var border = capturing == box.Action ? Blood
+                    : box.Button.MouseOverState == MouseOverState.MouseOverElement ? Bone
+                    : Faint;
+                if (box.Frame.BorderColor != border) box.Frame.BorderColor = border;
+            }
         }
     }
 
@@ -344,6 +486,27 @@ internal sealed class GameMenu
         optionsChanged();
     }
 
+    private void SetToggleCrouch()
+    {
+        options.ToggleCrouch = !options.ToggleCrouch;
+        optionsChanged();
+    }
+
+    private void ResetKeys()
+    {
+        options.ResetKeybinds();
+        capturing = null;
+        RefreshKeyBoxes();
+        optionsChanged();
+    }
+
+    /// <summary>Key names in the key boxes; the one waiting for a key asks for it.</summary>
+    private void RefreshKeyBoxes()
+    {
+        foreach (var box in keyBoxes)
+            box.Label.Text = capturing == box.Action ? "Press a key..." : Controls.KeyName(options.Key(box.Action));
+    }
+
     // =====================================================================
     private static bool IsShown(UIElement element)
     {
@@ -360,6 +523,30 @@ internal sealed class GameMenu
         var button = MakeButton(text, size, onClick, null);
         button.Width = 300;
         button.HorizontalAlignment = HorizontalAlignment.Center;
+        return button;
+    }
+
+    /// <summary>A main menu button: left-aligned under the title.</summary>
+    private Button SideButton(string text, Action onClick)
+    {
+        var button = MakeButton(text, 30, onClick, null);
+        button.HorizontalAlignment = HorizontalAlignment.Left;
+        button.Padding = new Thickness(8, 6, 40, 6);
+        buttons[^1].Label.HorizontalAlignment = HorizontalAlignment.Left;
+        return button;
+    }
+
+    /// <summary>A difficulty choice: its name (underlined when it was the last one picked) and a line about it.</summary>
+    private Button DifficultyButton(string name, string info, Action onClick, Func<bool> isSelected)
+    {
+        var button = MakeButton(name, 28, onClick, isSelected);
+        button.Width = 460;
+        button.HorizontalAlignment = HorizontalAlignment.Center;
+        button.Margin = new Thickness(0, 0, 0, 4);
+        var detail = Text(font, info, 17, Faint);
+        detail.HorizontalAlignment = HorizontalAlignment.Center;
+        detail.Margin = new Thickness(0, 4, 0, 0);
+        ((StackPanel)button.Content).Children.Add(detail);
         return button;
     }
 
@@ -406,8 +593,85 @@ internal sealed class GameMenu
             BackgroundColor = Color.Transparent,
         };
         button.Click += (_, _) => onClick();
+        GameAudio.AddUiSounds(button);
         buttons.Add(new MenuButton { Button = button, Label = label, Underline = underline, IsSelected = isSelected });
         return button;
+    }
+
+    /// <summary>A checkbox line: a small box with a filled tick when on, the label next to it; the whole line toggles.</summary>
+    private Grid CheckBoxRow(string text, Func<bool> isOn, Action toggle)
+    {
+        var tick = new Border
+        {
+            Width = 10,
+            Height = 10,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Center,
+            BackgroundColor = Bone,
+        };
+        var frame = new Border
+        {
+            Width = 20,
+            Height = 20,
+            VerticalAlignment = VerticalAlignment.Center,
+            BorderThickness = new Thickness(2, 2, 2, 2),
+            BorderColor = Dim,
+            Content = tick,
+        };
+        var label = Text(font, text, 22, Dim);
+        label.VerticalAlignment = VerticalAlignment.Center;
+        label.Margin = new Thickness(12, 0, 0, 0);
+        var button = new Button
+        {
+            Content = new StackPanel { Orientation = Orientation.Horizontal, Children = { frame, label } },
+            Padding = new Thickness(0, 6, 14, 6),
+            BackgroundColor = Color.Transparent,
+            HorizontalAlignment = HorizontalAlignment.Left,
+        };
+        button.Click += (_, _) => toggle();
+        GameAudio.AddUiSounds(button);
+        checkBoxes.Add(new CheckBox { Button = button, Frame = frame, Tick = tick, Label = label, IsOn = isOn });
+        return new Grid { Width = SliderWidth, Children = { button } };
+    }
+
+    /// <summary>One keybinds line: the action on the left, its key box on the right.</summary>
+    private Grid KeyBindRow(GameAction action, string text)
+    {
+        var name = Text(font, text, 21, Dim);
+        name.VerticalAlignment = VerticalAlignment.Center;
+        var label = Text(font, "", 20, Bone);
+        label.HorizontalAlignment = HorizontalAlignment.Center;
+        label.VerticalAlignment = VerticalAlignment.Center;
+        var frame = new Border
+        {
+            BorderThickness = new Thickness(1, 1, 1, 1),
+            BorderColor = Faint,
+            BackgroundColor = new Color(0, 0, 0, 140), // premultiplied alpha
+            Content = label,
+        };
+        var button = new Button
+        {
+            Width = KeyBoxWidth,
+            Height = 30,
+            HorizontalAlignment = HorizontalAlignment.Right,
+            VerticalAlignment = VerticalAlignment.Center,
+            Padding = new Thickness(0, 0, 0, 0),
+            BackgroundColor = Color.Transparent,
+            Content = frame,
+        };
+        button.Click += (_, _) =>
+        {
+            capturing = action;
+            RefreshKeyBoxes();
+        };
+        GameAudio.AddUiSounds(button);
+        keyBoxes.Add(new KeyBox { Action = action, Button = button, Frame = frame, Label = label });
+        return new Grid
+        {
+            Width = SliderWidth,
+            Margin = new Thickness(0, 0, 0, 4),
+            Children = { name, button },
+        };
     }
 
     private static Border Panel(float width, UIElement content) => new Border

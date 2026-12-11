@@ -1,0 +1,7 @@
+!Sound
+Id: 8cbe5728-5400-4265-aa59-3cafe669ec08
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Cloth3.ogg
+StreamFromDisk: false
+Spatialized: false

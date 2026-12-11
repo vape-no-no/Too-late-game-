@@ -19,8 +19,14 @@ namespace TooLate;
 ///    bones are posed procedurally (two-bone IK): the right hand holds the flashlight palm-up in the lower right of
 ///    the screen (fingers curled around the barrel from below, thumb along its side) and the left hand rests lower left. The <see cref="Flashlight"/> script follows
 ///    <see cref="RightHandAnchor"/>.
+///  - The hands push against walls and furniture instead of going into them: they are pulled back along the arms,
+///    the flashlight tilts along the surface and the left palm presses flat on it. The legs come forward when the
+///    player backs up against something.
+///  - <see cref="IsCrouching"/>: a quick, weighty get-down / get-up, a shorter capsule (standing up waits for
+///    headroom), a procedural crouch pose and crouch-walk cycle on the legs, a smaller arm bob.
 ///  - <see cref="Die"/>: procedural collapse to the floor.
-/// Controls: WASD move, mouse look, Shift run, Space jump, Esc release mouse, click to recapture.
+/// Controls: the keys bound in <see cref="Options"/> (default WASD move, Left Shift run, Space jump, Left Ctrl crouch,
+/// held or toggled), mouse look, Esc release mouse, click to recapture.
 /// </summary>
 /// <remarks>
 /// Both mannequin FBX files face +Z, Stride's forward is -Z, so the models are always turned 180 degrees around Y
@@ -35,6 +41,10 @@ public class PlayerController : SyncScript
     public float JumpSpeed { get; set; } = 4.5f;
     public float MouseSensitivity { get; set; } = 0.003f;
     public float EyeHeight { get; set; } = 1.7f;
+    /// <summary>Eye height while crouched (meters): low enough to look under the tables.</summary>
+    public float CrouchEyeHeight { get; set; } = 1.05f;
+    /// <summary>Walking speed while crouched (m/s); there is no running while crouched.</summary>
+    public float CrouchSpeed { get; set; } = 1.05f;
     /// <summary>Moves the camera forward/back from the body's center (meters).</summary>
     public float CameraForwardOffset { get; set; } = 0f;
     /// <summary>Spawn point; defaults to the middle of the room.</summary>
@@ -92,6 +102,8 @@ public class PlayerController : SyncScript
     /// <summary>When false the player ignores move, look and jump input (used by the win/lose screens).</summary>
     [DataMemberIgnore]
     public bool InputEnabled { get; set; } = true;
+    /// <summary>Keybinds and crouch mode (set by <see cref="GameOptions.Apply"/>); the default keys while unset.</summary>
+    internal GameOptions Options { get; set; }
 
     /// <summary>
     /// True while the mouse is captured for looking around: hidden, locked and confined to the game window.
@@ -107,6 +119,12 @@ public class PlayerController : SyncScript
     /// <summary>True after <see cref="Die"/> until <see cref="Respawn"/>.</summary>
     [DataMemberIgnore]
     public bool IsDead { get; private set; }
+    /// <summary>
+    /// True while crouched or getting down (the crouch key held, or toggled on); false from the moment the player starts to stand up.
+    /// Stays true under something too low to stand up under.
+    /// </summary>
+    [DataMemberIgnore]
+    public bool IsCrouching => crouched;
     /// <summary>True once the death fall has settled on the floor.</summary>
     [DataMemberIgnore]
     public bool IsDeathAnimationDone { get; private set; }
@@ -123,6 +141,8 @@ public class PlayerController : SyncScript
 
     private Entity body;
     private CharacterComponent character;
+    private CapsuleColliderShapeDesc capsule;
+    private SphereColliderShape headroomProbe;
 
     private float yaw;
     private float pitch;
@@ -148,6 +168,29 @@ public class PlayerController : SyncScript
     private int bodyHub = -1;
     private Vector3 bodyHubRest;
     private bool bodyHubRestKnown;
+    private LegChain leftLeg, rightLeg;
+    private Matrix[] bodyModelSpace;
+    private bool flatFeetKnown;
+    private int bodyPoseFrames;
+
+    // Crouch
+    private bool crouched;                     // down or going down (IsCrouching)
+    private bool crouchCancelled;              // jump stood up while the crouch key is still held
+    private bool crouchToggled;                // toggle mode: crouching switched on
+    private float eyeHeight;                   // current eye height above the feet
+    private float crouchFrom;                  // eye height when the current transition started
+    private float crouchTime = 100f;           // since the current transition started
+    private float crouchDuration;              // of the current transition (without the settle)
+    private float crouchFraction;              // share of the full height change the current transition covers
+    private float crouchAmount;                // 0 standing .. 1 crouched, from the eye height
+    private float crouchDepth;                 // same, unclamped at the bottom (the settle dip goes past 1)
+    private float crouchVelocity;              // eye height change, m/s
+    private float crouchNudgeSide = 1f;        // view roll side, alternates
+    private float crouchNudgePitch, crouchNudgeRoll;
+    private float crouchCarryPitch, crouchCarryRoll; // nudge when the current transition started (fades out)
+    private float crouchWalk;                  // 0..1 weight of the crouch-walk cycle
+    private float crouchWalkPhase;             // 0..1, left foot lifts off at CrouchStance, the right half a cycle later
+    private float armsLag;
 
     // Arms
     private Entity armsEntity;
@@ -174,6 +217,8 @@ public class PlayerController : SyncScript
     private int deathSeed;
     private float deathSide = 1f;              // +1 falls to the right, -1 to the left
     private float deathStartPitch;
+    private float deathStartEyeHeight;         // eye height when dying started (lower when crouched)
+    private float deathKneelEyeHeight;         // eye height once on the knees
     private Vector3 deathStartPosition;
     private Vector3 deathFallDirection;        // horizontal direction the body topples towards
     private float deathForwardness;            // 0 = straight to the side, 1 = straight forward
@@ -192,6 +237,21 @@ public class PlayerController : SyncScript
     private float rightLimp;   // 0 = palm aimed with the flashlight grip, 1 = limp palm (rightLimpFingers/-Back)
     private float gripOpen;    // 0 = fingers curled around the flashlight, 1 = relaxed
 
+    // Contact (hands and legs against walls and furniture)
+    private SphereColliderShape lensProbe, knucklesProbe, leftHandProbe;
+    private CapsuleColliderShape legsProbe;
+    private readonly HandContact rightContact = new(), leftContact = new();
+    private Quaternion rightBarrelTilt = Quaternion.Identity; // camera space
+    private Spring legsBack;                                    // legs model distance behind the eyes (meters)
+    private CameraComponent viewCamera;
+    private Vector3 contactEyes;
+    private Quaternion contactView;
+    // Right palm, posed when the script updates (PoseRightPalm)
+    private Matrix rightPalm = Matrix.Identity;               // model space rotation
+    private Vector3 rightGripModel;                           // model space, without the clips' chest motion
+    private Vector3 armsClipBob;                              // the clips' chest motion when the arms were last posed
+    private bool armsPosed;
+
     private struct Layer
     {
         public PlayingAnimation Playing;
@@ -204,10 +264,58 @@ public class PlayerController : SyncScript
         public float Side;   // +1 right, -1 left (camera space)
     }
 
+    private sealed class LegChain
+    {
+        public int Thigh, Shin, Ankle, Toe;
+        public float Side;          // +1 left, -1 right (model space +X is the body's left)
+        public Matrix FlatFoot;     // ankle rotation (model space) standing flat, facing straight forward
+        public float AnkleHeight;   // ankle joint height when standing flat
+        public Quaternion ToeRest;  // toe bone local rotation standing flat
+    }
+
+    /// <summary>A hand pushing against walls and furniture.</summary>
+    private sealed class HandContact
+    {
+        public Spring Press;                        // how far the resting hand would be in (meters)
+        public Spring Push;                         // how far the hand is pulled back along the arm (meters)
+        public Vector3 Normal;                      // surface normal, camera space
+        public Vector3 Direction = -Vector3.UnitZ;  // along the arm, towards the hand, camera space
+    }
+
+    /// <summary>Critically damped spring: eases a value towards a target without overshooting, independent of the frame rate.</summary>
+    private struct Spring
+    {
+        public float Value, Velocity;
+
+        public void Update(float target, float rate, float dt)
+        {
+            var x = rate * dt;
+            var decay = 1f / (1f + x + 0.48f * x * x + 0.235f * x * x * x);
+            var offset = Value - target;
+            var change = (Velocity + rate * offset) * dt;
+            Velocity = (Velocity - rate * change) * decay;
+            Value = target + (offset + change) * decay;
+        }
+
+        public void AtLeast(float min)
+        {
+            if (Value >= min) return;
+            Value = min;
+            Velocity = Math.Max(Velocity, 0f);
+        }
+
+        public void AtMost(float max)
+        {
+            if (Value <= max) return;
+            Value = max;
+            Velocity = Math.Min(Velocity, 0f);
+        }
+    }
+
     // =====================================================================
     public override void Start()
     {
-        var camera = Entity.Get<CameraComponent>();
+        var camera = viewCamera = Entity.Get<CameraComponent>();
         if (camera != null)
         {
             camera.VerticalFieldOfView = FieldOfView;
@@ -221,14 +329,12 @@ public class PlayerController : SyncScript
 
         yaw = 0f;
         pitch = 0f;
+        eyeHeight = EyeHeight;
         lastBodyPosition = body.Transform.Position;
     }
 
     private void BuildCharacter()
     {
-        const float radius = 0.35f;
-        const float length = 1.15f; // cylinder part; total height = length + 2 * radius = 1.85 m (same as the mannequin)
-
         character = new CharacterComponent
         {
             FallSpeed = 20f,
@@ -236,12 +342,15 @@ public class PlayerController : SyncScript
             JumpSpeed = JumpSpeed,
             Gravity = new Vector3(0f, -12f, 0f),
         };
-        character.ColliderShapes.Add(new CapsuleColliderShapeDesc
-        {
-            Length = length,
-            Radius = radius,
-            LocalOffset = new Vector3(0f, length / 2f + radius, 0f), // feet at entity origin
-        });
+        capsule = new CapsuleColliderShapeDesc { Radius = CapsuleRadius };
+        SetCapsuleShape(StandingHeight);
+        character.ColliderShapes.Add(capsule);
+        headroomProbe = new SphereColliderShape(false, CapsuleRadius * 0.95f);
+        lensProbe = new SphereColliderShape(false, LensProbeRadius);
+        knucklesProbe = new SphereColliderShape(false, KnucklesProbeRadius);
+        leftHandProbe = new SphereColliderShape(false, LeftHandProbeRadius);
+        legsProbe = new CapsuleColliderShape(false, LegsProbeRadius, LegsProbeLength, ShapeOrientation.UpY);
+        legsBack.Value = BodyBackOffset;
 
         body = new Entity("Player Body") { Transform = { Position = SpawnPosition } };
         body.Add(character);
@@ -291,6 +400,10 @@ public class PlayerController : SyncScript
         bodyLayers[BIdle].Target = 1f;
 
         bodyHub = FindNode(BodyModel.Skeleton, "CATRigHub001");
+        leftLeg = FindLeg(BodyModel.Skeleton, "L", "left", 1f);
+        rightLeg = FindLeg(BodyModel.Skeleton, "R", "right", -1f);
+        if (leftLeg == null || rightLeg == null) leftLeg = rightLeg = null; // no crouch pose without both legs
+        bodyModelSpace = new Matrix[BodyModel.Skeleton.Nodes.Length];
         bodyModelEntity.Add(new PoseOverrideComponent { Apply = ApplyBodyPose });
 
         Entity.Scene.Entities.Add(bodyModelEntity);
@@ -378,23 +491,29 @@ public class PlayerController : SyncScript
         var canMove = InputEnabled && !IsDead;
         if (canMove)
         {
-            if (Input.IsKeyDown(Keys.W)) move.Z -= 1f;
-            if (Input.IsKeyDown(Keys.S)) move.Z += 1f;
-            if (Input.IsKeyDown(Keys.A)) move.X -= 1f;
-            if (Input.IsKeyDown(Keys.D)) move.X += 1f;
+            if (Input.IsKeyDown(Key(GameAction.MoveForward))) move.Z -= 1f;
+            if (Input.IsKeyDown(Key(GameAction.MoveBack))) move.Z += 1f;
+            if (Input.IsKeyDown(Key(GameAction.MoveLeft))) move.X -= 1f;
+            if (Input.IsKeyDown(Key(GameAction.MoveRight))) move.X += 1f;
         }
         if (move.LengthSquared() > 0f) move.Normalize();
 
-        var running = canMove && (Input.IsKeyDown(Keys.LeftShift) || Input.IsKeyDown(Keys.RightShift));
-        var speed = running ? RunSpeed : WalkSpeed;
+        // Crouch first: resizing the capsule replaces the character controller, which forgets its walk velocity.
+        UpdateCrouch(canMove, dt);
+
+        // The run key runs only standing; crouching blends towards CrouchSpeed with the eye height.
+        var running = canMove && Input.IsKeyDown(Key(GameAction.Run));
+        var speed = MathUtil.Lerp(running ? RunSpeed : WalkSpeed, CrouchSpeed, crouchAmount);
         character.SetVelocity(Vector3.Transform(move, yawRotation) * speed);
         character.Orientation = yawRotation;
 
+        // No jumping from a crouch: the jump key stands up instead (UpdateCrouch), and only a fully upright body jumps.
         var grounded = character.IsGrounded;
         var jumped = false;
-        if (canMove && grounded && Input.IsKeyPressed(Keys.Space))
+        if (canMove && grounded && !crouched && crouchAmount <= 0f && Input.IsKeyPressed(Key(GameAction.Jump)))
         {
             character.Jump();
+            GameAudio.Jump();
             jumped = true;
         }
 
@@ -423,9 +542,9 @@ public class PlayerController : SyncScript
         else
         {
             cameraPosition = bodyPosition
-                             + new Vector3(0f, EyeHeight, 0f)
+                             + new Vector3(0f, eyeHeight, 0f)
                              + Vector3.Transform(new Vector3(0f, 0f, -CameraForwardOffset), yawRotation);
-            viewRotation = Quaternion.RotationYawPitchRoll(yaw, pitch, 0f);
+            viewRotation = Quaternion.RotationYawPitchRoll(yaw, pitch + crouchNudgePitch, crouchNudgeRoll);
         }
         Entity.Transform.Position = cameraPosition;
         Entity.Transform.Rotation = viewRotation;
@@ -445,6 +564,17 @@ public class PlayerController : SyncScript
         deathTime = 0f;
         deathProgress = 0f;
         deathImpactTime = -1f;
+        crouched = false;
+        crouchCancelled = false;
+        crouchToggled = false;
+        eyeHeight = EyeHeight;
+        crouchTime = 100f;
+        crouchFraction = 0f;
+        crouchAmount = crouchDepth = crouchVelocity = 0f;
+        crouchNudgePitch = crouchNudgeRoll = crouchCarryPitch = crouchCarryRoll = 0f;
+        crouchWalk = 0f;
+        armsLag = 0f;
+        ResizeCapsule(StandingHeight);
         character.Teleport(SpawnPosition);
         character.SetVelocity(Vector3.Zero);
         body.Transform.Position = SpawnPosition;
@@ -482,6 +612,9 @@ public class PlayerController : SyncScript
         deathTime = 0f;
         deathSeed = Environment.TickCount;
         deathStartPitch = pitch;
+        // From a crouch the knees are nearly down already: only a short drop onto them, no rising first.
+        deathStartEyeHeight = eyeHeight;
+        deathKneelEyeHeight = Math.Min(KneelEyeHeight, eyeHeight - CrouchKneelDrop);
         deathStartPosition = body.Transform.Position;
         deathProgress = 0f;
         deathImpactTime = -1f;
@@ -493,6 +626,150 @@ public class PlayerController : SyncScript
         swayPhase3 = MathUtil.TwoPi * Hash01(deathSeed, 3);
         swayPhase4 = MathUtil.TwoPi * Hash01(deathSeed, 4);
         PlanFall();
+    }
+
+    // =====================================================================
+    // Crouch
+    // =====================================================================
+    private const float CapsuleRadius = 0.35f;
+    private const float StandingHeight = 1.85f;    // capsule height standing (same as the mannequin)
+    private const float CrouchDownTime = 0.22f;    // eyes down to the bottom of the settle dip
+    private const float CrouchSettleTime = 0.16f;  // back up out of the dip
+    private const float CrouchDip = 0.025f;        // the knees absorb the drop
+    private const float CrouchUpTime = 0.28f;
+    private const float CrouchPushTime = 0.08f;    // the eyes sink a little as the legs push off
+    private const float CrouchPushDip = 0.015f;
+    private const float CrouchKneelDrop = 0.06f;   // dying while crouched: from the feet onto the knees
+
+    /// <summary>Crouched capsule height: the standing one, lowered as much as the eyes.</summary>
+    private float CrouchHeight => StandingHeight - Math.Max(EyeHeight - CrouchEyeHeight, 0f);
+
+    /// <summary>Key bound to <paramref name="action"/>, or its default without <see cref="Options"/>.</summary>
+    private Keys Key(GameAction action) => Options?.Key(action) ?? Controls.Actions[(int)action].Default;
+
+    /// <summary>
+    /// The crouch key: held down crouches and releasing it stands up, or, with <see cref="GameOptions.ToggleCrouch"/>,
+    /// each press switches crouching on or off. The jump key stands up too. Keys are only read while the player can
+    /// move, so pausing keeps the current state. Standing up waits for headroom. Moves the eyes along the get-down /
+    /// get-up curves and sets the view nudges.
+    /// </summary>
+    private void UpdateCrouch(bool canMove, float dt)
+    {
+        if (canMove)
+        {
+            var crouchKey = Key(GameAction.Crouch);
+            var jumpPressed = Input.IsKeyPressed(Key(GameAction.Jump));
+            bool wantDown;
+            if (Options?.ToggleCrouch == true)
+            {
+                if (Input.IsKeyPressed(crouchKey)) crouchToggled = !crouchToggled;
+                else if (crouched && jumpPressed) crouchToggled = false;
+                wantDown = crouchToggled;
+            }
+            else
+            {
+                crouchToggled = false;
+                var held = Input.IsKeyDown(crouchKey);
+                if (!held) crouchCancelled = false;
+                else if (crouched && jumpPressed) crouchCancelled = true;
+                wantDown = held && !crouchCancelled;
+            }
+            if (wantDown && !crouched) BeginCrouchTransition(true);
+            else if (!wantDown && crouched && HasHeadroom()) BeginCrouchTransition(false);
+        }
+
+        crouchTime += dt;
+        var previous = eyeHeight;
+        eyeHeight = CrouchEyeHeightAt(crouchTime);
+        crouchVelocity = (eyeHeight - previous) / dt;
+        var span = Math.Max(EyeHeight - CrouchEyeHeight, 0.01f);
+        crouchDepth = MathUtil.Clamp((EyeHeight - eyeHeight) / span, 0f, 1.2f);
+        crouchAmount = Math.Min(crouchDepth, 1f);
+
+        // View: going down, a slight tilt and the head nods as the knees absorb the drop; getting up, it dips with
+        // the push-off and lifts as the body rises. What is left of the previous transition's nudge fades out.
+        var t = crouchTime;
+        var carry = 1f - Ramp(t, 0f, 0.15f);
+        if (crouched)
+        {
+            crouchNudgePitch = -0.035f * crouchFraction * Pulse(t - crouchDuration * 0.75f, 0.08f);
+            crouchNudgeRoll = 0.012f * crouchNudgeSide * crouchFraction * Hump(t, 0f, 0.5f);
+        }
+        else
+        {
+            crouchNudgePitch = crouchFraction * (-0.012f * Hump(t, 0f, 0.12f) + 0.015f * Hump(t, 0.07f, 0.4f));
+            crouchNudgeRoll = 0.008f * crouchNudgeSide * crouchFraction * Hump(t, 0f, 0.45f);
+        }
+        crouchNudgePitch += carry * crouchCarryPitch;
+        crouchNudgeRoll += carry * crouchCarryRoll;
+    }
+
+    /// <summary>Starts getting down or up from the current eye height (a reversal half way takes less time).</summary>
+    private void BeginCrouchTransition(bool down)
+    {
+        crouchCarryPitch = crouchNudgePitch;
+        crouchCarryRoll = crouchNudgeRoll;
+        crouched = down;
+        crouchFrom = eyeHeight;
+        crouchTime = 0f;
+        var span = Math.Max(EyeHeight - CrouchEyeHeight, 0.01f);
+        crouchFraction = MathUtil.Clamp(Math.Abs((down ? CrouchEyeHeight : EyeHeight) - eyeHeight) / span, 0f, 1f);
+        crouchDuration = (down ? CrouchDownTime : CrouchUpTime) * MathUtil.Lerp(0.4f, 1f, crouchFraction);
+        crouchNudgeSide = -crouchNudgeSide;
+        ResizeCapsule(down ? CrouchHeight : StandingHeight);
+        GameAudio.Crouch(down, crouchFraction);
+    }
+
+    /// <summary>
+    /// Eye height <paramref name="t"/> seconds into the current transition. Down: ease in-out to a couple of
+    /// centimeters below the crouch height (the knees absorb the weight), then settle back up. Up: a short sink
+    /// as the legs push off, then ease in-out to standing.
+    /// </summary>
+    private float CrouchEyeHeightAt(float t)
+    {
+        if (crouched)
+        {
+            var bottom = CrouchEyeHeight - CrouchDip * crouchFraction;
+            if (t < crouchDuration) return MathUtil.Lerp(crouchFrom, bottom, MathUtil.SmoothStep(t / crouchDuration));
+            return MathUtil.Lerp(bottom, CrouchEyeHeight, MathUtil.SmoothStep(Math.Min((t - crouchDuration) / CrouchSettleTime, 1f)));
+        }
+        var push = Math.Max(CrouchPushTime * crouchFraction, 1e-3f);
+        var delay = 0.6f * push;
+        var rise = MathUtil.SmoothStep(MathUtil.Clamp((t - delay) / Math.Max(crouchDuration - delay, 1e-3f), 0f, 1f));
+        return MathUtil.Lerp(crouchFrom, EyeHeight, rise)
+               - CrouchPushDip * crouchFraction * (float)Math.Sin(MathUtil.Pi * Math.Min(t / push, 1f));
+    }
+
+    /// <summary>True when the capsule can grow back to standing height: nothing static or dynamic overhead (the player's own capsule is ignored).</summary>
+    private bool HasHeadroom()
+    {
+        var simulation = this.GetSimulation();
+        if (simulation == null) return true;
+        var feet = body.Transform.Position;
+        var from = Matrix.Translation(feet + new Vector3(0f, CrouchHeight * 0.5f, 0f));
+        var to = Matrix.Translation(feet + new Vector3(0f, StandingHeight - CapsuleRadius + 0.02f, 0f));
+        return !simulation.ShapeSweep(headroomProbe, from, to, CollisionFilterGroups.DefaultFilter,
+            ~CollisionFilterGroupFlags.CharacterFilter).Succeeded;
+    }
+
+    /// <summary>Capsule of <paramref name="height"/> meters standing on the entity origin (the feet).</summary>
+    private void SetCapsuleShape(float height)
+    {
+        capsule.Length = Math.Max(height - 2f * CapsuleRadius, 0.01f);
+        capsule.LocalOffset = new Vector3(0f, capsule.Length * 0.5f + CapsuleRadius, 0f);
+    }
+
+    /// <summary>
+    /// Changes the capsule height at runtime, keeping the feet in place: ComposeShape rebuilds the collider shape and
+    /// the kinematic character controller (keeping its velocity), then the physics transform is re-derived from the
+    /// entity because the shape's center moved.
+    /// </summary>
+    private void ResizeCapsule(float height)
+    {
+        if (Math.Abs(capsule.Length - Math.Max(height - 2f * CapsuleRadius, 0.01f)) < 1e-4f) return;
+        SetCapsuleShape(height);
+        character.ComposeShape();
+        character.UpdatePhysicsTransformation();
     }
 
     // =====================================================================
@@ -653,6 +930,9 @@ public class PlayerController : SyncScript
         deathTime += dt;
         var t = deathTime;
         if (t >= DeathReleaseTime) HandReleased = true;
+        if (t - dt < DeathKneelTime && t >= DeathKneelTime)
+            GameAudio.KneesHitFloor((deathStartEyeHeight - deathKneelEyeHeight) / (EyeHeight - KneelEyeHeight));
+        if (t - dt < DeathLeanStart && t >= DeathLeanStart) GameAudio.BodyTopples();
 
         // Lean (ease-in), then the pendulum, integrated at a fixed step
         float nominal;
@@ -671,6 +951,7 @@ public class PlayerController : SyncScript
                 if (toppleAngle < ToppleEndAngle) continue;
                 toppleAngle = ToppleEndAngle;
                 deathImpactTime = DeathToppleStart + toppleClock;
+                GameAudio.BodyHitsFloor();
             }
             nominal = toppleAngle;
         }
@@ -685,19 +966,21 @@ public class PlayerController : SyncScript
         var breath = s >= 0f ? Wave(0.24f, s, 0f) * Ramp(s, 0.3f, 1.2f) : 0f;
 
         // Height: flinch dip and sagging knees, then an accelerating drop onto the knees (the knees and hips absorb
-        // the landing), then the torso swings down about the hips.
+        // the landing), then the torso swings down about the hips. From a crouch the knees barely sag and the drop
+        // onto them is short.
+        var sag = SagDepth * MathUtil.Clamp((deathStartEyeHeight - deathKneelEyeHeight) / (EyeHeight - KneelEyeHeight), 0f, 1f);
+        var drop = deathStartEyeHeight - sag - deathKneelEyeHeight;
         float height, radius = 0f;
         if (t < DeathKneelTime)
         {
             var u = MathUtil.Clamp((t - DeathBuckleStart) / (DeathKneelTime - DeathBuckleStart), 0f, 1f);
-            height = EyeHeight - 0.05f * Pulse(t, 0.07f) - SagDepth * Ramp(t, 0.2f, DeathBuckleStart - 0.2f)
-                     - (EyeHeight - SagDepth - KneelEyeHeight) * u * u;
+            height = deathStartEyeHeight - 0.05f * Pulse(t, 0.07f) - sag * Ramp(t, 0.2f, DeathBuckleStart - 0.2f) - drop * u * u;
         }
         else
         {
-            var kneelSpeed = 2f * (EyeHeight - SagDepth - KneelEyeHeight) / (DeathKneelTime - DeathBuckleStart);
+            var kneelSpeed = 2f * drop / (DeathKneelTime - DeathBuckleStart);
             var compression = 0.7f * kneelSpeed * KneeCompressionTime / (float)Math.E; // keeps most of the landing speed
-            radius = MathUtil.Lerp(KneelEyeHeight - KneelHipsHeight - SlumpDepth * Ramp(t, DeathKneelTime, 0.8f), deathLyingRadius, q);
+            radius = MathUtil.Lerp(deathKneelEyeHeight - KneelHipsHeight - SlumpDepth * Ramp(t, DeathKneelTime, 0.8f), deathLyingRadius, q);
             height = MathUtil.Lerp(KneelHipsHeight, LyingHipsHeight, q) + radius * (float)Math.Cos(angle)
                      - compression * Pulse(t - DeathKneelTime, KneeCompressionTime);
         }
@@ -812,6 +1095,13 @@ public class PlayerController : SyncScript
     /// <summary>0 at t = 0, rising to 1 at t = <paramref name="tau"/> and decaying after (a jolt that starts with a kick).</summary>
     private static float Pulse(float t, float tau) => t <= 0f ? 0f : t / tau * (float)Math.Exp(1f - t / tau);
 
+    /// <summary>Smooth bump: 0 before <paramref name="start"/>, up to 1 half way through <paramref name="duration"/>, back to 0 at the end.</summary>
+    private static float Hump(float t, float start, float duration)
+    {
+        var u = (t - start) / duration;
+        return u <= 0f || u >= 1f ? 0f : Square((float)Math.Sin(MathUtil.Pi * u));
+    }
+
     /// <summary>Smooth 0 -> 1 between <paramref name="start"/> and <paramref name="start"/> + <paramref name="duration"/>.</summary>
     private static float Ramp(float t, float start, float duration) => MathUtil.SmoothStep(MathUtil.Clamp((t - start) / duration, 0f, 1f));
 
@@ -838,8 +1128,9 @@ public class PlayerController : SyncScript
     {
         if (bodyModelEntity == null) return;
 
-        // The model faces +Z: turn it 180 degrees, then by the player's yaw. It stands behind the eyes.
-        var back = Vector3.Transform(new Vector3(0f, 0f, BodyBackOffset), yawRotation);
+        // The model faces +Z: turn it 180 degrees, then by the player's yaw. It stands behind the eyes, less with
+        // something right behind the player.
+        var back = Vector3.Transform(new Vector3(0f, 0f, UpdateLegsBack(yawRotation, dt)), yawRotation);
         bodyModelEntity.Transform.Position = (IsDead ? deathStartPosition : body.Transform.Position) + back;
         // Strafing turns the legs up to 50 degrees towards the movement; walking backwards plays the clips in reverse.
         var legsTarget = 0f;
@@ -913,12 +1204,21 @@ public class PlayerController : SyncScript
         var direction = backwards ? -1f : 1f;
         SetTimeFactor(bodyLayers[BWalk].Playing, direction * MathUtil.Clamp(horizontalSpeed / WalkAnimationReferenceSpeed, 0.6f, 2f));
         SetTimeFactor(bodyLayers[BRun].Playing, direction * MathUtil.Clamp(horizontalSpeed / RunAnimationReferenceSpeed, 0.6f, 1.6f));
+
+        // Crouch walk (posed in ApplyBodyPose): one cycle per CrouchStride meters, reversed walking backwards.
+        var crouchMoving = crouchAmount > 0f && grounded && horizontalSpeed > 0.15f && !IsDead;
+        crouchWalk = MathUtil.Lerp(crouchWalk, crouchMoving ? 1f : 0f, MathUtil.Clamp(dt * 8f, 0f, 1f));
+        var crouchStep = Math.Floor(crouchWalkPhase * 2f); // a foot comes down at 0 and 0.5
+        if (crouchMoving) crouchWalkPhase += direction * dt * horizontalSpeed / CrouchStride;
+        if (crouchMoving && crouchAmount >= 0.5f && Math.Floor(crouchWalkPhase * 2f) != crouchStep) GameAudio.Footstep(horizontalSpeed, crouchAmount);
+        crouchWalkPhase -= (float)Math.Floor(crouchWalkPhase);
     }
 
     private void EnterJumpPhase(JumpPhase phase)
     {
         jumpPhase = phase;
         jumpPhaseTime = 0f;
+        if (phase == JumpPhase.Land) GameAudio.Land();
         var layer = phase switch
         {
             JumpPhase.Start => BJumpStart,
@@ -930,7 +1230,12 @@ public class PlayerController : SyncScript
             bodyLayers[layer].Playing.CurrentTime = TimeSpan.Zero;
     }
 
-    /// <summary>Runs after the leg animations were applied, before the bone matrices are computed.</summary>
+    /// <summary>
+    /// Runs after the leg animations were applied, before the bone matrices are computed. Keeps the hips at standing
+    /// height during jumps, and poses the crouch blended in by the crouch amount: pelvis lowered and brought forward
+    /// towards the eyes, knees bent forward and a little out, feet flat (two-bone IK per leg), with a procedural crouch-walk
+    /// cycle whose swinging knee rises and falls in front.
+    /// </summary>
     private void ApplyBodyPose()
     {
         var skeleton = bodyModelComponent?.Skeleton;
@@ -951,6 +1256,152 @@ public class PlayerController : SyncScript
         }
         if (bodyHubRestKnown && jumpWeight > 0f)
             hub.Transform.Position = Vector3.Lerp(hub.Transform.Position, bodyHubRest, jumpWeight);
+
+        if (leftLeg == null) return;
+        var nodes = skeleton.Nodes;
+        var transforms = skeleton.NodeTransformations;
+        var ms = bodyModelSpace;
+
+        // Flat-foot reference from the idle pose, once its clip has been applied.
+        if (!flatFeetKnown)
+        {
+            if (++bodyPoseFrames < 3 || (bodyLayers[BIdle].Playing?.Weight ?? 1f) < 0.999f) return;
+            ComputeModelSpace(nodes, transforms, ms);
+            CaptureFlatFoot(leftLeg, transforms, ms);
+            CaptureFlatFoot(rightLeg, transforms, ms);
+            flatFeetKnown = true;
+        }
+        var weight = crouchAmount;
+        if (weight <= 0f) return;
+
+        ComputeModelSpace(nodes, transforms, ms);
+
+        // Pelvis: follows the eyes down (the settle dip included); walking, it drives forward under the eyes (the
+        // swinging knee comes up in front) and rocks over the planted foot. Looking down bends the head and back
+        // forward over the knees, which leaves the pelvis further behind the eyes (the legs never fill the view).
+        var walk = crouchWalk;
+        var cycle = MathUtil.TwoPi * crouchWalkPhase;
+        var sin = (float)Math.Sin(cycle);
+        var lookDown = Ramp(-pitch, 0.35f, 0.9f);
+        var pelvis = new Vector3(
+            0.012f * walk * sin,
+            CrouchPelvisHeight - 0.015f * walk * (0.5f + 0.5f * (float)Math.Cos(2f * cycle)),
+            BodyBackOffset / BodyScale - CrouchPelvisBack + CrouchWalkDrive * walk - CrouchLookDownBack * lookDown);
+        hub.Transform.Position = Vector3.Lerp(hub.Transform.Position, pelvis, crouchDepth);
+        var pelvisRotation = HubNeutral * Matrix.RotationX(CrouchPelvisTilt) * Matrix.RotationY(0.07f * walk * sin);
+        hub.Transform.Rotation = Quaternion.Slerp(hub.Transform.Rotation, Quaternion.RotationMatrix(pelvisRotation), weight);
+        ms[bodyHub] = LocalMatrix(hub.Transform) * ms[nodes[bodyHub].ParentIndex];
+
+        PoseCrouchLeg(transforms, nodes, ms, leftLeg, crouchWalkPhase, weight, walk, pelvis.Z);
+        PoseCrouchLeg(transforms, nodes, ms, rightLeg, crouchWalkPhase + 0.5f, weight, walk, pelvis.Z);
+    }
+
+    // Crouch pose of the legs, model space of the legs (+Z forward, +X the body's left), meters
+    private const float CrouchPelvisHeight = 0.52f;
+    private const float CrouchPelvisBack = 0.3f;    // pelvis behind the eyes: looking down shows the knees and thighs, not the hips
+    private const float CrouchPelvisTilt = -0.55f;  // radians, negative tucks the pelvis under
+    private const float CrouchWalkDrive = 0.15f;    // the pelvis moves forward this much while crouch-walking
+    private const float CrouchLookDownBack = 0.11f; // and back this much looking straight down
+    private const float CrouchFootForward = 0.18f;  // ankles ahead of the pelvis
+    private const float CrouchFootSpread = 0.21f;   // ankles either side of the middle
+    private const float CrouchToeOut = 0.25f;       // radians
+    private const float CrouchKneeOut = 0.5f;       // the knees point forward and this much outward
+    private const float CrouchStride = 1.2f;        // meters per crouch-walk cycle (two steps)
+    private const float CrouchStance = 0.55f;       // share of the cycle a foot is planted
+    private const float CrouchStepLift = 0.15f;
+    private const float FootBallDistance = 0.1f;    // ankle to the ball of the foot (the heel rises around it)
+
+    /// <summary>Pelvis rotation (model space) upright and facing forward: CAT hub +X up, +Y forward.</summary>
+    private static readonly Matrix HubNeutral = Axes(Vector3.UnitY, Vector3.UnitZ, Vector3.UnitX);
+
+    private static void CaptureFlatFoot(LegChain leg, ModelNodeTransformation[] transforms, Matrix[] ms)
+    {
+        var rotation = RotationOnly(ms[leg.Ankle]);
+        var forward = Row(rotation, 1); // CAT foot: +Y runs along the foot
+        leg.FlatFoot = rotation * Matrix.RotationY(-(float)Math.Atan2(forward.X, forward.Z));
+        leg.AnkleHeight = ms[leg.Ankle].TranslationVector.Y;
+        if (leg.Toe >= 0) leg.ToeRest = transforms[leg.Toe].Transform.Rotation;
+    }
+
+    /// <summary>
+    /// One crouched leg at <paramref name="phase"/> of the crouch-walk cycle: planted and sliding back (the heel
+    /// peeling off at the end), then swinging forward with the knee rising. Blended with the animated leg by
+    /// <paramref name="weight"/>; the cycle fades in with <paramref name="walk"/>.
+    /// </summary>
+    private static void PoseCrouchLeg(ModelNodeTransformation[] transforms, ModelNodeDefinition[] nodes, Matrix[] ms, LegChain leg,
+        float phase, float weight, float walk, float pelvisZ)
+    {
+        phase -= (float)Math.Floor(phase);
+        var half = 0.5f * CrouchStance * CrouchStride;
+        float step, lift, toeDown;
+        if (phase < CrouchStance)
+        {
+            var s = phase / CrouchStance;
+            step = half * (1f - 2f * s);
+            toeDown = 0.45f * Ramp(s, 0.65f, 0.35f);
+            lift = FootBallDistance * (float)Math.Sin(toeDown);
+        }
+        else
+        {
+            var s = (phase - CrouchStance) / (1f - CrouchStance);
+            step = half * (2f * MathUtil.SmoothStep(s) - 1f);
+            lift = CrouchStepLift * (float)Math.Sin(MathUtil.Pi * s);
+            toeDown = 0.45f * Square(1f - s);
+        }
+        var ankle = new Vector3(leg.Side * CrouchFootSpread, leg.AnkleHeight + walk * lift, pelvisZ + CrouchFootForward + walk * step);
+        var foot = leg.FlatFoot * Matrix.RotationX(walk * toeDown) * Matrix.RotationY(leg.Side * CrouchToeOut);
+        var pole = Vector3.Normalize(new Vector3(leg.Side * CrouchKneeOut, 0f, 1f));
+
+        if (weight < 1f)
+        {
+            // Blend from the animated leg: its ankle, foot rotation and knee direction.
+            var hip = ms[leg.Thigh].TranslationVector;
+            var animAnkle = ms[leg.Ankle].TranslationVector;
+            var axis = Vector3.Normalize(animAnkle - hip);
+            var bend = ms[leg.Shin].TranslationVector - hip;
+            bend -= axis * Vector3.Dot(bend, axis);
+            if (bend.LengthSquared() > 1e-6f) pole = Vector3.Normalize(Vector3.Lerp(Vector3.Normalize(bend), pole, weight));
+            ankle = Vector3.Lerp(animAnkle, ankle, weight);
+            foot = Matrix.RotationQuaternion(Quaternion.Slerp(Quaternion.RotationMatrix(RotationOnly(ms[leg.Ankle])), Quaternion.RotationMatrix(foot), weight));
+        }
+        if (leg.Toe >= 0) transforms[leg.Toe].Transform.Rotation = Quaternion.Slerp(transforms[leg.Toe].Transform.Rotation, leg.ToeRest, weight);
+        SolveLeg(transforms, nodes, ms, leg, ankle, pole, foot);
+    }
+
+    /// <summary>
+    /// Two-bone IK: hip -> knee -> ankle, the knee bending towards <paramref name="pole"/>, then the foot rotation.
+    /// CAT rig leg bones point along local +X, local +Y towards the front of the knee, the knee hinge is local Z.
+    /// Expects the pelvis model-space matrix to be up to date.
+    /// </summary>
+    private static void SolveLeg(ModelNodeTransformation[] transforms, ModelNodeDefinition[] nodes, Matrix[] ms, LegChain leg,
+        Vector3 ankle, Vector3 pole, Matrix foot)
+    {
+        ms[leg.Thigh] = LocalMatrix(transforms[leg.Thigh].Transform) * ms[nodes[leg.Thigh].ParentIndex];
+        transforms[leg.Shin].Transform.Position = nodes[leg.Shin].Transform.Position;
+        transforms[leg.Ankle].Transform.Position = nodes[leg.Ankle].Transform.Position;
+        var upperLength = nodes[leg.Shin].Transform.Position.Length();
+        var lowerLength = nodes[leg.Ankle].Transform.Position.Length();
+        var hip = ms[leg.Thigh].TranslationVector;
+
+        var toAnkle = ankle - hip;
+        var distance = toAnkle.Length();
+        var reach = MathUtil.Clamp(distance, Math.Abs(upperLength - lowerLength) + 0.01f, (upperLength + lowerLength) * 0.999f);
+        var along = distance > 1e-5f ? toAnkle / distance : -Vector3.UnitY;
+        ankle = hip + along * reach;
+
+        pole -= along * Vector3.Dot(pole, along);
+        if (pole.LengthSquared() < 1e-8f) pole = Vector3.UnitZ;
+        pole.Normalize();
+        var cosA = MathUtil.Clamp((upperLength * upperLength + reach * reach - lowerLength * lowerLength) / (2f * upperLength * reach), -1f, 1f);
+        var sinA = (float)Math.Sqrt(1f - cosA * cosA);
+        var knee = hip + upperLength * (cosA * along + sinA * pole);
+
+        var hinge = Vector3.Normalize(Vector3.Cross(along, pole));
+        var thighX = Vector3.Normalize(knee - hip);
+        SetWorldRotation(transforms, nodes, ms, leg.Thigh, Axes(thighX, Vector3.Cross(hinge, thighX), hinge));
+        var shinX = Vector3.Normalize(ankle - knee);
+        SetWorldRotation(transforms, nodes, ms, leg.Shin, Axes(shinX, Vector3.Cross(hinge, shinX), hinge));
+        SetWorldRotation(transforms, nodes, ms, leg.Ankle, foot);
     }
 
     // =====================================================================
@@ -968,20 +1419,29 @@ public class PlayerController : SyncScript
         BlendLayers(armsLayers, dt, 0.25f);
         SetTimeFactor(armsLayers[1].Playing, MathUtil.Clamp(horizontalSpeed / RunAnimationReferenceSpeed, 0.5f, 1.3f));
 
-        // Procedural bob (steps) and sway (lags behind mouse look)
-        bobWeight = MathUtil.Lerp(bobWeight, moving ? MathUtil.Clamp(horizontalSpeed / WalkSpeed, 0f, 1.6f) : 0f, MathUtil.Clamp(dt * 6f, 0f, 1f));
-        bobPhase += dt * MathUtil.TwoPi * (moving ? MathUtil.Clamp(horizontalSpeed / 2.4f, 0.6f, 1.6f) : 1f);
+        // Procedural bob (steps) and sway (lags behind mouse look). Crouched: smaller, at the crouch-walk step rate.
+        var crouch = crouchAmount;
+        var bobTarget = moving ? MathUtil.Clamp(horizontalSpeed / WalkSpeed, 0f, 1.6f) * MathUtil.Lerp(1f, 0.7f, crouch) : 0f;
+        bobWeight = MathUtil.Lerp(bobWeight, bobTarget, MathUtil.Clamp(dt * 6f, 0f, 1f));
+        var stepRate = MathUtil.Lerp(MathUtil.Clamp(horizontalSpeed / 2.4f, 0.6f, 1.6f), horizontalSpeed / CrouchStride, crouch);
+        var step = Math.Floor(bobPhase / MathUtil.Pi); // the bob is lowest, a foot comes down, at every multiple of pi
+        bobPhase += dt * MathUtil.TwoPi * (moving ? stepRate : 1f);
+        if (moving && crouch < 0.5f && Math.Floor(bobPhase / MathUtil.Pi) != step) GameAudio.Footstep(horizontalSpeed, crouch);
         if (bobPhase > MathUtil.TwoPi * 100f) bobPhase -= MathUtil.TwoPi * 100f;
         breathTime += dt;
 
         var targetSway = new Vector2(MathUtil.Clamp(lookDelta.X * 0.6f, -0.03f, 0.03f), MathUtil.Clamp(lookDelta.Y * 0.6f, -0.03f, 0.03f));
         sway = Vector2.Lerp(sway, targetSway, MathUtil.Clamp(dt * 8f, 0f, 1f));
 
+        // Weight: the hands lag behind as the body drops or rises, and sit a little lower and closer while crouched.
+        armsLag = MathUtil.Lerp(armsLag, IsDead ? 0f : MathUtil.Clamp(-crouchVelocity * 0.01f, -0.03f, 0.03f), MathUtil.Clamp(dt * 12f, 0f, 1f));
+
         var bobAmount = bobWeight * ArmsBobAmount;
         var bob = new Vector3(
             (float)Math.Sin(bobPhase) * 0.012f * bobAmount - sway.X,
-            -(float)Math.Abs(Math.Cos(bobPhase)) * 0.014f * bobAmount + (float)Math.Sin(breathTime * 1.7f) * 0.003f - sway.Y,
-            0f);
+            -(float)Math.Abs(Math.Cos(bobPhase)) * 0.014f * bobAmount + (float)Math.Sin(breathTime * 1.7f) * 0.003f - sway.Y
+            + armsLag - 0.012f * crouch,
+            0.015f * crouch);
 
         // Hand targets: resting, or driven by the death fall
         rightHandTarget = RightHandPosition;
@@ -992,7 +1452,10 @@ public class PlayerController : SyncScript
         gripOpen = 0f;
         if (IsDead) UpdateDeathArms(cameraPosition, viewRotation);
 
+        UpdateHandContacts(cameraPosition, viewRotation, bob, dt);
+
         armsBob = bob;
+        PoseRightPalm();
         armsEntity.Transform.Position = cameraPosition + Vector3.Transform(ArmsOffset + bob, viewRotation);
         armsEntity.Transform.Rotation = ModelTurn * viewRotation;
     }
@@ -1020,39 +1483,256 @@ public class PlayerController : SyncScript
         armsHubSmoothed = Vector3.Lerp(armsHubSmoothed, hub, MathUtil.Clamp(lastDt * 2.5f, 0f, 1f));
         var clipBob = (hub - armsHubSmoothed) * 0.6f;
 
-        // Right hand: palm up under the flashlight. The barrel lies diagonally in the palm (GripDirection), the
-        // fingers curl up around it from below, the thumb rests along its side; lens in front of the fingers,
-        // tail cap towards the heel of the hand. The palm is turned so the barrel points at the aim point and
-        // the back of the hand faces down and out. For both palms +X points along the fingers and +Y out of the
-        // back of the hand.
-        var gripCam = rightHandTarget - ArmsOffset;
-        var aimDistance = Math.Max(flashlightScript?.AimDistance ?? 4f, 0.5f);
-        var aimCam = new Vector3(0f, 0f, -aimDistance) - ArmsOffset - armsBob;
-        var barrel = ToModelDirection(aimCam - gripCam);
-        var backOfHand = ToModelDirection(RightHandBackDirection);
-        backOfHand = Vector3.Normalize(backOfHand - barrel * Vector3.Dot(backOfHand, barrel));
-        var side = Vector3.Cross(barrel, backOfHand);
-        // Palm axes with cos(a) * X - sin(a) * Z = barrel (GripDirection in palm space) and Y = backOfHand.
-        var cosA = GripDirection.X;
-        var sinA = -GripDirection.Z;
-        var rightPalm = Axes(cosA * barrel + sinA * side, backOfHand, -sinA * barrel + cosA * side);
-        if (rightLimp > 0f) // let go of the flashlight: the palm goes limp
-            rightPalm = Matrix.RotationQuaternion(Quaternion.Slerp(Quaternion.RotationMatrix(rightPalm),
-                Quaternion.RotationMatrix(PalmRotation(ToModelDirection(rightLimpFingers), ToModelDirection(rightLimpBack))), rightLimp));
-        var grip = ToModel(gripCam) + clipBob;
+        // Right hand: the palm posed in PoseRightPalm, holding the flashlight.
+        var grip = rightGripModel + clipBob;
         var wrist = grip - GripPoint.X * Row(rightPalm, 0) - GripPoint.Y * Row(rightPalm, 1) - GripPoint.Z * Row(rightPalm, 2);
         SolveArm(transforms, nodes, ms, rightArm, wrist,
             ToModelDirection(new Vector3(0.65f, -0.35f, 0.9f)),     // elbow hint: down, out and back
             rightPalm);
+        armsClipBob = clipBob;
+        armsPosed = true;
         PoseRightFingers(transforms, nodes, ms);
 
-        // Left hand: relaxed at the lower left, palm down (moved while dying).
+        // Left hand: relaxed at the lower left, palm down (moved while dying, flat against walls and furniture).
         SolveArm(transforms, nodes, ms, leftArm,
             ToModel(leftHandTarget - ArmsOffset) + clipBob,
             ToModelDirection(new Vector3(-0.65f, -0.35f, 0.9f)),
             PalmRotation(ToModelDirection(leftFingers), ToModelDirection(leftBack)));
 
         ComputeModelSpace(nodes, transforms, ms);
+    }
+
+    /// <summary>
+    /// Right hand: palm up under the flashlight. The barrel lies diagonally in the palm (GripDirection), the fingers
+    /// curl up around it from below, the thumb rests along its side; lens in front of the fingers, tail cap towards
+    /// the heel of the hand. The palm is turned so the barrel points at the aim point (tilted where the flashlight
+    /// presses against something) and the back of the hand faces down and out. For both palms +X points along the
+    /// fingers and +Y out of the back of the hand. Posed when the script updates, so
+    /// <see cref="TryGetRightHandAnchorPose"/> has this frame's pose before the arms are drawn.
+    /// </summary>
+    private void PoseRightPalm()
+    {
+        var gripCam = rightHandTarget - ArmsOffset;
+        var aimDistance = Math.Max(flashlightScript?.AimDistance ?? 4f, 0.5f);
+        var aimCam = new Vector3(0f, 0f, -aimDistance) - ArmsOffset - armsBob;
+        var barrel = ToModelDirection(Vector3.Transform(aimCam - gripCam, rightBarrelTilt));
+        var backOfHand = ToModelDirection(RightHandBackDirection);
+        backOfHand = Vector3.Normalize(backOfHand - barrel * Vector3.Dot(backOfHand, barrel));
+        var side = Vector3.Cross(barrel, backOfHand);
+        // Palm axes with cos(a) * X - sin(a) * Z = barrel (GripDirection in palm space) and Y = backOfHand.
+        var cosA = GripDirection.X;
+        var sinA = -GripDirection.Z;
+        rightPalm = Axes(cosA * barrel + sinA * side, backOfHand, -sinA * barrel + cosA * side);
+        if (rightLimp > 0f) // let go of the flashlight: the palm goes limp
+            rightPalm = Matrix.RotationQuaternion(Quaternion.Slerp(Quaternion.RotationMatrix(rightPalm),
+                Quaternion.RotationMatrix(PalmRotation(ToModelDirection(rightLimpFingers), ToModelDirection(rightLimpBack))), rightLimp));
+        rightGripModel = ToModel(gripCam);
+    }
+
+    /// <summary>
+    /// This frame's pose of <see cref="RightHandAnchor"/> relative to the arms entity (the anchor's own transform is
+    /// only updated when the frame is drawn, a frame late for scripts). False until the arms have been posed once.
+    /// </summary>
+    internal bool TryGetRightHandAnchorPose(out Matrix pose)
+    {
+        if (!armsPosed)
+        {
+            pose = default;
+            return false;
+        }
+        pose = Matrix.RotationQuaternion(palmLink.Transform.Rotation) * rightPalm;
+        pose.TranslationVector = rightGripModel + armsClipBob;
+        return true;
+    }
+
+    // =====================================================================
+    // Contact: the hands and legs against walls and furniture
+    // =====================================================================
+    // The capsule keeps the eyes 0.35 m from walls while the hands rest ~0.4 m ahead and the lens ~0.5 m, so walking
+    // up to something the hands meet it first. Each hand sweeps a sphere from inside the body (its side of the chest)
+    // towards its resting pose: pressing in, the flashlight tilts along the surface and the left palm turns flat
+    // against it, and the hands are pulled back along the arms (the IK bends the elbows) so they stop on it.
+    private const float LensReach = 0.126f;            // grip -> front of the lens, along the barrel
+    private const float LensProbeRadius = 0.026f;      // flashlight head
+    private const float KnucklesProbeRadius = 0.045f;  // the fingers curled under the barrel
+    private static readonly Vector3 KnucklesOffset = new Vector3(0f, -0.035f, 0f); // from the grip, camera space
+    private const float LeftHandReach = 0.15f;         // wrist -> middle of the fingers, resting
+    private const float LeftPalmReach = 0.07f;         // wrist -> middle of the palm, laid flat on a surface
+    private const float LeftHandProbeRadius = 0.035f;
+    // Where the sweeps start (camera space, inside the capsule): between the eyes and the shoulders, so a hand pulled
+    // back comes up towards the eyes a little and stays in view.
+    private static readonly Vector3 RightReachFrom = new Vector3(0.1f, -0.06f, 0.02f);
+    private static readonly Vector3 LeftReachFrom = new Vector3(-0.1f, -0.08f, 0.02f);
+    /// <summary>The hands start to give way this far before touching and follow the surface exactly from as far in (half each).</summary>
+    private const float ContactGive = 0.04f;
+    /// <summary>How far the smoothing may let a hand sink in while it catches up.</summary>
+    private const float ContactSlack = 0.01f;
+    private const float PressFull = 0.1f;               // resting pose this deep in: full tilt / flat palm
+    private const float MaxBarrelTilt = 0.75f;          // radians
+    private const float PushInRate = 30f, PushOutRate = 12f, PressRate = 24f; // spring rates (1/s)
+    /// <summary>What the hands and legs touch: everything but the player's capsule, the dropped flashlight and its head sphere (Flashlight), and triggers.</summary>
+    private const CollisionFilterGroupFlags ContactFilter = CollisionFilterGroupFlags.AllFilter
+        & ~(CollisionFilterGroupFlags.CharacterFilter | CollisionFilterGroupFlags.CustomFilter1 | CollisionFilterGroupFlags.CustomFilter2);
+
+    // Legs: the model stands BodyBackOffset behind the eyes, past the back of the capsule; backed up against something
+    // it comes forward so the legs stay out of it, but never so far that the open top of the legs mesh (at the waist)
+    // comes into view looking down.
+    private const float LegsProbeRadius = 0.12f;
+    private const float LegsProbeLength = 0.5f;         // cylinder part: the probe covers 0.18 .. 0.92 m above the feet
+    private const float LegsProbeHeight = 0.55f;
+    private const float LegsBackReach = 0.22f;          // how far the legs reach behind the model's origin standing (stepping back)
+    private const float LegsCrouchBackReach = 0.05f;    // crouched (the pelvis comes forward)
+    private const float WaistAbovePelvis = 0.1f;        // top of the legs mesh above the pelvis bone
+    private const float WaistFrontReach = 0.13f;        // front of the waist ahead of the pelvis bone
+
+    /// <summary>
+    /// Moves the hand targets (camera space; <paramref name="bob"/> is added to them when posed) out of walls and
+    /// furniture: tilts the flashlight and turns the left palm against the surface, then pulls each hand back along
+    /// the arm. Smoothed; eases out while dying (the fall's hand targets take over).
+    /// </summary>
+    private void UpdateHandContacts(Vector3 cameraPosition, Quaternion viewRotation, Vector3 bob, float dt)
+    {
+        var simulation = IsDead ? null : this.GetSimulation();
+        contactEyes = cameraPosition;
+        contactView = viewRotation;
+
+        // Right hand: the flashlight head (tilting along the surface, raised), then also the fingers under the barrel.
+        var grip = rightHandTarget + bob;
+        var aimDistance = Math.Max(flashlightScript?.AimDistance ?? 4f, 0.5f);
+        var barrel = Vector3.Normalize(new Vector3(0f, 0f, -aimDistance) - grip);
+        var depth = Depth(simulation, lensProbe, RightReachFrom, grip + barrel * LensReach, out var normal);
+        var tilt = MaxBarrelTilt * Press(rightContact, depth, normal, dt);
+        rightBarrelTilt = Quaternion.Identity;
+        var along = AlongSurface(rightContact.Normal, barrel + new Vector3(0f, 0.5f, 0f));
+        var axis = Vector3.Cross(barrel, along);
+        if (tilt > 0f && axis.LengthSquared() > 1e-6f)
+        {
+            // No further than along the surface.
+            tilt = Math.Min(tilt, (float)Math.Acos(MathUtil.Clamp(Vector3.Dot(barrel, along), -1f, 1f)) - 0.1f);
+            if (tilt > 0f) rightBarrelTilt = Quaternion.RotationAxis(Vector3.Normalize(axis), tilt);
+        }
+        var lens = grip + Vector3.Transform(barrel, rightBarrelTilt) * LensReach;
+        depth = Math.Max(Depth(simulation, lensProbe, RightReachFrom, lens, out _),
+                         Depth(simulation, knucklesProbe, RightReachFrom, grip + KnucklesOffset, out _));
+        rightHandTarget -= Push(rightContact, depth, lens - RightReachFrom, dt);
+
+        // Left hand: the fingers; pressing in, the palm turns flat against the surface with the fingers up along it.
+        var wrist = leftHandTarget + bob;
+        var fingers = Vector3.Normalize(leftFingers);
+        depth = Depth(simulation, leftHandProbe, LeftReachFrom, wrist + fingers * LeftHandReach, out normal);
+        var flat = Press(leftContact, depth, normal, dt);
+        along = AlongSurface(leftContact.Normal, fingers + new Vector3(0f, 0.6f, 0f));
+        if (flat > 0f && along != Vector3.Zero)
+        {
+            leftFingers = Vector3.Lerp(fingers, along, flat);
+            leftBack = Vector3.Lerp(Vector3.Normalize(leftBack), leftContact.Normal, flat);
+            fingers = Vector3.Normalize(leftFingers);
+        }
+        var hand = wrist + fingers * MathUtil.Lerp(LeftHandReach, LeftPalmReach, flat);
+        depth = Depth(simulation, leftHandProbe, LeftReachFrom, hand, out _);
+        leftHandTarget -= Push(leftContact, depth, hand - LeftReachFrom, dt);
+    }
+
+    /// <summary>
+    /// How far a sphere moved from <paramref name="from"/> to <paramref name="to"/> (camera space) would end up in
+    /// walls or furniture, in meters along the way; negative: still that far from touching (looking ahead
+    /// ContactGive / 2 at most). Also the surface normal (camera space), zero without a hit.
+    /// </summary>
+    private float Depth(Simulation simulation, SphereColliderShape probe, Vector3 from, Vector3 to, out Vector3 normal)
+    {
+        normal = Vector3.Zero;
+        const float ahead = 0.5f * ContactGive;
+        var path = to - from;
+        var length = path.Length();
+        if (simulation == null || length < 1e-4f) return -ahead;
+        var reach = length + ahead;
+        var start = contactEyes + Vector3.Transform(from, contactView);
+        var end = start + Vector3.Transform(path * (reach / length), contactView);
+        var hit = simulation.ShapeSweep(probe, Matrix.Translation(start), Matrix.Translation(end), CollisionFilterGroups.DefaultFilter, ContactFilter);
+        if (!hit.Succeeded) return -ahead;
+        normal = Vector3.Normalize(Vector3.Transform(hit.Normal, Quaternion.Conjugate(contactView)));
+        return length - hit.HitFraction * reach;
+    }
+
+    /// <summary>
+    /// Soft contact: how far to pull a pose back that would be <paramref name="depth"/> meters in. Nothing until it
+    /// comes within ContactGive / 2 of the surface, then easing in (never less than the depth) to exactly the depth
+    /// from ContactGive / 2 in.
+    /// </summary>
+    private static float Give(float depth)
+    {
+        const float half = 0.5f * ContactGive;
+        if (depth >= half) return depth;
+        if (depth <= -half) return 0f;
+        return Square(depth + half) / (2f * ContactGive);
+    }
+
+    /// <summary>Smooths how far the resting hand would be in, and the surface normal; returns 0..1, how much the hand turns against the surface.</summary>
+    private static float Press(HandContact contact, float depth, Vector3 normal, float dt)
+    {
+        contact.Press.Update(Give(depth), PressRate, dt);
+        if (normal != Vector3.Zero)
+            contact.Normal = contact.Press.Value < 0.002f ? normal
+                : Vector3.Normalize(Vector3.Lerp(contact.Normal, normal, MathUtil.Clamp(dt * 12f, 0f, 1f)));
+        return MathUtil.SmoothStep(MathUtil.Clamp(contact.Press.Value / PressFull, 0f, 1f));
+    }
+
+    /// <summary>
+    /// Smooths how far the hand is pulled back for a pose <paramref name="depth"/> meters in (quickly in, slower back
+    /// out, never lagging more than ContactSlack behind); returns the offset for the hand target, back along <paramref name="arm"/>.
+    /// </summary>
+    private static Vector3 Push(HandContact contact, float depth, Vector3 arm, float dt)
+    {
+        var target = Give(depth);
+        contact.Push.Update(target, target > contact.Push.Value ? PushInRate : PushOutRate, dt);
+        contact.Push.AtLeast(Math.Max(target - ContactSlack, 0f));
+        var length = arm.Length();
+        if (length > 1e-4f) contact.Direction = arm / length;
+        return contact.Direction * contact.Push.Value;
+    }
+
+    /// <summary><paramref name="v"/> along the surface with the unit <paramref name="normal"/>, unit length; zero when (nearly) perpendicular to it.</summary>
+    private static Vector3 AlongSurface(Vector3 normal, Vector3 v)
+    {
+        v -= normal * Vector3.Dot(v, normal);
+        var length = v.Length();
+        return length > 1e-3f ? v / length : Vector3.Zero;
+    }
+
+    /// <summary>
+    /// How far the legs model stands behind the eyes: <see cref="BodyBackOffset"/>, less when the legs would reach
+    /// into something behind the player (smoothed; kept while dying).
+    /// </summary>
+    private float UpdateLegsBack(Quaternion yawRotation, float dt)
+    {
+        if (IsDead) return legsBack.Value;
+        var target = BodyBackOffset;
+        var simulation = this.GetSimulation();
+        if (simulation != null)
+        {
+            var reach = MathUtil.Lerp(LegsBackReach, LegsCrouchBackReach, crouchAmount);
+            var distance = BodyBackOffset + reach - LegsProbeRadius;
+            var start = body.Transform.Position + new Vector3(0f, LegsProbeHeight, 0f);
+            var end = start + Vector3.Transform(new Vector3(0f, 0f, distance), yawRotation);
+            var hit = simulation.ShapeSweep(legsProbe, Matrix.Translation(start), Matrix.Translation(end), CollisionFilterGroups.DefaultFilter, ContactFilter);
+            if (hit.Succeeded) target = hit.HitFraction * distance + LegsProbeRadius - reach;
+
+            // The view reaches past straight down by half the field of view minus what is left of the pitch; the front
+            // of the waist (from the pelvis bone as posed last frame, model space: +Z forward) has to stay behind that.
+            var transforms = bodyModelComponent.Skeleton?.NodeTransformations;
+            if (transforms != null && bodyHub >= 0)
+            {
+                var pelvis = transforms[bodyHub].Transform.Position * BodyScale;
+                var fov = MathUtil.DegreesToRadians(viewCamera?.VerticalFieldOfView ?? FieldOfView);
+                var pastDown = MathUtil.Clamp(0.5f * fov - pitch - MathUtil.PiOverTwo + MathUtil.DegreesToRadians(4f), 0f, 1.2f);
+                var waistDepth = Math.Max(eyeHeight - pelvis.Y - WaistAbovePelvis, 0f);
+                target = Math.Max(target, pelvis.Z + WaistFrontReach + waistDepth * (float)Math.Tan(pastDown));
+            }
+            target = MathUtil.Clamp(target, 0f, BodyBackOffset);
+        }
+        legsBack.Update(target, target < legsBack.Value ? PushInRate : PushOutRate, dt);
+        legsBack.AtMost(target + ContactSlack);
+        return legsBack.Value;
     }
 
     // ---------------- Flashlight grip ----------------
@@ -1331,6 +2011,20 @@ public class PlayerController : SyncScript
             Side = sign,
         };
         return chain.Collar < 0 || chain.Upper < 0 || chain.Fore < 0 || chain.Palm < 0 ? null : chain;
+    }
+
+    /// <summary>Leg bones of the body rig (the toe bone is optional); null when the rig does not have them.</summary>
+    private static LegChain FindLeg(Skeleton skeleton, string side, string sideName, float sign)
+    {
+        var chain = new LegChain
+        {
+            Thigh = FindNode(skeleton, $"CATRig{side}Leg1"),
+            Shin = FindNode(skeleton, $"CATRig{side}Leg2"),
+            Ankle = FindNode(skeleton, $"CATRig{side}LegAnkle"),
+            Toe = FindNode(skeleton, $"CATRigAnkle{sideName}"),
+            Side = sign,
+        };
+        return chain.Thigh < 0 || chain.Shin < 0 || chain.Ankle < 0 ? null : chain;
     }
 
     private static PlayingAnimation AddLayer(AnimationComponent component, AnimationClip clip, AnimationRepeatMode repeatMode, float weight)

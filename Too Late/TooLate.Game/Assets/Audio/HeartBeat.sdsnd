@@ -1,0 +1,7 @@
+!Sound
+Id: f222356a-5151-4b0e-b699-5a73f6934832
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/HeartBeat.ogg
+StreamFromDisk: false
+Spatialized: false

@@ -1,0 +1,7 @@
+!Sound
+Id: 0e28833c-c244-4331-aff7-7dc4f26b2cc8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FlickerBuzz.ogg
+StreamFromDisk: false
+Spatialized: true

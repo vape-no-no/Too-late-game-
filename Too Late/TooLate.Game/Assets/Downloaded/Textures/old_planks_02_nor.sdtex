@@ -1,0 +1,6 @@
+!Texture
+Id: 48e19565-ce0b-4dde-86b7-dc8841ece641
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/old_planks_02/old_planks_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

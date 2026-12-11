@@ -8,16 +8,20 @@ using Stride.Graphics;
 using Stride.Input;
 using Stride.Physics;
 using Stride.Rendering;
+using Stride.Rendering.Colors;
 using Stride.Rendering.Lights;
 
 namespace TooLate;
 
 /// <summary>
 /// Round flow. Put this on the Camera entity next to <see cref="PlayerController"/> and <see cref="Flashlight"/>.
+///  - Start Game asks for a difficulty: how long the flashlight lasts (<see cref="EasyBatteryTime"/>,
+///    <see cref="MediumBatteryTime"/>, <see cref="HardBatteryTime"/>). On Easy the battery glows softly near the end.
 ///  - Each round hides the battery at a random scene entity named "Battery Spot ...".
 ///  - When the flashlight dies the player has <see cref="DarkTimeLimit"/> seconds in the dark to find it (no timer is
 ///    shown), then dies (<see cref="PlayerController.Die"/>) and gets the "TOO LATE" screen.
 ///  - Look at the battery up close and press E to win; R restarts after a win or loss.
+///  - How to Play sends the player down the <see cref="TutorialHallway"/> to a battery on a table instead.
 /// </summary>
 public class GameManager : SyncScript
 {
@@ -37,6 +41,22 @@ public class GameManager : SyncScript
     /// nothing is left at <see cref="DarkTimeLimit"/>.
     /// </summary>
     public float VisionFadeStart { get; set; } = 5f;
+    /// <summary>
+    /// Seconds of flashlight on each difficulty (picked when a round is started); then <see cref="DarkTimeLimit"/>
+    /// seconds in the dark on all of them.
+    /// </summary>
+    public float EasyBatteryTime { get; set; } = 180f;
+    public float MediumBatteryTime { get; set; } = 75f;
+    public float HardBatteryTime { get; set; } = 60f;
+    /// <summary>Easy only: the battery starts to glow softly this many seconds before the flashlight dies.</summary>
+    public float EasyGlowTime { get; set; } = 25f;
+    /// <summary>Brightness of the Easy glow at full strength (once the light is out).</summary>
+    public float EasyGlowIntensity { get; set; } = 2f;
+    /// <summary>Reach (meters) of the Easy glow around the battery.</summary>
+    public float EasyGlowRadius { get; set; } = 1f;
+    public Color3 EasyGlowColor { get; set; } = new Color3(1f, 0.82f, 0.55f);
+    /// <summary>How much the flashlight flickers in the "How to play" hallway (it never runs down there), 0 to 1.</summary>
+    public float TutorialFlicker { get; set; } = 0.3f;
     /// <summary>Max distance from the eyes to the battery to pick it up (meters).</summary>
     public float PickupDistance { get; set; } = 2.4f;
     /// <summary>How far off-center (degrees) the view may be, on top of the battery's pickup size, to pick it up.</summary>
@@ -54,6 +74,18 @@ public class GameManager : SyncScript
     public float GlintIntensity { get; set; } = 0.6f;
     /// <summary>Reach (meters) of the glint light; kept tiny so it shines on the battery, not a pool of floor around it.</summary>
     public float GlintRadius { get; set; } = 0.06f;
+
+    /// <summary>Main menu backdrop: where the camera lies on the floor (the eyes, world position).</summary>
+    public Vector3 MenuCameraPosition { get; set; } = new Vector3(100f, 0.13f, -1f);
+    /// <summary>
+    /// Main menu backdrop camera angles in degrees: turn (X, yaw), look up/down (Y, pitch; negative looks down) and the
+    /// tilt of the view (Z, roll; positive leans the view to the left, like a head lying on the floor).
+    /// </summary>
+    public Vector3 MenuCameraAngles { get; set; } = new Vector3(0f, -3f, 14f);
+    /// <summary>Main menu backdrop: where the flashlight lies on the floor (its center, world position).</summary>
+    public Vector3 MenuFlashlightPosition { get; set; } = new Vector3(100.28f, 0.02f, -1.55f);
+    /// <summary>Main menu backdrop: turn of the flashlight on the floor in degrees (0 shines away from the camera, negative to the right).</summary>
+    public float MenuFlashlightYaw { get; set; } = -45f;
     /// <summary>
     /// Dev-only mod menu (F1 during a round): battery spot, battery time left and battery ESP. Untick to turn it off.
     /// To remove it for good: delete ModMenu.cs and EspMarker.cs, the "Mod menu" region at the end of this class, and
@@ -66,6 +98,7 @@ public class GameManager : SyncScript
         MainMenu, Playing, Paused,
         ModMenu, // Mod menu
         Dying, Won, Lost,
+        Tutorial, TutorialDone,
     }
 
     private const float EndFadeTime = 1.2f; // the end screens fade in over this many seconds
@@ -87,10 +120,17 @@ public class GameManager : SyncScript
     private float endTime;
     private float deathTime;
     private Entity lastSpot;
+    private Difficulty difficulty;
+
+    // "How to play": the hallway is built once at start; the player is sent there instead of the room.
+    private TutorialHallway hallway;
+    private Vector3 roomSpawn;
+    private bool inTutorial;
 
     private Entity battery;
     private StaticColliderComponent batteryCollider;
     private LightComponent glint;
+    private LightComponent easyGlow;
     private Vector3 batteryCenter;
     private float batteryRadius;
 
@@ -117,13 +157,22 @@ public class GameManager : SyncScript
         options = GameOptions.Load();
         options.Apply(this);
 
-        hud = new GameHud(Font, TitleFont ?? Font, FpsFont ?? Font);
-        menu = new GameMenu(Font, TitleFont ?? Font, options,
+        // Root assets of the package (not referenced by the scene): the main menu and game over titles.
+        var endTitleLayers = Content.Load<Texture>(EndTitleUrl);
+        var deathTitle = new FilamentTitle(GraphicsDevice, Game.GraphicsContext, endTitleLayers);
+        Content.Unload(endTitleLayers);
+        hud = new GameHud(Font, TitleFont ?? Font, deathTitle, FpsFont ?? Font);
+        var titleMask = Content.Load<Texture>(MenuTitleUrl);
+        var menuTitle = new MenuTitle(GraphicsDevice, Game.GraphicsContext, titleMask);
+        Content.Unload(titleMask);
+        menu = new GameMenu(Font, TitleFont ?? Font, menuTitle, options,
             onStart: BeginRound,
+            onHowToPlay: StartTutorial,
+            difficultyInfo: DifficultyInfo,
             onResume: Resume,
             onMainMenu: ShowMainMenu,
             onQuit: Quit,
-            optionsChanged: () => options.Apply(this));
+            optionsChanged: OptionsChanged);
         hud.AddOverlay(menu.Root);
         if (ModMenuEnabled) // Mod menu
         {
@@ -132,6 +181,11 @@ public class GameManager : SyncScript
         }
         Entity.Scene.Entities.Add(hud.Entity);
         deathEffects = new DeathEffects(SceneSystem.GraphicsCompositor?.Game, Entity.Get<CameraComponent>());
+        Entity.GetOrCreate<GameAudio>();
+
+        roomSpawn = player.SpawnPosition;
+        hallway = new TutorialHallway(Entity.Scene, Content, GraphicsDevice, Game.GraphicsContext);
+        ShowControls();
 
         var rootScene = SceneSystem.SceneInstance.RootScene;
         CollectSpots(rootScene);
@@ -158,12 +212,10 @@ public class GameManager : SyncScript
         switch (state)
         {
             case RoundState.MainMenu:
-                if (escape) menu.CloseSettings();
+                if (escape) menu.Back();
                 break;
             case RoundState.Paused:
-                if (!escape) break;
-                if (menu.Current == GameMenu.Screen.Settings) menu.CloseSettings();
-                else Resume();
+                if (escape && !menu.Back()) Resume();
                 break;
             case RoundState.Playing:
             {
@@ -172,7 +224,7 @@ public class GameManager : SyncScript
                     Pause();
                     break;
                 }
-                if (modMenu != null && Input.IsKeyPressed(ModMenu.ToggleKey)) // Mod menu
+                if (modMenu != null && Input.IsKeyPressed(options.Key(GameAction.ModMenu))) // Mod menu
                 {
                     OpenModMenu();
                     break;
@@ -193,12 +245,12 @@ public class GameManager : SyncScript
                 }
                 else darkTime = 0f; // the dark countdown restarts whenever the battery has charge again
 
-                // No prompt: showing one would give the battery's position away. E just works when aimed at it.
-                if (Input.IsKeyPressed(Keys.E) && CanTakeBattery()) Win();
+                // No prompt: showing one would give the battery's position away. The key just works when aimed at it.
+                if (Input.IsKeyPressed(options.Key(GameAction.PickUp)) && CanTakeBattery()) Win();
                 break;
             }
             case RoundState.ModMenu: // Mod menu
-                if (escape || Input.IsKeyPressed(ModMenu.ToggleKey)) CloseModMenu();
+                if (escape || Input.IsKeyPressed(options.Key(GameAction.ModMenu))) CloseModMenu();
                 break;
             case RoundState.Dying:
                 // Esc is ignored during the fall; the "TOO LATE" screen comes once the player has hit the floor.
@@ -209,59 +261,170 @@ public class GameManager : SyncScript
                     hud.ShowEnd(won: false, "The flashlight died, and the dark found you first.");
                 }
                 break;
+            case RoundState.Tutorial:
+                if (escape)
+                {
+                    Pause();
+                    break;
+                }
+                roundTime += dt;
+                hud.IntroOpacity = IntroOpacity(roundTime);
+                if (Input.IsKeyPressed(options.Key(GameAction.PickUp)) && CanTakeBattery()) FinishTutorial();
+                break;
+            case RoundState.TutorialDone:
+                if (escape) ShowMainMenu();
+                break;
             default: // Won, Lost
                 endTime += dt;
-                hud.EndOpacity = MathUtil.Clamp(endTime / EndFadeTime, 0f, 1f);
-                if (Input.IsKeyPressed(Keys.R)) BeginRound();
+                hud.UpdateEnd(MathUtil.Clamp(endTime / EndFadeTime, 0f, 1f), dt);
+                if (Input.IsKeyPressed(options.Key(GameAction.Restart))) BeginRound();
                 else if (escape) ShowMainMenu();
                 break;
         }
 
-        menu.Update(Input);
+        if (state == RoundState.MainMenu) PlaceMenuView((float)Game.UpdateTime.Total.TotalSeconds);
+        menu.Update(Input, dt);
+        if (inTutorial) hallway.Update(dt);
         modMenu?.Update(Input, roundActive: state is RoundState.Playing or RoundState.ModMenu); // Mod menu
         UpdateFpsCounter();
         UpdateGlint();
+        UpdateEasyGlow();
         UpdateVision(dt);
         hud.SetBattery(flashlight.BatteryFraction, (float)Game.UpdateTime.Total.TotalSeconds);
+        GameAudio.Paused = state is RoundState.Paused or RoundState.ModMenu;
     }
 
     // =====================================================================
+    /// <summary>A round in the room at the difficulty picked in the menu (also R after a round ends).</summary>
     private void BeginRound()
     {
+        difficulty = options.Difficulty;
+        flashlight.BatteryDuration = BatteryTime(difficulty);
+        StartLevel(RoundState.Playing, roomSpawn, RoundIntro);
+        flashlight.Draining = true;
+        HideBattery();
+    }
+
+    /// <summary>
+    /// "How to play": the player walks down the tutorial hallway to the battery on the table under the LED sign. The
+    /// flashlight flickers a little but never runs down, so there is no dark and no death; taking the battery ends it.
+    /// </summary>
+    private void StartTutorial()
+    {
+        StartLevel(RoundState.Tutorial, hallway.SpawnPosition, TutorialIntro);
+        flashlight.Draining = false;
+        flashlight.ExtraFlicker = TutorialFlicker;
+        SpawnBattery(hallway.BatteryPosition, hallway.BatteryRotation);
+    }
+
+    /// <summary>Puts the player at <paramref name="spawn"/> with a full flashlight in hand and shows the round HUD.</summary>
+    private void StartLevel(RoundState newState, Vector3 spawn, string intro)
+    {
+        inTutorial = newState == RoundState.Tutorial;
+        player.SpawnPosition = spawn;
         player.Respawn();
         player.InputEnabled = true;
         player.MouseCaptured = true;
+        flashlight.ExtraFlicker = 0f;
+        flashlight.TakeFromFloor();
         flashlight.Recharge();
-        flashlight.Draining = true;
 
-        state = RoundState.Playing;
+        state = newState;
         roundTime = 0f;
         darkTime = 0f;
         endTime = 0f;
-
-        SpawnBattery();
 
         menu.Show(GameMenu.Screen.None);
         hud.HideEnd();
         hud.BatteryVisible = true;
         hud.CrosshairVisible = true;
+        hud.IntroTitle = intro;
         hud.IntroOpacity = 1f;
     }
 
-    /// <summary>Main menu: abandons any round; nothing drains or counts and the cursor is free.</summary>
+    /// <summary>The tutorial's battery was taken: the "Nice job" screen, with the way back to the main menu.</summary>
+    private void FinishTutorial()
+    {
+        state = RoundState.TutorialDone;
+        RemoveBattery();
+        player.InputEnabled = false;
+        player.MouseCaptured = false;
+        HideRoundHud();
+        hud.BatteryVisible = false;
+        menu.Show(GameMenu.Screen.TutorialDone);
+    }
+
+    private float BatteryTime(Difficulty level) => level switch
+    {
+        Difficulty.Easy => EasyBatteryTime,
+        Difficulty.Hard => HardBatteryTime,
+        _ => MediumBatteryTime,
+    };
+
+    /// <summary>The line under a difficulty's button in the menu.</summary>
+    private string DifficultyInfo(Difficulty level) => level == Difficulty.Easy
+        ? $"{GameHud.FormatTime(EasyBatteryTime)} of light. The battery glows softly near the end."
+        : $"{GameHud.FormatTime(BatteryTime(level))} of light.";
+
+    /// <summary>A setting changed in the menus: apply it, and show the current keys where the game names them.</summary>
+    private void OptionsChanged()
+    {
+        options.Apply(this);
+        ShowControls();
+    }
+
+    /// <summary>The current keys in the HUD hints and on the tutorial's LED sign.</summary>
+    private void ShowControls()
+    {
+        hud.SetControls(Controls.HintLine(options), Controls.KeyName(options.Key(GameAction.Restart)));
+        hallway.SetPickUpKey(Controls.KeyName(options.Key(GameAction.PickUp)));
+    }
+
+    /// <summary>
+    /// Main menu: abandons any round; nothing drains or counts and the cursor is free. Behind it the camera lies on the
+    /// floor in the middle of the room, looking at the flashlight flickering on the floor (<see cref="PlaceMenuView"/>).
+    /// </summary>
     private void ShowMainMenu()
     {
         state = RoundState.MainMenu;
-        flashlight.Draining = false;
-        flashlight.Recharge();
+        inTutorial = false;
+        flashlight.ExtraFlicker = 0f;
+        player.SpawnPosition = roomSpawn;
+        player.Respawn(); // up again and out of the backdrop's view (behind the camera)
         player.InputEnabled = false;
         player.MouseCaptured = false;
+        flashlight.Draining = false;
+        flashlight.Recharge();
         RemoveBattery();
 
         hud.HideEnd();
         hud.BatteryVisible = false;
         HideRoundHud();
         menu.Show(GameMenu.Screen.Main);
+        PlaceMenuView((float)Game.UpdateTime.Total.TotalSeconds);
+    }
+
+    private const string EndTitleUrl = "UI/EndTitle";
+    private const string MenuTitleUrl = "UI/MenuTitle";
+    private const string RoundIntro = "Find a hidden battery around the room before your flashlight goes out";
+    private const string TutorialIntro = "How to play: walk to the end of the hallway and grab the battery";
+
+    /// <summary>
+    /// The main menu backdrop: the flashlight on the floor and the camera lying next to it, tilted, breathing slowly.
+    /// Runs after PlayerController has placed the camera this frame, so this pose wins.
+    /// </summary>
+    private void PlaceMenuView(float time)
+    {
+        if (!flashlight.IsOnFloor)
+            flashlight.LayOnFloor(MenuFlashlightPosition, Quaternion.RotationY(MathUtil.DegreesToRadians(MenuFlashlightYaw)));
+
+        var breath = MathF.Sin(time * 1.3f);
+        var angles = MenuCameraAngles;
+        Entity.Transform.Position = MenuCameraPosition + new Vector3(0f, 0.004f * breath, 0f);
+        Entity.Transform.Rotation = Quaternion.RotationYawPitchRoll(
+            MathUtil.DegreesToRadians(angles.X),
+            MathUtil.DegreesToRadians(angles.Y + 0.4f * breath),
+            MathUtil.DegreesToRadians(angles.Z));
     }
 
     private void Pause()
@@ -277,8 +440,8 @@ public class GameManager : SyncScript
 
     private void Resume()
     {
-        state = RoundState.Playing;
-        flashlight.Draining = true;
+        state = inTutorial ? RoundState.Tutorial : RoundState.Playing;
+        flashlight.Draining = !inTutorial;
         player.InputEnabled = true;
         player.MouseCaptured = true;
         hud.CrosshairVisible = true;
@@ -391,10 +554,9 @@ public class GameManager : SyncScript
         foreach (var child in entity.Transform.Children) CollectSpots(child.Entity);
     }
 
-    private void SpawnBattery()
+    /// <summary>Hides the round's battery at a random battery spot, never the same one twice in a row.</summary>
+    private void HideBattery()
     {
-        RemoveBattery();
-
         Vector3 position;
         var rotation = Quaternion.Identity;
         if (spots.Count > 0)
@@ -417,10 +579,16 @@ public class GameManager : SyncScript
         {
             position = player.SpawnPosition;
         }
+        SpawnBattery(position, Quaternion.RotationY((float)random.NextDouble() * MathUtil.TwoPi) * rotation);
+    }
 
+    /// <summary>Puts the battery at <paramref name="position"/> (its bottom center), replacing the current one.</summary>
+    private void SpawnBattery(Vector3 position, Quaternion rotation)
+    {
+        RemoveBattery();
         battery = new Entity("Battery");
         battery.Transform.Position = position;
-        battery.Transform.Rotation = Quaternion.RotationY((float)random.NextDouble() * MathUtil.TwoPi) * rotation;
+        battery.Transform.Rotation = rotation;
         battery.Add(new ModelComponent(BatteryModel));
 
         // Invisible trigger box (not smaller than PickupBoxSize) used to aim at the battery and test line of sight.
@@ -440,6 +608,22 @@ public class GameManager : SyncScript
         glintEntity.Add(glint);
         battery.AddChild(glintEntity);
 
+        // Easy: a soft glow around the battery as the light runs out (UpdateEasyGlow), to help find it in time. Just
+        // above it (world up, whichever way the battery lies), so the battery itself catches the light too.
+        if (!inTutorial && difficulty == Difficulty.Easy)
+        {
+            var above = Vector3.Transform(new Vector3(0f, 0.08f, 0f), Quaternion.Invert(rotation));
+            var glowEntity = new Entity("Battery Easy Glow") { Transform = { Position = localCenter + above } };
+            easyGlow = new LightComponent
+            {
+                Type = new LightPoint { Radius = EasyGlowRadius, Color = new ColorRgbProvider(EasyGlowColor) },
+                Intensity = 0f,
+                Enabled = false,
+            };
+            glowEntity.Add(easyGlow);
+            battery.AddChild(glowEntity);
+        }
+
         Entity.Scene.Entities.Add(battery);
         battery.Transform.UpdateWorldMatrix();
         batteryCenter = Vector3.TransformCoordinate(localCenter, battery.Transform.WorldMatrix);
@@ -452,6 +636,7 @@ public class GameManager : SyncScript
         battery = null;
         batteryCollider = null;
         glint = null;
+        easyGlow = null;
     }
 
     #region Mod menu (dev only)
@@ -467,7 +652,7 @@ public class GameManager : SyncScript
     /// <summary>Hides the current battery again: at <see cref="ForcedSpot"/>, or at a new random spot when unset.</summary>
     internal void RespawnBattery()
     {
-        if (battery != null) SpawnBattery();
+        if (battery != null) HideBattery();
     }
 
     /// <summary>Starts the dying process over: the battery dies right now and the round resumes, so the whole death can be watched.</summary>
@@ -485,7 +670,7 @@ public class GameManager : SyncScript
         Pause();
         menu.Show(GameMenu.Screen.None);
         state = RoundState.ModMenu;
-        modMenu.Open();
+        modMenu.Open(options.Key(GameAction.ModMenu));
     }
 
     private void CloseModMenu()
@@ -537,7 +722,7 @@ public class GameManager : SyncScript
         if (glint == null) return;
 
         var strength = 0f;
-        if (state == RoundState.Playing && !flashlight.IsDepleted)
+        if (state is RoundState.Playing or RoundState.Tutorial && !flashlight.IsDepleted) // the battery is lit
         {
             var toBattery = batteryCenter - player.EyePosition;
             var distance = toBattery.Length();
@@ -554,5 +739,19 @@ public class GameManager : SyncScript
         }
         glint.Enabled = strength > 0.01f;
         glint.Intensity = GlintIntensity * strength;
+    }
+
+    /// <summary>
+    /// Easy: from <see cref="EasyGlowTime"/> seconds before the light dies the battery glows, faint at first and slowly
+    /// breathing, at full strength once the light is out.
+    /// </summary>
+    private void UpdateEasyGlow()
+    {
+        if (easyGlow == null) return;
+        var t = EasyGlowTime > 0f ? 1f - flashlight.BatteryRemaining / EasyGlowTime : 1f;
+        var strength = MathUtil.SmoothStep(MathUtil.Clamp(t, 0f, 1f));
+        var breath = 0.75f + 0.25f * MathF.Sin((float)Game.UpdateTime.Total.TotalSeconds * 2.2f);
+        easyGlow.Enabled = strength > 0.001f;
+        easyGlow.Intensity = EasyGlowIntensity * strength * breath;
     }
 }

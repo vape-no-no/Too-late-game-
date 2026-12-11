@@ -25,7 +25,7 @@ public class Flashlight : SyncScript
 {
     // ---------------- Battery ----------------
     /// <summary>Seconds of light a full battery gives.</summary>
-    public float BatteryDuration { get; set; } = 180f;
+    public float BatteryDuration { get; set; } = 75f;
     /// <summary>How much dimmer the light is right before the battery dies (0 = no dimming, 1 = fades to black).</summary>
     public float LowBatteryDimming { get; set; } = 0.4f;
     /// <summary>The light starts to flicker when this many seconds of battery are left.</summary>
@@ -80,6 +80,14 @@ public class Flashlight : SyncScript
     /// <summary>Speed (m/s) the dropped flashlight is tossed forward with, on top of the hand's motion, so it lands in front of the face.</summary>
     public float DropToss { get; set; } = 0.7f;
 
+    // ---------------- On the floor (main menu) ----------------
+    /// <summary>Brightness (fraction of <see cref="Intensity"/>) of the flashlight lying on the floor behind the main menu.</summary>
+    public float FloorIntensity { get; set; } = 0.55f;
+    /// <summary>How hard it flickers lying on the floor, 0 (steady) to 1 (about to die).</summary>
+    public float FloorFlicker { get; set; } = 0.85f;
+    /// <summary>Brightness of the light spilling around the lens onto the flashlight and the floor next to it.</summary>
+    public float FloorFillIntensity { get; set; } = 0.35f;
+
     // ---------------- Light shafts ----------------
     /// <summary>Volumetric light shafts: a faint hint of dust in the beam.</summary>
     public bool LightShafts { get; set; } = true;
@@ -122,11 +130,20 @@ public class Flashlight : SyncScript
     [DataMemberIgnore]
     public bool Draining { get; set; } = true;
     /// <summary>
+    /// Flicker of a light that is not running down (the "How to play" hallway): 0 = steady, up to 1 = like the last
+    /// seconds of the battery. Only while the battery has more than <see cref="FlickerTime"/> left.
+    /// </summary>
+    [DataMemberIgnore]
+    public float ExtraFlicker { get; set; }
+    /// <summary>
     /// How much of the dark-adjusted vision is left after the light died, 1 (all) to 0 (nothing): GameManager lowers
     /// it as the time in the dark runs out, so it gets harder and harder to see.
     /// </summary>
     [DataMemberIgnore]
     public float VisionScale { get; set; } = 1f;
+    /// <summary>True while it lies on the floor for the main menu (<see cref="LayOnFloor"/>).</summary>
+    [DataMemberIgnore]
+    public bool IsOnFloor => onFloor;
 
     /// <summary>
     /// Graphics quality (Settings menu): flashlight shadow resolution and softness, light shafts and ambient occlusion.
@@ -174,6 +191,9 @@ public class Flashlight : SyncScript
     private float burstTimer;
     private float burstStepTimer;
     private float burstLevel = 1f;
+    // This frame's flicker for GameAudio: how far a burst has dropped the light, and how unsteady the light is.
+    private float flickerCrackle;
+    private float flickerUnsteadiness;
 
     // Dropped (death)
     private bool dropped;
@@ -182,6 +202,9 @@ public class Flashlight : SyncScript
     private Entity head;
     private Vector3 lastHeldPosition;
     private Vector3 heldVelocity;
+
+    // On the floor (main menu)
+    private bool onFloor;
 
     public Flashlight()
     {
@@ -245,13 +268,14 @@ public class Flashlight : SyncScript
         }
         flashlight.AddChild(lightEntity);
 
-        // Faint short-range bounce light so the hand and the flashlight are not pitch black.
+        // Faint short-range bounce light so the hand and the flashlight are not pitch black. It sits above the body,
+        // behind the lens, so it stays out of a wall the flashlight is pressed against.
         handFill = new LightComponent
         {
             Type = new LightPoint { Color = new ColorRgbProvider(LightColor), Radius = 0.5f },
             Intensity = HandFillIntensity,
         };
-        var fillEntity = new Entity("Flashlight Hand Fill") { Transform = { Position = new Vector3(0f, 0.12f, -0.25f) } };
+        var fillEntity = new Entity("Flashlight Hand Fill") { Transform = { Position = new Vector3(0f, 0.1f, -0.06f) } };
         fillEntity.Add(handFill);
         flashlight.AddChild(fillEntity);
 
@@ -280,15 +304,19 @@ public class Flashlight : SyncScript
         if (Draining && BatteryRemaining > 0f)
             BatteryRemaining = MathUtil.Clamp(BatteryRemaining - dt, 0f, BatteryDuration);
 
-        if (player.HandReleased && !dropped) Drop();
-        else if (!player.HandReleased && dropped) PickUp();
+        if (!onFloor)
+        {
+            if (player.HandReleased && !dropped) Drop();
+            else if (!player.HandReleased && dropped) PickUp();
+        }
 
         if (dropped)
         {
             dropTime += dt;
             head.Transform.Position = player.EyePosition;
+            GameAudio.FlashlightMotion(dropBody.LinearVelocity, dropBody.AngularVelocity, dropTime <= dt, dt);
         }
-        else
+        else if (!onFloor)
         {
             PlaceFlashlight();
             // The hand's speed, handed on to the flashlight when it is dropped.
@@ -307,6 +335,29 @@ public class Flashlight : SyncScript
         burstLevel = 1f;
         darkTime = 0f;
         if (dropped && !player.HandReleased) PickUp();
+    }
+
+    /// <summary>
+    /// Main-menu backdrop: the flashlight lies still on the floor at this pose (the lens along -Z of
+    /// <paramref name="rotation"/>), on and flickering hard, instead of being held. <see cref="TakeFromFloor"/> puts it
+    /// back in the hand.
+    /// </summary>
+    public void LayOnFloor(Vector3 position, Quaternion rotation)
+    {
+        if (flashlight == null) return; // not started yet; asked again next frame
+        if (dropped) ReleaseDropBody();
+        onFloor = true;
+        burstTimer = 0f;
+        flashlight.Transform.Position = position;
+        flashlight.Transform.Rotation = rotation;
+    }
+
+    /// <summary>Back in the hand after <see cref="LayOnFloor"/>.</summary>
+    public void TakeFromFloor()
+    {
+        if (!onFloor) return;
+        onFloor = false;
+        BackInHand();
     }
 
     /// <summary>
@@ -371,14 +422,24 @@ public class Flashlight : SyncScript
     /// <summary>Back in the hand (the player is up again).</summary>
     private void PickUp()
     {
+        ReleaseDropBody();
+        BackInHand();
+    }
+
+    /// <summary>Removes the physics body and the head sphere of the dropped flashlight.</summary>
+    private void ReleaseDropBody()
+    {
         dropped = false;
         flashlight.Components.Remove(dropBody);
         dropBody = null;
         head.Scene = null;
         head = null;
+    }
+
+    private void BackInHand()
+    {
         burstTimer = 0f;
         burstLevel = 1f;
-
         PlaceFlashlight();
         lastHeldPosition = flashlight.Transform.Position;
         heldVelocity = Vector3.Zero;
@@ -417,17 +478,17 @@ public class Flashlight : SyncScript
 
     /// <summary>
     /// Puts the flashlight in the right hand: position and orientation come from the hand anchor, whose -Z axis
-    /// PlayerController keeps aimed at the point the player looks at, so the barrel rests in the hand.
-    /// Scripts run before the transform and animation processors, so the anchor's WorldMatrix is from the
-    /// last frame. Using it directly would make the flashlight trail behind when turning. Instead the anchor
-    /// pose is taken relative to the arms (both from the same frame, so they match) and put back on the
-    /// arms' transform for this frame, which PlayerController has already set.
+    /// PlayerController keeps aimed at the point the player looks at (tilted where the flashlight presses against
+    /// something), so the barrel rests in the hand. Scripts run before the transform and animation processors, so the
+    /// anchor's WorldMatrix is from the last frame; using it would make the flashlight trail behind the hand. Instead
+    /// PlayerController's pose of the anchor relative to the arms for this frame is put on the arms' transform for
+    /// this frame, which PlayerController has already set.
     /// </summary>
     private void PlaceFlashlight()
     {
         var anchor = player.RightHandAnchor;
         var arms = anchor?.GetParent();
-        if (arms != null && TryGetAnchorPose(anchor, arms, out var anchorPose))
+        if (arms != null && TryGetAnchorPose(arms, out var anchorPose))
         {
             anchorPose.Decompose(out _, out Quaternion rotation, out var position);
             flashlight.Transform.Position = position + Vector3.Transform(HandOffset, rotation);
@@ -446,16 +507,10 @@ public class Flashlight : SyncScript
         flashlight.Transform.Rotation = LookRotation(Vector3.Normalize(aimPoint - grip), up);
     }
 
-    private static bool TryGetAnchorPose(Entity anchor, Entity arms, out Matrix pose)
+    private bool TryGetAnchorPose(Entity arms, out Matrix pose)
     {
         pose = default;
-        var armsWorldLastFrame = arms.Transform.WorldMatrix;
-        var anchorWorldLastFrame = anchor.Transform.WorldMatrix;
-        if (anchorWorldLastFrame.TranslationVector == Vector3.Zero || Math.Abs(armsWorldLastFrame.Determinant()) < 1e-9f)
-            return false; // not drawn yet
-
-        Matrix.Invert(ref armsWorldLastFrame, out var invArms);
-        var anchorInArms = anchorWorldLastFrame * invArms;
+        if (!player.TryGetRightHandAnchorPose(out var anchorInArms)) return false; // not posed yet
 
         // The arms entity is a root entity, so its local matrix is its world matrix for this frame.
         arms.Transform.UpdateLocalMatrix();
@@ -479,17 +534,23 @@ public class Flashlight : SyncScript
     private void UpdateLight(float dt)
     {
         time += dt;
-        var level = dropped ? DroppedLevel(dt) : IsDepleted ? 0f : BatteryLevel(dt);
+        flickerCrackle = flickerUnsteadiness = 0f;
+        float level;
+        if (dropped) level = DroppedLevel(dt);
+        else if (onFloor) level = FloorIntensity * Flicker(FloorFlicker, dt);
+        else level = IsDepleted ? 0f : BatteryLevel(dt);
+        var inHand = !dropped && !onFloor;
+        GameAudio.FlashlightUpdate(flashlight.Transform.Position, flickerCrackle, flickerUnsteadiness);
 
         light.Enabled = level > 0.001f;
         light.Intensity = Intensity * level;
-        handFill.Enabled = light.Enabled && !dropped;
-        handFill.Intensity = HandFillIntensity * level;
-        // No dust shafts once dropped: their volume then cuts through the floor and walls, which renders black squares.
-        if (lightShaft != null) lightShaft.Enabled = light.Enabled && lightShaftsAllowed && !dropped;
+        handFill.Enabled = light.Enabled && (inHand || onFloor);
+        handFill.Intensity = (onFloor ? FloorFillIntensity : HandFillIntensity) * level;
+        // No dust shafts out of the hand: their volume then cuts through the floor and walls, which renders black squares.
+        if (lightShaft != null) lightShaft.Enabled = light.Enabled && lightShaftsAllowed && inHand;
 
-        // The light warms up (yellows) as the battery empties.
-        var drained = dropped ? 1f : 1f - BatteryFraction;
+        // The light warms up (yellows) as the battery empties; out of the hand it is a dying light.
+        var drained = inHand ? 1f - BatteryFraction : 1f;
         lightColor.Value = Color3.Lerp(LightColor, LowBatteryColor, MathUtil.Clamp(drained * drained, 0f, 1f));
 
         lensMaterial?.Passes[0].Parameters.Set(MaterialKeys.EmissiveIntensity, LensGlow * level);
@@ -534,7 +595,7 @@ public class Flashlight : SyncScript
         if (lightShaft != null)
         {
             lightShaft.SampleCount = level == QualityLevel.Max ? LightShaftSamples : Math.Max(8, LightShaftSamples / 2);
-            lightShaft.Enabled = light.Enabled && lightShaftsAllowed && !dropped;
+            lightShaft.Enabled = light.Enabled && lightShaftsAllowed && !dropped && !onFloor;
         }
 
         // Screen effects of the game's forward renderer.
@@ -573,6 +634,7 @@ public class Flashlight : SyncScript
 
         if (FlickerTime <= 0f || BatteryRemaining > FlickerTime)
         {
+            if (ExtraFlicker > 0f) return level * Flicker(ExtraFlicker, dt);
             burstTimer = 0f;
             return level;
         }
@@ -616,6 +678,8 @@ public class Flashlight : SyncScript
             }
             burstLevel = 1f;
         }
+        flickerCrackle = 1f - burstLevel;
+        flickerUnsteadiness = t;
         return level * burstLevel;
     }
 

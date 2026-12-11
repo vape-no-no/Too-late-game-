@@ -1,0 +1,12 @@
+!Texture
+Id: 70cf3ed8-069d-4a18-af6a-d5e4483a31b6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/Titles/EndTitle.png
+IsCompressed: false
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    Alpha: None
+    PremultiplyAlpha: false
+GenerateMipmaps: false
+IsStreamable: false

@@ -1,0 +1,8 @@
+!Texture
+Id: d03d39b0-c3c4-4bf1-a07e-8e8f125ce3a7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rusty_metal_05/rusty_metal_05_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

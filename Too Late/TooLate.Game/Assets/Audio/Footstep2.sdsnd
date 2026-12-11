@@ -1,0 +1,7 @@
+!Sound
+Id: ef90e8c7-c78b-497c-adb1-4e3b5ac23b1e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Footstep2.ogg
+StreamFromDisk: false
+Spatialized: false

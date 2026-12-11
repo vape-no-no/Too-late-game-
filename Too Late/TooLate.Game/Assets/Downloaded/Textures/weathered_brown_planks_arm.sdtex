@@ -1,0 +1,8 @@
+!Texture
+Id: 009d88aa-be92-4e5a-8647-eead5951867a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/weathered_brown_planks/weathered_brown_planks_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Sound
+Id: 96c4e8be-ff24-4ef3-b63c-46456c0a3532
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Land3.ogg
+StreamFromDisk: false
+Spatialized: false

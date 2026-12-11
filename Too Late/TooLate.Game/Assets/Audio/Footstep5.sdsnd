@@ -1,0 +1,7 @@
+!Sound
+Id: 3b48385b-b8e4-4988-a00d-e0ee4a03f990
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Footstep5.ogg
+StreamFromDisk: false
+Spatialized: false

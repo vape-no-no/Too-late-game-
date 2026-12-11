@@ -1,0 +1,7 @@
+!Sound
+Id: bd856544-42f0-4c9e-8766-2c527a07bcc6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/UiHover.ogg
+StreamFromDisk: false
+Spatialized: false

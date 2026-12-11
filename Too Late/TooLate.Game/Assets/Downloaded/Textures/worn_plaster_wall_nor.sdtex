@@ -1,0 +1,6 @@
+!Texture
+Id: 52ec9b08-e4f3-4d5e-aa14-53ce7fca7087
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/worn_plaster_wall/worn_plaster_wall_nor_gl_2k.jpg
+Type: !NormalMapTextureType {}

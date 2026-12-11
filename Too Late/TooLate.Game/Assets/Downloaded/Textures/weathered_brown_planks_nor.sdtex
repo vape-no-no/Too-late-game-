@@ -1,0 +1,6 @@
+!Texture
+Id: b3a15c50-8913-4f91-8df7-450eeac8d01d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/weathered_brown_planks/weathered_brown_planks_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

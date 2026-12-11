@@ -1,0 +1,6 @@
+!Texture
+Id: c5ef8b3e-25f3-4e53-a4e9-50a139bd41c9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/oriented_strand_board/oriented_strand_board_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

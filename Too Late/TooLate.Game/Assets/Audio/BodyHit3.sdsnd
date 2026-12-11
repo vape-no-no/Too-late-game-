@@ -1,0 +1,7 @@
+!Sound
+Id: 4c367300-f717-4938-a361-4c92973fd825
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/BodyHit3.ogg
+StreamFromDisk: false
+Spatialized: false

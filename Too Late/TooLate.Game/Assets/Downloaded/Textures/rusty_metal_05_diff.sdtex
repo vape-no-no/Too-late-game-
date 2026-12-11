@@ -1,0 +1,7 @@
+!Texture
+Id: 4465704c-ad9f-4ed6-87e2-989714ce6db3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rusty_metal_05/rusty_metal_05_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

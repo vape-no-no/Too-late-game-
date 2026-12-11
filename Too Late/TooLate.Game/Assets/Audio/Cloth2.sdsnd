@@ -1,0 +1,7 @@
+!Sound
+Id: e51f871e-09cd-4f0e-9f0f-b2f65058c41a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Cloth2.ogg
+StreamFromDisk: false
+Spatialized: false

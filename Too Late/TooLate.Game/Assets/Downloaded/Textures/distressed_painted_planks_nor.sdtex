@@ -1,0 +1,6 @@
+!Texture
+Id: 5305d737-888d-4dec-88b4-96eae43e514d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/distressed_painted_planks/distressed_painted_planks_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

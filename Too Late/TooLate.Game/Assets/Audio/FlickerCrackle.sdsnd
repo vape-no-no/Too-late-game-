@@ -1,0 +1,7 @@
+!Sound
+Id: f4ea227b-0395-409e-8700-d8a09afad75b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FlickerCrackle.ogg
+StreamFromDisk: false
+Spatialized: true

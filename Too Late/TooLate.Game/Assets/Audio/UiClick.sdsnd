@@ -1,0 +1,7 @@
+!Sound
+Id: a93474af-0a45-4719-bfbe-c8483db93334
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/UiClick.ogg
+StreamFromDisk: false
+Spatialized: false

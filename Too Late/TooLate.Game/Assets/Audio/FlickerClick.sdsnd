@@ -1,0 +1,7 @@
+!Sound
+Id: 447ddfd9-2098-46c0-9c75-9fe1017f161a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FlickerClick.ogg
+StreamFromDisk: false
+Spatialized: true

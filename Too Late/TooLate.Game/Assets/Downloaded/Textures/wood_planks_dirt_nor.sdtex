@@ -1,0 +1,6 @@
+!Texture
+Id: 78433e52-8d5a-400a-bff5-881664b5f760
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_planks_dirt/wood_planks_dirt_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

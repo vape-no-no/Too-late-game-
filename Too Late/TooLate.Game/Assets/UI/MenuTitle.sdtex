@@ -1,0 +1,9 @@
+!Texture
+Id: a70c0236-3831-40c1-a65d-03d2a4235303
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/Titles/MenuTitle.png
+IsCompressed: false
+GenerateMipmaps: false
+Type: !GrayscaleTextureType {}
+IsStreamable: false

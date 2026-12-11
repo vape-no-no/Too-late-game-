@@ -35,11 +35,15 @@ internal sealed class GameHud
     private readonly Grid root;
     private readonly Border crosshair;
     private readonly StackPanel introPanel;
+    private readonly TextBlock introTitle;
+    private readonly TextBlock introControls;
 
     private readonly Border endScreen;
     private readonly TextBlock endTitle;
     private readonly TextBlock endSubtitle;
+    private readonly TextBlock endHint;
     private readonly TextBlock fpsText;
+    private readonly FilamentTitle deathTitle;
 
     // Last values pushed to the UI, so per-frame calls only touch elements (and invalidate layout) on real changes.
     private float shownFill = -1f;
@@ -51,8 +55,10 @@ internal sealed class GameHud
     /// <summary>Entity holding the UI; add it to the scene.</summary>
     public Entity Entity { get; }
 
-    public GameHud(SpriteFont font, SpriteFont titleFont, SpriteFont fpsFont)
+    /// <param name="deathTitle">The "TOO LATE" title of the game over screen.</param>
+    public GameHud(SpriteFont font, SpriteFont titleFont, FilamentTitle deathTitle, SpriteFont fpsFont)
     {
+        this.deathTitle = deathTitle;
         // ---- Battery icon (bottom left): body with a charge bar, plus the + terminal nub ----
         iconFill = new Border
         {
@@ -98,9 +104,9 @@ internal sealed class GameHud
         };
 
         // ---- Round intro (top center, fades out) ----
-        var introTitle = Text(titleFont, "Find a hidden battery around the room before your flashlight goes out", 34, Bone);
+        introTitle = Text(titleFont, "", 34, Bone);
         introTitle.HorizontalAlignment = HorizontalAlignment.Center;
-        var introControls = Text(font, "WASD to walk around   Shift to run   E to pick up the battery", 15, Dim);
+        introControls = Text(font, "", 15, Dim);
         introControls.HorizontalAlignment = HorizontalAlignment.Center;
         introControls.Margin = new Thickness(0, 10, 0, 0);
         introPanel = new StackPanel
@@ -113,12 +119,13 @@ internal sealed class GameHud
         };
 
         // ---- End screens (opaque: the UI is blended before tonemapping, so see-through black can't hide the beam) ----
-        endTitle = Text(titleFont, "TOO LATE", 120, Blood);
+        endTitle = Text(titleFont, "You found the battery!", 64, Bone);
         endTitle.HorizontalAlignment = HorizontalAlignment.Center;
+        deathTitle.Element.Margin = new Thickness(0, 0, 0, 24); // its layout slot is just the letters, no line spacing
         endSubtitle = Text(font, "", 26, Bone);
         endSubtitle.HorizontalAlignment = HorizontalAlignment.Center;
         endSubtitle.Margin = new Thickness(0, 6, 0, 0);
-        var endHint = Text(font, "Press R to start another round", 22, Dim);
+        endHint = Text(font, "", 22, Dim);
         endHint.HorizontalAlignment = HorizontalAlignment.Center;
         endHint.Margin = new Thickness(0, 56, 0, 0);
         endScreen = new Border
@@ -130,7 +137,7 @@ internal sealed class GameHud
                 Orientation = Orientation.Vertical,
                 HorizontalAlignment = HorizontalAlignment.Center,
                 VerticalAlignment = VerticalAlignment.Center,
-                Children = { endTitle, endSubtitle, endHint },
+                Children = { endTitle, deathTitle.Element, endSubtitle, endHint },
             },
         };
 
@@ -232,19 +239,27 @@ internal sealed class GameHud
         }
     }
 
+    /// <summary>The intro's big line: the round's goal (or the tutorial's).</summary>
+    public string IntroTitle
+    {
+        set => introTitle.Text = value;
+    }
+
     public void ShowEnd(bool won, string subtitle)
     {
-        endTitle.Text = won ? "You found the battery!" : "TOO LATE";
-        endTitle.TextSize = won ? 64 : 130;
-        endTitle.TextColor = won ? Bone : Blood;
+        SetVisibility(endTitle, won ? Visibility.Visible : Visibility.Collapsed);
+        SetVisibility(deathTitle.Element, won ? Visibility.Collapsed : Visibility.Visible);
+        if (!won) deathTitle.Restart();
         endSubtitle.Text = subtitle;
         endScreen.Opacity = 0f;
         endScreen.Visibility = Visibility.Visible;
     }
 
-    public float EndOpacity
+    /// <summary>Fades the end screen in (<paramref name="opacity"/> 0..1) and animates the game over title.</summary>
+    public void UpdateEnd(float opacity, float dt)
     {
-        set => endScreen.Opacity = value;
+        endScreen.Opacity = opacity;
+        if (deathTitle.Element.Visibility == Visibility.Visible) deathTitle.Update(dt);
     }
 
     private static void SetVisibility(UIElement element, Visibility visibility)
@@ -253,6 +268,13 @@ internal sealed class GameHud
     }
 
     public void HideEnd() => endScreen.Visibility = Visibility.Collapsed;
+
+    /// <summary>The intro's controls line and the end screens' "Press ... to start another round" with the current keys.</summary>
+    public void SetControls(string introLine, string restartKey)
+    {
+        introControls.Text = introLine;
+        endHint.Text = $"Press {restartKey} to start another round";
+    }
 
     public static string FormatTime(float seconds)
     {

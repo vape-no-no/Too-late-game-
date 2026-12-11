@@ -1,0 +1,6 @@
+!Texture
+Id: 932f11b8-0e0a-46f4-8fd4-02288c49977a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/blue_metal_plate/blue_metal_plate_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

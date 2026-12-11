@@ -1,0 +1,7 @@
+!Texture
+Id: de5821b8-21a2-47b3-bea5-5f4e242f746b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/oriented_strand_board/oriented_strand_board_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

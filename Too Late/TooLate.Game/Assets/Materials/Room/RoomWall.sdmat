@@ -31,13 +31,30 @@ Attributes:
                 Value: 0.85
         Invert: true
     Diffuse: !MaterialDiffuseMapFeature
-        DiffuseMap: !ComputeTextureColor
-            Texture: a174dd50-64a1-4c31-b2b4-fe75246e3e04:Downloaded/Room/peeling_painted_wall_diff
-            FallbackValue:
-                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
-            Scale: {X: 1.0, Y: 1.0}
-            Offset: {X: 0.0, Y: 0.0}
-            Swizzle: null
+        DiffuseMap: !ComputeBinaryColor
+            Operator: Multiply
+            LeftChild: !ComputeTextureColor
+                Texture: a174dd50-64a1-4c31-b2b4-fe75246e3e04:Downloaded/Room/peeling_painted_wall_diff
+                FallbackValue:
+                    Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+                Scale: {X: 1.0, Y: 1.0}
+                Offset: {X: 0.0, Y: 0.0}
+                Swizzle: null
+            RightChild: !ComputeBinaryColor
+                Operator: Add
+                LeftChild: !ComputeBinaryColor
+                    Operator: Multiply
+                    LeftChild: !ComputeTextureColor
+                        Texture: 01726b77-0745-42a0-ae4b-16c244c0a8ee:Downloaded/Textures/worn_plaster_wall_diff
+                        FallbackValue:
+                            Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+                        Scale: {X: 0.3, Y: 0.3}
+                        Offset: {X: 0.17, Y: 0.41}
+                        Swizzle: null
+                    RightChild: !ComputeColor
+                        Value: {R: 0.75, G: 0.75, B: 0.75, A: 1.0}
+                RightChild: !ComputeColor
+                    Value: {R: 0.68, G: 0.68, B: 0.68, A: 1.0}
     DiffuseModel: !MaterialDiffuseLambertModelFeature {}
     Specular: !MaterialSpecularMapFeature
         SpecularMap: !ComputeColor

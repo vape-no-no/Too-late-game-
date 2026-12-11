@@ -1,0 +1,7 @@
+!Sound
+Id: eec40e76-cdfd-45be-9093-98eaebf3b9e4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Creak3.ogg
+StreamFromDisk: false
+Spatialized: false

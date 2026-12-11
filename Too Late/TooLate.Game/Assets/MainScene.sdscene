@@ -171,7 +171,7 @@ Hierarchy:
                     950cc8bffcb44a2e9d06fb1fce6a8c93: !TooLate.Flashlight,TooLate.Game
                         Id: fabbb820-3eef-45ea-bd5e-082890ef4d71
                         Priority: 10
-                        BatteryDuration: 180.0
+                        BatteryDuration: 75.0
                         LowBatteryDimming: 0.4
                         FlickerTime: 20.0
                         Cookie: e6ba1184-9cb3-45bd-a49f-d7f4df5aae60:Textures/Flashlight/FlashlightCookie
@@ -259,7 +259,7 @@ Hierarchy:
                         Id: 81ff0da7-e1bb-5b7e-8397-5513375b0547
                         Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
                         Materials:
-                            70172786c6205a62b19222eec0cc27b2~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            70172786c6205a62b19222eec0cc27b2~0: 076c97b5-0c86-401e-8988-7f290730ee46:Materials/Props/Plywood
                     d1e488025b88529c8ebd6639ac665554: !StaticColliderComponent
                         Id: 5d27c34e-372d-5b73-ad9c-a7484ee857f8
                         CanSleep: true
@@ -290,7 +290,7 @@ Hierarchy:
                         Id: f166a34b-2bcf-5148-830d-f09c2f3b039c
                         Model: 873f03f0-fddc-5fe6-b57c-5af40e6ed734:Room/Models/Box 0.5x0.5x0.5
                         Materials:
-                            9814a52bb91359a9aafce349474c29dd~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            9814a52bb91359a9aafce349474c29dd~0: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
                     055ce3a7ab1b57adb81c7ca3f6ecaa8b: !StaticColliderComponent
                         Id: 558585a3-598e-5f4a-abee-46f6be7b739a
                         CanSleep: true
@@ -321,7 +321,7 @@ Hierarchy:
                         Id: 138a539d-f904-5485-8d83-e3b9fbb72d48
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            b13e97d53c695a5ebe37939dff754898~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            b13e97d53c695a5ebe37939dff754898~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     c905bcf2f3095712bcd455c0a87fc4a8: !StaticColliderComponent
                         Id: fef317b4-bd2f-5526-b500-91c808158beb
                         CanSleep: true
@@ -352,7 +352,7 @@ Hierarchy:
                         Id: e407da8e-00c9-5755-ad9d-5fbfceef8fbe
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            9627de340cd35793b7bc1f98cd3ecea5~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            9627de340cd35793b7bc1f98cd3ecea5~0: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
                     45266f1a2ccc5210a7fab21a23dff9ad: !StaticColliderComponent
                         Id: a6e9447f-ac1a-52da-b907-75edb99d2a4f
                         CanSleep: true
@@ -383,7 +383,7 @@ Hierarchy:
                         Id: dff793ad-b8f2-5b86-8762-9a8e28f600e5
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            368d3e551ebf58e69238446602ef3dd4~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            368d3e551ebf58e69238446602ef3dd4~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     ffc23dd3aaab5fefb6732039c1102d84: !StaticColliderComponent
                         Id: 91a2942c-44b8-5d0b-8f7a-41f33e84c038
                         CanSleep: true
@@ -414,7 +414,7 @@ Hierarchy:
                         Id: 3eddee51-ff43-5943-bd4f-8bc5d25a76f1
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            ec34c427a0245d9f8abfb343266dffe3~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            ec34c427a0245d9f8abfb343266dffe3~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     347cacca3b3458faac46e31cad925019: !StaticColliderComponent
                         Id: dd88215f-7b19-5139-a4a0-e0031abcca3d
                         CanSleep: true
@@ -485,7 +485,7 @@ Hierarchy:
                         Id: 17d8ce7e-e6ed-58e3-a49f-d28776caeecf
                         Model: 80d65a6a-3b98-5564-8bf0-c894b2e2845a:Room/Models/Box 0.7x0.7x0.7
                         Materials:
-                            11c66ab3571e52bbb1dcddc85472fec0~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            11c66ab3571e52bbb1dcddc85472fec0~0: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
                     11c7453266de5976a6f2ed24a3d65851: !StaticColliderComponent
                         Id: 0d408e7d-f04c-5cac-ba38-08cb0f090093
                         CanSleep: true
@@ -546,7 +546,7 @@ Hierarchy:
                         Id: 573e1d1f-efa6-5c53-8df7-d4eb2f30e3d8
                         Model: e3e6512e-f871-5e22-a32f-766783fcd221:Room/Models/Box 1x1x1
                         Materials:
-                            357cf159cf1159afaeaa63fb4d2e2675~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            357cf159cf1159afaeaa63fb4d2e2675~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     285a86ffd7b751038c6b71f98155b3c8: !StaticColliderComponent
                         Id: bb719fe4-546e-549c-918e-7d38df90f531
                         CanSleep: true
@@ -587,7 +587,7 @@ Hierarchy:
                         Id: 06658a4c-2819-5c82-af5f-dfff6fd88110
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            8e456f044427550e82b1288055a59298~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            8e456f044427550e82b1288055a59298~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     5e19149e313953f2816a500dde83bb52: !StaticColliderComponent
                         Id: 0282a303-e933-5c1b-a2d0-22bcadb3fc8f
                         CanSleep: true
@@ -638,7 +638,7 @@ Hierarchy:
                         Id: eef8d9d8-d6f1-52d2-a8c1-6d995a97ed85
                         Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
                         Materials:
-                            a32777614b1252e4a7f2f6408d21b8b9~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            a32777614b1252e4a7f2f6408d21b8b9~0: e7e8944f-01e0-4b22-b399-270bd6f7e64b:Materials/Props/StrandBoard
                     5bd8f45f9fd550fe946bd943b2736b21: !StaticColliderComponent
                         Id: 394290f3-1bc3-54da-9b62-a8625cd13e65
                         CanSleep: true
@@ -669,7 +669,7 @@ Hierarchy:
                         Id: 549bf3f2-91b9-58c7-a97e-dfed1d476d26
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            1e4ae43e8add5921b7fdb451420d086c~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            1e4ae43e8add5921b7fdb451420d086c~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     aa65964c2e0b54efae2c704af1eb54dd: !StaticColliderComponent
                         Id: fe7033fb-1af2-5e48-ab9b-b897193db3eb
                         CanSleep: true
@@ -700,7 +700,7 @@ Hierarchy:
                         Id: 9e1d8ebc-cb37-5ce4-ad80-77521b224587
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            bf96a88d9da15261941bb4451ef6c1a9~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            bf96a88d9da15261941bb4451ef6c1a9~0: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
                     ed2043f9e1f855c3bad3a55d3f18a243: !StaticColliderComponent
                         Id: c01b6bb4-a6fa-5b9b-801a-0d95732c2df2
                         CanSleep: true
@@ -741,7 +741,7 @@ Hierarchy:
                         Id: 0b9ff4f7-a668-522e-a57c-b25571b381b0
                         Model: 2a7d0e02-8423-544a-969e-e54e9d752fd4:Room/Models/Box 0.5x0.36x0.32
                         Materials:
-                            5c2d3c97905b3c029f55587ae2c633d2~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                            5c2d3c97905b3c029f55587ae2c633d2~0: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
                     3330d2cc40e85a41a37ff2628ed3e33d: !StaticColliderComponent
                         Id: 37fee140-56a0-500c-8152-6f0924b7de21
                         CanSleep: true
@@ -842,7 +842,7 @@ Hierarchy:
                         Id: 84c77353-9768-517d-a21e-dd19926bb018
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            df27496b2a8a5bf6ac004c0ac81f0045~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            df27496b2a8a5bf6ac004c0ac81f0045~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     087a0b522d8450a1a06d3d45a52d1c4a: !StaticColliderComponent
                         Id: 1b49443a-103f-52cf-873a-c7c85fb3ad80
                         CanSleep: true
@@ -873,7 +873,7 @@ Hierarchy:
                         Id: b61a4022-d092-5a8b-a18a-89e54f58feb2
                         Model: 873f03f0-fddc-5fe6-b57c-5af40e6ed734:Room/Models/Box 0.5x0.5x0.5
                         Materials:
-                            d309a37a8fab5e01a8c52caa0cccfed9~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            d309a37a8fab5e01a8c52caa0cccfed9~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     f9ee4a8c6c905346a7d09f3dc660e38f: !StaticColliderComponent
                         Id: 51785beb-0400-5db1-95b1-6b8c6beaf3da
                         CanSleep: true
@@ -904,7 +904,7 @@ Hierarchy:
                         Id: bee642f9-2785-510e-a953-4109f005579c
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            b230a1a684c05a52997bd84232ee9b55~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            b230a1a684c05a52997bd84232ee9b55~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     a9e2c6604f155262a83fda50c6c7bbf2: !StaticColliderComponent
                         Id: 243cfd63-286b-5cdf-a83a-57f18919d102
                         CanSleep: true
@@ -945,7 +945,7 @@ Hierarchy:
                         Id: 349e0baa-00aa-5d90-8299-f8f7f246bdc8
                         Model: 07fbc60d-f11c-5f13-82c9-da5f14f785bf:Room/Models/Pillar 0.4x3x0.4
                         Materials:
-                            33fa8d9d2e6456d8b3c858b7028b57f7~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                            33fa8d9d2e6456d8b3c858b7028b57f7~0: c6f50883-4b35-4e64-a0aa-05f83462a717:Materials/Props/Concrete
                     1d1eddd93c6f51d6832df2cfe8fb9bcd: !StaticColliderComponent
                         Id: 0c0bfbf3-96cd-5a04-9749-e759bf551119
                         CanSleep: true
@@ -996,7 +996,7 @@ Hierarchy:
                         Id: 59dff7be-d4e7-5a52-b679-ca2eeec4cf94
                         Model: 64563b8e-36b9-5927-b3ce-021d6f80c125:Room/Models/Table 1x0.45x0.5
                         Materials:
-                            31c75f5c178f55c5acf68de888962f50~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            31c75f5c178f55c5acf68de888962f50~0: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
                     da5ae603c09f521caab058dced626000: !StaticColliderComponent
                         Id: 153550b5-eced-519a-8e80-f73a777843fa
                         CanSleep: true
@@ -1122,7 +1122,7 @@ Hierarchy:
                         Id: 05b28aaf-b8d5-5c8b-afcf-9f12ed3e2e86
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            1d6d2a48a28953888db5297c1db3c94f~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            1d6d2a48a28953888db5297c1db3c94f~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     1018ff30be5a5d8fb0a56ff559091f74: !StaticColliderComponent
                         Id: 4599e2e2-40ed-56b8-9c9b-37d7effe8584
                         CanSleep: true
@@ -1163,7 +1163,7 @@ Hierarchy:
                         Id: 563404d3-0c40-5643-b14b-9b96777e0bb7
                         Model: 7e4c5750-8d69-57e7-b5fe-60e233acd086:Room/Models/Box 0.3x0.28x0.4
                         Materials:
-                            04509772a24d5cf9b05fdd101567fded~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            04509772a24d5cf9b05fdd101567fded~0: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
                     9365415a8b3b5c3e9de5c206464ce31a: !StaticColliderComponent
                         Id: 221d7544-ca9f-573a-914f-20c4379a904b
                         CanSleep: true
@@ -1234,7 +1234,7 @@ Hierarchy:
                         Id: b2ca1b80-6f5f-5c45-ae48-495b3f91c86a
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            29126b424e4f53afa6a58a7f89c9bb64~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            29126b424e4f53afa6a58a7f89c9bb64~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     5795ca25d7f350d8a3d65de362666d42: !StaticColliderComponent
                         Id: bd0920d6-9a69-56f6-b3c6-b36bfd2ce9bf
                         CanSleep: true
@@ -1375,7 +1375,7 @@ Hierarchy:
                         Id: 450025d6-a777-54de-b0cf-34f368009ed9
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            4287fb0b83fb5e56a510030077fabd0f~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            4287fb0b83fb5e56a510030077fabd0f~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     1a9535e408725d32b8587664acc237d3: !StaticColliderComponent
                         Id: 0201851d-a670-5841-93d9-9eafd559127c
                         CanSleep: true
@@ -1416,7 +1416,7 @@ Hierarchy:
                         Id: 73682def-31b7-50f7-9c1c-04d521a69b3d
                         Model: 5858f91d-cf84-596b-a657-9bc2be9c3e26:Room/Models/Box 0.3x0.2x0.5
                         Materials:
-                            98357b2c50f65fd887d433230cdee535~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                            98357b2c50f65fd887d433230cdee535~0: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
                     0881b7d28ca55298886a13d712b67c03: !StaticColliderComponent
                         Id: 973173fe-7849-5f3f-a224-6f92e97773ab
                         CanSleep: true
@@ -1507,7 +1507,7 @@ Hierarchy:
                         Id: 2247e231-c692-52d3-ae85-7adf98b118e8
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            a2d1404bf4495d3788e40fadced16fd3~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            a2d1404bf4495d3788e40fadced16fd3~0: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
                     5f72f311649a5a68bf3efdfac9e24823: !StaticColliderComponent
                         Id: ad4bb933-1284-5df9-84e5-b2c0ccf5c55d
                         CanSleep: true
@@ -1538,7 +1538,7 @@ Hierarchy:
                         Id: c63cd154-46f9-5144-9ef5-b96271937d46
                         Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
                         Materials:
-                            94ff90e7a82b521e95d1711f1bd8ff85~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            94ff90e7a82b521e95d1711f1bd8ff85~0: 076c97b5-0c86-401e-8988-7f290730ee46:Materials/Props/Plywood
                     e71a85bf2e595fa6b1f074c5dc9104c8: !StaticColliderComponent
                         Id: 186d86e2-6551-5f22-95e1-73cbc1a1fdc8
                         CanSleep: true
@@ -1624,7 +1624,7 @@ Hierarchy:
                         Id: f19f5bb2-6e72-5a63-b440-62600ce943e8
                         Model: d17c18a9-1fd1-5394-8d77-7b6209253e53:Room/Models/Box 0.35x0.3x0.3
                         Materials:
-                            b3ba2eca348557878232015fb4d63216~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                            b3ba2eca348557878232015fb4d63216~0: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
                     d199df5c0a695d7494e104844fa4c2bf: !StaticColliderComponent
                         Id: 0f81b5ff-dec6-56a2-be9c-be8df8f27f51
                         CanSleep: true
@@ -1685,7 +1685,7 @@ Hierarchy:
                         Id: 2ebc4a0b-5d85-587d-ae9d-2159301baf47
                         Model: ba3de211-8763-5a3f-968d-9c3ff23c8b8f:Room/Models/Box 0.6x0.6x0.6
                         Materials:
-                            4b35e0cd71905278b96c45c0ea0946dd~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            4b35e0cd71905278b96c45c0ea0946dd~0: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
                     36cbade6059353dbb05a23cfd139794e: !StaticColliderComponent
                         Id: a873a69a-3fc7-5a91-a686-e9f5441c3102
                         CanSleep: true
@@ -1716,7 +1716,7 @@ Hierarchy:
                         Id: e4a23df7-0341-5950-96c4-d2ceb5dde145
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            d168360b732c5956b3b5d86d660a2574~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            d168360b732c5956b3b5d86d660a2574~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     b3502b3e4b45505eb338de388e7904d8: !StaticColliderComponent
                         Id: 454c3704-ceed-5b8a-86d9-7714bdd0089d
                         CanSleep: true
@@ -1747,7 +1747,7 @@ Hierarchy:
                         Id: fbb922c5-24e5-53e2-84f7-aefc6a77af1a
                         Model: 6a279fe7-eeb1-5761-b345-f3d8de6e2610:Room/Models/Box 0.8x0.8x0.8
                         Materials:
-                            1ba6f8d3a6cb5c2eb1c0307fa47fda9c~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            1ba6f8d3a6cb5c2eb1c0307fa47fda9c~0: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
                     618bddfa924051768b5f226e6cd581a5: !StaticColliderComponent
                         Id: d039f573-eefc-5ae0-bb32-8e5973a7c41e
                         CanSleep: true
@@ -1858,7 +1858,7 @@ Hierarchy:
                         Id: 95cb0976-b042-5d09-96df-daa8edba56c5
                         Model: 46ea113a-9ead-5004-94e9-8d87f16d15b0:Room/Models/Box 0.45x0.24x0.3
                         Materials:
-                            0040650e0b6e5796a47d74978d2c42f4~0: d4bbff84-0499-401a-a47e-081c294e7fdb:Materials/IronPaint/iron_paint
+                            0040650e0b6e5796a47d74978d2c42f4~0: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
                     10a0cf322c03508f8e059ff61fa46a0d: !StaticColliderComponent
                         Id: 6444cd2a-dd15-5dc4-be30-20c973a01dd4
                         CanSleep: true
@@ -1949,7 +1949,7 @@ Hierarchy:
                         Id: a2d12d9d-a210-50a9-92a8-6a4aeb23ec9b
                         Model: 80d65a6a-3b98-5564-8bf0-c894b2e2845a:Room/Models/Box 0.7x0.7x0.7
                         Materials:
-                            941662950d165648bcd347f7a428ec88~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            941662950d165648bcd347f7a428ec88~0: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
                     1341b3c8bdc85aaa9796cbb7fb69aa8e: !StaticColliderComponent
                         Id: ffe1c385-76dc-59c6-a8b1-756c39a0ae72
                         CanSleep: true
@@ -1990,7 +1990,7 @@ Hierarchy:
                         Id: 0b20d318-5586-5966-ac16-72583b894c8d
                         Model: 18849717-a542-5084-bf0a-8e6272c38a50:Room/Models/Box 0.05x2x0.9
                         Materials:
-                            9df970b32af75a77932086c9e99153a7~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            9df970b32af75a77932086c9e99153a7~0: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
                     0f0075137f3a5e37aefe535bf82f3547: !StaticColliderComponent
                         Id: 9abd5ac4-dd58-5b0b-8da5-b9920cf3d148
                         CanSleep: true
@@ -2021,7 +2021,7 @@ Hierarchy:
                         Id: 7339ee0f-48f1-5834-b6fc-ef0dba93d856
                         Model: ba3de211-8763-5a3f-968d-9c3ff23c8b8f:Room/Models/Box 0.6x0.6x0.6
                         Materials:
-                            49214988ed875a89bbcce9da6feac6d6~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            49214988ed875a89bbcce9da6feac6d6~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     f9aa712f85aa583f9d494979e972f8f7: !StaticColliderComponent
                         Id: 5c38ef89-099d-5b44-8e36-95297ed4addc
                         CanSleep: true
@@ -2062,7 +2062,7 @@ Hierarchy:
                         Id: 841c48c0-c76b-5f8e-a803-e5f6cce2af73
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            0476694ebc605d0a98532a3532e4bd34~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            0476694ebc605d0a98532a3532e4bd34~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     766a79c6e90c5dc9a527e7647251154c: !StaticColliderComponent
                         Id: c4e5ac7a-3d64-5b9f-a427-bbbafe3f9b73
                         CanSleep: true
@@ -2128,7 +2128,7 @@ Hierarchy:
                         Id: a0eae213-151e-5d0a-bbce-e7d5a712bd5f
                         Model: 3ce05353-d1f5-5d40-bf55-4631166752d6:Room/Models/Box 0.5x0.9x0.5
                         Materials:
-                            a6598a862a095ad497eb87b053786720~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                            a6598a862a095ad497eb87b053786720~0: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
                     c65a7e36ea3b54fe800fd2997d654a62: !StaticColliderComponent
                         Id: 3e726064-9fe5-5f4a-a705-5387bae24902
                         CanSleep: true
@@ -2159,7 +2159,7 @@ Hierarchy:
                         Id: 179f7460-a438-55e4-83ef-70d8d8e49fcc
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            a1714b74b00853f390963104f42597c7~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            a1714b74b00853f390963104f42597c7~0: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
                     dfc5571fd7e95be0aa4ec9380605b3ee: !StaticColliderComponent
                         Id: e6277c83-9d40-50b8-acf0-e7ed444fcbfe
                         CanSleep: true
@@ -2190,7 +2190,7 @@ Hierarchy:
                         Id: 72e7dfe8-6a2a-54fb-81ad-0e0fee637b47
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            36d1bc30827356368b1cd145ff422c6c~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            36d1bc30827356368b1cd145ff422c6c~0: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
                     9085acd6feab58f89b66148d4846f7f0: !StaticColliderComponent
                         Id: bb2dc196-7f88-5305-95b5-191c674a4b06
                         CanSleep: true
@@ -2221,7 +2221,7 @@ Hierarchy:
                         Id: 189aa61a-4c8b-5258-985f-c543d4bbb7b7
                         Model: 948ec516-c7cf-58f0-adee-64cdcd842430:Room/Models/Box 0.3x0.2x0.25
                         Materials:
-                            1d91b569313b5b5a8247b11533346c3f~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                            1d91b569313b5b5a8247b11533346c3f~0: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
                     19b7076240db54d1a8ed8490fddfe122: !StaticColliderComponent
                         Id: 6ec52724-ef92-52ac-a022-0cb90d281991
                         CanSleep: true
@@ -2252,7 +2252,7 @@ Hierarchy:
                         Id: 1ad250b8-3d4f-56f9-8124-9990face09be
                         Model: d17c18a9-1fd1-5394-8d77-7b6209253e53:Room/Models/Box 0.35x0.3x0.3
                         Materials:
-                            4dd5787fd16f5d60ab2ee8880465e391~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            4dd5787fd16f5d60ab2ee8880465e391~0: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
                     c44ca12be6ac531ebed70032bd5a83c6: !StaticColliderComponent
                         Id: dbfd2724-418e-5cba-a409-5ddaafb4b333
                         CanSleep: true
@@ -2283,7 +2283,7 @@ Hierarchy:
                         Id: 67f1a5ce-8ebd-517a-b106-884782169a62
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            6626e63faab55770bde5bfc845679502~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            6626e63faab55770bde5bfc845679502~0: 212beb2f-3d68-45ae-a63d-6b07d96bf6a5:Materials/Props/OldPlanks
                     d73755d8f061589abd2cefd454fd8318: !StaticColliderComponent
                         Id: 7e3526b6-08f4-5738-ad4b-c5e82fe369c4
                         CanSleep: true
@@ -2314,7 +2314,7 @@ Hierarchy:
                         Id: 8bbb81c7-274b-55af-b421-cbe1f8f68a6b
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            aa1e22bc7310503d896dd6248ba6c35d~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            aa1e22bc7310503d896dd6248ba6c35d~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     d4d66b218dfb5203b2beed8000da7014: !StaticColliderComponent
                         Id: 7337e09e-224c-52cb-b15e-d3757d56bac8
                         CanSleep: true
@@ -2455,7 +2455,7 @@ Hierarchy:
                         Id: 329fe41e-a6e2-5776-a5f3-45f1cfd2e192
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            47d877b816de5e61aed4699e5f0155da~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            47d877b816de5e61aed4699e5f0155da~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     f277c07d964e569b813b1cdae87e724c: !StaticColliderComponent
                         Id: 04b94591-9300-515c-b043-a226974ad178
                         CanSleep: true
@@ -2516,7 +2516,7 @@ Hierarchy:
                         Id: c0a2af45-3445-5862-9720-daac49bcdc77
                         Model: d7ba6ef3-4bca-5cce-b394-b3761dbb3be9:Room/Models/Box 1.12x1.85x0.02
                         Materials:
-                            665b07a5301d595ba3927a485b3a7b1f~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            665b07a5301d595ba3927a485b3a7b1f~0: e7e8944f-01e0-4b22-b399-270bd6f7e64b:Materials/Props/StrandBoard
                     12483c9eb43f5122bd6862e5e304a58c: !StaticColliderComponent
                         Id: a24226fe-2d6f-50a3-babd-0a2fd9633985
                         CanSleep: true
@@ -2563,7 +2563,7 @@ Hierarchy:
                         Id: efd4cbbd-cc9e-5aab-ad91-ffc13af0ea6e
                         Model: 989de77f-d7e5-5d03-a82a-05ba2237c850:Room/Models/Table 1.6x0.76x0.9
                         Materials:
-                            ccb23c3f8a865b53ab69255ab821d9be~0: e0fd85b9-4d1a-4f86-aecc-fd310e6da743:Materials/WoodGloss/wood_gloss
+                            ccb23c3f8a865b53ab69255ab821d9be~0: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
                     ad8b0706beb75bbf94ba43f3160edd1b: !StaticColliderComponent
                         Id: 8788c390-031a-53c5-8d48-113a4d18376b
                         CanSleep: true
@@ -2614,7 +2614,7 @@ Hierarchy:
                         Id: 758cc813-30a8-5c93-8940-9dc737cc03f8
                         Model: 07fbc60d-f11c-5f13-82c9-da5f14f785bf:Room/Models/Pillar 0.4x3x0.4
                         Materials:
-                            8f98674f22f35479833cdb97d4a87dfd~0: 8007f7f0-0264-4cc9-b4b6-0fbb6cb874a1:Materials/IronRust/iron_rust
+                            8f98674f22f35479833cdb97d4a87dfd~0: c6f50883-4b35-4e64-a0aa-05f83462a717:Materials/Props/Concrete
                     29f5d501d8f452b280620c302d10368c: !StaticColliderComponent
                         Id: aeda26c1-9e98-5277-9fc3-55356f7df73b
                         CanSleep: true
@@ -2720,7 +2720,7 @@ Hierarchy:
                         Id: 767de549-24a6-5aee-a139-e26f9fec49b0
                         Model: 534fda62-f203-5855-8cd5-28b07c208326:Room/Models/Table 0.7x0.9x1.8
                         Materials:
-                            3e13ee27e50a5feb90b9225bd5dd1712~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            3e13ee27e50a5feb90b9225bd5dd1712~0: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
                     26246d91c1945778adf6e940499f39f7: !StaticColliderComponent
                         Id: 9ba62cc2-9fda-5123-95d8-104b2c2d0f64
                         CanSleep: true
@@ -2911,7 +2911,7 @@ Hierarchy:
                         Id: 29249adc-753a-5deb-9c2b-277242e7c4c5
                         Model: 9606a007-9214-560d-b4c6-5df8f8f8d01e:Room/Models/Table 1.2x0.75x0.6
                         Materials:
-                            6a90c7009c085d26b7c241d772e42e47~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            6a90c7009c085d26b7c241d772e42e47~0: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
                     ca9f7f8708465077a01afdbf5dbc5c83: !StaticColliderComponent
                         Id: 9c53ecd5-7b2e-581c-a9c8-4b550ef9ce8a
                         CanSleep: true
@@ -2962,7 +2962,7 @@ Hierarchy:
                         Id: 737a8a2f-b5a0-5eac-bd1b-35220c8ae910
                         Model: fa5327ea-dad2-54e9-b6b2-10fb78b465a2:Room/Models/Box 1.2x0.12x1
                         Materials:
-                            2d990848bace55399441f018be46f704~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            2d990848bace55399441f018be46f704~0: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
                     6e4f3d2f8e475ae3a9889d18bdfe60f9: !StaticColliderComponent
                         Id: 6a77ec9f-0c91-5cd3-b913-822751711cac
                         CanSleep: true
@@ -2993,7 +2993,7 @@ Hierarchy:
                         Id: 7a432f60-8778-558e-a723-f032a27016cf
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            7ec90de329895b58b78edbf99ab9d415~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            7ec90de329895b58b78edbf99ab9d415~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     ed151f898e3a51f9bd22b3bed79f5951: !StaticColliderComponent
                         Id: 2c17c430-bcf8-5260-b330-a61839da48ac
                         CanSleep: true
@@ -3054,7 +3054,7 @@ Hierarchy:
                         Id: 1d0266df-f464-5ba3-81b3-aae0091d56f1
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            5b8137cc5d2a5a72a80fcaa5a2f7184e~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            5b8137cc5d2a5a72a80fcaa5a2f7184e~0: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
                     2d3c776d1cac52b7b19b7bf074176cef: !StaticColliderComponent
                         Id: 30dd6305-d80f-54cd-afea-2951ad6550c2
                         CanSleep: true
@@ -3085,7 +3085,7 @@ Hierarchy:
                         Id: 1307df24-94c1-533f-a623-0d8439d965ee
                         Model: 6ec83877-4bf2-5aee-8da7-944daeb54055:Room/Models/Box 0.04x1.85x0.4
                         Materials:
-                            e07aaa44540c5d6884ea13c992894c14~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            e07aaa44540c5d6884ea13c992894c14~0: b60e988d-826d-4dad-9709-37659ea5aea7:Materials/Props/DirtyPlanks
                     d4752dcc90bb5ace897f5b5ce84a1f0a: !StaticColliderComponent
                         Id: 5fccbcf8-6711-579b-8458-edbc97c3da6d
                         CanSleep: true
@@ -3156,7 +3156,7 @@ Hierarchy:
                         Id: 37dd15b4-4f64-5784-bb81-738e0731d28c
                         Model: 519350f8-953a-5a6d-903f-3738dc4f5c73:Room/Models/Box 1.12x0.03x0.38
                         Materials:
-                            0afbbe770b845fb0a3d72f0022915955~0: 787aff63-b263-4e7a-9388-15cb162eb44f:Materials/WoodNongloss/wood_nongloss
+                            0afbbe770b845fb0a3d72f0022915955~0: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
                     e7516ee67cf35e7ebac95d1981039528: !StaticColliderComponent
                         Id: 09063156-965f-5df2-906d-d6d4e12231dd
                         CanSleep: true

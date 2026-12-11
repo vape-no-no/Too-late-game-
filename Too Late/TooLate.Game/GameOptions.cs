@@ -1,16 +1,21 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 using Stride.Core.Mathematics;
 using Stride.Engine;
 using Stride.Games;
+using Stride.Input;
 
 namespace TooLate;
 
 public enum QualityLevel { Low, Medium, High, Max }
 
 public enum WindowMode { Fullscreen, FullscreenBorderless, Windowed }
+
+/// <summary>How long the flashlight lasts in a round (see <see cref="GameManager"/>'s battery times).</summary>
+public enum Difficulty { Easy, Medium, Hard }
 
 /// <summary>
 /// Player settings from the Settings menu. Saved between runs in %LOCALAPPDATA%\TooLate\settings.json.
@@ -37,6 +42,52 @@ public sealed class GameOptions
     public int FpsLimit { get; set; } = 0;
     /// <summary>Show a frames-per-second counter in a corner of the screen.</summary>
     public bool ShowFps { get; set; }
+    /// <summary>The crouch key toggles crouching on and off instead of being held down.</summary>
+    public bool ToggleCrouch { get; set; }
+    /// <summary>The difficulty last picked when starting a round; preselected the next time.</summary>
+    public Difficulty Difficulty { get; set; } = Difficulty.Medium;
+
+    /// <summary>Key of every <see cref="GameAction"/>, indexed by the action's value.</summary>
+    private readonly Keys[] keys = Controls.DefaultKeys();
+
+    /// <summary>
+    /// Saved form of the keybinds: action name → key. Unknown names are ignored and missing actions keep their
+    /// default, so settings files from older or newer versions still load.
+    /// </summary>
+    public Dictionary<string, Keys> Keybinds
+    {
+        get
+        {
+            var saved = new Dictionary<string, Keys>(keys.Length);
+            foreach (var (action, _, _) in Controls.Actions) saved[action.ToString()] = keys[(int)action];
+            return saved;
+        }
+        set
+        {
+            if (value == null) return;
+            foreach (var (action, _, _) in Controls.Actions)
+                if (value.TryGetValue(action.ToString(), out var key) && key != Keys.None && key != Keys.Escape)
+                    keys[(int)action] = key;
+        }
+    }
+
+    /// <summary>Key bound to <paramref name="action"/>.</summary>
+    public Keys Key(GameAction action) => keys[(int)action];
+
+    /// <summary>
+    /// Binds <paramref name="key"/> to <paramref name="action"/>. An action that already had this key gets
+    /// <paramref name="action"/>'s old key, so one key never does two things.
+    /// </summary>
+    public void Bind(GameAction action, Keys key)
+    {
+        var old = keys[(int)action];
+        for (var i = 0; i < keys.Length; i++)
+            if (keys[i] == key) keys[i] = old;
+        keys[(int)action] = key;
+    }
+
+    /// <summary>Every action back on its default key.</summary>
+    public void ResetKeybinds() => Controls.DefaultKeys().CopyTo(keys, 0);
 
     private static string FilePath => Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "TooLate", "settings.json");
@@ -75,7 +126,11 @@ public sealed class GameOptions
     {
         var fov = MathUtil.Clamp(FieldOfView, MinFieldOfView, MaxFieldOfView);
         var player = context.Entity.Get<PlayerController>();
-        if (player != null) player.FieldOfView = fov;
+        if (player != null)
+        {
+            player.FieldOfView = fov;
+            player.Options = this;
+        }
         var camera = context.Entity.Get<CameraComponent>();
         if (camera != null) camera.VerticalFieldOfView = fov;
 

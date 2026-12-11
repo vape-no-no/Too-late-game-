@@ -1,0 +1,7 @@
+!Texture
+Id: 1179e348-e91b-4c61-bf63-0ab712a3b505
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/weathered_planks/weathered_planks_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

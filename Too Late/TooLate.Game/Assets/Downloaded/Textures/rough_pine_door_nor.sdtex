@@ -1,0 +1,6 @@
+!Texture
+Id: 1655368f-5f4b-4b18-98f9-995bdb9569bc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rough_pine_door/rough_pine_door_nor_gl_2k.jpg
+Type: !NormalMapTextureType {}

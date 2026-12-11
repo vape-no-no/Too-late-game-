@@ -1,0 +1,7 @@
+!Texture
+Id: 01726b77-0745-42a0-ae4b-16c244c0a8ee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/worn_plaster_wall/worn_plaster_wall_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -52,6 +52,7 @@ internal sealed class DeathEffects
     private readonly Color3 baseColor;
     private float beatClock;     // seconds since the current dark-time beat started
     private float baseFov = -1f; // field of view before the throbbing started; < 0 while not throbbing
+    private bool heartStopped;   // the death hit has been played
 
     public DeathEffects(ISceneRenderer gameRenderer, CameraComponent camera)
     {
@@ -78,6 +79,12 @@ internal sealed class DeathEffects
     public void Update(float dt, float visionLoss, float deathTime, float fadeOut)
     {
         var dying = deathTime >= 0f;
+        if (!dying) heartStopped = false;
+        else if (!heartStopped)
+        {
+            heartStopped = true;
+            GameAudio.HeartHit(HitDubDelay, HitDubStrength);
+        }
         float pulse, red;
         if (dying)
         {
@@ -90,7 +97,11 @@ internal sealed class DeathEffects
             // The beat speeds up as the end comes; the clock carries over so a tempo change never skips a beat.
             var interval = 60f / MathUtil.Lerp(CalmBpm, PanicBpm, visionLoss);
             beatClock += dt;
-            if (beatClock >= interval) beatClock %= interval;
+            if (beatClock >= interval)
+            {
+                beatClock %= interval;
+                GameAudio.Heartbeat(visionLoss, DubDelay - beatClock, DubStrength);
+            }
             var beat = Math.Max(Envelope(beatClock, PulseAttack, PulseDecay), DubStrength * Envelope(beatClock - DubDelay, PulseAttack, PulseDecay));
             pulse = DarkPulse * visionLoss * beat;
             red = pulse;

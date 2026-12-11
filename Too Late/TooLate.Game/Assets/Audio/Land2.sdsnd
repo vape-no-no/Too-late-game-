@@ -1,0 +1,7 @@
+!Sound
+Id: bad28dce-9dcf-4571-abd3-69d6f49539fc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Land2.ogg
+StreamFromDisk: false
+Spatialized: false

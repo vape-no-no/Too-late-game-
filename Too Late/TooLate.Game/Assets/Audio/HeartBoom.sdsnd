@@ -1,0 +1,7 @@
+!Sound
+Id: 1916282a-be07-4390-9dec-259df769cb81
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/HeartBoom.ogg
+StreamFromDisk: false
+Spatialized: false

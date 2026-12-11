@@ -1,0 +1,7 @@
+!Texture
+Id: cc8618c4-d356-449e-95e9-8c35f95b51b7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/concrete_wall_008/concrete_wall_008_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

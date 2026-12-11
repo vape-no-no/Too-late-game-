@@ -1,0 +1,7 @@
+!Sound
+Id: 61d92821-ef00-4d2a-863f-5ab9b01c9ffa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FlashlightHit5.ogg
+StreamFromDisk: false
+Spatialized: true

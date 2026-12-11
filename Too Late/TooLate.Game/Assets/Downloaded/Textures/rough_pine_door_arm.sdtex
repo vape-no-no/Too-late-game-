@@ -1,0 +1,8 @@
+!Texture
+Id: fb3374ed-b024-4062-a117-cfd332e8eefa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rough_pine_door/rough_pine_door_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,6 @@
+!Texture
+Id: 04f273c3-d19b-4b25-91f7-b3dfe6bd85ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/green_metal_rust/green_metal_rust_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

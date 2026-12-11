@@ -1,0 +1,6 @@
+!Texture
+Id: 7f78b5b6-8598-4598-8cfc-2a593d45b1d4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/weathered_planks/weathered_planks_nor_gl_1k.jpg
+Type: !NormalMapTextureType {}

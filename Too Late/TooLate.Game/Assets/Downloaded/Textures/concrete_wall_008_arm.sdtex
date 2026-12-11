@@ -1,0 +1,8 @@
+!Texture
+Id: 8821b519-e73e-4324-89c4-868be844e474
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/concrete_wall_008/concrete_wall_008_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

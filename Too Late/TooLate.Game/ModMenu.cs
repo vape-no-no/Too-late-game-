@@ -12,15 +12,13 @@ using Stride.UI.Panels;
 namespace TooLate;
 
 /// <summary>
-/// Dev-only mod menu, opened with <see cref="ToggleKey"/> during a round (the round pauses while it is open):
+/// Dev-only mod menu, opened with the <see cref="GameAction.ModMenu"/> key (F1 by default) during a round (the round pauses while it is open):
 /// where the battery spawns, how much battery time is left, and a battery ESP marker.
 /// Owned by <see cref="GameManager"/> (see <see cref="GameManager.ModMenuEnabled"/>).
 /// The panel sits on the right side without dimming the screen, so the room and the ESP marker stay visible.
 /// </summary>
 internal sealed class ModMenu
 {
-    public const Keys ToggleKey = Keys.F1;
-
     // Same look as GameMenu (UI colors are premultiplied alpha).
     private static readonly Color Bone = new Color(226, 218, 196);
     private static readonly Color Dim = new Color(150, 144, 132);
@@ -37,6 +35,7 @@ internal sealed class ModMenu
     private readonly CameraComponent camera;
     private readonly EspMarker esp;
     private readonly Border panel;
+    private readonly TextBlock hint;
     private readonly List<(Button Button, TextBlock Label)> buttons = new();
 
     // Battery spot selector: index 0 = Random, i = BatterySpots[i - 1].
@@ -75,7 +74,7 @@ internal sealed class ModMenu
 
         var title = Text(titleFont, "MOD MENU", 40, Bone);
         title.HorizontalAlignment = HorizontalAlignment.Center;
-        var hint = Text(font, "F1 or Esc to close", 18, Faint);
+        hint = Text(font, "", 18, Faint);
         hint.HorizontalAlignment = HorizontalAlignment.Center;
         hint.Margin = new Thickness(0, 2, 0, 20);
 
@@ -129,6 +128,7 @@ internal sealed class ModMenu
             Children = { track, batteryFill, batteryThumb },
         };
         batterySlider.TouchDown += (_, e) => { draggingBattery = true; SetBatteryFromPointer(e); };
+        GameAudio.AddUiSounds(batterySlider);
         batterySlider.TouchMove += (_, e) => { if (draggingBattery) SetBatteryFromPointer(e); };
         batterySlider.TouchUp += (_, _) => draggingBattery = false;
 
@@ -161,6 +161,7 @@ internal sealed class ModMenu
             HorizontalAlignment = HorizontalAlignment.Left,
         };
         espBox.Click += (_, _) => EspEnabled = !EspEnabled;
+        GameAudio.AddUiSounds(espBox);
         var espRow = new Grid { Width = RowWidth, Children = { espBox } };
 
         // ---- Start dying: the battery dies now and the menu closes, to watch the whole death again ----
@@ -191,9 +192,10 @@ internal sealed class ModMenu
         Root = new Grid { Children = { esp.Root, panel } };
     }
 
-    /// <summary>Shows the panel with the current values.</summary>
-    public void Open()
+    /// <summary>Shows the panel with the current values; <paramref name="toggleKey"/> is the key that opens and closes it.</summary>
+    public void Open(Keys toggleKey)
     {
+        hint.Text = Controls.KeyName(toggleKey) + " or Esc to close";
         IsOpen = true;
         draggingBattery = false;
         panel.Visibility = Visibility.Visible;
@@ -314,6 +316,7 @@ internal sealed class ModMenu
             BackgroundColor = Color.Transparent,
         };
         button.Click += (_, _) => onClick();
+        GameAudio.AddUiSounds(button);
         buttons.Add((button, label));
         return button;
     }

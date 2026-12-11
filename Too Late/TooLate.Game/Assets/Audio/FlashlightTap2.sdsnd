@@ -1,0 +1,7 @@
+!Sound
+Id: 94802414-f829-4ebe-9c0b-f917f95e26ae
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/FlashlightTap2.ogg
+StreamFromDisk: false
+Spatialized: true
