@@ -1,0 +1,13 @@
+!Model
+Id: a655446c-52cd-4bab-b80c-84c366e4023a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WickerBasket/WickerBasket.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b5b2b71c89b242629d1e1c6bbb50bbc0:
+        Name: wicker_basket_01
+        MaterialInstance:
+            Material: e27bd1ac-f710-4ded-9b71-b9d2df11fd94:Downloaded/WickerBasket/wicker_basket_01
+Modifiers: {}

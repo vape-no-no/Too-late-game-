@@ -1,0 +1,7 @@
+!Texture
+Id: d5f2f9eb-742c-4b09-af0c-66b40d499ef5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlainWoodTable/textures/wooden_table_02_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

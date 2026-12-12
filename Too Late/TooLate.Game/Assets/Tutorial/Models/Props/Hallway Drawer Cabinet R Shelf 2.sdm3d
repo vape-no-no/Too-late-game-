@@ -1,0 +1,37 @@
+!Model
+Id: 7b027c20-5c37-5349-bd9e-f04d9b4de0d2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Drawer Cabinet R Shelf 2.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    40884572bd0e50bda92bc80e32ea4f5c:
+        Name: DarkRustyIron
+        MaterialInstance:
+            Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
+    89a8291b62d3559690f21c4f870832c7:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+    662b83e51ccb5641be45921258ae67f3:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    37361a86ffd25cb89d834eb67bca74cf:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+    9abfd9da4c7f5291899f1c61d52eb6d7:
+        Name: BrownPlanks
+        MaterialInstance:
+            Material: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
+    711a074fc8a7577da6ee3912a4ebe450:
+        Name: PineDoor
+        MaterialInstance:
+            Material: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
+    f350e36a8c545390a41a18bda499107e:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+Modifiers: {}

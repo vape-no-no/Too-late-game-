@@ -1,0 +1,21 @@
+!Model
+Id: ed947134-7b47-594e-a32d-2eab73835798
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Fixtures/Hallway Outlet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f24fc9ebcf2050f6b01c5c7dc94cc399:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+    a288b7c0383b5256a25c4848b656fe6c:
+        Name: Hallway_Bakelite
+        MaterialInstance:
+            Material: db45f593-8ac9-593d-a4c9-7802ce08dc1c:Tutorial/Materials/Hallway Bakelite
+    1d22f163d0ad5125bc4c4aa0edc023a9:
+        Name: Hallway_Hollow
+        MaterialInstance:
+            Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
+Modifiers: {}

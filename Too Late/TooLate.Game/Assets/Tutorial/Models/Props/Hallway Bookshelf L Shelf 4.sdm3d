@@ -1,0 +1,21 @@
+!Model
+Id: e83c4dfa-9cba-5086-a0e0-f10cfc51730e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 4.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6b050ed960625fcc8356df395f4bd1dc:
+        Name: GreyWool
+        MaterialInstance:
+            Material: ab12fef6-5474-548e-a23c-e52caed9956b:Materials/Props/GreyWool
+    9b9d4b3138ef5d2aae5891d464e78dbe:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+    5eb7a17354b15b92a4fa2b8d0e383e92:
+        Name: DarkRustyIron
+        MaterialInstance:
+            Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
+Modifiers: {}

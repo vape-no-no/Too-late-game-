@@ -1,0 +1,13 @@
+!Model
+Id: 3c781caf-0f5e-5a35-a5ae-328274821e29
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Water Stain Ceiling.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    26a96081537e519598aa975c78336912:
+        Name: Hallway_Water_Stain
+        MaterialInstance:
+            Material: b4f68b2f-f026-500c-95c7-e9d05d75fa98:Tutorial/Materials/Hallway Water Stain
+Modifiers: {}

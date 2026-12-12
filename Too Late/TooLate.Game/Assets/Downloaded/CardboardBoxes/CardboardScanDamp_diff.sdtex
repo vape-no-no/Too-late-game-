@@ -1,0 +1,7 @@
+!Texture
+Id: 9f34fc8a-81aa-42d8-bec4-02cb80b54a26
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/textures/CardboardScanDamp_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

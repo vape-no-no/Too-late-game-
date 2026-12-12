@@ -1,0 +1,13 @@
+!Model
+Id: a22e1fce-e54d-4e3a-95ae-3c81468ae7f4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/FlatBox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e44698b0594646b28b02474c395110fd:
+        Name: Cardboard
+        MaterialInstance:
+            Material: c2a8a9e5-0afb-4835-abe4-99d678878016:Downloaded/CardboardBoxes/CardboardBrown
+Modifiers: {}

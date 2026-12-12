@@ -1,0 +1,7 @@
+!Texture
+Id: 80c00fbf-5182-48d6-9502-a11c90591d30
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowBrown_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

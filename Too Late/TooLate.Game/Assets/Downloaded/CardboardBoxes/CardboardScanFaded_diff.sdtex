@@ -1,0 +1,7 @@
+!Texture
+Id: d066b12f-a541-48b6-9ef1-3340b59e99bf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/textures/CardboardScanFaded_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

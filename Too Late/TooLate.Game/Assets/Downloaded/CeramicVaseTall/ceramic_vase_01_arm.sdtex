@@ -1,0 +1,8 @@
+!Texture
+Id: 92eceb66-39d1-47c0-b736-04609a537c14
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseTall/textures/ceramic_vase_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

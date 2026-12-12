@@ -1,0 +1,13 @@
+!Model
+Id: c4d39bee-a282-44f0-b62e-a43a5ae6f3be
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CompostSack/CompostSack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b1def4a368e048749a885d030e8ef3bb:
+        Name: compost_bag_02
+        MaterialInstance:
+            Material: edd07b65-88aa-4bbf-a89d-817eca2da660:Downloaded/CompostSack/compost_bag_02
+Modifiers: {}

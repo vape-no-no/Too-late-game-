@@ -1,0 +1,8 @@
+!Texture
+Id: f10a9539-5ff6-4fed-b38d-a0687a2c0d30
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowOlive_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

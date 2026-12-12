@@ -1,0 +1,13 @@
+!Model
+Id: 3acdc7da-1b39-4e8e-8cbc-056605580752
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LadderbackChair/LadderbackChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c439a0bde12557698b32dd0649a015b9:
+        Name: painted_wooden_chair_02
+        MaterialInstance:
+            Material: 17efd41e-eb02-4a2e-b7b7-aa07ceff3f1e:Downloaded/LadderbackChair/painted_wooden_chair_02
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: ebd4e67a-2de3-4892-8963-d496c2c43717
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedPlate/textures/carved_wooden_plate_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

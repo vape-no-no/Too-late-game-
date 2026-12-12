@@ -1,0 +1,13 @@
+!Model
+Id: ad623537-dba2-4376-b403-74ed826607c7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTyre/OldTyre.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e43607ac1a9e41f8bd5989f1f9a56e10:
+        Name: old_tyre
+        MaterialInstance:
+            Material: 1521b779-d053-4e8b-a06c-e006db906b3b:Downloaded/OldTyre/old_tyre
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: c8cd1e3a-471d-4305-bfa7-8fe4cbd8ebd2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlasticCrate/textures/plastic_crate_02_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

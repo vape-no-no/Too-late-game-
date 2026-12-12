@@ -1,0 +1,13 @@
+!Model
+Id: cea00fae-f395-4a1b-8859-63a502ee3650
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CleanerTin/CleanerTin.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8b22d34fb61f4e90ace3a8faa16f28e9:
+        Name: cleaner_tin_01
+        MaterialInstance:
+            Material: e799a6aa-4def-4164-b991-6fa9a6a51459:Downloaded/CleanerTin/cleaner_tin_01
+Modifiers: {}

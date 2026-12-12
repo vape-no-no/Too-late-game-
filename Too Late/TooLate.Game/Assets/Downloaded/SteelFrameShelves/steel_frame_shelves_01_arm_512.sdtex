@@ -1,0 +1,8 @@
+!Texture
+Id: 66a57b57-2258-4882-957f-6d1db48a4978
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SteelFrameShelves/textures/steel_frame_shelves_01_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

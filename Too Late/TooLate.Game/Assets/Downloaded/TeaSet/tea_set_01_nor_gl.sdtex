@@ -1,0 +1,7 @@
+!Texture
+Id: f070f952-742b-4647-823b-ccbd1a8a1c77
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TeaSet/textures/tea_set_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,13 @@
+!Model
+Id: 104ca98f-926b-4e0e-b43c-ed9dc7f78dc5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RustyCan/RustyCan.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d4dc53e055454fcc8b757f10760d9b1b:
+        Name: can_rusted
+        MaterialInstance:
+            Material: ccd98231-1955-4afe-afb9-13a7fd9749c7:Downloaded/RustyCan/can_rusted
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: b11484e6-1430-46b8-9a00-10c642a8e94a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberBoots/textures/rubber_boots_dirty_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

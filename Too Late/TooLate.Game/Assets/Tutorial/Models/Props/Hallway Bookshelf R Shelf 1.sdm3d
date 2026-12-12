@@ -1,0 +1,25 @@
+!Model
+Id: 7bfae321-2a74-583c-880e-ee4c3150157b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Bookshelf R Shelf 1.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ec674e61bdb65106a0599c1afb1add04:
+        Name: WornTableWood
+        MaterialInstance:
+            Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
+    688e63efd24153b8ad6922438d822daa:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    012601170a8b5ffabda883773dfa7a2c:
+        Name: BrownPlanks
+        MaterialInstance:
+            Material: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
+    748fb7bf54245ae889d1bdc7926baf99:
+        Name: PaintedPlanks
+        MaterialInstance:
+            Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
+Modifiers: {}

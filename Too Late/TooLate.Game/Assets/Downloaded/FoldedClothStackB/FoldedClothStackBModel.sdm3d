@@ -1,0 +1,21 @@
+!Model
+Id: 049a7409-c1f3-5f3e-8976-1567b21a7e1f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FoldedClothStackB/FoldedClothStackB.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b64e38e2421c596aa45d0a1d99cfbf49:
+        Name: MustardCotton
+        MaterialInstance:
+            Material: 9fa85db1-09e4-5bfd-95f7-75ba71e41bf7:Materials/Props/MustardCotton
+    87415959269d5498bf172e70a07239c7:
+        Name: LinenDustSheet
+        MaterialInstance:
+            Material: 5df8fb54-4264-59f1-8e96-2349465315c8:Materials/Props/LinenDustSheet
+    26a772bec5ae50e48d8ee875ef67c6fc:
+        Name: TickingStripes
+        MaterialInstance:
+            Material: e5d60727-77f9-5a8e-9e89-007e83fa34df:Materials/Props/TickingStripes
+Skeleton: null
+Modifiers: {}

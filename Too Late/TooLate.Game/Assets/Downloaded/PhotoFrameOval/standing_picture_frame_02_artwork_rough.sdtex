@@ -1,0 +1,8 @@
+!Texture
+Id: 06ab0307-7de4-45db-90b6-c05c158c0c49
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrameOval/textures/standing_picture_frame_02_artwork_rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

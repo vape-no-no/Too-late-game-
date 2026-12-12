@@ -1,0 +1,13 @@
+!Model
+Id: 3f46ebd2-9966-48d4-85d1-091f9760addb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClock/WallClockModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e03ab74643a15ae2aec47612e389e542:
+        Name: wall_clock
+        MaterialInstance:
+            Material: af9c8295-223d-4cbd-83d8-e9e3c60c093b:Downloaded/WallClock/wall_clock
+Modifiers: {}

@@ -1,0 +1,13 @@
+!Model
+Id: d905a94c-a866-584c-9cee-aba5f1c186cc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallVent/WallVent.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    aa7ebe96219e514fb429dbe6df9971e6:
+        Name: modular_airduct_rectangular_01_parts01
+        MaterialInstance:
+            Material: a3647933-bd54-53ed-96ac-dec633729804:Downloaded/WallVent/modular_airduct_rectangular_01_parts01
+Modifiers: {}

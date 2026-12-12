@@ -1,0 +1,7 @@
+!Texture
+Id: 480f3bf1-81e8-4b29-8ee4-69af344b0f8c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilDrum/textures/barrel_03_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

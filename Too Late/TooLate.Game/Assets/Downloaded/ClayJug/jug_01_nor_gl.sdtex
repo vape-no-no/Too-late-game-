@@ -1,0 +1,7 @@
+!Texture
+Id: f6322d28-259c-4210-aacf-73d9e4122833
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ClayJug/textures/jug_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

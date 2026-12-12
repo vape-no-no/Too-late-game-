@@ -1,0 +1,13 @@
+!Model
+Id: a2cc0634-a8e0-5bc8-b9ab-33abee88339c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BedBlanketGrey/BedBlanketGrey.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    90c7b20f9197527882f7e01340b5a940:
+        Name: GreyWool
+        MaterialInstance:
+            Material: ab12fef6-5474-548e-a23c-e52caed9956b:Materials/Props/GreyWool
+Skeleton: null
+Modifiers: {}

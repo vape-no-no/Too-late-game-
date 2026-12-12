@@ -1,0 +1,7 @@
+!Texture
+Id: 45634096-cfdf-4ffd-8d54-8271a47ffd66
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/EnamelKettle/textures/vintage_electric_kettle_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

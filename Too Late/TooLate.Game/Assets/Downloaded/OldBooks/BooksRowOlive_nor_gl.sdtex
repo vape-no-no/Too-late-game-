@@ -1,0 +1,7 @@
+!Texture
+Id: 14010c5a-12c3-4ff5-a000-a3451eca9aa9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowOlive_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

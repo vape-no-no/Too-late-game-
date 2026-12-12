@@ -1,0 +1,37 @@
+!Model
+Id: 76526fd2-11a4-5693-ba3e-292922d58724
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Metal Rack R1 Shelf 4.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a40419623d8356dba8fae8411ec0ea21:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+    e411229c44e055f0b416e7280e074c92:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+    07c66ab414e159d28aca4daf169a746c:
+        Name: BrownPlanks
+        MaterialInstance:
+            Material: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
+    96f1b9c81b0b58d6a04aa922545b64a5:
+        Name: WornTableWood
+        MaterialInstance:
+            Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
+    c65c32d26a2e55e38ead5561f9422c88:
+        Name: PineDoor
+        MaterialInstance:
+            Material: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
+    e80bf2e1defa5db9b21ec5035207f5ef:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+    b9ac842081c65f2b9f3ef763052f5249:
+        Name: PaintedPlanks
+        MaterialInstance:
+            Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
+Modifiers: {}

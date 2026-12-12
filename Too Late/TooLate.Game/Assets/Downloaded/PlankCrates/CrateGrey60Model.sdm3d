@@ -1,0 +1,17 @@
+!Model
+Id: b94b879d-53ab-4990-86db-b92d5da3b875
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/CrateGrey60.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4da4c62398b0404d9a52965d42a1f380:
+        Name: Wood
+        MaterialInstance:
+            Material: 3eae8324-002d-4023-b7a2-67e10f0a59a6:Downloaded/PlankCrates/Crate_GreyPlanks
+    3c3720bf2cd74257abf23e8beba70a97:
+        Name: Nails
+        MaterialInstance:
+            Material: 02af05d9-3d98-482a-a0e5-b8db44b3e2a2:Downloaded/PlankCrates/Nails_CrateGrey60
+Modifiers: {}

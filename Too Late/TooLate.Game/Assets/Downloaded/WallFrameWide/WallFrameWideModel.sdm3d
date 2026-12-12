@@ -1,0 +1,17 @@
+!Model
+Id: f94b1d47-c209-4717-a5d4-41a159832319
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameWide/WallFrameWideModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ad3fda7b47505e5aa4b9c3f3788437b0:
+        Name: hanging_picture_frame_02_artwork
+        MaterialInstance:
+            Material: 765cd1ea-65de-4af0-b15e-60d678f997db:Downloaded/WallFrameWide/hanging_picture_frame_02_artwork
+    2fafde2391e1512387c624942cd1ff72:
+        Name: hanging_picture_frame_02
+        MaterialInstance:
+            Material: 03538518-34a7-444e-a46d-a2d8f5ed6a0f:Downloaded/WallFrameWide/hanging_picture_frame_02
+Modifiers: {}

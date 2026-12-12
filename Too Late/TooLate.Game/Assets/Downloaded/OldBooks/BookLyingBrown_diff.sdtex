@@ -1,0 +1,7 @@
+!Texture
+Id: 1b20b439-0f37-4c1b-94cc-237f3b017887
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookLyingBrown_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,17 @@
+!Model
+Id: 1577e0fc-9e46-585f-981e-7509d8ef1c9d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RugDiningRed/RugDiningRed.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ba0364d6bb02570a88a70175146a69bd:
+        Name: RugRedWool
+        MaterialInstance:
+            Material: dbc5d56e-87fc-5d8d-b73a-eeb9fc59ddda:Materials/Props/RugRedWool
+    99f13e0cb2865eba9e93eb6123f5f385:
+        Name: RugBeigeWool
+        MaterialInstance:
+            Material: 5a8808b3-b0e4-559e-9ebc-9af0423fe594:Materials/Props/RugBeigeWool
+Skeleton: null
+Modifiers: {}

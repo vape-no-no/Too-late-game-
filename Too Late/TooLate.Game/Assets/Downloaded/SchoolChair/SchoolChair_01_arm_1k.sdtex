@@ -1,0 +1,8 @@
+!Texture
+Id: db5dfcb2-3e26-45ce-acb6-ff1372b5b0a6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SchoolChair/textures/SchoolChair_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

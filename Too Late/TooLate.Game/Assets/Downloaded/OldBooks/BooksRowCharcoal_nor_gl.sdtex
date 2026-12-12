@@ -1,0 +1,7 @@
+!Texture
+Id: 7a8e6c4c-3186-48e2-8fc2-fc1fee6b3c1f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowCharcoal_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

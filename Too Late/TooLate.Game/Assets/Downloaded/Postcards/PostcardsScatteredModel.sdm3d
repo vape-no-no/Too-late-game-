@@ -1,0 +1,13 @@
+!Model
+Id: 7a5134e9-57e6-449a-bc97-4c040f097dac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Postcards/PostcardsScatteredModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6ef02e66d9765b079a4db58c3ae686a3:
+        Name: postcard_set_01
+        MaterialInstance:
+            Material: ca7e69f9-6b67-470b-84e7-825497b7bf56:Downloaded/Postcards/postcard_set_01
+Modifiers: {}

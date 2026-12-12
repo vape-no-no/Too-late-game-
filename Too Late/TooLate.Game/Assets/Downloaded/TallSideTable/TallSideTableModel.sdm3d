@@ -1,0 +1,13 @@
+!Model
+Id: d5782a2d-cb0e-4855-bbc1-2bb348b5f264
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallSideTable/TallSideTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9b8df10a6370576584cc2ff962682189:
+        Name: side_table_tall_01
+        MaterialInstance:
+            Material: eb6f57e9-28e5-45d6-9fe3-cbb17cc8cc1a:Downloaded/TallSideTable/side_table_tall_01
+Modifiers: {}

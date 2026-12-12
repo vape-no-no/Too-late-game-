@@ -1,0 +1,7 @@
+!Texture
+Id: af6f64ac-fa47-58bc-b70d-670bc46c1462
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/blue_painted_planks/blue_painted_planks_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

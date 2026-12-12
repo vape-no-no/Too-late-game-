@@ -1,0 +1,8 @@
+!Texture
+Id: 9fdc04c6-c995-4d51-821c-04c9f461cb80
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FoldingStool/textures/folding_wooden_stool_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

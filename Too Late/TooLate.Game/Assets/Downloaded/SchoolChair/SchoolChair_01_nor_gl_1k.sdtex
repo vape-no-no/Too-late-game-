@@ -1,0 +1,7 @@
+!Texture
+Id: b01601ec-f03c-4cf8-aea0-5694a8b1bbc2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SchoolChair/textures/SchoolChair_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

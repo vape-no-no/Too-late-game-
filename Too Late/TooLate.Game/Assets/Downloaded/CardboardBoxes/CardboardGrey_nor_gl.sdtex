@@ -1,0 +1,7 @@
+!Texture
+Id: 430be6f0-9f55-49b0-9f15-95d58ed93724
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/textures/CardboardGrey_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

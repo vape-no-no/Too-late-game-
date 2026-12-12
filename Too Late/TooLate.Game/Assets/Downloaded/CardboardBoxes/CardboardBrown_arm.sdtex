@@ -1,0 +1,8 @@
+!Texture
+Id: 5f9b6172-eabf-4786-82c3-8148f7159aca
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/textures/CardboardBrown_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

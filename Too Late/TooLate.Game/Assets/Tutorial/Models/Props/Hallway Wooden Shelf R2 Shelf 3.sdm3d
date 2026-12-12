@@ -1,0 +1,25 @@
+!Model
+Id: 2987d99a-6e88-5b0e-a7e6-f91675fd51f8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Wooden Shelf R2 Shelf 3.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    563e1b91fb0d5b17bb5d46384f863d67:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    02d85f31c16954de99180b167a250798:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+    3b706b444fa055d6ac8c255ea50f981f:
+        Name: PaintedPlanks
+        MaterialInstance:
+            Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
+    af83c0019b3d53a19cc8e575a01382fd:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+Modifiers: {}

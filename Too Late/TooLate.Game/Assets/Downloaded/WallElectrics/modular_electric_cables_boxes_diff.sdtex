@@ -1,0 +1,7 @@
+!Texture
+Id: 2c738f31-2432-508a-8572-43e239a90437
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/textures/modular_electric_cables_boxes_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

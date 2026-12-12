@@ -1,0 +1,7 @@
+!Texture
+Id: 501ce247-78ff-4a75-9bbe-a298be47d661
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClock/textures/wall_clock_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

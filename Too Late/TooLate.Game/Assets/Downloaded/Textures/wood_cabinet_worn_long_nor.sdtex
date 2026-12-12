@@ -1,0 +1,7 @@
+!Texture
+Id: 47a7e3e2-6d3d-5921-bfa1-b995f3b65d05
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_cabinet_worn_long/wood_cabinet_worn_long_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

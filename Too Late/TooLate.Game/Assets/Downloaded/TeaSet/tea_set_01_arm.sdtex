@@ -1,0 +1,8 @@
+!Texture
+Id: 0828ac19-5e6e-466c-ac2f-47fdf485ab44
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TeaSet/textures/tea_set_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

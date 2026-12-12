@@ -1,0 +1,13 @@
+!Model
+Id: 5c5f143a-a8d1-45cb-956b-d5d6e3c6b50d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilCan/OilCan.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0695208ba999489ba4cfc80502915cd0:
+        Name: small_oil_can_01
+        MaterialInstance:
+            Material: f5303351-9a17-4697-a7aa-a322b527fd12:Downloaded/OilCan/small_oil_can_01
+Modifiers: {}

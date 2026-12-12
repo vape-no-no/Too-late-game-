@@ -1,0 +1,7 @@
+!Texture
+Id: 908dd9ef-190e-4ecc-9cb0-6448889dfabe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WickerBasket/textures/wicker_basket_01_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

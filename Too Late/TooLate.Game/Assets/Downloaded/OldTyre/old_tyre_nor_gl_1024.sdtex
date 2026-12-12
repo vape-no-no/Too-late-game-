@@ -1,0 +1,7 @@
+!Texture
+Id: 4697f770-b626-4fb5-9809-522a374ea637
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTyre/textures/old_tyre_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: d0d827e7-2d58-4be0-b722-f412ffcd0077
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTyre/textures/old_tyre_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

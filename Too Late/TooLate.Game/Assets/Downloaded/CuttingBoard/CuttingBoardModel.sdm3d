@@ -1,0 +1,13 @@
+!Model
+Id: 59e59d89-3ede-4f3e-a476-f02c020caad1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CuttingBoard/CuttingBoardModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f0b88ef0bae253e0b3e2bbac3beeeb44:
+        Name: wooden_cutting_board
+        MaterialInstance:
+            Material: 03776f96-74c9-459f-9063-d8d4949bb6f7:Downloaded/CuttingBoard/wooden_cutting_board
+Modifiers: {}

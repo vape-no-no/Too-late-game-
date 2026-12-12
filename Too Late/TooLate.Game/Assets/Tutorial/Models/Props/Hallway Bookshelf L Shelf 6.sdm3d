@@ -1,0 +1,33 @@
+!Model
+Id: c770df4b-9e61-5d92-ae76-33597b464a8f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 6.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    019147f1d2c2537a859c64af24947744:
+        Name: GreyWool
+        MaterialInstance:
+            Material: ab12fef6-5474-548e-a23c-e52caed9956b:Materials/Props/GreyWool
+    9322a1cd85455880937240580fd5cd12:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+    8fc98206078b5b22891a93ab6b6afb83:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+    9163a9248bd058348b29737f7a4ccda9:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+    8bf7a5fc0f795609a9b66eb0ac3a7ea6:
+        Name: DarkRustyIron
+        MaterialInstance:
+            Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
+    18baa951bba853a18d6536f94c2fc67e:
+        Name: RadiatorCreamPaint
+        MaterialInstance:
+            Material: e0bc833c-d369-50bc-b855-fa4df7362655:Materials/Props/RadiatorCreamPaint
+Modifiers: {}

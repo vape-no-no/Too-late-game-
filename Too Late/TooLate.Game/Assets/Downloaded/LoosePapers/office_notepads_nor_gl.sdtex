@@ -1,0 +1,7 @@
+!Texture
+Id: 0b47da71-4fe0-45e9-a231-63055ba224e3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LoosePapers/textures/office_notepads_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

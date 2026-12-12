@@ -1,0 +1,17 @@
+!Model
+Id: 2edf3a19-7f27-45bf-8442-4585d9785a61
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhilipsRadio/PhilipsRadioModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    052e2bd3f7cd59daa7925506aa8499dd:
+        Name: PhilipsRadioBody
+        MaterialInstance:
+            Material: 670fd7b8-8a99-4760-a9fe-1a8a4214836a:Downloaded/PhilipsRadio/PhilipsRadioBody
+    4dbdaea166045e49a6912bb2b556926a:
+        Name: PhilipsRadioDial
+        MaterialInstance:
+            Material: 5f5c3b8e-9109-4266-8db1-5dd9fb92812d:Downloaded/PhilipsRadio/PhilipsRadioDial
+Modifiers: {}

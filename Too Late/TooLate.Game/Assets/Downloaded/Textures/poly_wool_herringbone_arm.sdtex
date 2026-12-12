@@ -1,0 +1,8 @@
+!Texture
+Id: b86a454a-0aa3-58e4-b802-592484f2ab76
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/poly_wool_herringbone/poly_wool_herringbone_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

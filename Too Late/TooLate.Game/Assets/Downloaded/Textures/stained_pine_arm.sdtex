@@ -1,0 +1,8 @@
+!Texture
+Id: c2616b10-8991-5691-9999-4af10829c342
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/stained_pine/stained_pine_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

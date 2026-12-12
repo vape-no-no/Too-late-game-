@@ -1,0 +1,7 @@
+!Texture
+Id: 8008776a-19b4-5ca3-8ca6-014ba0755817
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPipes/textures/modular_pipes_pvc_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

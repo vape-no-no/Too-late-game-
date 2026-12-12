@@ -1,0 +1,7 @@
+!Texture
+Id: b87e82b3-60b3-4051-b461-8417e8d40322
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BenchVice/textures/bench_vice_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

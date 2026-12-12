@@ -1,0 +1,13 @@
+!Model
+Id: 21d6df90-14d9-4b5e-bdb3-305e65fc331f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CatStatue/CatStatueModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d5b4c8611b5a5bea966767464574c7a8:
+        Name: concrete_cat_statue
+        MaterialInstance:
+            Material: ef9949fb-a3db-48c4-8fad-be5cad3f1bdc:Downloaded/CatStatue/concrete_cat_statue
+Modifiers: {}

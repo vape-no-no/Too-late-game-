@@ -1,0 +1,21 @@
+!Model
+Id: af7b192f-7b06-5f55-9588-0b0506955447
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RugLivingNavy/RugLivingNavy.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4f9be06c79075f44bd1b685475a41101:
+        Name: RugNavyWool
+        MaterialInstance:
+            Material: e1386521-3210-5483-aee5-d2648760a3ab:Materials/Props/RugNavyWool
+    94427555c11c5f5a9960cc18469400b5:
+        Name: RugRedWool
+        MaterialInstance:
+            Material: dbc5d56e-87fc-5d8d-b73a-eeb9fc59ddda:Materials/Props/RugRedWool
+    32714aa4f1e85346bcf38b430cdac971:
+        Name: RugBeigeWool
+        MaterialInstance:
+            Material: 5a8808b3-b0e4-559e-9ebc-9af0423fe594:Materials/Props/RugBeigeWool
+Skeleton: null
+Modifiers: {}

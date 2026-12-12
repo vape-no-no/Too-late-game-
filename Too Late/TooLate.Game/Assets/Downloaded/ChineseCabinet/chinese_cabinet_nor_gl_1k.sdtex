@@ -1,0 +1,7 @@
+!Texture
+Id: c2e2ec66-03f9-49a8-a5fe-4461bf2306c6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChineseCabinet/textures/chinese_cabinet_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

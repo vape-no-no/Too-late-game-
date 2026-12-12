@@ -1,0 +1,13 @@
+!Model
+Id: 831e9da5-0a80-4028-b6de-5576a7d152e1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilTin/OilTin.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a2bda99e93d246bc80b3de06e980769c:
+        Name: oil_tin
+        MaterialInstance:
+            Material: 136a55a8-38d3-4ff7-9a38-47b51023b8cf:Downloaded/OilTin/oil_tin
+Modifiers: {}

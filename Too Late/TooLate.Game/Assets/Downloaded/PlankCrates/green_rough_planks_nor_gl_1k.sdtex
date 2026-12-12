@@ -1,0 +1,7 @@
+!Texture
+Id: 1aaaa43b-cb09-480f-98c7-d34f271d7237
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/textures/green_rough_planks_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

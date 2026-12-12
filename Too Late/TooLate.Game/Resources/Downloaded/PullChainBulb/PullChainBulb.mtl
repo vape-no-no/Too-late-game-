@@ -1,0 +1,9 @@
+newmtl pull_chain_light_socket
+Kd 0.8 0.8 0.8
+
+newmtl lightbulb_01_glass
+Kd 0.8 0.8 0.8
+
+newmtl lightbulb_01_base
+Kd 0.8 0.8 0.8
+

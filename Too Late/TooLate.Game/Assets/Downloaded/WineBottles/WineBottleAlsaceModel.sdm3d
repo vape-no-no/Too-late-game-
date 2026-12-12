@@ -1,0 +1,21 @@
+!Model
+Id: bbb17227-6003-4e41-90de-63a4e56251da
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/WineBottleAlsaceModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5bac767c950c5adeb5cdb6f8c20ba9ca:
+        Name: GlassAlsace
+        MaterialInstance:
+            Material: 6ed59aac-78bc-4ba0-8ca7-8d9698ba2815:Downloaded/WineBottles/GlassAlsace
+    4c1faaea265f56bcbdb740e9d1c21156:
+        Name: CorkAlsace
+        MaterialInstance:
+            Material: c5863965-fed5-457c-9f45-174cdf93e3c2:Downloaded/WineBottles/CorkAlsace
+    f0cff12ba2b4579d87c9a348d77bf41f:
+        Name: wine_bottles_01_clearwater
+        MaterialInstance:
+            Material: f843680e-0870-4fe1-9c14-44eebfe69de4:Downloaded/WineBottles/wine_bottles_01_clearwater
+Modifiers: {}

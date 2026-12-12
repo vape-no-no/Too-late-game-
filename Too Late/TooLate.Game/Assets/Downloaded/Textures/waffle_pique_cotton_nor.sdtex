@@ -1,0 +1,7 @@
+!Texture
+Id: 2a0e91ab-601b-5999-b1ee-964cafe6bb61
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/waffle_pique_cotton/waffle_pique_cotton_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,13 @@
+!Model
+Id: f8472a51-f837-494e-bfe4-569a6ea192c6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Jerrycan/Jerrycan.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3bcbf298ac0840bdb2fb88980cdd0ae2:
+        Name: metal_jerrycan_green
+        MaterialInstance:
+            Material: f0004973-6ae8-4fae-bffd-a26ed936344f:Downloaded/Jerrycan/metal_jerrycan_green
+Modifiers: {}

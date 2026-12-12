@@ -1,0 +1,25 @@
+!Model
+Id: 4084927b-fe82-5ee1-abe1-03b277b06610
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Wooden Shelf L2 Shelf 1.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f20ebb696cb55f848c41173b4501908c:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+    9f6a1708375f5bcdbac929016c77e5f0:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+    000b00297f7e5838a5a76a8806974e30:
+        Name: WornTableWood
+        MaterialInstance:
+            Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
+    36e7e679a5055f50919cd13db7077d46:
+        Name: PlaidWool
+        MaterialInstance:
+            Material: 564d3d94-c8d9-58f5-82cd-1a47ce571dab:Materials/Props/PlaidWool
+Modifiers: {}

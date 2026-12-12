@@ -1,0 +1,7 @@
+!Texture
+Id: 73afcfc1-f9a7-471a-941c-91bfc50793e8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Screwdrivers/textures/screwdrivers_02_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

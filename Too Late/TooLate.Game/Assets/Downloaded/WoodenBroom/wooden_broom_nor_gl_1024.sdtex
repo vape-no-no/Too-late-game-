@@ -1,0 +1,7 @@
+!Texture
+Id: 44c6177d-8ae7-4c7f-9199-eb5159b108d2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBroom/textures/wooden_broom_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

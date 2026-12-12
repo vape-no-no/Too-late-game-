@@ -1,0 +1,7 @@
+!Texture
+Id: 83fd09ee-8fbf-5f69-8d0d-f5fb446ca4a0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallVent/textures/modular_airduct_rectangular_01_parts01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

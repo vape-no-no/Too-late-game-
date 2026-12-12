@@ -1,0 +1,7 @@
+!Texture
+Id: c5027804-52a2-49b5-9b95-99944757c1e7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPainting/textures/fancy_picture_frame_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

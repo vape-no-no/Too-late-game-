@@ -1,0 +1,13 @@
+!Model
+Id: 7337f65a-748c-4d1e-af5d-acc1e1463164
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldApple/OldAppleModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5f7b5d116d5e5903a6e7469b61a16b3f:
+        Name: food_apple_01
+        MaterialInstance:
+            Material: 7efa2e96-e3be-4659-8f80-7415f5a69c36:Downloaded/OldApple/food_apple_01
+Modifiers: {}

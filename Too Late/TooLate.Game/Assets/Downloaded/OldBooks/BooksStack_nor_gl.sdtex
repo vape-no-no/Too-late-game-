@@ -1,0 +1,7 @@
+!Texture
+Id: 08f634c8-b9f1-4ffb-a602-ef46d4aad8e1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksStack_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

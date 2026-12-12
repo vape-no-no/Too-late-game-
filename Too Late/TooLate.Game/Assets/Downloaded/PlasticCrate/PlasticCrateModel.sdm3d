@@ -1,0 +1,13 @@
+!Model
+Id: 07420a0c-73cf-4990-8189-f9529477cbc0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlasticCrate/PlasticCrate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6e6e1408ddc24f12ade024185dd2a889:
+        Name: plastic_crate_02
+        MaterialInstance:
+            Material: f75985dd-8f38-46ce-a50d-d5a9f48bfbae:Downloaded/PlasticCrate/plastic_crate_02
+Modifiers: {}

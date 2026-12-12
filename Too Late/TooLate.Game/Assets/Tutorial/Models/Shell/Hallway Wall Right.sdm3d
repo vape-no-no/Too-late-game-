@@ -1,0 +1,13 @@
+!Model
+Id: ba60d366-2478-572c-8990-6b852e867ab8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Shell/Hallway Wall Right.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6bb9f0e7ba3c5bee9ad0a2ffd54ec328:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+Modifiers: {}

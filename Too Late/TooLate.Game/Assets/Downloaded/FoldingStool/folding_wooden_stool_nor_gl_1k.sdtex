@@ -1,0 +1,7 @@
+!Texture
+Id: 918c7ef4-7c9c-425a-95a5-1aaabc0422c5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FoldingStool/textures/folding_wooden_stool_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

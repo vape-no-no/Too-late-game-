@@ -1,0 +1,8 @@
+!Texture
+Id: 20fad038-f394-42d3-b4ef-c15c69b7ae58
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StreetRat/textures/street_rat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

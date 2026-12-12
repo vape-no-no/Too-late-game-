@@ -1,0 +1,7 @@
+!Texture
+Id: b7e9576d-5b83-4b81-99ca-fb33bc07b654
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AdjustableWrench/textures/adjustable_wrench_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

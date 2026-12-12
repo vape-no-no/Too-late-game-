@@ -1,0 +1,8 @@
+!Texture
+Id: 5cd7d31a-df0f-42bd-9161-b30b4d122873
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTyre/textures/old_tyre_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

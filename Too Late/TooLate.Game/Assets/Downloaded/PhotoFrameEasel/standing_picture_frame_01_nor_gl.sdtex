@@ -1,0 +1,7 @@
+!Texture
+Id: 14404534-21e2-4359-8b66-4e0645e1adb3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrameEasel/textures/standing_picture_frame_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

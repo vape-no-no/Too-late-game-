@@ -1,0 +1,21 @@
+!Model
+Id: ebba2962-5041-564d-99e1-75d02ba976f3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Wall Hole.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    03c00bf285c05560a4afb08a2bf1a454:
+        Name: WeatheredPlanks
+        MaterialInstance:
+            Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
+    b9b55a7e337e5e4f910c07d1d0ac18a9:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+    42eb20d466705b0c813dae661c3d69de:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+Modifiers: {}

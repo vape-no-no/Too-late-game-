@@ -1,0 +1,7 @@
+!Texture
+Id: 5cd9d1f9-c550-4196-94c2-872e47256683
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBowlLarge/textures/wooden_bowl_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: dde9cf21-952a-59b3-86fe-4d339b461a71
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPipes/textures/modular_pipes_metal_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

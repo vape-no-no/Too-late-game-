@@ -1,0 +1,8 @@
+!Texture
+Id: 74e81c19-6cfe-41c4-904a-a693ee3dd278
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBowlLarge/textures/wooden_bowl_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

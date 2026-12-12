@@ -1,0 +1,21 @@
+!Model
+Id: f66c3fb4-4662-5ed1-b612-6e3f9a70ba67
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Entrance Hole.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5792061fa22954c2b7fd42f3e1132c98:
+        Name: WeatheredPlanks
+        MaterialInstance:
+            Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
+    9cc7ae5ec7795e2893b4731a6cd37458:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+    67fc2fe76a795dd1b1608112b692d2dd:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 670cea83-7ff2-4d26-abd7-98b69732cca8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBarrel/textures/wine_barrel_01_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

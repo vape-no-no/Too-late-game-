@@ -1,0 +1,8 @@
+!Texture
+Id: 8c584d04-c842-4c38-a66f-2abc54833b97
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GrandfatherClock/textures/vintage_grandfather_clock_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

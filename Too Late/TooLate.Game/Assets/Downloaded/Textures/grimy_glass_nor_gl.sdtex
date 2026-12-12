@@ -1,0 +1,7 @@
+!Texture
+Id: c7028c58-f4a2-5c24-969b-752086cb1e21
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/grimy_glass/grimy_glass_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

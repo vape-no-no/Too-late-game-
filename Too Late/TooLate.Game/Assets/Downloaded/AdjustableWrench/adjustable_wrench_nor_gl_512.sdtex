@@ -1,0 +1,7 @@
+!Texture
+Id: 181169f0-56be-4368-84a2-c104619010f7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AdjustableWrench/textures/adjustable_wrench_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

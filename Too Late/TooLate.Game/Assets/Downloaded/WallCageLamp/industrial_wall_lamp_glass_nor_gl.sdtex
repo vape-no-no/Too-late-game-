@@ -1,0 +1,7 @@
+!Texture
+Id: b9211a88-ce11-5687-8f96-e306cda3db00
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallCageLamp/textures/industrial_wall_lamp_glass_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

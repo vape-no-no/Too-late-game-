@@ -1,0 +1,7 @@
+!Texture
+Id: cdaf910a-e4ad-45a9-b9c2-156112f509d6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalToolbox/textures/metal_toolbox_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

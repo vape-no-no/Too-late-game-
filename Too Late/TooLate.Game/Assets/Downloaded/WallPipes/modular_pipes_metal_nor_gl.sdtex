@@ -1,0 +1,7 @@
+!Texture
+Id: 72377e92-3b57-5883-a308-b4020c2c07e0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPipes/textures/modular_pipes_metal_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

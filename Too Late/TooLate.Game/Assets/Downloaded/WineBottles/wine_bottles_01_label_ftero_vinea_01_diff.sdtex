@@ -1,0 +1,7 @@
+!Texture
+Id: cc936abb-49a0-4d3e-95aa-2dc6620fcb5c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_label_ftero_vinea_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

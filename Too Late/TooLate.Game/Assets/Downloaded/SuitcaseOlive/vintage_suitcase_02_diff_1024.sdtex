@@ -1,0 +1,7 @@
+!Texture
+Id: 7ca4f5e8-a53d-4f37-8315-7f89aea4e8e0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SuitcaseOlive/textures/vintage_suitcase_02_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 969d855b-8b0d-477c-9564-3614c0942321
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseTall/textures/ceramic_vase_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

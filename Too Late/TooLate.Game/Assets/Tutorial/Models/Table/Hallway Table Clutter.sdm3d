@@ -1,0 +1,29 @@
+!Model
+Id: bf661d9d-bcdf-5ad2-9b14-223c6ea02600
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Table/Hallway Table Clutter.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    413d6aa6d83a597d9e23963cbaa8d46b:
+        Name: PineDoor
+        MaterialInstance:
+            Material: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
+    08f0d20c441855d38d209cc8a6928c01:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+    5c851be3e96e5ed4b0f8b8a3bbc4716f:
+        Name: BrownPlanks
+        MaterialInstance:
+            Material: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
+    130db8d30b84523f996d7ad582fbd0b4:
+        Name: RadiatorCreamPaint
+        MaterialInstance:
+            Material: e0bc833c-d369-50bc-b855-fa4df7362655:Materials/Props/RadiatorCreamPaint
+    d02f2986ce045feeb4eeb024a4462ae9:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+Modifiers: {}

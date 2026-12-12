@@ -1,0 +1,13 @@
+!Model
+Id: c2d041cc-aa3f-5eb4-9eda-0c2aab9f986a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Bare Plaster 3.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    81fcbf6de3255699a752b26f2f8f0495:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+Modifiers: {}

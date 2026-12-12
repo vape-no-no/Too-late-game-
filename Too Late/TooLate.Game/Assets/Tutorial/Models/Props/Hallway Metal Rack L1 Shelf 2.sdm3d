@@ -1,0 +1,33 @@
+!Model
+Id: 8ee4a257-336a-5a1a-aa0e-402931c0932f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Metal Rack L1 Shelf 2.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3b5da3ae4c9c59d5b70bf9884994112a:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    1161928f12385606bb83d5654d9d4b36:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+    9dd0f2ef6b7655e2b2339eb9835e87d3:
+        Name: BrownPlanks
+        MaterialInstance:
+            Material: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
+    ffd2e6e93159546e8c29470574183c1b:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+    63a006054a1b596780b71bbc507c5bf3:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+    55cf1b906e1c5275b1b153627ab1be51:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+Modifiers: {}

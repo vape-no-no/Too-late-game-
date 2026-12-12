@@ -1,0 +1,17 @@
+!Model
+Id: 1f12fa86-4d3a-583d-9074-b60685171a30
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ToolBoard/ToolBoard.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2de5279eecad5ad797698e18abd3d2ca:
+        Name: Pegboard
+        MaterialInstance:
+            Material: 73b78354-7512-5771-b81f-93286f45ba4f:Materials/Props/Pegboard
+    5e6715f20475503998c55899e8a9e944:
+        Name: Iron
+        MaterialInstance:
+            Material: 5362a52e-b009-592b-92fb-f4a8a59511bb:Downloaded/ToolBoard/ToolBoardIron
+Modifiers: {}

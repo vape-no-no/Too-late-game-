@@ -1,0 +1,7 @@
+!Texture
+Id: 0a576656-2d8f-4cb6-aeb3-e0ade5c2f09b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ToolChest/textures/metal_tool_chest_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

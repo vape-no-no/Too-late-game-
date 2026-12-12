@@ -1,0 +1,7 @@
+!Texture
+Id: f4303fc9-43c0-4eec-af09-cab7dd400fd5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhilipsRadio/textures/philips_radio_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

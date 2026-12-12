@@ -1,0 +1,8 @@
+!Texture
+Id: ac04549a-7977-4b29-9ed9-a2a0c287dbf6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/textures/CardboardGrey_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

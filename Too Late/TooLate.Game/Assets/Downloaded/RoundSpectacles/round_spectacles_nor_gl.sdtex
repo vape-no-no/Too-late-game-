@@ -1,0 +1,7 @@
+!Texture
+Id: 315adc9d-ef38-424c-8502-6ec6cd40a343
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundSpectacles/textures/round_spectacles_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

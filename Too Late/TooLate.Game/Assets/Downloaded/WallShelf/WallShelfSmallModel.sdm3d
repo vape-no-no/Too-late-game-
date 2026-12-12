@@ -1,0 +1,17 @@
+!Model
+Id: 31afd21d-04a5-589d-b9d4-e3dffda39f25
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallShelf/WallShelfSmall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1b27f2969147549c80d80496edf9461f:
+        Name: ShelfBoardWood
+        MaterialInstance:
+            Material: c1972474-d2c6-5a41-a9f5-7bd1a20eda3d:Materials/Props/ShelfBoardWood
+    278007c185325d2ca637eafd7b21b810:
+        Name: Iron
+        MaterialInstance:
+            Material: fcd25523-9f1c-51fa-9e8c-9c7c15d4e3fe:Downloaded/WallShelf/WallShelfIron
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: edffd67d-bd03-4eae-a10a-0f27d9ffd6e1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilTin/textures/oil_tin_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

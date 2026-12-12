@@ -1,0 +1,8 @@
+newmtl WeatheredPlanks
+Kd 0.8 0.8 0.8
+
+newmtl RoomWall
+Kd 0.8 0.8 0.8
+
+newmtl WornPlaster
+Kd 0.8 0.8 0.8

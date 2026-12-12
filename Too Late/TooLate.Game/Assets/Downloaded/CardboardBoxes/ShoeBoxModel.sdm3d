@@ -1,0 +1,13 @@
+!Model
+Id: 749b2f45-4285-4c60-be09-0ed13dd11945
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/ShoeBox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3483881613cd4226a51af04dd3b551d6:
+        Name: Cardboard
+        MaterialInstance:
+            Material: c2a8a9e5-0afb-4835-abe4-99d678878016:Downloaded/CardboardBoxes/CardboardBrown
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: ba9cf2ac-f888-572d-a58f-aa2d112c7fbb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/textures/modular_electric_cables_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

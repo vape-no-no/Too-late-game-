@@ -1,0 +1,7 @@
+!Texture
+Id: 35390d0a-444e-57ad-acab-e0920f13963d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingShadeLamp/textures/hanging_industrial_lamp_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

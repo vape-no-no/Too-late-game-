@@ -1,0 +1,7 @@
+!Texture
+Id: a6486d0b-39e0-4464-bddd-6611fe3db4c0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CleanerTin/textures/cleaner_tin_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

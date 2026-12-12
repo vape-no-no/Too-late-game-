@@ -1,0 +1,7 @@
+!Texture
+Id: d6c2f1fc-c13c-5eaf-a296-dcdceb308007
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_dark_stain/wood_dark_stain_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

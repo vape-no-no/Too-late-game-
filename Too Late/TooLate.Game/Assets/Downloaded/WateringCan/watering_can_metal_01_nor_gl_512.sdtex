@@ -1,0 +1,7 @@
+!Texture
+Id: 7dd91db4-148b-451a-a2c4-6f4b73a95853
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WateringCan/textures/watering_can_metal_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

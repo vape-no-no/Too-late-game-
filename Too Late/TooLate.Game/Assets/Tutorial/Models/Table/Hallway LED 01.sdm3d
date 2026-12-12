@@ -1,0 +1,13 @@
+!Model
+Id: 488714a9-391f-51a9-9fbe-3faf98c15873
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Table/Hallway LED 01.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    734ff98747f05833b04dee4317c262bb:
+        Name: Hallway_LED_Ring_LED
+        MaterialInstance:
+            Material: acac1372-8f77-586c-a1d5-e028e3026453:Tutorial/Materials/Hallway LED Ring LED
+Modifiers: {}

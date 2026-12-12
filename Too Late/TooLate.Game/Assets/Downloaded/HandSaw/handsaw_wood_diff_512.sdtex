@@ -1,0 +1,7 @@
+!Texture
+Id: b59a03c8-015a-4e1b-8686-9ca356657dca
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandSaw/textures/handsaw_wood_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

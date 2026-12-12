@@ -1,0 +1,7 @@
+!Texture
+Id: 28d63527-bb83-45db-b714-d1e199069c39
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrameEasel/textures/standing_picture_frame_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

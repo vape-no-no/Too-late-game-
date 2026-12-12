@@ -1,0 +1,17 @@
+!Model
+Id: 45623ed0-3b3b-59a8-8600-63628f3fbd8c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Shell/Hallway Wall Left.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b3bc2641cf1351cba02149afcb0fba5e:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+    dcba72bb6d2553cba5efbd17b950d41a:
+        Name: Hallway_Hollow
+        MaterialInstance:
+            Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
+Modifiers: {}

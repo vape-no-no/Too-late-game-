@@ -1,0 +1,7 @@
+!Texture
+Id: b66bdf5c-d7f7-4c37-8e14-5d3ec6fc3f62
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldApple/textures/food_apple_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

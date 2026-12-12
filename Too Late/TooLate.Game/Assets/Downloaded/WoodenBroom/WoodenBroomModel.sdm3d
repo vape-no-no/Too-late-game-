@@ -1,0 +1,17 @@
+!Model
+Id: 18a46a5c-62c8-46aa-b2a7-55e66a5d03f7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBroom/WoodenBroom.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4c05ddec032443a5b878697f9dfdfed8:
+        Name: wooden_broom_bristles
+        MaterialInstance:
+            Material: 5b9865fe-356a-4bcd-8e97-2ca45d5ffea2:Downloaded/WoodenBroom/wooden_broom_bristles
+    38393cd815ca4d8eaa9cb7cbfc6d5f67:
+        Name: wooden_broom
+        MaterialInstance:
+            Material: 9908ef17-1ead-4f9b-86c7-820bed753c53:Downloaded/WoodenBroom/wooden_broom
+Modifiers: {}

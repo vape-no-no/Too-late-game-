@@ -24,7 +24,8 @@ namespace TooLate;
 ///    player backs up against something.
 ///  - <see cref="IsCrouching"/>: a quick, weighty get-down / get-up, a shorter capsule (standing up waits for
 ///    headroom), a procedural crouch pose and crouch-walk cycle on the legs, a smaller arm bob.
-///  - <see cref="Die"/>: procedural collapse to the floor.
+///  - <see cref="Die"/>: procedural collapse to the floor, planned into free space; the eyes, the hands and the dropped
+///    flashlight never go into walls, furniture or props.
 /// Controls: the keys bound in <see cref="Options"/> (default WASD move, Left Shift run, Space jump, Left Ctrl crouch,
 /// held or toggled), mouse look, Esc release mouse, click to recapture.
 /// </summary>
@@ -49,6 +50,8 @@ public class PlayerController : SyncScript
     public float CameraForwardOffset { get; set; } = 0f;
     /// <summary>Spawn point; defaults to the middle of the room.</summary>
     public Vector3 SpawnPosition { get; set; } = new Vector3(100f, 0.1f, 0f);
+    /// <summary>Which way the player faces after spawning, in degrees: 0 looks toward -Z, positive turns left.</summary>
+    public float SpawnYaw { get; set; }
 
     // ---------------- Models (assigned in the scene so they get built into the game) ----------------
     public Model BodyModel { get; set; }
@@ -229,7 +232,12 @@ public class PlayerController : SyncScript
     private float deathProgress;               // 0 kneeling .. 1 head on the floor
     private float deathImpactTime = -1f;       // deathTime when the head hit the floor, -1 before
     private float swayPhase1, swayPhase2, swayPhase3, swayPhase4;
-    private readonly List<HitResult> deathHits = new();
+    private float deadEyeHeight = DeadEyeHeight; // DeadEyeHeight, or more with a wide view (SetDeathProbes)
+    private float deathGroundY;                // floor under the feet when dying started
+    private float deathAirDrop;                // how far above the ground the feet were (dying in mid-air)
+    private Vector3 deathCamera;               // eyes, kept out of everything (MoveCamera)
+    private SphereColliderShape cameraProbe, headProbe, chestProbe, torsoProbe;
+    private readonly List<Entity> deathProxies = new();
 
     // Hand targets and palm directions (camera space), driven by UpdateArms (the death fall moves them).
     private Vector3 rightHandTarget, leftHandTarget;
@@ -350,6 +358,8 @@ public class PlayerController : SyncScript
         knucklesProbe = new SphereColliderShape(false, KnucklesProbeRadius);
         leftHandProbe = new SphereColliderShape(false, LeftHandProbeRadius);
         legsProbe = new CapsuleColliderShape(false, LegsProbeRadius, LegsProbeLength, ShapeOrientation.UpY);
+        chestProbe = new SphereColliderShape(false, ChestProbeRadius);
+        torsoProbe = new SphereColliderShape(false, TorsoProbeRadius);
         legsBack.Value = BodyBackOffset;
 
         body = new Entity("Player Body") { Transform = { Position = SpawnPosition } };
@@ -555,12 +565,16 @@ public class PlayerController : SyncScript
         UpdateArms(cameraPosition, viewRotation, grounded, horizontalSpeed, lookDelta, dt);
     }
 
-    /// <summary>Puts the player back at <see cref="SpawnPosition"/>, standing still and looking forward (also ends the death state).</summary>
+    /// <summary>
+    /// Puts the player back at <see cref="SpawnPosition"/>, standing still and facing <see cref="SpawnYaw"/> (also ends the
+    /// death state).
+    /// </summary>
     public void Respawn()
     {
         IsDead = false;
         IsDeathAnimationDone = false;
         HandReleased = false;
+        RemoveDeathProxies();
         deathTime = 0f;
         deathProgress = 0f;
         deathImpactTime = -1f;
@@ -581,7 +595,7 @@ public class PlayerController : SyncScript
         lastBodyPosition = SpawnPosition;
         measuredSpeed = 0f;
         speedWindowTime = 0f;
-        yaw = 0f;
+        yaw = MathUtil.DegreesToRadians(SpawnYaw);
         pitch = 0f;
         jumpPhase = JumpPhase.None;
         airTime = 0f;
@@ -592,7 +606,7 @@ public class PlayerController : SyncScript
         if (bodyModelComponent != null) bodyModelComponent.Enabled = true;
 
         EyePosition = SpawnPosition + new Vector3(0f, EyeHeight, 0f);
-        ViewRotation = Quaternion.Identity;
+        ViewRotation = Quaternion.RotationY(yaw);
         Entity.Transform.Position = EyePosition;
         Entity.Transform.Rotation = ViewRotation;
     }
@@ -616,6 +630,12 @@ public class PlayerController : SyncScript
         deathStartEyeHeight = eyeHeight;
         deathKneelEyeHeight = Math.Min(KneelEyeHeight, eyeHeight - CrouchKneelDrop);
         deathStartPosition = body.Transform.Position;
+        deathGroundY = GroundUnder(deathStartPosition);
+        // Dying in mid-air (a jump, stepping off a crate): the body falls onto the ground first (DeathAirLift).
+        deathAirDrop = deathStartPosition.Y - (deathGroundY + GroundedFeetOffset);
+        deathAirDrop = deathAirDrop > 0.03f ? deathAirDrop : 0f;
+        deathStartPosition.Y -= deathAirDrop;
+        deathCamera = EyePosition;
         deathProgress = 0f;
         deathImpactTime = -1f;
         toppleAngle = ToppleLeanAngle;
@@ -625,6 +645,8 @@ public class PlayerController : SyncScript
         swayPhase2 = MathUtil.TwoPi * Hash01(deathSeed, 2);
         swayPhase3 = MathUtil.TwoPi * Hash01(deathSeed, 3);
         swayPhase4 = MathUtil.TwoPi * Hash01(deathSeed, 4);
+        SetDeathProbes();
+        AddDeathProxies();
         PlanFall();
     }
 
@@ -793,8 +815,26 @@ public class PlayerController : SyncScript
     private const float SagDepth = 0.12f;          // the knees soften while still standing
     private const float SlumpDepth = 0.05f;        // the back rounds on the knees
     private const float MaxFallReach = 0.72f;      // hips -> eyes, horizontally, lying stretched out
-    private const float HeadClearance = 0.15f;     // free space planned around the eyes
     private const float KneeCompressionTime = 0.05f;
+    /// <summary>The player's position (the character controller's) standing on something, relative to its top (measured).</summary>
+    private const float GroundedFeetOffset = -0.04f;
+
+    // Planning the fall (PlanFall) and keeping out of things
+    private const int FallPathSteps = 10;          // sweeps along the topple
+    private const float ChestFraction = 0.55f;     // chest between the hips (0) and the eyes (1)
+    private const float ChestProbeRadius = 0.13f;
+    private const float ChestSweepEnd = 0.75f;     // of the topple; further down the torso lies along the floor
+    private const float TorsoProbeRadius = 0.08f;  // lying: swept along the floor 1 cm above it
+    private const float GazeReach = 1.2f;          // free view along the floor that counts
+    private const float MaxHeadDrop = 0.9f;        // dying on a crate or stool: the head may slump this far over the edge
+    private const float HeadDropPenalty = 0.4f;    // per meter: lying flat on the knees' floor is preferred
+    private const float CameraSkin = 0.004f;       // gap kept between the camera's sphere and what it touches
+    /// <summary>Death proxies (<see cref="AddDeathProxies"/>): models this close to the player (horizontally, meters) get one.</summary>
+    private const float DeathProxyRange = 3f;
+    private const float DeathProxyMaxSize = 4f;    // bigger models are the room's shell, which has colliders
+    private const float DeathProxyMinThickness = 0.01f;
+    /// <summary>Physics group of the death proxies; the dropped flashlight (Flashlight: CustomFilter2) collides with it.</summary>
+    private const CollisionFilterGroups ProxyGroup = CollisionFilterGroups.CustomFilter3;
 
     // Topple: an inverted pendulum about the hips, angle'' = ToppleGravity * sin(angle), on a nominal angle that is
     // mapped onto the planned fall (ToppleEndAngle = head on the floor).
@@ -813,10 +853,10 @@ public class PlayerController : SyncScript
     /// Fall directions tried, in radians from straight sideways towards forward (negative = diagonally backwards),
     /// with their preference added to the score.
     /// </summary>
-    private static readonly float[] FallAngles = { 0.25f, -0.45f, 0.6f, 0.95f };
-    private static readonly float[] FallPreference = { 0.05f, 0.03f, 0f, -0.05f };
+    private static readonly float[] FallAngles = { 0.25f, -0.45f, 0.6f, 0.95f, -0.9f, 1.3f };
+    private static readonly float[] FallPreference = { 0.05f, 0.03f, 0f, -0.05f, -0.08f, -0.1f };
     /// <summary>How far the head may land from the hips (meters), tried from stretched out to curled up.</summary>
-    private static readonly float[] FallReaches = { MaxFallReach, 0.58f, 0.45f, 0.33f };
+    private static readonly float[] FallReaches = { MaxFallReach, 0.58f, 0.45f, 0.33f, 0.22f };
 
     // Hands while dying (camera space)
     private static readonly Vector3 LeftClutch = new Vector3(-0.06f, -0.3f, -0.24f);   // on the chest
@@ -828,11 +868,14 @@ public class PlayerController : SyncScript
     private static readonly Vector3 LeftBackRest = new Vector3(-0.2f, 0.95f, 0.1f);    // back of the hand: up
 
     /// <summary>
-    /// Picks where the body falls: to the left or right, sideways, diagonally forward or diagonally backwards, as far
-    /// as walls and furniture allow (raycasts along the path of the head and along the floor), preferring a sideways
-    /// fall with plenty of room and a free view ahead. The head turns so the eyes end up looking along the floor
-    /// towards the dropped flashlight, roughly in the original forward direction. With no room at all the body curls
-    /// up on the spot.
+    /// Picks where the body falls: to the left or right, sideways, diagonally forward or backwards, as far as walls and
+    /// furniture allow, preferring a sideways fall with plenty of room and a free view along the floor. The path of the
+    /// head and the chest and the torso lying on the floor are swept as spheres through the colliders and the death
+    /// proxies (<see cref="AddDeathProxies"/>), and the head has to come to rest on the floor (the one the knees are on;
+    /// from a crate or a stool it may slump over the edge down to the floor below), so the body never falls through a
+    /// table, between shelf boards or onto the books on the floor. The head turns so the eyes end up looking along the
+    /// floor towards the dropped flashlight. With no room anywhere the body curls up where the view is the most open
+    /// (<see cref="MoveCamera"/> still keeps the eyes out of everything).
     /// </summary>
     private void PlanFall()
     {
@@ -842,82 +885,267 @@ public class PlayerController : SyncScript
         var pivot = deathStartPosition + forward * KneelForward;
         var simulation = this.GetSimulation();
         var bestScore = float.MinValue;
-        var bestReach = 0f;
+        var bestReach = MaxFallReach;
+        var bestDrop = 0f;
         for (var s = 0; s < 2; s++)
         {
             var side = s == 0 ? 1f : -1f;
             for (var a = 0; a < FallAngles.Length; a++)
             {
                 var angle = FallAngles[a];
-                var direction = right * (side * (float)Math.Cos(angle)) + forward * (float)Math.Sin(angle);
-                var reach = simulation == null ? MaxFallReach : 0.25f;
+                var direction = right * (side * MathF.Cos(angle)) + forward * MathF.Sin(angle);
+                var reach = MaxFallReach;
+                var drop = 0f;
+                var clear = simulation == null;
                 if (simulation != null)
                 {
                     foreach (var candidate in FallReaches)
                     {
-                        if (!FallPathClear(simulation, pivot, direction, candidate)) continue;
                         reach = candidate;
-                        break;
+                        if (clear = FallPathClear(simulation, pivot, direction, candidate, out drop)) break;
                     }
+                    if (!clear) drop = 0f;
                 }
 
                 // Turn the head towards the flashlight (positive yaw = left), most of the way.
                 var toFlashlight = deathStartPosition + forward * DroppedFlashlightDistance - (pivot + direction * reach);
-                var turn = 0.7f * (float)Math.Atan2(-Vector3.Dot(toFlashlight, right), Vector3.Dot(toFlashlight, forward));
-                var score = reach + FallPreference[a] + 0.06f * Hash01(deathSeed, 10 + s * FallAngles.Length + a);
+                var turn = 0.7f * MathF.Atan2(-Vector3.Dot(toFlashlight, right), Vector3.Dot(toFlashlight, forward));
+                var score = (clear ? reach - HeadDropPenalty * drop : -10f) + FallPreference[a] + 0.06f * Hash01(deathSeed, 10 + s * FallAngles.Length + a);
                 if (simulation != null)
                 {
                     // Lying with the face against something hides everything.
-                    var eyes = pivot + direction * reach + new Vector3(0f, DeadEyeHeight, 0f);
+                    var eyes = pivot + direction * reach + new Vector3(0f, deadEyeHeight - drop, 0f);
                     var gaze = Vector3.Transform(-Vector3.UnitZ, Quaternion.RotationY(yaw + turn));
-                    if (StaticHit(simulation, eyes, eyes + gaze * 0.45f, out _)) score -= 0.25f;
+                    var hit = simulation.Raycast(eyes, eyes + gaze * GazeReach, CollisionFilterGroups.DefaultFilter, ContactFilter);
+                    score += 0.3f * (hit.Succeeded ? hit.HitFraction : 1f);
                 }
                 if (score <= bestScore) continue;
                 bestScore = score;
                 bestReach = reach;
+                bestDrop = drop;
                 deathSide = side;
-                deathForwardness = (float)Math.Sin(angle);
+                deathForwardness = MathF.Sin(angle);
                 deathFallDirection = direction;
                 deathYawTurn = turn;
             }
         }
-        deathFallAngle = (float)Math.Atan2(bestReach, DeadEyeHeight - LyingHipsHeight);
-        deathLyingRadius = new Vector2(bestReach, DeadEyeHeight - LyingHipsHeight).Length();
+        // The eyes end up bestDrop lower than on the knees' floor: past horizontal when slumping over an edge.
+        deathFallAngle = MathF.Atan2(bestReach, deadEyeHeight - bestDrop - LyingHipsHeight);
+        deathLyingRadius = new Vector2(bestReach, deadEyeHeight - bestDrop - LyingHipsHeight).Length();
     }
 
-    /// <summary>True when the head can fall from kneeling to <paramref name="reach"/> meters from the hips without hitting anything.</summary>
-    private bool FallPathClear(Simulation simulation, Vector3 pivot, Vector3 direction, float reach)
+    /// <summary>
+    /// True when the body can topple from its knees until the head lies <paramref name="reach"/> meters from the hips:
+    /// the head rests on a floor there (the knees' one, or up to <see cref="MaxHeadDrop"/> lower: <paramref name="drop"/>),
+    /// the head (with room for the camera) and the chest sweep through free space, and nothing lies on the floor under
+    /// the torso.
+    /// </summary>
+    private bool FallPathClear(Simulation simulation, Vector3 pivot, Vector3 direction, float reach, out float drop)
     {
+        drop = 0f;
         var up = Vector3.UnitY;
-        var fallAngle = (float)Math.Atan2(reach, DeadEyeHeight - LyingHipsHeight);
-        var lyingRadius = new Vector2(reach, DeadEyeHeight - LyingHipsHeight).Length();
+        var rest = pivot + direction * reach;
+        var support = simulation.Raycast(new Vector3(rest.X, deathGroundY + 0.3f, rest.Z), new Vector3(rest.X, deathGroundY - MaxHeadDrop - 0.1f, rest.Z),
+            CollisionFilterGroups.DefaultFilter, ContactFilter);
+        if (!support.Succeeded) return false;
+        drop = deathGroundY - support.Point.Y;
+        if (drop < -0.03f || drop > MaxHeadDrop) return false; // on something (a book stack), or nothing near below
+        if (drop < 0.03f) drop = 0f;                          // the same floor (a rug)
+
+        // Lying along the floor from the hips to the head: nothing taller than a centimeter in the way (over an edge,
+        // the part above the knees' floor).
+        var low = new Vector3(0f, deathGroundY + TorsoProbeRadius + 0.01f, 0f);
+        var hipsOnFloor = new Vector3(pivot.X, 0f, pivot.Z) + low;
+        var headOnFloor = new Vector3(rest.X, 0f, rest.Z) + low;
+        if (Swept(simulation, torsoProbe, hipsOnFloor - direction * 0.1f, headOnFloor + direction * 0.05f)) return false;
+
+        var rise = deadEyeHeight - drop - LyingHipsHeight;
+        var fallAngle = MathF.Atan2(reach, rise);
+        var lyingRadius = new Vector2(reach, rise).Length();
         const float kneelRadius = KneelEyeHeight - KneelHipsHeight - SlumpDepth;
-        var previous = pivot + up * (KneelEyeHeight - SlumpDepth);
-        for (var i = 1; i <= 6; i++)
+        Vector3 head = default, chest = default;
+        for (var i = 0; i <= FallPathSteps; i++)
         {
-            var q = i / 6f;
+            var q = (float)i / FallPathSteps;
             var angle = q * fallAngle;
-            var radius = MathUtil.Lerp(kneelRadius, lyingRadius, q) + HeadClearance;
-            var point = pivot + up * MathUtil.Lerp(KneelHipsHeight, LyingHipsHeight, q)
-                        + (up * (float)Math.Cos(angle) + direction * (float)Math.Sin(angle)) * radius;
-            if (StaticHit(simulation, previous, point, out _)) return false;
-            previous = point;
+            var hips = pivot + up * MathUtil.Lerp(KneelHipsHeight, LyingHipsHeight, q);
+            var along = (up * MathF.Cos(angle) + direction * MathF.Sin(angle)) * MathUtil.Lerp(kneelRadius, lyingRadius, q);
+            var nextHead = hips + along;
+            var nextChest = hips + along * ChestFraction;
+            if (i > 0)
+            {
+                if (Swept(simulation, headProbe, head, nextHead)) return false;
+                // The chest only down to where the torso lies along the floor (checked below)
+                if (q <= ChestSweepEnd && Swept(simulation, chestProbe, chest, nextChest)) return false;
+            }
+            head = nextHead;
+            chest = nextChest;
         }
-        // The torso and head lie on the floor (nothing low in the way, like a pallet), and nothing sits under the face.
-        return !StaticHit(simulation, pivot + up * 0.3f, pivot + up * 0.25f + direction * reach, out _)
-               && !StaticHit(simulation, pivot + up * 0.06f, pivot + up * 0.06f + direction * (reach + HeadClearance), out _)
-               && !StaticHit(simulation, previous, new Vector3(previous.X, pivot.Y + 0.05f, previous.Z), out _);
+        return true;
     }
 
-    /// <summary>Nearest hit of static scenery (walls, furniture) between two points, as a fraction of the way.</summary>
-    private bool StaticHit(Simulation simulation, Vector3 from, Vector3 to, out float fraction)
+    private static bool Swept(Simulation simulation, ColliderShape probe, Vector3 from, Vector3 to)
+        => simulation.ShapeSweep(probe, Matrix.Translation(from), Matrix.Translation(to), CollisionFilterGroups.DefaultFilter, ContactFilter).Succeeded;
+
+    /// <summary>
+    /// Moves the eyes towards <paramref name="target"/> from where they were last frame, sweeping a sphere a little wider
+    /// than the near clip plane's corners: blocked by a wall or a prop, the eyes stop just short of it and slide along it,
+    /// so the view never cuts into anything. Starts at the standing eyes, which are always clear.
+    /// </summary>
+    private Vector3 MoveCamera(Vector3 target)
     {
-        deathHits.Clear();
-        simulation.RaycastPenetrating(from, to, deathHits);
-        fraction = 1f;
-        foreach (var hit in deathHits)
-            if (hit.Succeeded && hit.Collider is StaticColliderComponent) fraction = Math.Min(fraction, hit.HitFraction);
-        return fraction < 1f;
+        var simulation = this.GetSimulation();
+        return deathCamera = simulation == null || cameraProbe == null ? target : SweepSlide(simulation, cameraProbe, deathCamera, target);
+    }
+
+    /// <summary>
+    /// Sweeps <paramref name="probe"/> from <paramref name="from"/> (free space) towards <paramref name="target"/>: where
+    /// it meets something it stops just short and slides along the surface for the rest of the way. Returns where it ends.
+    /// </summary>
+    private static Vector3 SweepSlide(Simulation simulation, ColliderShape probe, Vector3 from, Vector3 target)
+    {
+        var position = from;
+        for (var i = 0; i < 3; i++)
+        {
+            var move = target - position;
+            var length = move.Length();
+            if (length < 1e-5f) break;
+            var hit = simulation.ShapeSweep(probe, Matrix.Translation(position), Matrix.Translation(target),
+                CollisionFilterGroups.DefaultFilter, ContactFilter);
+            if (!hit.Succeeded)
+            {
+                position = target;
+                break;
+            }
+            var direction = move / length;
+            var normal = hit.Normal;
+            if (Vector3.Dot(normal, direction) > 0f) normal = -normal;
+            position += direction * (hit.HitFraction * length) + normal * CameraSkin;
+            // The rest of the way along the surface
+            var rest = target - position;
+            target = position + rest - normal * Math.Min(Vector3.Dot(rest, normal), 0f);
+        }
+        return position;
+    }
+
+    /// <summary>
+    /// Most small props (books, bottles, boxes, bowls, coats, rugs...) have no colliders, so the falling head, the hands
+    /// and the dropped flashlight would go right into them. While dying, every model within <see cref="DeathProxyRange"/>
+    /// of the player without solid colliders of its own gets a static box collider around its model bounds, turned with
+    /// it ("death proxies", in <see cref="ProxyGroup"/>: the fall's sweeps and the dropped flashlight hit them, the player's
+    /// capsule never does). Models the player stands in (a coat he brushes against) get none, so the eyes never start
+    /// inside one. Removed by <see cref="Respawn"/>.
+    /// </summary>
+    private void AddDeathProxies()
+    {
+        var scene = SceneSystem.SceneInstance?.RootScene;
+        if (scene == null || this.GetSimulation() == null) return;
+        AddDeathProxies(scene);
+        foreach (var proxy in deathProxies) Entity.Scene.Entities.Add(proxy);
+    }
+
+    private void AddDeathProxies(Scene scene)
+    {
+        foreach (var entity in scene.Entities) AddDeathProxies(entity);
+        foreach (var child in scene.Children) AddDeathProxies(child);
+    }
+
+    private void AddDeathProxies(Entity entity)
+    {
+        if (entity == bodyModelEntity || entity == armsEntity || entity == flashlightScript?.ModelRoot) return;
+        if (entity.Get<ModelComponent>() is { Enabled: true, Model: { } model } && !HasSolidCollider(entity))
+            AddDeathProxy(entity, model.BoundingBox);
+        foreach (var child in entity.Transform.Children) AddDeathProxies(child.Entity);
+    }
+
+    private static bool HasSolidCollider(Entity entity)
+    {
+        foreach (var component in entity.Components)
+            if (component is PhysicsComponent and not PhysicsTriggerComponentBase { IsTrigger: true }) return true;
+        return false;
+    }
+
+    private void AddDeathProxy(Entity entity, BoundingBox bounds)
+    {
+        var extent = bounds.Maximum - bounds.Minimum;
+        if (!(extent.X >= 0f && extent.Y >= 0f && extent.Z >= 0f)) return; // no bounds
+        entity.Transform.WorldMatrix.Decompose(out var scale, out Quaternion rotation, out var position);
+        scale = new Vector3(Math.Abs(scale.X), Math.Abs(scale.Y), Math.Abs(scale.Z));
+        var size = extent * scale;
+        if (Math.Max(size.X, Math.Max(size.Y, size.Z)) > DeathProxyMaxSize) return; // room shell (has colliders)
+        size = Vector3.Max(size, new Vector3(DeathProxyMinThickness));
+        var offset = bounds.Center * scale;
+
+        // World bounds of the turned box
+        var center = position + Vector3.Transform(offset, rotation);
+        var half = Abs(Vector3.Transform(new Vector3(size.X * 0.5f, 0f, 0f), rotation))
+                   + Abs(Vector3.Transform(new Vector3(0f, size.Y * 0.5f, 0f), rotation))
+                   + Abs(Vector3.Transform(new Vector3(0f, 0f, size.Z * 0.5f), rotation));
+        var start = deathStartPosition;
+        var dx = Math.Max(Math.Max(center.X - half.X - start.X, start.X - center.X - half.X), 0f);
+        var dz = Math.Max(Math.Max(center.Z - half.Z - start.Z, start.Z - center.Z - half.Z), 0f);
+        var distance = dx * dx + dz * dz;
+        if (distance > DeathProxyRange * DeathProxyRange) return;
+        // In the player's own space (above the feet, up to over the head)
+        if (distance < CapsuleRadius * CapsuleRadius && center.Y + half.Y > start.Y + 0.08f && center.Y - half.Y < deathCamera.Y + 0.2f)
+            return;
+
+        var proxy = new Entity("Death Proxy") { Transform = { Position = position, Rotation = rotation } };
+        var collider = new StaticColliderComponent
+        {
+            CollisionGroup = ProxyGroup,
+            CanCollideWith = CollisionFilterGroupFlags.DefaultFilter | CollisionFilterGroupFlags.CustomFilter2, // queries, the dropped flashlight
+        };
+        collider.ColliderShapes.Add(new BoxColliderShapeDesc { Size = size, LocalOffset = offset });
+        proxy.Add(collider);
+        deathProxies.Add(proxy);
+    }
+
+    private void RemoveDeathProxies()
+    {
+        foreach (var proxy in deathProxies) proxy.Scene = null;
+        deathProxies.Clear();
+    }
+
+    private static Vector3 Abs(Vector3 v) => new Vector3(Math.Abs(v.X), Math.Abs(v.Y), Math.Abs(v.Z));
+
+    /// <summary>
+    /// The death sweeps' shapes: the camera's (the near clip plane's corners plus a little; wider fields of view and
+    /// screens need more) and, planning the fall, a little more room around the head, the chest and the torso.
+    /// </summary>
+    private void SetDeathProbes()
+    {
+        var near = viewCamera?.NearClipPlane ?? 0.05f;
+        var tan = MathF.Tan(MathUtil.DegreesToRadians(viewCamera?.VerticalFieldOfView ?? FieldOfView) * 0.5f);
+        var backBuffer = GraphicsDevice?.Presenter?.BackBuffer;
+        var aspect = backBuffer != null && backBuffer.Height > 0 ? (float)backBuffer.Width / backBuffer.Height : 16f / 9f;
+        var radius = near * MathF.Sqrt(1f + tan * tan * (1f + aspect * aspect)) + 0.012f;
+        if (cameraProbe == null || Math.Abs(cameraProbe.Radius - radius) > 1e-4f)
+        {
+            cameraProbe?.Dispose();
+            headProbe?.Dispose();
+            cameraProbe = new SphereColliderShape(false, radius);
+            headProbe = new SphereColliderShape(false, radius + 0.02f);
+        }
+        // Lying, the eyes stay clear of the floor with the head's sweep.
+        deadEyeHeight = Math.Max(DeadEyeHeight, deathGroundY - deathStartPosition.Y + headProbe.Radius + 0.02f);
+    }
+
+    /// <summary>Height of the floor (or whatever the player stands on) under the feet.</summary>
+    private float GroundUnder(Vector3 feet)
+    {
+        var simulation = this.GetSimulation();
+        if (simulation == null) return feet.Y - GroundedFeetOffset;
+        var hit = simulation.Raycast(feet + new Vector3(0f, 0.3f, 0f), feet - new Vector3(0f, 1.5f, 0f), CollisionFilterGroups.DefaultFilter, ContactFilter);
+        return hit.Succeeded ? hit.Point.Y : feet.Y - GroundedFeetOffset;
+    }
+
+    /// <summary>How far above <see cref="deathStartPosition"/> the body still is at <paramref name="t"/> s after dying in mid-air (falling from rest).</summary>
+    private float DeathAirLift(float t)
+    {
+        if (deathAirDrop <= 0f) return 0f;
+        var fallTime = MathF.Sqrt(2f * deathAirDrop / -character.Gravity.Y);
+        return t >= fallTime ? 0f : deathAirDrop * (1f - Square(t / fallTime));
     }
 
     /// <summary>
@@ -985,6 +1213,7 @@ public class PlayerController : SyncScript
                      - compression * Pulse(t - DeathKneelTime, KneeCompressionTime);
         }
         if (s >= 0f) height += -0.018f * Pulse(s, 0.03f) + 0.004f * breath;
+        height += DeathAirLift(t);
 
         var yawRotation = Quaternion.RotationY(yaw);
         var right = Vector3.Transform(Vector3.UnitX, yawRotation);
@@ -996,7 +1225,7 @@ public class PlayerController : SyncScript
                    + forward * (KneelForward * Ramp(t, DeathBuckleStart, DeathKneelTime - DeathBuckleStart + 0.15f) + surge)
                    + right * lateral
                    + deathFallDirection * (radius * (float)Math.Sin(angle) + slide);
-        cameraPosition = KeepClear(eyes);
+        cameraPosition = MoveCamera(eyes);
 
         // View: the head drops forward (hanging lower once on the knees), nods at the flinch and the knee impact,
         // tilts towards the fall side, then follows the torso over; a forward fall looks down at the floor rushing
@@ -1023,22 +1252,6 @@ public class PlayerController : SyncScript
 
         // The standing legs would poke into the view once the body goes down
         if (bodyModelComponent != null && t >= DeathBuckleStart) bodyModelComponent.Enabled = false;
-    }
-
-    /// <summary>Pulls the eyes back towards the body when walls or furniture are closer than 0.1 m.</summary>
-    private Vector3 KeepClear(Vector3 eyes)
-    {
-        const float clearance = 0.1f;
-        var simulation = this.GetSimulation();
-        if (simulation == null) return eyes;
-        // From the middle of the body (inside the capsule): the chest while kneeling, the hips once going over.
-        var from = deathStartPosition + new Vector3(0f, MathUtil.Lerp(0.9f, 0.3f, deathProgress), 0f);
-        var path = eyes - from;
-        var length = path.Length();
-        if (length < 1e-4f) return eyes;
-        var direction = path / length;
-        if (!StaticHit(simulation, from, eyes + direction * clearance, out var fraction)) return eyes;
-        return from + direction * Math.Max(fraction * (length + clearance) - clearance, 0f);
     }
 
     /// <summary>
@@ -1131,7 +1344,7 @@ public class PlayerController : SyncScript
         // The model faces +Z: turn it 180 degrees, then by the player's yaw. It stands behind the eyes, less with
         // something right behind the player.
         var back = Vector3.Transform(new Vector3(0f, 0f, UpdateLegsBack(yawRotation, dt)), yawRotation);
-        bodyModelEntity.Transform.Position = (IsDead ? deathStartPosition : body.Transform.Position) + back;
+        bodyModelEntity.Transform.Position = (IsDead ? deathStartPosition + new Vector3(0f, DeathAirLift(deathTime), 0f) : body.Transform.Position) + back;
         // Strafing turns the legs up to 50 degrees towards the movement; walking backwards plays the clips in reverse.
         var legsTarget = 0f;
         var backwards = false;
@@ -1588,13 +1801,18 @@ public class PlayerController : SyncScript
     /// <summary>
     /// Moves the hand targets (camera space; <paramref name="bob"/> is added to them when posed) out of walls and
     /// furniture: tilts the flashlight and turns the left palm against the surface, then pulls each hand back along
-    /// the arm. Smoothed; eases out while dying (the fall's hand targets take over).
+    /// the arm. Smoothed. Once the hand has let go of the flashlight while dying: <see cref="DeathHandContacts"/>.
     /// </summary>
     private void UpdateHandContacts(Vector3 cameraPosition, Quaternion viewRotation, Vector3 bob, float dt)
     {
-        var simulation = IsDead ? null : this.GetSimulation();
+        var simulation = this.GetSimulation();
         contactEyes = cameraPosition;
         contactView = viewRotation;
+        if (HandReleased)
+        {
+            DeathHandContacts(simulation, bob, dt);
+            return;
+        }
 
         // Right hand: the flashlight head (tilting along the surface, raised), then also the fingers under the barrel.
         var grip = rightHandTarget + bob;
@@ -1631,6 +1849,30 @@ public class PlayerController : SyncScript
         var hand = wrist + fingers * MathUtil.Lerp(LeftHandReach, LeftPalmReach, flat);
         depth = Depth(simulation, leftHandProbe, LeftReachFrom, hand, out _);
         leftHandTarget -= Push(leftContact, depth, hand - LeftReachFrom, dt);
+    }
+
+    /// <summary>
+    /// After letting go of the flashlight the hands only have to stay out of things (the fall lays them on the floor,
+    /// under the body, against what is there): the middle of each hand is swept from the eyes, which are always clear
+    /// (<see cref="MoveCamera"/>), to where the fall puts it, and slides along whatever it meets (a hand meant to be in
+    /// the floor under the body ends up on the floor there, out of view). A tilt of the flashlight against a wall from
+    /// before eases out.
+    /// </summary>
+    private void DeathHandContacts(Simulation simulation, Vector3 bob, float dt)
+    {
+        rightBarrelTilt = Quaternion.Slerp(rightBarrelTilt, Quaternion.Identity, MathUtil.Clamp(dt * 6f, 0f, 1f));
+        if (simulation == null) return;
+        var offset = bob + KnucklesOffset;
+        rightHandTarget = OutOfThings(simulation, knucklesProbe, rightHandTarget + offset) - offset;
+        offset = bob + Vector3.Normalize(leftFingers) * LeftPalmReach;
+        leftHandTarget = OutOfThings(simulation, leftHandProbe, leftHandTarget + offset) - offset;
+    }
+
+    /// <summary>Where a sphere swept from the eyes to <paramref name="hand"/> (camera space) ends up (<see cref="SweepSlide"/>), camera space.</summary>
+    private Vector3 OutOfThings(Simulation simulation, ColliderShape probe, Vector3 hand)
+    {
+        var end = SweepSlide(simulation, probe, contactEyes, contactEyes + Vector3.Transform(hand, contactView));
+        return Vector3.Transform(end - contactEyes, Quaternion.Conjugate(contactView));
     }
 
     /// <summary>

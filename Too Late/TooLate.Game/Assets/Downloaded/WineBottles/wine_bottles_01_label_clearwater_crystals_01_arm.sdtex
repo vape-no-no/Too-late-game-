@@ -1,0 +1,8 @@
+!Texture
+Id: 88b1a580-3e0e-4972-befc-c64904829651
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_label_clearwater_crystals_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

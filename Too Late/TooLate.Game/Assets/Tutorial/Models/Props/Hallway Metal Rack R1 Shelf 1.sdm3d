@@ -1,0 +1,13 @@
+!Model
+Id: dceaee43-648b-5645-9111-44513b48c257
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Metal Rack R1 Shelf 1.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    eec2841f7ba850c691b8b2d3685fd33b:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+Modifiers: {}

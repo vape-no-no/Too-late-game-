@@ -1,0 +1,8 @@
+!Texture
+Id: 2a8ca578-3c8f-4692-b752-af880ef39d1d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilDrum/textures/barrel_03_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

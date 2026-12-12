@@ -1,0 +1,7 @@
+!Texture
+Id: 52decf4d-108d-44ab-875b-cc4a87dab72a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MantelClock/textures/mantel_clock_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

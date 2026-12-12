@@ -1,0 +1,7 @@
+!Texture
+Id: 8a8a89ad-59ac-4065-bc05-6645e8bf8a85
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookLyingOlive_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

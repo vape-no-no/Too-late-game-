@@ -1,0 +1,7 @@
+!Texture
+Id: 14efff10-409c-5522-95ab-e0831604f702
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/Cardboard004/Cardboard004_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: c9f425f4-e230-5de4-8dfd-171af165f564
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PullChainBulb/textures/lightbulb_01_base_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 83da9b86-6e23-4e7b-ba97-dd937e3e5fd0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StepLadder/textures/wooden_ladder_02_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

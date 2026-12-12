@@ -1,0 +1,7 @@
+!Texture
+Id: 8c7dd66f-58cc-5a84-9471-9d37a4f59bcc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/brown_leather/brown_leather_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

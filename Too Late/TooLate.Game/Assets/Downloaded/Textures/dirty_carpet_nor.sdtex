@@ -1,0 +1,7 @@
+!Texture
+Id: b1d12b02-d1e2-523b-b6ab-bc8b92a59dec
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/dirty_carpet/dirty_carpet_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

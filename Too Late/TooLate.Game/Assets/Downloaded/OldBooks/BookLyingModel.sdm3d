@@ -1,0 +1,13 @@
+!Model
+Id: 6166c972-ed54-4dc4-96f1-cbb050a58f2b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BookLyingModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5d166776f16e53148487c764a88d3d72:
+        Name: BookLying
+        MaterialInstance:
+            Material: 2d1f5fdf-2429-4846-9ccb-50fbd2321490:Downloaded/OldBooks/BookLying
+Modifiers: {}

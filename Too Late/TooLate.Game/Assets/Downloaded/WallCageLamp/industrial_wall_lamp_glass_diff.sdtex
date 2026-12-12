@@ -1,0 +1,7 @@
+!Texture
+Id: 97596ccf-e977-57ea-bbfd-0da89d76e63f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallCageLamp/textures/industrial_wall_lamp_glass_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

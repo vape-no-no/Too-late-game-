@@ -1,0 +1,13 @@
+!Model
+Id: 5e0edcd6-44a8-4673-bb25-aaaa2cb283e7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseRound/CeramicVaseRoundModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c926ca49096a58fd96bb72834f27aeae:
+        Name: ceramic_vase_02
+        MaterialInstance:
+            Material: 526d65a1-f1ca-43ca-80eb-8d125ca32e95:Downloaded/CeramicVaseRound/ceramic_vase_02
+Modifiers: {}

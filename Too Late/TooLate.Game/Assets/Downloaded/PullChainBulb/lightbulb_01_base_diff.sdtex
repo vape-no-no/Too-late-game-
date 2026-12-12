@@ -1,0 +1,7 @@
+!Texture
+Id: 57ca9cbe-8e99-524d-a917-1b63b5747168
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PullChainBulb/textures/lightbulb_01_base_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

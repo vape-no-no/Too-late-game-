@@ -1,0 +1,17 @@
+!Model
+Id: fd848b75-a3de-5e35-a272-7aa45e6e1cd4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Shell/Hallway Ceiling.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8056b7a478925ba8b412667794f64e94:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+    ea3c5332c89e58c49ff7ac825b8c2466:
+        Name: Hallway_Hollow
+        MaterialInstance:
+            Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
+Modifiers: {}

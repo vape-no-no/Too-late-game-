@@ -1,0 +1,13 @@
+!Model
+Id: 4409a1b5-5f11-443a-aa06-e4b5dd91bdcd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BinderNotebook/NotebookOpenModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e4445c3a2748575fbbd35397c0bd4f4d:
+        Name: binder_notebook
+        MaterialInstance:
+            Material: adbdf1fc-8628-4ca7-9b1c-4091f6d174e9:Downloaded/BinderNotebook/binder_notebook
+Modifiers: {}

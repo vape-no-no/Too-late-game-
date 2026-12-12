@@ -1,0 +1,41 @@
+!Model
+Id: ab90c645-4fd8-561d-855a-eee57d53f9c5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Wooden Shelf R2 Shelf 2.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ded234e4d3785c19913e63dd070923c2:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+    c6d811f284435cce98a2f2bece6e83f4:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+    aac7bf0812905adca0139236796434a8:
+        Name: SagePaintedPlanks
+        MaterialInstance:
+            Material: 4dc9d6d9-b41a-5a47-b591-70f1ae2f4de8:Materials/Props/SagePaintedPlanks
+    a4c4afb570bc56238c5d3da2c1d6530c:
+        Name: BrownLeather
+        MaterialInstance:
+            Material: c6d61933-6b74-58d4-b354-5ccf1175285d:Materials/Props/BrownLeather
+    693ada9f996c5b9991ebd1271e9c9da5:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    bd4afdf92b1f54c3b033d3e940af345e:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+    40817c0e243d5430a839d8bda97913e9:
+        Name: WornTableWood
+        MaterialInstance:
+            Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
+    ec26c489561959249bd2e9dba785d77b:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+Modifiers: {}

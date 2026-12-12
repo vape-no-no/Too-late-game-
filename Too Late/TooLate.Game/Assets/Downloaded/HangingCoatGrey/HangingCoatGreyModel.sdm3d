@@ -1,0 +1,13 @@
+!Model
+Id: 15f88dac-3eea-5be8-9c73-52af201f0b74
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingCoatGrey/HangingCoatGrey.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6d09c1dbd75a56ec95a1c7df774d72d6:
+        Name: GreyWool
+        MaterialInstance:
+            Material: ab12fef6-5474-548e-a23c-e52caed9956b:Materials/Props/GreyWool
+Skeleton: null
+Modifiers: {}

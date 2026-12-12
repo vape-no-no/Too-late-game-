@@ -1,0 +1,7 @@
+!Texture
+Id: bf6eee38-adf1-49ef-a7f6-38c27d77f5cc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PaintedHutch/textures/painted_wooden_cabinet_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,6 @@
+newmtl modular_electric_cables_boxes
+Kd 0.8 0.8 0.8
+
+newmtl modular_electric_cables
+Kd 0.8 0.8 0.8
+

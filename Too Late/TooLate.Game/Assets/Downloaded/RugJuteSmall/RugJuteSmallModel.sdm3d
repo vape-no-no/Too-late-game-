@@ -1,0 +1,17 @@
+!Model
+Id: e1878f70-fa3e-5007-b4ff-e32ff46e4b93
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RugJuteSmall/RugJuteSmall.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bb0044518f5d5b5d9bd38f18487e5d18:
+        Name: JuteMat
+        MaterialInstance:
+            Material: ea9cbdc2-ead6-5534-821d-af9b7ccadf64:Materials/Props/JuteMat
+    2b3a6fc6c2405aaebae0b1b67abc35db:
+        Name: Hessian
+        MaterialInstance:
+            Material: 8bbecbda-0d9e-5540-a815-8fe16b2ea73b:Materials/Props/Hessian
+Skeleton: null
+Modifiers: {}

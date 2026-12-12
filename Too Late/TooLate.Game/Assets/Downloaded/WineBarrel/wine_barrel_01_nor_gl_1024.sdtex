@@ -1,0 +1,7 @@
+!Texture
+Id: 36c5b4a3-57f6-4cf5-91ed-7c143d733c98
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBarrel/textures/wine_barrel_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

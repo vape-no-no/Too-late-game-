@@ -1,0 +1,8 @@
+!Texture
+Id: ac157386-a1d8-4085-bbf6-8a1e6cd08576
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Postcards/textures/postcard_set_01_rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,13 @@
+!Model
+Id: f49663bb-e62f-47ca-a525-2ea7a009cce5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TapeMeasure/TapeMeasure.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9e37cb494590432f9e3c658d25a77138:
+        Name: measuring_tape_01
+        MaterialInstance:
+            Material: 92f2265f-bf62-4a59-8681-ef1c937a000e:Downloaded/TapeMeasure/measuring_tape_01
+Modifiers: {}

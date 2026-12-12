@@ -1,0 +1,13 @@
+!Model
+Id: ab3f915e-7271-4039-94a0-8d8904625393
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedPlate/CarvedPlateModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    015aff028b845d5ab32095650abe2d1b:
+        Name: carved_wooden_plate
+        MaterialInstance:
+            Material: 69951105-b92f-4df5-9579-e9841a724bd9:Downloaded/CarvedPlate/carved_wooden_plate
+Modifiers: {}

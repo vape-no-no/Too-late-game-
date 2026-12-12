@@ -1,0 +1,13 @@
+!Model
+Id: 748ac0fb-ded1-57be-9bc6-eae72aa7d762
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingTowel/HangingTowel.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    afa52a8abe595ef4bac92a587a2c9eb1:
+        Name: MustardCotton
+        MaterialInstance:
+            Material: 9fa85db1-09e4-5bfd-95f7-75ba71e41bf7:Materials/Props/MustardCotton
+Skeleton: null
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 095836a8-d4cd-4dbb-b763-3b796a7c62bc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherOttoman/textures/Ottoman_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

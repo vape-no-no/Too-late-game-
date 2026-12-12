@@ -1,0 +1,17 @@
+!Model
+Id: e7f6f06f-f7f3-4c99-b0fe-a8dff3065d34
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrameOval/PhotoFrameOvalModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a68ce4d8866257bf97a9789919cf3243:
+        Name: standing_picture_frame_02_artwork
+        MaterialInstance:
+            Material: 95ba8bc4-15fa-4c0c-821c-51db63a50912:Downloaded/PhotoFrameOval/standing_picture_frame_02_artwork
+    4a8433332d8057c389ab8a12a8c5d807:
+        Name: standing_picture_frame_02
+        MaterialInstance:
+            Material: fc0eef60-5d97-4129-9334-70198a8f6b94:Downloaded/PhotoFrameOval/standing_picture_frame_02
+Modifiers: {}

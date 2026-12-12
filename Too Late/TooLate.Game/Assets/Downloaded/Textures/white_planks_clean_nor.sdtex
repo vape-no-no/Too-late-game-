@@ -1,0 +1,7 @@
+!Texture
+Id: 3b6d2127-804e-5e55-94ee-8a92e72bb79d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/white_planks_clean/white_planks_clean_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

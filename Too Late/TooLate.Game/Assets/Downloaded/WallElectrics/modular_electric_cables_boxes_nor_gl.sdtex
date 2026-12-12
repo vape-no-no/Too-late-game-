@@ -1,0 +1,7 @@
+!Texture
+Id: 648a248a-8f8a-500f-9ea9-3106f6718c97
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/textures/modular_electric_cables_boxes_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

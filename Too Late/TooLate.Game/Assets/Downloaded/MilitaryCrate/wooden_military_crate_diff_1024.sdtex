@@ -1,0 +1,7 @@
+!Texture
+Id: 105745f8-44fe-4c85-86f0-5e34e71b62c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MilitaryCrate/textures/wooden_military_crate_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

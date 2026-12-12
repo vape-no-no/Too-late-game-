@@ -1,0 +1,17 @@
+!Model
+Id: 1e2761f9-c84b-553c-9b1b-8474bea7466f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Pipes/Hallway Pipe Run.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    64d1d05bedde5ac4819a1191487c573b:
+        Name: RustySheetMetal
+        MaterialInstance:
+            Material: 1468091e-42bc-5048-96fb-5fbce0080985:Materials/Props/RustySheetMetal
+    b363364a6e6453a5b0a2c05fb0c66445:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+Modifiers: {}

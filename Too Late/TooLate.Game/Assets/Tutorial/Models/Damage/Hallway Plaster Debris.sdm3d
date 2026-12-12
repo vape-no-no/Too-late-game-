@@ -1,0 +1,21 @@
+!Model
+Id: 8cad872c-06a8-540c-91e8-29d0b74691e7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Plaster Debris.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    45582ce78dfe551bbc7f107a4ab410f3:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+    179b59319e9d517e9cb81ee1060efc87:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+    1ba9b829ce49502782b66c9aa0627892:
+        Name: WeatheredPlanks
+        MaterialInstance:
+            Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
+Modifiers: {}

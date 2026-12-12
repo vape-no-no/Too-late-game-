@@ -1,0 +1,7 @@
+!Texture
+Id: 3c04f1f6-3a3c-41ba-869c-7c757623b792
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Spade/textures/rusted_spade_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

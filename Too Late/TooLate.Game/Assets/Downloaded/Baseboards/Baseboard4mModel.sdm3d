@@ -1,0 +1,13 @@
+!Model
+Id: 1bd09fec-2b9b-5009-a32d-ee684c9d5939
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Baseboards/Baseboard4m.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    de774a1174205ef5bca97617ec17d7c4:
+        Name: Skirting
+        MaterialInstance:
+            Material: deb040f7-c337-599f-9892-9828be171798:Materials/Props/SkirtingDarkPaint
+Modifiers: {}

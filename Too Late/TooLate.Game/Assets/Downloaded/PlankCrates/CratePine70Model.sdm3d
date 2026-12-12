@@ -1,0 +1,17 @@
+!Model
+Id: 44c5f852-c1be-4a7b-912b-72a1f26c4931
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/CratePine70.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d1e5631512184ebfbf68eeae9bad078e:
+        Name: Wood
+        MaterialInstance:
+            Material: 828dd2f6-1aec-430c-8a20-212c3dd17651:Downloaded/PlankCrates/Crate_RawPine
+    6550c8f82f0a434f9ac15c4624281dc7:
+        Name: Nails
+        MaterialInstance:
+            Material: 3a658580-54bb-45b6-a956-1b894d387028:Downloaded/PlankCrates/Nails_CratePine70
+Modifiers: {}

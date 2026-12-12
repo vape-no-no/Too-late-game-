@@ -1,0 +1,7 @@
+!Texture
+Id: b594667e-2ff4-40a4-91af-42a509444553
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallSideTable/textures/side_table_tall_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

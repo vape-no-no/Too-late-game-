@@ -1,0 +1,7 @@
+!Texture
+Id: 76e4dc97-7c72-472f-87c6-e93c91652fb8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/textures/raw_plank_wall_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

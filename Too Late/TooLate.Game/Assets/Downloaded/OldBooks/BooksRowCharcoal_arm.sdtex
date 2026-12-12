@@ -1,0 +1,8 @@
+!Texture
+Id: d3c1050b-fbf3-43f2-bb2f-dfdb279dc8ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowCharcoal_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

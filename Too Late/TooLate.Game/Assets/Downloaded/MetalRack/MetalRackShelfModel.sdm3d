@@ -1,0 +1,13 @@
+!Model
+Id: 512e231c-f5da-47cf-9157-d55553c91199
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalRack/MetalRackShelf.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e921438c8add50c1951ce85c5a5a8d98:
+        Name: worn_metal_rack
+        MaterialInstance:
+            Material: 44bbad75-11f5-45af-bdea-be6ec865ad62:Downloaded/MetalRack/worn_metal_rack
+Modifiers: {}

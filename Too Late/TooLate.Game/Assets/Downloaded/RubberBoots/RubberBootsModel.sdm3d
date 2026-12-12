@@ -1,0 +1,13 @@
+!Model
+Id: c199f9dc-b25d-444f-9555-05a281790136
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberBoots/RubberBoots.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dd9ad1f2df154159b942c8c2536da16b:
+        Name: rubber_boots_dirty
+        MaterialInstance:
+            Material: 1d44d853-4390-498a-8599-db5bc8c92711:Downloaded/RubberBoots/rubber_boots_dirty
+Modifiers: {}

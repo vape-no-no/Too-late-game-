@@ -1,0 +1,8 @@
+!Texture
+Id: b9ed38da-b5bb-502b-acf0-144553331266
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/brown_planks_09/brown_planks_09_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

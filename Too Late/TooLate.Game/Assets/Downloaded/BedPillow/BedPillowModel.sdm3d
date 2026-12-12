@@ -1,0 +1,13 @@
+!Model
+Id: 95761594-2af1-5639-8b03-ffcdd0e9934a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BedPillow/BedPillow.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d6c774785f695bb195dff151106ec991:
+        Name: LinenDustSheet
+        MaterialInstance:
+            Material: 5df8fb54-4264-59f1-8e96-2349465315c8:Materials/Props/LinenDustSheet
+Skeleton: null
+Modifiers: {}

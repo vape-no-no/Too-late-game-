@@ -1,0 +1,7 @@
+!Texture
+Id: 3fc8d8d5-bb29-4570-808d-1fd118e196be
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilCan/textures/small_oil_can_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

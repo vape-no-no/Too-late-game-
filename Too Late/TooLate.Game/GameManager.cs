@@ -21,7 +21,10 @@ namespace TooLate;
 ///  - When the flashlight dies the player has <see cref="DarkTimeLimit"/> seconds in the dark to find it (no timer is
 ///    shown), then dies (<see cref="PlayerController.Die"/>) and gets the "TOO LATE" screen.
 ///  - Look at the battery up close and press E to win; R restarts after a win or loss.
-///  - How to Play sends the player down the <see cref="TutorialHallway"/> to a battery on a table instead.
+///  - How to Play sends the player down the scene's tutorial hallway instead: from the entity named
+///    <see cref="TutorialSpawnName"/> to a battery standing at <see cref="TutorialBatterySpotName"/>.
+///  - The main menu waits for the startup <see cref="LoadingScreen"/>; rounds and How to Play start behind a short
+///    one too (<see cref="MinLoadingTime"/>), so play begins with every texture loaded.
 /// </summary>
 public class GameManager : SyncScript
 {
@@ -68,8 +71,22 @@ public class GameManager : SyncScript
     public float PickupBoxSize { get; set; } = 0.12f;
     /// <summary>Scene entities whose name starts with this are possible battery positions.</summary>
     public string BatterySpotPrefix { get; set; } = "Battery Spot";
+    /// <summary>Scene entity where "How to play" puts the player's feet (looking along -Z).</summary>
+    public string TutorialSpawnName { get; set; } = "Tutorial Spawn";
+    /// <summary>
+    /// Scene entity where the "How to play" battery stands: the battery's bottom center, turned by the entity's rotation
+    /// (a quarter turn about Z stands it upright). Its name must not start with <see cref="BatterySpotPrefix"/>.
+    /// </summary>
+    public string TutorialBatterySpotName { get; set; } = "Tutorial Battery Spot";
     /// <summary>Seconds the intro text stays on screen at round start.</summary>
     public float IntroDuration { get; set; } = 6f;
+    /// <summary>
+    /// Shortest time (seconds) the loading screen stays up when a round or How to Play starts, even when everything
+    /// is already loaded.
+    /// </summary>
+    public float MinLoadingTime { get; set; } = 0.6f;
+    /// <summary>Longest wait (seconds) for the textures behind a loading screen; play starts anyway after it.</summary>
+    public float LoadingTimeout { get; set; } = 15f;
     /// <summary>Brightness of the faint glint on the battery while the flashlight beam is on it.</summary>
     public float GlintIntensity { get; set; } = 0.6f;
     /// <summary>Reach (meters) of the glint light; kept tiny so it shines on the battery, not a pool of floor around it.</summary>
@@ -95,7 +112,7 @@ public class GameManager : SyncScript
 
     private enum RoundState
     {
-        MainMenu, Playing, Paused,
+        MainMenu, Loading, Playing, Paused,
         ModMenu, // Mod menu
         Dying, Won, Lost,
         Tutorial, TutorialDone,
@@ -110,6 +127,8 @@ public class GameManager : SyncScript
     private GameMenu menu;
     private ModMenu modMenu; // Mod menu
     private GameOptions options;
+    private LoadingScreen loadingScreen;
+    private TextureStreamer textures;
     private readonly Random random = new();
     private readonly List<Entity> spots = new();
     private readonly List<HitResult> hits = new();
@@ -122,9 +141,20 @@ public class GameManager : SyncScript
     private Entity lastSpot;
     private Difficulty difficulty;
 
-    // "How to play": the hallway is built once at start; the player is sent there instead of the room.
-    private TutorialHallway hallway;
+    // Loading screen (BeginLoading): what to do once it covers the screen, and once everything is loaded.
+    private Action loadingPlace;
+    private Action loadingStart;
+    private float loadingTime;
+    private int loadedFrames;
+    /// <summary>The camera lies on the floor for the main menu backdrop (<see cref="PlaceMenuView"/>).</summary>
+    private bool menuBackdrop;
+
+    // "How to play": the player is sent to the scene's tutorial hallway instead of the room.
+    private Entity tutorialSpawn;
+    private Entity tutorialBatterySpot;
+    private readonly List<LedSign> signs = new();
     private Vector3 roomSpawn;
+    private float roomSpawnYaw;
     private bool inTutorial;
 
     private Entity battery;
@@ -154,6 +184,8 @@ public class GameManager : SyncScript
             return;
         }
 
+        loadingScreen = Services.GetService<LoadingScreen>();
+        textures = Services.GetService<TextureStreamer>();
         options = GameOptions.Load();
         options.Apply(this);
 
@@ -168,7 +200,6 @@ public class GameManager : SyncScript
         menu = new GameMenu(Font, TitleFont ?? Font, menuTitle, options,
             onStart: BeginRound,
             onHowToPlay: StartTutorial,
-            difficultyInfo: DifficultyInfo,
             onResume: Resume,
             onMainMenu: ShowMainMenu,
             onQuit: Quit,
@@ -184,17 +215,19 @@ public class GameManager : SyncScript
         Entity.GetOrCreate<GameAudio>();
 
         roomSpawn = player.SpawnPosition;
-        hallway = new TutorialHallway(Entity.Scene, Content, GraphicsDevice, Game.GraphicsContext);
-        ShowControls();
+        roomSpawnYaw = player.SpawnYaw;
 
         var rootScene = SceneSystem.SceneInstance.RootScene;
-        CollectSpots(rootScene);
+        CollectSceneParts(rootScene);
         spots.Sort((a, b) => string.Compare(a.Name, b.Name, StringComparison.OrdinalIgnoreCase));
         if (spots.Count == 0)
             Log.Error($"GameManager: no entities named \"{BatterySpotPrefix} ...\" in the scene, the battery spawns at the player.");
+        if (tutorialSpawn == null || tutorialBatterySpot == null)
+            Log.Error($"GameManager: no entities named \"{TutorialSpawnName}\" and \"{TutorialBatterySpotName}\" in the scene, How to Play does nothing.");
+        ShowControls();
 
-        // Nothing runs until Start is clicked in the main menu.
-        ShowMainMenu();
+        // Nothing runs until Start is clicked in the main menu, which shows once the startup loading screen is done.
+        BeginLoading(null, ResetToMenuBackdrop, ShowMainMenu);
     }
 
     public override void Cancel()
@@ -213,6 +246,9 @@ public class GameManager : SyncScript
         {
             case RoundState.MainMenu:
                 if (escape) menu.Back();
+                break;
+            case RoundState.Loading:
+                UpdateLoading(dt);
                 break;
             case RoundState.Paused:
                 if (escape && !menu.Back()) Resume();
@@ -282,9 +318,8 @@ public class GameManager : SyncScript
                 break;
         }
 
-        if (state == RoundState.MainMenu) PlaceMenuView((float)Game.UpdateTime.Total.TotalSeconds);
+        if (menuBackdrop) PlaceMenuView((float)Game.UpdateTime.Total.TotalSeconds);
         menu.Update(Input, dt);
-        if (inTutorial) hallway.Update(dt);
         modMenu?.Update(Input, roundActive: state is RoundState.Playing or RoundState.ModMenu); // Mod menu
         UpdateFpsCounter();
         UpdateGlint();
@@ -295,14 +330,23 @@ public class GameManager : SyncScript
     }
 
     // =====================================================================
-    /// <summary>A round in the room at the difficulty picked in the menu (also R after a round ends).</summary>
+    /// <summary>
+    /// A round in the room at the difficulty picked in the menu (also R after a round ends), after a short loading
+    /// screen: the battery time only starts once everything is loaded.
+    /// </summary>
     private void BeginRound()
     {
         difficulty = options.Difficulty;
-        flashlight.BatteryDuration = BatteryTime(difficulty);
-        StartLevel(RoundState.Playing, roomSpawn, RoundIntro);
-        flashlight.Draining = true;
-        HideBattery();
+        BeginLoading(LoadingText, () =>
+        {
+            flashlight.BatteryDuration = BatteryTime(difficulty);
+            PlaceLevel(tutorial: false, roomSpawn, roomSpawnYaw);
+            HideBattery();
+        }, () =>
+        {
+            StartLevel(RoundState.Playing, RoundIntro);
+            flashlight.Draining = true;
+        });
     }
 
     /// <summary>
@@ -311,23 +355,105 @@ public class GameManager : SyncScript
     /// </summary>
     private void StartTutorial()
     {
-        StartLevel(RoundState.Tutorial, hallway.SpawnPosition, TutorialIntro);
-        flashlight.Draining = false;
-        flashlight.ExtraFlicker = TutorialFlicker;
-        SpawnBattery(hallway.BatteryPosition, hallway.BatteryRotation);
+        if (tutorialSpawn == null || tutorialBatterySpot == null) return;
+        BeginLoading(LoadingText, () =>
+        {
+            // The marker's position and facing (its -Z axis), so turning the hallway's root in Stride turns the start too.
+            tutorialSpawn.Transform.UpdateWorldMatrix();
+            tutorialSpawn.Transform.WorldMatrix.Decompose(out _, out Quaternion spawnRotation, out var spawnAt);
+            var facing = Vector3.Transform(-Vector3.UnitZ, spawnRotation);
+            PlaceLevel(tutorial: true, spawnAt, MathUtil.RadiansToDegrees(MathF.Atan2(-facing.X, -facing.Z)));
+
+            // The spot is the battery's bottom center; the model's origin isn't there once it is turned.
+            tutorialBatterySpot.Transform.UpdateWorldMatrix();
+            tutorialBatterySpot.Transform.WorldMatrix.Decompose(out _, out Quaternion rotation, out var foot);
+            var turned = BoundingBox.FromPoints(Array.ConvertAll(BatteryModel.BoundingBox.GetCorners(), c => Vector3.Transform(c, rotation)));
+            SpawnBattery(foot - new Vector3(turned.Center.X, turned.Minimum.Y, turned.Center.Z), rotation);
+        }, () =>
+        {
+            StartLevel(RoundState.Tutorial, TutorialIntro);
+            flashlight.ExtraFlicker = TutorialFlicker;
+        });
     }
 
-    /// <summary>Puts the player at <paramref name="spawn"/> with a full flashlight in hand and shows the round HUD.</summary>
-    private void StartLevel(RoundState newState, Vector3 spawn, string intro)
+    /// <summary>
+    /// The loading screen: it covers the screen, then <paramref name="place"/> sets the world up behind it (the camera
+    /// already shows the new view, so its textures and shaders load), and once every texture is in (or after
+    /// <see cref="LoadingTimeout"/>) <paramref name="start"/> begins play while the screen fades out.
+    /// <paramref name="text"/> is the screen's caption; null keeps the startup screen that is already up.
+    /// </summary>
+    private void BeginLoading(string text, Action place, Action start)
     {
-        inTutorial = newState == RoundState.Tutorial;
+        if (loadingScreen == null) // launched without it (e.g. from a tool): nothing to wait for
+        {
+            place();
+            start();
+            return;
+        }
+        if (text != null) loadingScreen.Show(text);
+        state = RoundState.Loading;
+        loadingPlace = place;
+        loadingStart = start;
+        loadingTime = 0f;
+        loadedFrames = 0;
+        flashlight.Draining = false;
+        player.InputEnabled = false;
+        player.MouseCaptured = false;
+        menu.Show(GameMenu.Screen.None);
+    }
+
+    private void UpdateLoading(float dt)
+    {
+        if (loadingPlace != null)
+        {
+            if (!loadingScreen.IsCovering) return; // still fading in over the old view
+            var place = loadingPlace;
+            loadingPlace = null;
+            place();
+            return;
+        }
+
+        // The frames drawn behind the screen request the new view's shaders; once nothing is loading or compiling any
+        // more, a few more frames let the finished shaders take over from their stand-ins.
+        loadingTime += dt;
+        var idle = (textures?.IsSettled ?? true) && !loadingScreen.CompilingShaders;
+        loadedFrames = idle ? loadedFrames + 1 : 0;
+        var loaded = loadedFrames >= 3 && loadingTime >= MinLoadingTime;
+        if (!loaded && loadingTime < LoadingTimeout) return;
+        if (!loaded) Log.Warning($"GameManager: still loading after {LoadingTimeout} s, starting anyway.");
+
+        var start = loadingStart;
+        loadingStart = null;
+        loadingScreen.Hide();
+        start();
+    }
+
+    /// <summary>
+    /// Puts the player at <paramref name="spawn"/> facing <paramref name="yaw"/> (degrees, see
+    /// <see cref="PlayerController.SpawnYaw"/>) with a full flashlight in hand, still and without HUD until
+    /// <see cref="StartLevel"/>.
+    /// </summary>
+    private void PlaceLevel(bool tutorial, Vector3 spawn, float yaw)
+    {
+        inTutorial = tutorial;
+        menuBackdrop = false;
         player.SpawnPosition = spawn;
+        player.SpawnYaw = yaw;
         player.Respawn();
-        player.InputEnabled = true;
-        player.MouseCaptured = true;
         flashlight.ExtraFlicker = 0f;
         flashlight.TakeFromFloor();
         flashlight.Recharge();
+
+        hud.HideEnd();
+        hud.BatteryVisible = false;
+        HideRoundHud();
+    }
+
+    /// <summary>Starts play where <see cref="PlaceLevel"/> put the player: input, timers and the round HUD.</summary>
+    private void StartLevel(RoundState newState, string intro)
+    {
+        player.InputEnabled = true;
+        player.MouseCaptured = true;
 
         state = newState;
         roundTime = 0f;
@@ -335,7 +461,6 @@ public class GameManager : SyncScript
         endTime = 0f;
 
         menu.Show(GameMenu.Screen.None);
-        hud.HideEnd();
         hud.BatteryVisible = true;
         hud.CrosshairVisible = true;
         hud.IntroTitle = intro;
@@ -361,11 +486,6 @@ public class GameManager : SyncScript
         _ => MediumBatteryTime,
     };
 
-    /// <summary>The line under a difficulty's button in the menu.</summary>
-    private string DifficultyInfo(Difficulty level) => level == Difficulty.Easy
-        ? $"{GameHud.FormatTime(EasyBatteryTime)} of light. The battery glows softly near the end."
-        : $"{GameHud.FormatTime(BatteryTime(level))} of light.";
-
     /// <summary>A setting changed in the menus: apply it, and show the current keys where the game names them.</summary>
     private void OptionsChanged()
     {
@@ -373,11 +493,11 @@ public class GameManager : SyncScript
         ShowControls();
     }
 
-    /// <summary>The current keys in the HUD hints and on the tutorial's LED sign.</summary>
+    /// <summary>The current keys in the HUD hints and on the LED signs.</summary>
     private void ShowControls()
     {
         hud.SetControls(Controls.HintLine(options), Controls.KeyName(options.Key(GameAction.Restart)));
-        hallway.SetPickUpKey(Controls.KeyName(options.Key(GameAction.PickUp)));
+        foreach (var sign in signs) sign.SetKeyNames(action => Controls.KeyName(options.Key(action)));
     }
 
     /// <summary>
@@ -386,10 +506,19 @@ public class GameManager : SyncScript
     /// </summary>
     private void ShowMainMenu()
     {
+        ResetToMenuBackdrop();
         state = RoundState.MainMenu;
+        menu.Show(GameMenu.Screen.Main);
+    }
+
+    /// <summary>The world behind the main menu: no round, the camera on the floor next to the flashlight.</summary>
+    private void ResetToMenuBackdrop()
+    {
+        menuBackdrop = true;
         inTutorial = false;
         flashlight.ExtraFlicker = 0f;
         player.SpawnPosition = roomSpawn;
+        player.SpawnYaw = roomSpawnYaw;
         player.Respawn(); // up again and out of the backdrop's view (behind the camera)
         player.InputEnabled = false;
         player.MouseCaptured = false;
@@ -400,7 +529,6 @@ public class GameManager : SyncScript
         hud.HideEnd();
         hud.BatteryVisible = false;
         HideRoundHud();
-        menu.Show(GameMenu.Screen.Main);
         PlaceMenuView((float)Game.UpdateTime.Total.TotalSeconds);
     }
 
@@ -408,6 +536,7 @@ public class GameManager : SyncScript
     private const string MenuTitleUrl = "UI/MenuTitle";
     private const string RoundIntro = "Find a hidden battery around the room before your flashlight goes out";
     private const string TutorialIntro = "How to play: walk to the end of the hallway and grab the battery";
+    private const string LoadingText = "Loading";
 
     /// <summary>
     /// The main menu backdrop: the flashlight on the floor and the camera lying next to it, tilted, breathing slowly.
@@ -541,17 +670,23 @@ public class GameManager : SyncScript
     }
 
     // =====================================================================
-    private void CollectSpots(Scene scene)
+    /// <summary>Finds the battery spots, the tutorial's spawn and battery spot, and the LED signs (they show keys).</summary>
+    private void CollectSceneParts(Scene scene)
     {
-        foreach (var entity in scene.Entities) CollectSpots(entity);
-        foreach (var child in scene.Children) CollectSpots(child);
+        foreach (var entity in scene.Entities) CollectSceneParts(entity);
+        foreach (var child in scene.Children) CollectSceneParts(child);
     }
 
-    private void CollectSpots(Entity entity)
+    private void CollectSceneParts(Entity entity)
     {
         if (entity.Name != null && entity.Name.StartsWith(BatterySpotPrefix, StringComparison.OrdinalIgnoreCase))
             spots.Add(entity);
-        foreach (var child in entity.Transform.Children) CollectSpots(child.Entity);
+        else if (entity.Name == TutorialSpawnName)
+            tutorialSpawn = entity;
+        else if (entity.Name == TutorialBatterySpotName)
+            tutorialBatterySpot = entity;
+        if (entity.Get<LedSign>() is { } sign) signs.Add(sign);
+        foreach (var child in entity.Transform.Children) CollectSceneParts(child.Entity);
     }
 
     /// <summary>Hides the round's battery at a random battery spot, never the same one twice in a row.</summary>

@@ -1,0 +1,7 @@
+!Texture
+Id: f9b9f409-4dda-4dba-bd53-2e74753bfec3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_diff_bordeaux.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

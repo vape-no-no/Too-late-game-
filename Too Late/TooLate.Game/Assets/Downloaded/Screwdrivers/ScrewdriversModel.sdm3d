@@ -1,0 +1,13 @@
+!Model
+Id: 5828a6ec-8c31-45b0-b617-3420b6ecd727
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Screwdrivers/Screwdrivers.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4415e140441849188ed7f1e55b5ba4a1:
+        Name: screwdrivers_02
+        MaterialInstance:
+            Material: a9b4e466-0716-437f-af71-dd37043d44a8:Downloaded/Screwdrivers/screwdrivers_02
+Modifiers: {}

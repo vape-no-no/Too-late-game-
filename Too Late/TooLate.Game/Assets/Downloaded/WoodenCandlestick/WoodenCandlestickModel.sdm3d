@@ -1,0 +1,13 @@
+!Model
+Id: 941479b8-5687-419c-8eb4-78002b8ba774
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenCandlestick/WoodenCandlestickModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    57180061abe855dd96c3f3b2365f13ab:
+        Name: wooden_candlestick
+        MaterialInstance:
+            Material: 0aa1d37a-6ce5-4df1-875f-5a3344f8e232:Downloaded/WoodenCandlestick/wooden_candlestick
+Modifiers: {}

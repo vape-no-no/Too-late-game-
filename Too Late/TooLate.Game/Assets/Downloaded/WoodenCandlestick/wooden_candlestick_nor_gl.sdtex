@@ -1,0 +1,7 @@
+!Texture
+Id: bb0bfefb-f7aa-44aa-accd-c16d0b6b53c3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenCandlestick/textures/wooden_candlestick_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

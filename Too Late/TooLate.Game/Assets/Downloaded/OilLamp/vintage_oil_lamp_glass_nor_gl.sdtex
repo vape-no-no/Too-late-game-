@@ -1,0 +1,7 @@
+!Texture
+Id: 4fc7a8b1-575b-4c3b-87b5-ccfe2071d30b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilLamp/textures/vintage_oil_lamp_glass_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

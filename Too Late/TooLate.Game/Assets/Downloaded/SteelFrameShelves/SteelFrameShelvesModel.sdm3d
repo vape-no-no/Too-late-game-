@@ -1,0 +1,13 @@
+!Model
+Id: 4e33ad97-2f63-4c11-bc1d-91812ba97f09
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SteelFrameShelves/SteelFrameShelves.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dc8e550abc0849828b13ae04f7a3cad4:
+        Name: steel_frame_shelves_01
+        MaterialInstance:
+            Material: 83c61f37-0f34-477f-95c0-3fcd4ed10021:Downloaded/SteelFrameShelves/steel_frame_shelves_01
+Modifiers: {}

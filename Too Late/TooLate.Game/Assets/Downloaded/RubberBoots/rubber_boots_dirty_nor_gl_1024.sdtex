@@ -1,0 +1,7 @@
+!Texture
+Id: 3efad9d2-ae06-403e-b629-1c0544f21608
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberBoots/textures/rubber_boots_dirty_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

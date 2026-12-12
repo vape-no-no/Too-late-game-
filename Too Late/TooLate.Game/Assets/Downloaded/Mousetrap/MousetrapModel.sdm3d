@@ -1,0 +1,13 @@
+!Model
+Id: 35f05da2-907c-4973-a890-a5c5cae7f15b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Mousetrap/MousetrapModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dec0f5c365c759fea34e4addafc5dc1f:
+        Name: mousetrap
+        MaterialInstance:
+            Material: 7d4929ea-d67f-47fb-be8c-4e6b6564df37:Downloaded/Mousetrap/mousetrap
+Modifiers: {}

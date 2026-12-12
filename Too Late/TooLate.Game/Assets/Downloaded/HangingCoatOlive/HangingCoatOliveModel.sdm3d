@@ -1,0 +1,13 @@
+!Model
+Id: e1f784bb-05ea-556f-b4de-b7e6b55f85db
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingCoatOlive/HangingCoatOlive.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e5fff07821805a66baff075c2ad72fb1:
+        Name: OliveCotton
+        MaterialInstance:
+            Material: 6f32b949-fe08-514d-9e2a-4135f68ed217:Materials/Props/OliveCotton
+Skeleton: null
+Modifiers: {}

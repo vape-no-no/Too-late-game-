@@ -1,0 +1,13 @@
+!Model
+Id: 6cff71be-632e-4d6e-90fb-9bea7800a7b1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WateringCan/WateringCan.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cdd71587ee9645c3a3de488155896ecb:
+        Name: watering_can_metal_01
+        MaterialInstance:
+            Material: 057c68ad-0ae1-44a3-8b83-435ae97ef6b1:Downloaded/WateringCan/watering_can_metal_01
+Modifiers: {}

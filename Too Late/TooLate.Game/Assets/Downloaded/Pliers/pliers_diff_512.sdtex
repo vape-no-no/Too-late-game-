@@ -1,0 +1,7 @@
+!Texture
+Id: a302d73f-fc15-4e97-9419-912a0988ca03
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Pliers/textures/pliers_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

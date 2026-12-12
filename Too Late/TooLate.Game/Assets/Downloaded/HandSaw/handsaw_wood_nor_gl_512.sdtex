@@ -1,0 +1,7 @@
+!Texture
+Id: ae325988-6202-4c5f-918e-cb467d7244ac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandSaw/textures/handsaw_wood_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

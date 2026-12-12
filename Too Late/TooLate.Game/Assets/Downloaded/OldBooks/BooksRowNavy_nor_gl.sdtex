@@ -1,0 +1,7 @@
+!Texture
+Id: 13349ec5-7298-41df-a5ed-0c150b269e6b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowNavy_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

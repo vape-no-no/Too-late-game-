@@ -1,0 +1,17 @@
+!Model
+Id: b6d14b64-eb79-55b9-a427-5af20c942304
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CoatHookRail/CoatHookRail.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9673672825df50f2a9723cb529ce09f2:
+        Name: CoatRailDarkWood
+        MaterialInstance:
+            Material: c60779ec-dd8b-5316-85b4-90715b90f8cc:Materials/Props/CoatRailDarkWood
+    01ef810c3ca15f139640ebd7b684fd64:
+        Name: Iron
+        MaterialInstance:
+            Material: 43699bae-a7e9-512f-abce-82f241ea80d7:Downloaded/CoatHookRail/CoatHookRailIron
+Modifiers: {}

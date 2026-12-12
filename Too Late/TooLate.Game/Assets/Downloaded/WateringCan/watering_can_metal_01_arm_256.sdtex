@@ -1,0 +1,8 @@
+!Texture
+Id: 719fb333-374c-4c8e-83be-ccbbbb55894d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WateringCan/textures/watering_can_metal_01_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

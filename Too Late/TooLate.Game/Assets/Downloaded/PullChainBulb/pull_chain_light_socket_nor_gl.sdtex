@@ -1,0 +1,7 @@
+!Texture
+Id: 0c269d60-f077-504f-a77f-6e23275f1213
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PullChainBulb/textures/pull_chain_light_socket_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

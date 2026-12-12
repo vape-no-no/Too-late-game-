@@ -1,0 +1,7 @@
+!Texture
+Id: c80b9c88-012b-4fd6-8551-a29f3bceee11
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalRack/textures/worn_metal_rack_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

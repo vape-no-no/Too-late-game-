@@ -1,0 +1,8 @@
+!Texture
+Id: b0b2aabb-6fea-537a-bb61-56439a01b352
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/velour_velvet/velour_velvet_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

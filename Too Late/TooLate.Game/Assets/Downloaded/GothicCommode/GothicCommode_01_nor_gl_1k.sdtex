@@ -1,0 +1,7 @@
+!Texture
+Id: fedf294b-2213-4497-b47c-067e5eb4b048
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GothicCommode/textures/GothicCommode_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

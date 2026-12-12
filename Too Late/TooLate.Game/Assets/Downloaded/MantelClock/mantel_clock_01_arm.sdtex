@@ -1,0 +1,8 @@
+!Texture
+Id: dc46a8f8-f0c0-4ae1-a05d-1d520425f66b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MantelClock/textures/mantel_clock_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

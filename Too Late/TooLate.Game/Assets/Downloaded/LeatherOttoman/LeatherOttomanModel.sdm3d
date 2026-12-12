@@ -1,0 +1,13 @@
+!Model
+Id: 300182a1-4ac8-434d-be21-afc4a9791779
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherOttoman/LeatherOttoman.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d6bb7712f8ce5a7dbcb20ba997eac213:
+        Name: Ottoman_01
+        MaterialInstance:
+            Material: f503b606-20aa-43f0-867f-ed1fa43a13ba:Downloaded/LeatherOttoman/Ottoman_01
+Modifiers: {}

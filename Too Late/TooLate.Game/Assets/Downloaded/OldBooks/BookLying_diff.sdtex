@@ -1,0 +1,7 @@
+!Texture
+Id: 85dfc222-bd69-4d45-a14f-c4f532115707
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookLying_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

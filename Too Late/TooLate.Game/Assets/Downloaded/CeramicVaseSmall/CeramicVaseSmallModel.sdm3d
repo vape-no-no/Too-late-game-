@@ -1,0 +1,13 @@
+!Model
+Id: 524b6339-109b-4ad5-8f7d-25adb5a8bb2d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseSmall/CeramicVaseSmallModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f33bfbf26df25a0582267541e5e36806:
+        Name: ceramic_vase_04
+        MaterialInstance:
+            Material: a16bcbcf-1b5f-435f-910b-009eb34f29c0:Downloaded/CeramicVaseSmall/ceramic_vase_04
+Modifiers: {}

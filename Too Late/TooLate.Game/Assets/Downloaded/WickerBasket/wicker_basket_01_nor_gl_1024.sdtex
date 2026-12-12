@@ -1,0 +1,7 @@
+!Texture
+Id: 81e2dca6-bd50-4226-9c18-ad96a3e2e685
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WickerBasket/textures/wicker_basket_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

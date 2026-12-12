@@ -1,0 +1,13 @@
+!Model
+Id: f7a965bd-12c3-59d0-9b61-c0c265fd855d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CoveredArmchair/CoveredArmchair.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    081281c25e6b5330a81dbd73e3f30633:
+        Name: LinenDustSheet
+        MaterialInstance:
+            Material: 5df8fb54-4264-59f1-8e96-2349465315c8:Materials/Props/LinenDustSheet
+Skeleton: null
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 58e32b69-3fa1-42a1-a1ac-0c46bccce3a7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberBoots/textures/rubber_boots_dirty_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

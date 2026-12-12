@@ -1,0 +1,7 @@
+!Texture
+Id: af256636-f999-4ffe-a5bc-1b502ca0f6f6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBarrel/textures/wine_barrel_01_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

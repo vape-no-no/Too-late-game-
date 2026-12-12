@@ -1,0 +1,7 @@
+!Texture
+Id: b7f56569-64e4-574b-9d24-79fd2078a576
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/black_painted_planks/black_painted_planks_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

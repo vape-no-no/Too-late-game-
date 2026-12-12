@@ -1,0 +1,25 @@
+!Model
+Id: 573bb016-5151-522f-bf2d-2c18e5870f2a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Ceiling Fixtures/Hallway Broken Bulb.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ead8f1a251755b9eb3e622c74ae75060:
+        Name: Hallway_Cord
+        MaterialInstance:
+            Material: 05e6968a-29b9-5829-8095-3d731d283cbe:Tutorial/Materials/Hallway Cord
+    aa6a1e236e665cbf8f794490154532bc:
+        Name: Hallway_Bakelite
+        MaterialInstance:
+            Material: db45f593-8ac9-593d-a4c9-7802ce08dc1c:Tutorial/Materials/Hallway Bakelite
+    6c17b4db870a5a9384c12ef7366aafe6:
+        Name: RustySheetMetal
+        MaterialInstance:
+            Material: 1468091e-42bc-5048-96fb-5fbce0080985:Materials/Props/RustySheetMetal
+    11142bbf86af5de79e7ce917d37614be:
+        Name: Hallway_Dead_Glass
+        MaterialInstance:
+            Material: c3ac4867-b516-526e-9256-6d7b0cdab7ea:Tutorial/Materials/Hallway Dead Glass
+Modifiers: {}

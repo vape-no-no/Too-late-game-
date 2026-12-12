@@ -1,0 +1,13 @@
+!Model
+Id: d6560401-e2f6-4a27-b2e7-9733582dcd49
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirror/WallMirrorModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2b9e42aed5485231814e204c88cb9c29:
+        Name: ornate_mirror_01
+        MaterialInstance:
+            Material: 4519259e-be6f-4e74-a4c4-96b220b664d4:Downloaded/WallMirror/ornate_mirror_01
+Modifiers: {}

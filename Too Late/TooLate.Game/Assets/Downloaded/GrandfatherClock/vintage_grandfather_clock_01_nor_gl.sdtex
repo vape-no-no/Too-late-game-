@@ -1,0 +1,7 @@
+!Texture
+Id: a41322da-cb87-43e1-8753-9b5db3c533f0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GrandfatherClock/textures/vintage_grandfather_clock_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

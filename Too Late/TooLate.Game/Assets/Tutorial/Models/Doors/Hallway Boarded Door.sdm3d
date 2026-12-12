@@ -1,0 +1,13 @@
+!Model
+Id: 1a9a7535-c45c-535d-a221-4f37bcec6e5b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Doors/Hallway Boarded Door.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9704b896f8a451938ab80518ca6d7826:
+        Name: StainedPine
+        MaterialInstance:
+            Material: 7dab7ae1-a5e8-55f1-9dd2-7f1b1b4a164b:Materials/Props/StainedPine
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 6ef4cea4-a93d-4879-bc26-ea0dac6bc173
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilDrum/textures/barrel_03_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: efa28a48-e8a1-50ed-a8fc-b81bf4a91914
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FuseBox/textures/power_box_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

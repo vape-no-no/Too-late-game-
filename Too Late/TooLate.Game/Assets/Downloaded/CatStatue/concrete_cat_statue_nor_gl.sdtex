@@ -1,0 +1,7 @@
+!Texture
+Id: 45cdeb4a-bdbd-4123-a41f-5264a90dc31f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CatStatue/textures/concrete_cat_statue_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

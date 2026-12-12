@@ -1,0 +1,7 @@
+!Texture
+Id: 4d465fe7-0c54-4bfc-b4c5-1ef9e67299be
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/textures/CardboardGrey_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

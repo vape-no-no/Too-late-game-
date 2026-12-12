@@ -1,0 +1,13 @@
+!Model
+Id: 08ab6321-d9a2-55bd-af3d-0f85269319f0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Table/Hallway LED Ring Band.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dfbba979b1295fd5a6bb216e4bc74187:
+        Name: Hallway_LED_Ring_Band
+        MaterialInstance:
+            Material: d054a868-154f-5a9b-b077-250afcf3fbd6:Tutorial/Materials/Hallway LED Ring Band
+Modifiers: {}

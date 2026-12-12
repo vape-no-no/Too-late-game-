@@ -1,0 +1,8 @@
+!Texture
+Id: a81b6e5f-e58f-5dbb-801e-73a9fb1d8613
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallCageLamp/textures/industrial_wall_lamp_glass_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

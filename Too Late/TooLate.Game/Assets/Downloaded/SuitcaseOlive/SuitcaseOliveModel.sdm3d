@@ -1,0 +1,13 @@
+!Model
+Id: 851e8690-995e-4cc9-8928-7b074201428c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SuitcaseOlive/SuitcaseOlive.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    571c9290cdfe498c98a68fc00bbee3e8:
+        Name: vintage_suitcase_02
+        MaterialInstance:
+            Material: 6468e605-c964-4f2f-b4a6-095a973ff7fa:Downloaded/SuitcaseOlive/vintage_suitcase_02
+Modifiers: {}

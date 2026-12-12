@@ -1,0 +1,7 @@
+!Texture
+Id: a31691f6-cb75-42a2-8422-3bca4394e214
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameOrnate/textures/hanging_picture_frame_03_artwork_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

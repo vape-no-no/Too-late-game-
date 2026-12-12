@@ -1,0 +1,8 @@
+!Texture
+Id: 32a32a84-b25e-4bbc-9979-2b760ad00906
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChineseCabinet/textures/chinese_cabinet_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

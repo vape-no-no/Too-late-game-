@@ -1,0 +1,7 @@
+!Texture
+Id: 21540e21-92cb-45a2-a9eb-c1af42a9977b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlasticCrate/textures/plastic_crate_02_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

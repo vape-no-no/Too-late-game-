@@ -1,0 +1,8 @@
+!Texture
+Id: 85345e6b-003a-5eb5-bef5-c81ea633d0ab
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/brown_leather/brown_leather_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

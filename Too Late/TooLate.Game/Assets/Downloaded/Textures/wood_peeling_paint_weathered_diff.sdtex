@@ -1,0 +1,7 @@
+!Texture
+Id: e553c5c1-1aec-5fb9-aa23-6048b14072ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_peeling_paint_weathered/wood_peeling_paint_weathered_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

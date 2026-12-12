@@ -1,0 +1,7 @@
+!Texture
+Id: f07e2345-a7ab-49ef-a4ad-63c37d7ea74b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameWide/textures/hanging_picture_frame_02_artwork_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

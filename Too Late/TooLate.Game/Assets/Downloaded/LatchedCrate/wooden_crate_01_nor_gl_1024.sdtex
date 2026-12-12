@@ -1,0 +1,7 @@
+!Texture
+Id: 21fb09b6-c3da-44ec-b2a6-55115d765306
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LatchedCrate/textures/wooden_crate_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

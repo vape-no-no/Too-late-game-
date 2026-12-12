@@ -1,0 +1,7 @@
+!Texture
+Id: 65313184-f751-4028-8a61-d83be05f8959
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_diff_burgundy.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

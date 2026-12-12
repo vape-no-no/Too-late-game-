@@ -1,0 +1,13 @@
+!Model
+Id: cfbfc259-6e72-4ec1-b553-2f655bc95f1e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BooksRowBrownModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9f3e278de694502b9f125fb64e23bedb:
+        Name: BooksRowBrown
+        MaterialInstance:
+            Material: 508c5f87-c482-449f-91b2-5652537eb727:Downloaded/OldBooks/BooksRowBrown
+Modifiers: {}

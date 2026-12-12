@@ -1,0 +1,7 @@
+!Texture
+Id: 27a350c8-5c70-427e-8410-99b32f1e0f43
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlainWoodTable/textures/wooden_table_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

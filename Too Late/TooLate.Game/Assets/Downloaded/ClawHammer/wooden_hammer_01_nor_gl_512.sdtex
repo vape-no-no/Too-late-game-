@@ -1,0 +1,7 @@
+!Texture
+Id: 5b591968-0c16-4e53-9cc5-f66f7492830f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ClawHammer/textures/wooden_hammer_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

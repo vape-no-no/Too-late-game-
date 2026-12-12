@@ -1,0 +1,7 @@
+!Texture
+Id: 2b5861a7-45cd-474d-a14f-6e5561c4d519
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CompostSack/textures/compost_bag_02_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

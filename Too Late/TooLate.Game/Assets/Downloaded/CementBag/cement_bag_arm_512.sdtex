@@ -1,0 +1,8 @@
+!Texture
+Id: 46e37010-ebf0-4e9d-b419-22a747a5455a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CementBag/textures/cement_bag_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

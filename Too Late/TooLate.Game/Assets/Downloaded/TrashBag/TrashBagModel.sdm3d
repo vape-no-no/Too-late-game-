@@ -1,0 +1,13 @@
+!Model
+Id: a185b67d-7bb9-4d69-99e6-fd17613d682a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TrashBag/TrashBag.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    74cc22c1dd4c41aca2c582b60906129b:
+        Name: trashbag
+        MaterialInstance:
+            Material: 20ca1829-ee1d-43b8-ae57-06e6bd4fade0:Downloaded/TrashBag/trashbag
+Modifiers: {}

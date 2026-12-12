@@ -1,0 +1,7 @@
+!Texture
+Id: 7d0db6bb-f90c-4057-89c5-cb9a556a7b2f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CassettePlayer/textures/cassette_player_tape_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

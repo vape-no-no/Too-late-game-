@@ -1,0 +1,7 @@
+!Texture
+Id: e518a34f-3663-430e-9ba4-e5300d235a72
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Postcards/textures/postcard_set_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

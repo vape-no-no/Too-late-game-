@@ -1,0 +1,17 @@
+!Model
+Id: 3f3cff7b-a96b-4a17-bce0-22a8f7ac0642
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameOrnate/WallFrameOrnateModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f6d03ba6fd4351438f60e91c897fcfe3:
+        Name: hanging_picture_frame_03
+        MaterialInstance:
+            Material: f6087006-c421-47df-93d4-72659923c82c:Downloaded/WallFrameOrnate/hanging_picture_frame_03
+    0d8178fdb0965efcab7646b475be5340:
+        Name: hanging_picture_frame_03_artwork
+        MaterialInstance:
+            Material: 7f7b7457-321b-454e-85f0-377052061ce2:Downloaded/WallFrameOrnate/hanging_picture_frame_03_artwork
+Modifiers: {}

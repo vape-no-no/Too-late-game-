@@ -1,0 +1,25 @@
+!Model
+Id: e201c932-4324-5bf8-a38f-90e01ebf9b5d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Ceiling Fixtures/Hallway Dead Bulb.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    214973a410465341b5a506d31d5a8bdd:
+        Name: Hallway_Cord
+        MaterialInstance:
+            Material: 05e6968a-29b9-5829-8095-3d731d283cbe:Tutorial/Materials/Hallway Cord
+    795da21e3c975d4fbaebc738e22cc751:
+        Name: Hallway_Bakelite
+        MaterialInstance:
+            Material: db45f593-8ac9-593d-a4c9-7802ce08dc1c:Tutorial/Materials/Hallway Bakelite
+    c1ce819b4b2a5422bb886c9562f33f4b:
+        Name: RustySheetMetal
+        MaterialInstance:
+            Material: 1468091e-42bc-5048-96fb-5fbce0080985:Materials/Props/RustySheetMetal
+    eb6f1026d4675bbb9a429e8323706a8d:
+        Name: Hallway_Dead_Glass
+        MaterialInstance:
+            Material: c3ac4867-b516-526e-9256-6d7b0cdab7ea:Tutorial/Materials/Hallway Dead Glass
+Modifiers: {}

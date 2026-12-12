@@ -1,0 +1,7 @@
+!Texture
+Id: 5dc4c8c4-e074-416a-bef2-208bfd59265b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CementBag/textures/cement_bag_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

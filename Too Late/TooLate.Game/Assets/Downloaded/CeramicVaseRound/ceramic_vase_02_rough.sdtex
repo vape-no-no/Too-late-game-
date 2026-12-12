@@ -1,0 +1,8 @@
+!Texture
+Id: 11aa55b0-7615-45c6-8be9-99d38733866a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseRound/textures/ceramic_vase_02_rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

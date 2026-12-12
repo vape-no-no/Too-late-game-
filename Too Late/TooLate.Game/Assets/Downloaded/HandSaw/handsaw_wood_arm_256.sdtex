@@ -1,0 +1,8 @@
+!Texture
+Id: 3c8cb9a5-a534-49f7-8a50-992895cc2721
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandSaw/textures/handsaw_wood_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

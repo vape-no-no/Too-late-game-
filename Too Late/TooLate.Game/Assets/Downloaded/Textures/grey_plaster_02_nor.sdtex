@@ -1,0 +1,7 @@
+!Texture
+Id: 80a74f0c-bd0b-5353-b21a-5ff30fd46bc0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/grey_plaster_02/grey_plaster_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

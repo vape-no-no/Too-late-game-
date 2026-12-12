@@ -1,0 +1,7 @@
+!Texture
+Id: 7eedc46d-2e42-402a-886f-b96f75270635
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BenchVice/textures/bench_vice_01_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

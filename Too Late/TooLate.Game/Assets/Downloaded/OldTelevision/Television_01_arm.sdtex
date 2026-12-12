@@ -1,0 +1,8 @@
+!Texture
+Id: 97a94d75-f198-4b2a-a626-ffbc85c3b96a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTelevision/textures/Television_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

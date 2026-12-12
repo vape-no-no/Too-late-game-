@@ -1,0 +1,8 @@
+!Texture
+Id: f8a7f67f-77a1-53c7-a159-97dc787ccbb5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingShadeLamp/textures/hanging_industrial_lamp_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

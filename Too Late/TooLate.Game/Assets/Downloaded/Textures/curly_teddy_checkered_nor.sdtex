@@ -1,0 +1,7 @@
+!Texture
+Id: 42149e4d-1665-5e06-a573-d471307dbe54
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/curly_teddy_checkered/curly_teddy_checkered_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

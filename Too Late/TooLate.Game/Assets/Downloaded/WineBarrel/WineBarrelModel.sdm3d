@@ -1,0 +1,13 @@
+!Model
+Id: 92f7059e-6a78-4695-87fd-9eb986e2afa6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBarrel/WineBarrel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a566d850e2d243509e874b2a82778e18:
+        Name: wine_barrel_01
+        MaterialInstance:
+            Material: 82725482-aa3f-4eaa-9e6d-4f8516bfce41:Downloaded/WineBarrel/wine_barrel_01
+Modifiers: {}

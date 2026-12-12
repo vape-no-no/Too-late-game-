@@ -1,0 +1,8 @@
+!Texture
+Id: 5d027b0d-2177-4158-b2da-f6c9f0fccac8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/textures/wood_planks_grey_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

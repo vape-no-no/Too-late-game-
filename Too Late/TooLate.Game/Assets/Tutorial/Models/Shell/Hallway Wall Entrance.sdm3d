@@ -1,0 +1,17 @@
+!Model
+Id: 61d68997-3a5a-5dd3-8d5a-f8c35dd530e5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Shell/Hallway Wall Entrance.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e474e2a746d85f8cb3680041db2335b3:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+    1baf4ffdea6254bea7ecf702567d538e:
+        Name: Hallway_Hollow
+        MaterialInstance:
+            Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
+Modifiers: {}

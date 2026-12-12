@@ -1,0 +1,17 @@
+!Model
+Id: ca0442fe-ee43-417a-ba2a-a86dc32a2a9f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/CrateRough50.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8b0f7dcf070043408af5e320a0136c14:
+        Name: Wood
+        MaterialInstance:
+            Material: 9bd3f9b2-e9e5-4442-b296-3dd32f58317d:Downloaded/PlankCrates/Crate_RoughGrey
+    077dad66d904491985cd7a5d96dd5366:
+        Name: Nails
+        MaterialInstance:
+            Material: 0441d22a-e65b-4b3c-bf65-0c6681eec314:Downloaded/PlankCrates/Nails_CrateRough50
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 0150709c-e4ce-42f1-a2d9-5fd8d4a546a8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RustyCan/textures/can_rusted_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

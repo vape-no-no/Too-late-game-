@@ -1,0 +1,8 @@
+!Texture
+Id: 517d3fc0-d544-540a-8400-a7f8f0170086
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/Carpet009/Carpet009_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

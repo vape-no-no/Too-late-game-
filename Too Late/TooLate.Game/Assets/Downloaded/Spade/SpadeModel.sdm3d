@@ -1,0 +1,13 @@
+!Model
+Id: 091311a6-946c-47b3-9cea-57ffb752550a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Spade/Spade.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    89b4524bb104480f9b59d6c8becbacea:
+        Name: rusted_spade_01
+        MaterialInstance:
+            Material: 714454ee-43b8-43b2-aba7-0e5fa0522691:Downloaded/Spade/rusted_spade_01
+Modifiers: {}

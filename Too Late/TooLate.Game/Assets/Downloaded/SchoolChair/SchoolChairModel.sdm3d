@@ -1,0 +1,13 @@
+!Model
+Id: c532638d-c0b3-4fb7-8d74-c8ac69da8641
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SchoolChair/SchoolChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8f7d5f82a7c5559a87cf99b77d4807a9:
+        Name: SchoolChair_01
+        MaterialInstance:
+            Material: d7741b18-14f1-4217-89f5-a3bc07e57ec2:Downloaded/SchoolChair/SchoolChair_01
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 3feb93f1-b30d-5646-b7b2-b37161eac7c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/book_pattern/book_pattern_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

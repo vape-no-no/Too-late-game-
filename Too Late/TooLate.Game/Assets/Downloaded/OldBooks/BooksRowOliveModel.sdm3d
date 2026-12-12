@@ -1,0 +1,13 @@
+!Model
+Id: 1bbdcfbe-7cb0-4198-9cb3-05e02b82f989
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BooksRowOliveModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3310ec4718305ff58cf9820dbc183810:
+        Name: BooksRowOlive
+        MaterialInstance:
+            Material: 62bf99f9-ede5-42df-9ec3-accc5dc4b5b0:Downloaded/OldBooks/BooksRowOlive
+Modifiers: {}

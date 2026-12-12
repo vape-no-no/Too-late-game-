@@ -1,0 +1,13 @@
+!Model
+Id: 172d00f2-e8ab-5ff6-8d7b-370dbf03ddd3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Sign/Hallway Sign Chains.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a3f63da0f4f150348ca8d588d7dcb1df:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+Modifiers: {}

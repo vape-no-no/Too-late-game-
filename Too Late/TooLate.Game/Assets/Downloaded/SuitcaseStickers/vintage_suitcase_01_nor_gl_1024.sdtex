@@ -1,0 +1,7 @@
+!Texture
+Id: a48e0a8f-db27-41e0-ad99-8438166bf4fc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SuitcaseStickers/textures/vintage_suitcase_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

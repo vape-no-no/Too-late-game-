@@ -1,0 +1,7 @@
+!Texture
+Id: 6dff56a8-0369-43f6-92c6-866052553e4d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseSlim/textures/ceramic_vase_03_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

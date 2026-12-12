@@ -1,0 +1,7 @@
+!Texture
+Id: dd324b9e-af4e-5c02-90c8-bd0a30ca3a01
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/Carpet009/Carpet009_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

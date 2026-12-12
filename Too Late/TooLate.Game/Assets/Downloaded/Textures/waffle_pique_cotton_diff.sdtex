@@ -1,0 +1,7 @@
+!Texture
+Id: 055ddfe8-14ae-560d-8976-f1aed0c1d5ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/waffle_pique_cotton/waffle_pique_cotton_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

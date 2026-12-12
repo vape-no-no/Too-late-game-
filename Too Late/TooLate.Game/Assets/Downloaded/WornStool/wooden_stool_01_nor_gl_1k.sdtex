@@ -1,0 +1,7 @@
+!Texture
+Id: 5dc0f2fd-4596-4346-9503-d0b9b6880d41
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WornStool/textures/wooden_stool_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

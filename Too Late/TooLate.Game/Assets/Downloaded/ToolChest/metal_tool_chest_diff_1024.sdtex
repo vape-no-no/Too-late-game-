@@ -1,0 +1,7 @@
+!Texture
+Id: afd82ff0-cbbd-4bdf-bce8-e0f315aa850b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ToolChest/textures/metal_tool_chest_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: 2c0c1c95-0223-4a38-849a-8ce61976e354
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GothicCommode/textures/GothicCommode_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

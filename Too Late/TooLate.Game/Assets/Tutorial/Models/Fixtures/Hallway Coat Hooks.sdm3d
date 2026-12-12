@@ -1,0 +1,17 @@
+!Model
+Id: 8741a1fb-a45f-5377-8b1c-75d4f35fb222
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Fixtures/Hallway Coat Hooks.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    375ded982b0452e0a897c7c7c40c5041:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+    4af9962f831a5a12b7c7cc07b19bac03:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+Modifiers: {}

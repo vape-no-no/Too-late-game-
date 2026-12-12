@@ -1,0 +1,13 @@
+!Model
+Id: 1ae4ff7c-6600-5130-9bf9-c8872eaf45d8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Wooden Shelf L2 Shelf 3.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f9928214e2e15b47b931d1f1c8adb4cd:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 31b6e2c9-e2a6-48b9-b35f-a0f9a21f96e9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GallineraChair/textures/gallinera_chair_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

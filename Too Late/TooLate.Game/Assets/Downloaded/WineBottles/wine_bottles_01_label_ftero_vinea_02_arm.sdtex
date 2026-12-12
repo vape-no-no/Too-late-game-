@@ -1,0 +1,8 @@
+!Texture
+Id: a66b1774-4a34-45ad-94bf-5603f93f0404
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_label_ftero_vinea_02_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

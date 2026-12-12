@@ -1,0 +1,13 @@
+!Model
+Id: 4840ab91-d7e6-46c2-af0d-361a8f23c8a2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTelevision/OldTelevisionModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8a579b3a90d750e889799177aa6feef5:
+        Name: Television_01
+        MaterialInstance:
+            Material: efa80042-e5cb-4f94-a1bc-f549ce75f9a4:Downloaded/OldTelevision/Television_01
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 1c11f4e9-3aa1-575b-961a-01ce2e65d63b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_shutter/wood_shutter_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

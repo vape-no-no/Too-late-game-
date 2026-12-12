@@ -1,0 +1,13 @@
+!Model
+Id: bf81bac1-f329-4430-bb4e-d66e81bcf553
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Postcards/PostcardsWallModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a6ebedf6db6b5389831ee8afa39f92ed:
+        Name: postcard_set_01
+        MaterialInstance:
+            Material: ca7e69f9-6b67-470b-84e7-825497b7bf56:Downloaded/Postcards/postcard_set_01
+Modifiers: {}

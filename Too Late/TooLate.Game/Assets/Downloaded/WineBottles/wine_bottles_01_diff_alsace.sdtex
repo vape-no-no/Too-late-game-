@@ -1,0 +1,7 @@
+!Texture
+Id: fe68d7ef-ed8d-4838-8219-2c03680f76d4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_diff_alsace.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

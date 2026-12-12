@@ -1,0 +1,7 @@
+!Texture
+Id: 8be76d95-632f-4fff-b730-439b896eca78
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CleanerTin/textures/cleaner_tin_01_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

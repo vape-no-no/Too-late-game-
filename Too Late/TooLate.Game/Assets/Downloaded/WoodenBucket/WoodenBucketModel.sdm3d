@@ -1,0 +1,13 @@
+!Model
+Id: 8521e97f-a0b5-4abd-9b41-d2dab3568e45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBucket/WoodenBucket.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e6f2c85a9ba64c7aa4ef5fd09e6ff0dc:
+        Name: wooden_bucket_01
+        MaterialInstance:
+            Material: 911b0688-eafc-4d76-88b2-a519b0bc12fc:Downloaded/WoodenBucket/wooden_bucket_01
+Modifiers: {}

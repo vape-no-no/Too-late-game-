@@ -1,0 +1,29 @@
+!Model
+Id: a1ded943-2286-54aa-8d37-409edb0fc98e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Metal Rack L3 Shelf 2.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    247fe8b7338c50e7afb555cac91dcb26:
+        Name: StainedPine
+        MaterialInstance:
+            Material: 7dab7ae1-a5e8-55f1-9dd2-7f1b1b4a164b:Materials/Props/StainedPine
+    09a95f93d08458b3b8de8aebf3fe8315:
+        Name: SkirtingDarkPaint
+        MaterialInstance:
+            Material: deb040f7-c337-599f-9892-9828be171798:Materials/Props/SkirtingDarkPaint
+    57ce9272edd25faeb898659506bf9a7c:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+    9979265e436a5f109db6ca4c1769d156:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+    13e0fe8270a6565eb70993f4b4e2511a:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+Modifiers: {}

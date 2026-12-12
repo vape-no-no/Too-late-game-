@@ -1,0 +1,13 @@
+!Model
+Id: 84441d13-3415-45a4-a6a0-286e5c559b53
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VictorianArmchair/VictorianArmchair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2a8c9f690e095c73bf99b1910609a783:
+        Name: Armchair_01
+        MaterialInstance:
+            Material: 4d99e773-1d0f-431b-8bd0-2e1fb41992be:Downloaded/VictorianArmchair/Armchair_01
+Modifiers: {}

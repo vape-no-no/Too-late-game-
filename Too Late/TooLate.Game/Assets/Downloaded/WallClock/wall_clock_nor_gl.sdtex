@@ -1,0 +1,7 @@
+!Texture
+Id: edb405c5-999a-459e-80a8-989ec1c35083
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClock/textures/wall_clock_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

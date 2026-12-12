@@ -1,0 +1,7 @@
+!Texture
+Id: f35cbd43-e148-4d32-9feb-a0e49e5e58ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CassettePlayer/textures/cassette_player_body_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

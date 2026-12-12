@@ -1,0 +1,7 @@
+!Texture
+Id: 307ce209-bf65-47b0-ba7c-6e631d24c705
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VictorianArmchair/textures/Armchair_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

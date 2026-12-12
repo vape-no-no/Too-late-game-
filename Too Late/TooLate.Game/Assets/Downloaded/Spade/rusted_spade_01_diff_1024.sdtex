@@ -1,0 +1,7 @@
+!Texture
+Id: d752cf64-6613-4cc5-9353-c532a043da08
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Spade/textures/rusted_spade_01_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

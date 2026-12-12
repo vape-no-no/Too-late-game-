@@ -1,0 +1,7 @@
+!Texture
+Id: 7f7d4d93-b70d-562c-bb96-aa877687c309
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/fine_grained_wood/fine_grained_wood_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

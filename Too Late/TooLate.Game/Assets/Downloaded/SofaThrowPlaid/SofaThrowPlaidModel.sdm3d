@@ -1,0 +1,13 @@
+!Model
+Id: 0c5bd932-ec00-59a3-96d0-59e3b08887f3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SofaThrowPlaid/SofaThrowPlaid.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8349b7117add5d9e8b889132889c82ec:
+        Name: PlaidWool
+        MaterialInstance:
+            Material: 564d3d94-c8d9-58f5-82cd-1a47ce571dab:Materials/Props/PlaidWool
+Skeleton: null
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 744b7050-cd66-4d1a-a45b-a5b086e87f49
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenCandlestick/textures/wooden_candlestick_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

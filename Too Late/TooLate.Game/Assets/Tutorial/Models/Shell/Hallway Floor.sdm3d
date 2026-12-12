@@ -1,0 +1,13 @@
+!Model
+Id: fb28e57d-d854-51d2-9b62-0f8fd7c210b7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Shell/Hallway Floor.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7ca6532e987f5ff5b703e896b4d4509f:
+        Name: RoomFloor
+        MaterialInstance:
+            Material: 11c4fa47-a16e-4994-8f25-001e3c0c8400:Materials/Room/RoomFloor
+Modifiers: {}

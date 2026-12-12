@@ -1,0 +1,7 @@
+!Texture
+Id: 0c3e59ee-70ce-489a-9500-474d17fb2745
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CompostSack/textures/compost_bag_02_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

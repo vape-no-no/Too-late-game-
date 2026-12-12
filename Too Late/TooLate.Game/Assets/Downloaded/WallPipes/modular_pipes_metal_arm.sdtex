@@ -1,0 +1,8 @@
+!Texture
+Id: e03e0b18-f09b-5e8d-bf1c-8d54ee344db8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPipes/textures/modular_pipes_metal_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

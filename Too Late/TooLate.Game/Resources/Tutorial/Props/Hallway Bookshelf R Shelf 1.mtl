@@ -1,0 +1,11 @@
+newmtl WornTableWood
+Kd 0.8 0.8 0.8
+
+newmtl RustyMetal
+Kd 0.8 0.8 0.8
+
+newmtl BrownPlanks
+Kd 0.8 0.8 0.8
+
+newmtl PaintedPlanks
+Kd 0.8 0.8 0.8

@@ -1,0 +1,7 @@
+!Texture
+Id: b874dca4-8bff-47eb-bff4-8d6ed96fe482
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LadderbackChair/textures/painted_wooden_chair_02_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

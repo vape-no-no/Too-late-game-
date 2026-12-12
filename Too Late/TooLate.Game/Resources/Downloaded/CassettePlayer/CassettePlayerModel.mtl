@@ -1,0 +1,9 @@
+newmtl cassette_player_body
+Kd 0.8 0.8 0.8
+
+newmtl cassette_player_flap
+Kd 0.8 0.8 0.8
+
+newmtl cassette_player_tape
+Kd 0.8 0.8 0.8
+

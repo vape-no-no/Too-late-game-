@@ -1,0 +1,7 @@
+!Texture
+Id: fa5bef99-77c8-5681-8336-69d0fed38259
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/Carpet011/Carpet011_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

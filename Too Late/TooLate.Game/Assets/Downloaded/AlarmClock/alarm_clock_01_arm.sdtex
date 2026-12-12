@@ -1,0 +1,8 @@
+!Texture
+Id: e71286fa-1d24-4dcd-8446-4d067f4046af
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AlarmClock/textures/alarm_clock_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,20 @@
+newmtl BluePaintedMetal
+Kd 0.8 0.8 0.8
+
+newmtl RoughWood
+Kd 0.8 0.8 0.8
+
+newmtl BrownPlanks
+Kd 0.8 0.8 0.8
+
+newmtl WornTableWood
+Kd 0.8 0.8 0.8
+
+newmtl PineDoor
+Kd 0.8 0.8 0.8
+
+newmtl DarkWood
+Kd 0.8 0.8 0.8
+
+newmtl PaintedPlanks
+Kd 0.8 0.8 0.8

@@ -1,0 +1,7 @@
+!Texture
+Id: 2d52c3bc-c40a-5c1a-8a18-a927ce19a174
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/weathered_peeling_timber/weathered_peeling_timber_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

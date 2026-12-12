@@ -1,0 +1,7 @@
+!Texture
+Id: 94e91156-4f8a-4796-b29b-8fcaaa961f8b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/textures/green_rough_planks_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

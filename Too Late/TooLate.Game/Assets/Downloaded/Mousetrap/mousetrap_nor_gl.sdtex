@@ -1,0 +1,7 @@
+!Texture
+Id: 614218da-a389-464b-a5e8-e22b14e71bb7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Mousetrap/textures/mousetrap_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

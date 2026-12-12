@@ -1,0 +1,7 @@
+!Texture
+Id: 58220fe1-5954-5ea1-82a2-1c348a1809d8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/white_planks_clean/white_planks_clean_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

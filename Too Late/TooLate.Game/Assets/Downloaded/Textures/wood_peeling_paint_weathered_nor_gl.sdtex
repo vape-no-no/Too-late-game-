@@ -1,0 +1,7 @@
+!Texture
+Id: 2f3cdc82-bc56-5aff-9887-c8838dad449b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_peeling_paint_weathered/wood_peeling_paint_weathered_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

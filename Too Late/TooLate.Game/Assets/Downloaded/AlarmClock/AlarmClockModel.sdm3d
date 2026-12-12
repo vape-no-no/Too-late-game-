@@ -1,0 +1,13 @@
+!Model
+Id: 41cc97d3-f8f9-4a7c-8e0e-af6009de79f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AlarmClock/AlarmClockModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a7277447d00c52f893571cd6c02333a4:
+        Name: alarm_clock_01
+        MaterialInstance:
+            Material: d54158b1-f4de-4e28-aa71-3ca99cc24e03:Downloaded/AlarmClock/alarm_clock_01
+Modifiers: {}

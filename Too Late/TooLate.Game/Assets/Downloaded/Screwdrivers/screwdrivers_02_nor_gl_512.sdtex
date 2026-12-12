@@ -1,0 +1,7 @@
+!Texture
+Id: c8fd0342-4942-4839-8ff7-04877bf6302b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Screwdrivers/textures/screwdrivers_02_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

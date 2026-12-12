@@ -1,0 +1,8 @@
+!Texture
+Id: 10c7d2ad-ca66-429d-abeb-d7a1878ca600
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PaintedCupboard/textures/painted_wooden_cabinet_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

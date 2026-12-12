@@ -1,0 +1,8 @@
+!Texture
+Id: e2267a98-a070-4f1a-943e-19ce5a9b8735
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Screwdrivers/textures/screwdrivers_02_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

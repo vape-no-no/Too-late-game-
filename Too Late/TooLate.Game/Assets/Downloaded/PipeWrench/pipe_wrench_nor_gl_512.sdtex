@@ -1,0 +1,7 @@
+!Texture
+Id: a12cff5b-46a1-4e78-b634-9038e1c2332b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PipeWrench/textures/pipe_wrench_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

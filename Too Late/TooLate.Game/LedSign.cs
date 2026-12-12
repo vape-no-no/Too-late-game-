@@ -1,27 +1,29 @@
 using System;
 using System.Collections.Generic;
+using System.Text.RegularExpressions;
 using Stride.Core.Mathematics;
 using Stride.Engine;
 using Stride.Graphics;
 using Stride.Rendering;
-using Stride.Rendering.Colors;
-using Stride.Rendering.Lights;
 using Stride.Rendering.Materials;
 using Stride.Rendering.Materials.ComputeColors;
 
 namespace TooLate;
 
 /// <summary>
-/// An LED dot-matrix sign like a shop's message board: lines of glowing 5x7 text (lines too long for the panel scroll as
-/// a marquee) over a row of chevrons chasing down at whatever is below it, in a dark metal housing, with a small red
-/// light so the sign tints what it points at. Its entity's origin is the panel's center; the lit face looks along +Z.
+/// An LED dot-matrix sign like a shop's message board: <see cref="Lines"/> of glowing 5x7 text (lines too long for the
+/// panel scroll as a marquee) over a row of chevrons chasing down at whatever is below it, with a small red light
+/// (<see cref="Glow"/>) so the sign tints what it points at. Put it on the sign's entity.
 /// </summary>
 /// <remarks>
-/// The dots are drawn on the CPU into a texture shown through an emissive material, redrawn only when a dot changes
-/// (the marquee and chevrons step a dozen times a second). Every mip level is drawn directly, down to one texel per dot,
-/// so the grid stays a steady glow from far away instead of shimmering.
+/// The dots are shown on <see cref="Face"/>: its model's first material is replaced when the game starts, and the
+/// panel is that model's size (its texture coordinates run in meters from the top left corner of its front, which
+/// looks along +Z), so scaling the face entity scales the panel and the number of dots. The dots are drawn on the CPU
+/// into a texture shown through an emissive material, redrawn only when a dot changes (the marquee and chevrons step a
+/// dozen times a second). Every mip level is drawn directly, down to one texel per dot, so the grid stays a steady
+/// glow from far away instead of shimmering.
 /// </remarks>
-internal sealed class LedSign
+public class LedSign : SyncScript
 {
     // Texels per dot at full resolution; Mips levels take it down to one texel per dot.
     private const int DotTexels = 8;
@@ -35,8 +37,6 @@ internal sealed class LedSign
     private const int ChevronRows = 3;
     // Columns of blank between the end of a scrolling line and its next pass.
     private const int ScrollGap = 18;
-    private const float ScrollSpeed = 13f;
-    private const float ArrowStep = 0.13f;
     // Brightness of the lit levels: text is full, the chevrons fade out behind the lit one.
     private static readonly float[] Levels = { 0f, 0.2f, 0.42f, 0.7f, 1f };
     private static readonly byte[] ChevronTrail = { 4, 2, 1 };
@@ -47,24 +47,48 @@ internal sealed class LedSign
     private static readonly Color3 EdgeColor = new(0.8f, 0.05f, 0.01f);
     // An unlit LED behind its red lens: just enough to show the grid in the dark.
     private static readonly Color3 UnlitColor = new(0.006f, 0.0007f, 0.0003f);
-    private static readonly Color3 GlowColor = new(1f, 0.22f, 0.06f);
+    private static readonly Color4 FaceColor = new(0.012f, 0.008f, 0.008f, 1f);
+    private static readonly Regex KeyToken = new(@"\{(\w+)\}");
 
     private static readonly Dictionary<char, byte[]> Font = BuildFont();
 
-    private readonly GraphicsContext graphics;
-    private readonly Texture texture;
-    private readonly Material faceMaterial;
-    private readonly LightComponent glow;
-    private readonly int columns;
-    private readonly int rows;
-    private readonly bool arrows;
-    private readonly float brightness;
-    private readonly float glowIntensity;
-    private readonly byte[] dots;
-    private readonly byte[] shown;
+    /// <summary>
+    /// Text shown on the sign, one entry per line; lower case shows as upper case. A game action's name in braces
+    /// ("{PickUp}", "{Crouch}", ...) shows the key it is bound to in Settings > Keybinds.
+    /// </summary>
+    public List<string> Lines { get; } = new();
+    /// <summary>Reserves the bottom rows for chevrons chasing down at what is below the sign.</summary>
+    public bool Arrows { get; set; } = true;
+    /// <summary>
+    /// Meters between dots; 0 fits two lines of text (and the chevrons) to the panel's height, so its width sets how
+    /// many characters fit without scrolling (105 dots across the 2 m panel fit "THIS IS THE BATTERY").
+    /// </summary>
+    public float DotPitch { get; set; }
+    /// <summary>Emissive intensity of a fully lit dot.</summary>
+    public float Brightness { get; set; } = 6f;
+    /// <summary>Intensity of the <see cref="Glow"/> light (it wavers with the sign's supply).</summary>
+    public float GlowIntensity { get; set; } = 0.7f;
+    /// <summary>Columns of dots per second a line too long for the panel scrolls by.</summary>
+    public float ScrollSpeed { get; set; } = 13f;
+    /// <summary>Seconds between the steps of the chasing chevrons.</summary>
+    public float ArrowStep { get; set; } = 0.13f;
+    /// <summary>Entity whose model shows the dots (see the remarks).</summary>
+    public Entity Face { get; set; }
+    /// <summary>Entity with the light in front of the sign that tints what is below it.</summary>
+    public Entity Glow { get; set; }
+
+    private Func<GameAction, string> keyName = action => Controls.KeyName(Controls.Actions[(int)action].Default);
+    private Texture texture;
+    private Material faceMaterial;
+    private LightComponent glow;
+    private int columns;
+    private int rows;
+    private bool arrows;
+    private byte[] dots;
+    private byte[] shown;
     private readonly Color[][] pixels = new Color[Mips][];
     private readonly Color[][] sprites = new Color[Levels.Length * Mips][];
-    private readonly int[] deadDots;
+    private int[] deadDots;
     private readonly Random random = new(7);
     private List<byte[]> lines = new();
     private float time;
@@ -74,29 +98,34 @@ internal sealed class LedSign
     private float nextDip = 5f;
     private float dipEnd;
 
-    public Entity Entity { get; }
-
-    /// <param name="width">Panel width in meters.</param>
-    /// <param name="height">Panel height in meters.</param>
-    /// <param name="arrows">Reserves the bottom rows for chevrons chasing down at what is below the sign.</param>
-    /// <param name="dotPitch">
-    /// Meters between dots; 0 fits two lines of text (and the chevrons) to the height, so the width sets how many
-    /// characters fit without scrolling (105 dots for "THIS IS THE BATTERY").
-    /// </param>
-    /// <param name="brightness">Emissive intensity of a fully lit dot.</param>
-    /// <param name="glowIntensity">Intensity of the red light in front of the panel that tints what is below it.</param>
-    /// <param name="glowRadius">Reach of that light in meters.</param>
-    /// <param name="hangLength">Length of the two rods the sign hangs from (to the ceiling); 0 for a wall-mounted sign.</param>
-    public LedSign(GraphicsDevice device, GraphicsContext graphics, float width, float height, bool arrows = true,
-        float dotPitch = 0f, float brightness = 6f, float glowIntensity = 0.7f, float glowRadius = 1.5f, float hangLength = 0f)
+    /// <summary>Names the keys shown for "{Action}" in <see cref="Lines"/> (the current keybinds).</summary>
+    public void SetKeyNames(Func<GameAction, string> name)
     {
-        this.graphics = graphics;
-        this.arrows = arrows;
-        this.brightness = brightness;
-        this.glowIntensity = glowIntensity;
+        keyName = name;
+        if (texture != null) RenderLines();
+    }
+
+    public override void Start()
+    {
+        var model = Face?.Get<ModelComponent>();
+        if (model?.Model == null)
+        {
+            Log.Error($"LedSign on \"{Entity.Name}\": Face needs an entity with a model.");
+            return;
+        }
+        glow = Glow?.Get<LightComponent>();
+        arrows = Arrows;
+
+        // The panel: the face model's size (texture coordinates in meters) times the face entity's scale.
+        var bounds = model.Model.BoundingBox;
+        var size = bounds.Maximum - bounds.Minimum;
+        Face.Transform.UpdateWorldMatrix();
+        Face.Transform.WorldMatrix.Decompose(out var scale, out Quaternion _, out _);
+        var width = size.X * scale.X;
+        var height = size.Y * scale.Y;
 
         var neededRows = 2 * Margin + 2 * GlyphRows + LineGap + (arrows ? LineGap + ArrowRows : 0);
-        var pitch = dotPitch > 0f ? dotPitch : height / neededRows;
+        var pitch = DotPitch > 0f ? DotPitch : height / neededRows;
         rows = Math.Max(GlyphRows, (int)(height / pitch + 0.01f));
         columns = Math.Max(1, (int)MathF.Round(width / pitch));
         dots = new byte[rows * columns];
@@ -114,107 +143,51 @@ internal sealed class LedSign
             pixels[m] = new Color[columns * cell * rows * cell];
             for (var level = 0; level < Levels.Length; level++) sprites[level * Mips + m] = DotSprite(cell, Levels[level]);
         }
-        texture = Texture.New2D(device, columns * DotTexels, rows * DotTexels, Mips, PixelFormat.R8G8B8A8_UNorm_SRgb);
+        texture = Texture.New2D(GraphicsDevice, columns * DotTexels, rows * DotTexels, Mips, PixelFormat.R8G8B8A8_UNorm_SRgb);
 
-        Entity = new Entity("LED Sign");
-        var housing = Material.New(device, new MaterialDescriptor
+        // The texture covers the front exactly: its texture coordinates run 0..size from the top left.
+        faceMaterial = Material.New(GraphicsDevice, new MaterialDescriptor
         {
             Attributes =
             {
-                Diffuse = new MaterialDiffuseMapFeature(new ComputeColor(new Color4(0.035f, 0.034f, 0.033f, 1f))),
-                DiffuseModel = new MaterialDiffuseLambertModelFeature(),
-            },
-        });
-        var screws = Material.New(device, new MaterialDescriptor
-        {
-            Attributes =
-            {
-                Diffuse = new MaterialDiffuseMapFeature(new ComputeColor(new Color4(0.09f, 0.085f, 0.08f, 1f))),
-                DiffuseModel = new MaterialDiffuseLambertModelFeature(),
-            },
-        });
-        // The texture covers the face exactly: the face box's world-aligned UVs run 0..width, 0..height from the top left.
-        faceMaterial = Material.New(device, new MaterialDescriptor
-        {
-            Attributes =
-            {
-                Diffuse = new MaterialDiffuseMapFeature(new ComputeColor(new Color4(0.012f, 0.008f, 0.008f, 1f))),
+                Diffuse = new MaterialDiffuseMapFeature(new ComputeColor(FaceColor)),
                 DiffuseModel = new MaterialDiffuseLambertModelFeature(),
                 Emissive = new MaterialEmissiveMapFeature(new ComputeTextureColor(texture)
                 {
-                    Scale = new Vector2(1f / width, 1f / height),
+                    Scale = new Vector2(1f / size.X, 1f / size.Y),
                     AddressModeU = TextureAddressMode.Clamp,
                     AddressModeV = TextureAddressMode.Clamp,
                     Filtering = TextureFilter.Anisotropic,
                 })
                 {
-                    Intensity = new ComputeFloat(brightness),
+                    Intensity = new ComputeFloat(Brightness),
                 },
             },
         });
-
-        const float faceDepth = 0.01f;
-        const float border = 0.03f;
-        const float depth = 0.07f;
-        const float lip = 0.025f;
-        var face = new Entity("LED Face") { Transform = { Position = new Vector3(0f, 0f, -faceDepth * 0.5f) } };
-        face.Add(new ModelComponent(LevelBuilder.BoxModel(device, new Vector3(width, height, faceDepth), faceMaterial,
-            uvOrigin: new Vector3(width * 0.5f, -height * 0.5f, 0f))));
-        Entity.AddChild(face);
-
-        // Back box, then a bezel standing a little proud of the face (slightly larger so their sides never coincide).
-        var outer = new Vector2(width + 2f * border, height + 2f * border);
-        Entity.AddChild(LevelBuilder.Box(device, "LED Housing", new Vector3(0f, 0f, -faceDepth - depth * 0.5f),
-            new Vector3(outer.X, outer.Y, depth), housing, collider: false));
-        var bezel = border + 0.002f;
-        var lipZ = 0.012f - lip * 0.5f;
-        Entity.AddChild(LevelBuilder.Box(device, "LED Bezel Top", new Vector3(0f, (height + bezel) * 0.5f, lipZ),
-            new Vector3(width + 2f * bezel, bezel, lip), housing, collider: false));
-        Entity.AddChild(LevelBuilder.Box(device, "LED Bezel Bottom", new Vector3(0f, -(height + bezel) * 0.5f, lipZ),
-            new Vector3(width + 2f * bezel, bezel, lip), housing, collider: false));
-        Entity.AddChild(LevelBuilder.Box(device, "LED Bezel Left", new Vector3(-(width + bezel) * 0.5f, 0f, lipZ),
-            new Vector3(bezel, height, lip), housing, collider: false));
-        Entity.AddChild(LevelBuilder.Box(device, "LED Bezel Right", new Vector3((width + bezel) * 0.5f, 0f, lipZ),
-            new Vector3(bezel, height, lip), housing, collider: false));
-        for (var i = 0; i < 4; i++)
-        {
-            var corner = new Vector3((i % 2 == 0 ? -1f : 1f) * (width + bezel) * 0.5f, (i < 2 ? -1f : 1f) * (height + bezel) * 0.5f, 0.014f);
-            Entity.AddChild(LevelBuilder.Box(device, "LED Screw", corner, new Vector3(0.009f, 0.009f, 0.004f), screws, collider: false));
-        }
-        if (hangLength > 0f)
-        {
-            for (var side = -1; side <= 1; side += 2)
-            {
-                var rod = new Vector3(side * (width * 0.5f - 0.12f), outer.Y * 0.5f + hangLength * 0.5f, -faceDepth - depth * 0.5f);
-                Entity.AddChild(LevelBuilder.Box(device, "LED Hanger", rod, new Vector3(0.008f, hangLength, 0.008f), screws, collider: false));
-            }
-        }
-
-        var glowEntity = new Entity("LED Glow") { Transform = { Position = new Vector3(0f, -height * 0.5f - 0.15f, 0.2f) } };
-        glow = new LightComponent
-        {
-            Type = new LightPoint { Radius = glowRadius, Color = new ColorRgbProvider(GlowColor) },
-            Intensity = glowIntensity,
-        };
-        glowEntity.Add(glow);
-        Entity.AddChild(glowEntity);
-
-        Redraw();
+        model.Materials[0] = faceMaterial;
+        RenderLines();
     }
 
-    /// <summary>Text shown on the sign, one string per line; lower case shows as upper case.</summary>
-    public void SetLines(params string[] text)
+    public override void Cancel()
     {
-        lines = new List<byte[]>(text.Length);
-        foreach (var line in text) lines.Add(Render(line));
-        Redraw();
+        texture?.Dispose();
+        texture = null;
     }
 
-    /// <summary>Animations (scrolling, arrows, flicker); call every frame while it can be seen.</summary>
-    public void Update(float dt)
+    /// <summary>Animations (scrolling, arrows, flicker).</summary>
+    public override void Update()
     {
-        time += dt;
+        if (texture == null) return;
+        time += (float)Game.UpdateTime.Elapsed.TotalSeconds;
         Flicker();
+        Redraw();
+    }
+
+    private void RenderLines()
+    {
+        lines = new List<byte[]>(Lines.Count);
+        foreach (var line in Lines)
+            lines.Add(Render(KeyToken.Replace(line, m => Enum.TryParse<GameAction>(m.Groups[1].Value, true, out var action) ? keyName(action) : m.Value)));
         Redraw();
     }
 
@@ -238,7 +211,7 @@ internal sealed class LedSign
                     for (var y = 0; y < cell; y++) sprite.AsSpan(y * cell, cell).CopyTo(target.AsSpan(start + y * stride, cell));
                 }
             }
-            texture.SetData(graphics.CommandList, target, 0, m);
+            texture.SetData(Game.GraphicsContext.CommandList, target, 0, m);
         }
     }
 
@@ -335,8 +308,8 @@ internal sealed class LedSign
         }
         var level = 1f + 0.02f * MathF.Sin(time * 47f) + 0.015f * MathF.Sin(time * 13.3f + 1f);
         if (time < dipEnd) level *= 0.8f;
-        faceMaterial.Passes[0].Parameters.Set(MaterialKeys.EmissiveIntensity, brightness * level);
-        glow.Intensity = glowIntensity * level;
+        faceMaterial.Passes[0].Parameters.Set(MaterialKeys.EmissiveIntensity, Brightness * level);
+        if (glow != null) glow.Intensity = GlowIntensity * level;
     }
 
     /// <summary>A line of text as dot columns (bit r = row r from the top), one blank column between characters.</summary>

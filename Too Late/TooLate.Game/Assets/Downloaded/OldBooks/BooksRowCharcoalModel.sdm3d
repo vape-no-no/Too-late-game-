@@ -1,0 +1,13 @@
+!Model
+Id: 99689348-cf30-415f-9e06-833066552cc1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BooksRowCharcoalModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cf6b6e865a1457d2866a9d20261dc9b8:
+        Name: BooksRowCharcoal
+        MaterialInstance:
+            Material: bc4824e0-49a2-46d6-95c1-f2958b9bd480:Downloaded/OldBooks/BooksRowCharcoal
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: fce599be-10bc-4993-8762-f11d0d0b6037
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookLying_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

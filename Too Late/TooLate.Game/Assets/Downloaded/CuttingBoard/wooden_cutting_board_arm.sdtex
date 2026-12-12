@@ -1,0 +1,8 @@
+!Texture
+Id: 5e528aa0-42b7-4a23-a610-e03088334449
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CuttingBoard/textures/wooden_cutting_board_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

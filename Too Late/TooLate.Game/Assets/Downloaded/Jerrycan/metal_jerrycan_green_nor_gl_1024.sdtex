@@ -1,0 +1,7 @@
+!Texture
+Id: f00df499-595f-457c-97fb-2e294efe5187
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Jerrycan/textures/metal_jerrycan_green_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 165cbcb0-a22e-4db8-9234-b2a3dca930f0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sledgehammer/textures/sledgehammer_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

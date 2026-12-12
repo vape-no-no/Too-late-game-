@@ -1,0 +1,8 @@
+!Texture
+Id: 808ba496-790e-4ce2-914e-6b076d0b706e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sledgehammer/textures/sledgehammer_01_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

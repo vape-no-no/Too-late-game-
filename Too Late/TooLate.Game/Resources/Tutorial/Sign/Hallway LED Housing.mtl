@@ -1,0 +1,5 @@
+newmtl Hallway_LED_Housing
+Kd 0.8 0.8 0.8
+
+newmtl Hallway_LED_Screw
+Kd 0.8 0.8 0.8

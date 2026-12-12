@@ -1,0 +1,13 @@
+!Model
+Id: 653fc2ef-659d-4bdf-aa39-dc30bfb56ff2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseSlim/CeramicVaseSlimModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c1d3f9ba5fef58e283f4bda1c54da32d:
+        Name: ceramic_vase_03
+        MaterialInstance:
+            Material: db1e7859-c1c6-4ef1-9815-fec487448c6c:Downloaded/CeramicVaseSlim/ceramic_vase_03
+Modifiers: {}

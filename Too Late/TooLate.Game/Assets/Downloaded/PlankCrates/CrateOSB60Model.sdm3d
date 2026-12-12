@@ -1,0 +1,17 @@
+!Model
+Id: 37e87582-c97a-4cd3-afb5-9df52e073e53
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/CrateOSB60.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    39a27e35d400435fb25d3b966ac48571:
+        Name: Wood
+        MaterialInstance:
+            Material: 0951a4e5-d716-4ae2-8e3a-fdf60ff7e848:Downloaded/PlankCrates/Crate_Osb
+    cc713d00a0d445d4b4a2b97be793a0c1:
+        Name: Nails
+        MaterialInstance:
+            Material: a2297bd2-1821-4637-b24e-759310e047c1:Downloaded/PlankCrates/Nails_CrateOSB60
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 8ab5fd8b-1f21-49e6-bbfd-8b1ce05a10fe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameWide/textures/hanging_picture_frame_02_artwork_roughness.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

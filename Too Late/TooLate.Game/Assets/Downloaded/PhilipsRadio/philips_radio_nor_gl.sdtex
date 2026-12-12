@@ -1,0 +1,7 @@
+!Texture
+Id: 0ecbe292-b8d9-4ce0-9703-dcf6d181636e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhilipsRadio/textures/philips_radio_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,21 @@
+!Model
+Id: f24f564b-e810-56ee-8070-8cd168369b0d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PullChainBulb/PullChainBulb.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c9a349c76f925ee68a97e1d5ca75db7c:
+        Name: pull_chain_light_socket
+        MaterialInstance:
+            Material: cd0e46cb-f88d-56c3-bb33-4204d3c82c40:Downloaded/PullChainBulb/pull_chain_light_socket
+    60920bcc130c5253b41eab0b8a5cb8cc:
+        Name: lightbulb_01_glass
+        MaterialInstance:
+            Material: 9a53af5d-bc56-5d7f-a9cd-00a84c25922f:Downloaded/PullChainBulb/lightbulb_01_glass
+    167c1d601c6d598fb50f3e48a0047797:
+        Name: lightbulb_01_base
+        MaterialInstance:
+            Material: be0935af-17a6-5962-99b8-2419a9ef4e22:Downloaded/PullChainBulb/lightbulb_01_base
+Modifiers: {}

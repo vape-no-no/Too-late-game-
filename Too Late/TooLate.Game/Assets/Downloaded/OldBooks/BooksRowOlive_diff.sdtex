@@ -1,0 +1,7 @@
+!Texture
+Id: 1487ec53-7be8-4807-b0d6-79a00ce75b3e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowOlive_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

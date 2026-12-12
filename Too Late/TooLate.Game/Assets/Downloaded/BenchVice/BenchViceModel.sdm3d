@@ -1,0 +1,13 @@
+!Model
+Id: 428a1976-b746-441a-b982-f92645fb0e5d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BenchVice/BenchVice.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c20b0682ca1b4bad80fb4055aa11d547:
+        Name: bench_vice_01
+        MaterialInstance:
+            Material: 0d6a53ef-8e05-49e6-a153-fc8b87fdf673:Downloaded/BenchVice/bench_vice_01
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: a3b82136-343e-40a8-b156-223bc3bed874
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameTall/textures/hanging_picture_frame_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

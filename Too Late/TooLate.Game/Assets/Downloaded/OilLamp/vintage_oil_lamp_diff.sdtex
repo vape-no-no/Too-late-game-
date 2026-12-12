@@ -1,0 +1,7 @@
+!Texture
+Id: bf65c734-974a-4d8d-9f36-e572cc593dcf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilLamp/textures/vintage_oil_lamp_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

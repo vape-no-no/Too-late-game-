@@ -1,0 +1,13 @@
+!Model
+Id: 353186c6-c127-531c-a6d7-48e915037667
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Sign/Hallway LED Face.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4780c13a4e235be097b9641ce519792c:
+        Name: Hallway_LED_Face
+        MaterialInstance:
+            Material: 80e1eb5d-4563-548e-a6b3-19128e7d35fa:Tutorial/Materials/Hallway LED Face
+Modifiers: {}

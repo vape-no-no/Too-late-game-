@@ -1,0 +1,7 @@
+!Texture
+Id: 1426db42-e678-5815-a8fe-b933cd4e024c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/radiator_paint/radiator_paint_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

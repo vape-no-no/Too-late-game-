@@ -1,0 +1,21 @@
+!Model
+Id: 30844085-c108-5463-80e8-00c26d8b21de
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PullChainBulbLo/PullChainBulbLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2302fc0dcc815895b076ebdd553d6fcd:
+        Name: Porcelain
+        MaterialInstance:
+            Material: d49c3c74-3dd1-5e80-83ce-2ad3e01727f9:Downloaded/PullChainBulbLo/Porcelain
+    b4bd0eed3c5d504fa9b11120e2f5c1de:
+        Name: Brass
+        MaterialInstance:
+            Material: 5de5ee68-9432-5e72-ad89-8f6651973900:Downloaded/PullChainBulbLo/DullBrass
+    693ad5e460465a16b0e0c2cb1846174a:
+        Name: Glass
+        MaterialInstance:
+            Material: 41307436-bb35-5fec-991d-1d69ce178816:Downloaded/PullChainBulbLo/DustyGlass
+Modifiers: {}

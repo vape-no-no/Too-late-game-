@@ -1,0 +1,7 @@
+!Texture
+Id: d39bcfbc-2dd2-52bb-8c38-3db884587870
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingShadeLamp/textures/hanging_industrial_lamp_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

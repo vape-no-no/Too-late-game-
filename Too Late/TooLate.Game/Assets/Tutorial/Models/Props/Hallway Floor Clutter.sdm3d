@@ -1,0 +1,25 @@
+!Model
+Id: 2cffb0e9-0a4c-508a-b033-7a0620678e86
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Floor Clutter.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7ef53ed79d8e558f86f831591ed8f1ce:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+    0a015de75eee59f285fc39232bdb29ae:
+        Name: RadiatorCreamPaint
+        MaterialInstance:
+            Material: e0bc833c-d369-50bc-b855-fa4df7362655:Materials/Props/RadiatorCreamPaint
+    61f306dfb93f56c98bfd7f5714a311e6:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    c49726e84baa564494115c413c739be5:
+        Name: WeatheredPlanks
+        MaterialInstance:
+            Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
+Modifiers: {}

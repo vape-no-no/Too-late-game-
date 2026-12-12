@@ -1,0 +1,7 @@
+!Texture
+Id: a38296e3-417e-5547-a34c-c1de21419e93
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ThrowPillows/textures/throw_pillows_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

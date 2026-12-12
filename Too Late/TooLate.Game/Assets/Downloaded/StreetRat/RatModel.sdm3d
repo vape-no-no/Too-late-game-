@@ -1,0 +1,13 @@
+!Model
+Id: 8e82c3f2-0dda-4192-92c4-1162de856282
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StreetRat/RatModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    50dce02c2c0c503c9cb5d00336798147:
+        Name: street_rat
+        MaterialInstance:
+            Material: 8aed4d7f-e92a-473f-a41f-9a382e1d3e95:Downloaded/StreetRat/street_rat
+Modifiers: {}

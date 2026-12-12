@@ -1,0 +1,13 @@
+!Model
+Id: b4228e5f-6c5a-4e98-888c-82887e0c8f5c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BookSingleModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    795eb3cc2b375949b717858ff3e2f662:
+        Name: BookSingle
+        MaterialInstance:
+            Material: c73ba996-b670-4b4b-b4c3-58e135aa163b:Downloaded/OldBooks/BookSingle
+Modifiers: {}

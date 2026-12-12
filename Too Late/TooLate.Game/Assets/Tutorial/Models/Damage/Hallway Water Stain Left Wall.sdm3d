@@ -1,0 +1,13 @@
+!Model
+Id: 0da2daef-5f86-5ff0-a791-d5616d44292a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Water Stain Left Wall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d51091344d8b5511b30aa46a71a03eca:
+        Name: Hallway_Water_Stain
+        MaterialInstance:
+            Material: b4f68b2f-f026-500c-95c7-e9d05d75fa98:Tutorial/Materials/Hallway Water Stain
+Modifiers: {}

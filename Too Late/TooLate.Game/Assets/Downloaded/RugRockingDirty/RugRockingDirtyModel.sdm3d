@@ -1,0 +1,17 @@
+!Model
+Id: dbd22d0e-e5b4-5abd-9e27-d294aefdde71
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RugRockingDirty/RugRockingDirty.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1e07b46f049c5005b83bc50db7757719:
+        Name: DirtyCarpet
+        MaterialInstance:
+            Material: c60416ab-0832-55e8-a629-0be50afd6d3e:Materials/Props/DirtyCarpet
+    c700e97f275c5af5a400c4118e7fefe7:
+        Name: RugMustardWool
+        MaterialInstance:
+            Material: 78d98482-6111-5277-b87f-ce9d936ed980:Materials/Props/RugMustardWool
+Skeleton: null
+Modifiers: {}

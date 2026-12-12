@@ -1,0 +1,13 @@
+!Model
+Id: e2a1e490-a8ed-4a04-9c50-2664676a2f00
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BooksRowNavyModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c31da5e9432f59c5b71076763f3f99e8:
+        Name: BooksRowNavy
+        MaterialInstance:
+            Material: e171f271-d20b-4cc2-99e0-627a61c47dcd:Downloaded/OldBooks/BooksRowNavy
+Modifiers: {}

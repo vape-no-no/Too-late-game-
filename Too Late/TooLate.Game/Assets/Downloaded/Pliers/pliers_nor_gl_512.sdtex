@@ -1,0 +1,7 @@
+!Texture
+Id: 6b52d88f-34a8-4f65-bc41-120c34801093
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Pliers/textures/pliers_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

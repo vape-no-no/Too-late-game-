@@ -1,0 +1,8 @@
+!Texture
+Id: 9bb64d55-40c1-4fe4-856a-a7b7739d9564
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldApple/textures/food_apple_01_rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

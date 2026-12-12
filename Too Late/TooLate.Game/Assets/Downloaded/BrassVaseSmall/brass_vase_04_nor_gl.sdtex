@@ -1,0 +1,7 @@
+!Texture
+Id: 5664579c-935c-466b-bced-b3af0dbb3aff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassVaseSmall/textures/brass_vase_04_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,13 @@
+!Model
+Id: f538a570-234f-463b-bd36-aadf8ee8a27d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalToolbox/MetalToolbox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fbd284c6afcd4a51bb1973ebc8119cad:
+        Name: metal_toolbox
+        MaterialInstance:
+            Material: 83c662f6-06eb-447c-be02-981727b3cf6e:Downloaded/MetalToolbox/metal_toolbox
+Modifiers: {}

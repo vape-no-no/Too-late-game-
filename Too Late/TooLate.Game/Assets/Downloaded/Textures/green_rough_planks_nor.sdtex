@@ -1,0 +1,7 @@
+!Texture
+Id: dcd9a02f-58a9-564a-b853-532c0e98f1fa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/green_rough_planks/green_rough_planks_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

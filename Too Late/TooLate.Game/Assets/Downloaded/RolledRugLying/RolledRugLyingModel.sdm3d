@@ -1,0 +1,17 @@
+!Model
+Id: 542c495f-9077-59ca-a2ff-bbe91e3ec0b4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RolledRugLying/RolledRugLying.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    208ea9e0d0f45bcda1feae0387a8cd8b:
+        Name: RugRedWool
+        MaterialInstance:
+            Material: dbc5d56e-87fc-5d8d-b73a-eeb9fc59ddda:Materials/Props/RugRedWool
+    1d85744567b55575a8537557d2453b12:
+        Name: JuteMat
+        MaterialInstance:
+            Material: ea9cbdc2-ead6-5534-821d-af9b7ccadf64:Materials/Props/JuteMat
+Skeleton: null
+Modifiers: {}

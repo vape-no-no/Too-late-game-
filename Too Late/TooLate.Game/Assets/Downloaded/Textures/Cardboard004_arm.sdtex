@@ -1,0 +1,8 @@
+!Texture
+Id: bae29787-0cab-5db7-bc85-9312f82fc8c2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/Cardboard004/Cardboard004_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

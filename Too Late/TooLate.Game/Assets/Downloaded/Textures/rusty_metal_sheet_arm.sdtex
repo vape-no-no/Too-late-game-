@@ -1,0 +1,8 @@
+!Texture
+Id: b5a27715-d0fd-5672-91b5-14df3eddac48
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rusty_metal_sheet/rusty_metal_sheet_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

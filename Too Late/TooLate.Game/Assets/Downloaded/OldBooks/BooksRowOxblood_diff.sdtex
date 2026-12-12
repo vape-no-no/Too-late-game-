@@ -1,0 +1,7 @@
+!Texture
+Id: c8888fb0-b13f-474d-9ac1-bd2f4d6023ef
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowOxblood_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

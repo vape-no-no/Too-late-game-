@@ -1,0 +1,7 @@
+!Texture
+Id: 8e9efac2-e295-4ae0-a73a-c6c9a7527e3f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GrandfatherClock/textures/vintage_grandfather_clock_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 79fad2e8-d1c8-472a-8b8b-6df2858b512b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SteelFrameShelves/textures/steel_frame_shelves_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

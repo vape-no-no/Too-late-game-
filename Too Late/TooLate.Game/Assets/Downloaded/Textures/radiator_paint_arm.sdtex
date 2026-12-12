@@ -1,0 +1,8 @@
+!Texture
+Id: 73b9472f-e8b4-5676-9f87-44fc3b83d403
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/radiator_paint/radiator_paint_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

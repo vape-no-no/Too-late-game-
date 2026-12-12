@@ -1,0 +1,21 @@
+!Model
+Id: 295c38bc-d69b-41a9-bdc2-545b15d7ce77
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/WineBottleBurgundyModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    43df75d4aa005aeb8fd045baa28b3531:
+        Name: GlassBurgundy
+        MaterialInstance:
+            Material: bd5d2056-068a-4006-8392-e7af84f9a2c2:Downloaded/WineBottles/GlassBurgundy
+    d81523dc4053590faf879116dbbccfa7:
+        Name: CorkBurgundy
+        MaterialInstance:
+            Material: 7b555d63-9acf-47e9-bc63-dc6639a201bf:Downloaded/WineBottles/CorkBurgundy
+    bb58bebdf52159e58868c79719e9ff39:
+        Name: wine_bottles_01_intertwine
+        MaterialInstance:
+            Material: d5dc34c3-56fb-43c6-8a7d-5815b358e4bf:Downloaded/WineBottles/wine_bottles_01_intertwine
+Modifiers: {}

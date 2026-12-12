@@ -1,0 +1,13 @@
+!Model
+Id: 91af25fd-1ab5-4e80-9004-6e6f209406ea
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlainWoodTable/PlainWoodDesk.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    60fe7327298f50359ef03b1cb108284e:
+        Name: wooden_table_02
+        MaterialInstance:
+            Material: e11ed9b7-95ae-4d20-96b2-d9e14eb4e1a4:Downloaded/PlainWoodTable/wooden_table_02
+Modifiers: {}

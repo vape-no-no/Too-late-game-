@@ -1,0 +1,17 @@
+!Model
+Id: d83ff6f2-28ee-5b53-8e3e-d01f778687ce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Trim/Hallway Trim Right.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ea81f820af235fa6918885d9fab18c1e:
+        Name: PaintedPlanks
+        MaterialInstance:
+            Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
+    346304e2b3be54c0bfdbd369e2eaf776:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+Modifiers: {}

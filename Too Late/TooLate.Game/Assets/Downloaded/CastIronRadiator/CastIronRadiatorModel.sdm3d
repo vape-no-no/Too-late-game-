@@ -1,0 +1,17 @@
+!Model
+Id: 0e3c63c2-b8ef-5968-9b11-c5b439126459
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CastIronRadiator/CastIronRadiator.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    15695bd76c755af9862818b4fca62139:
+        Name: RadiatorCreamPaint
+        MaterialInstance:
+            Material: e0bc833c-d369-50bc-b855-fa4df7362655:Materials/Props/RadiatorCreamPaint
+    917d73ddda5e52fb97808b8aea8f3f8c:
+        Name: Iron
+        MaterialInstance:
+            Material: 105df80a-043c-58fa-94a8-f2b2e8ff8907:Downloaded/CastIronRadiator/CastIronRadiatorIron
+Modifiers: {}

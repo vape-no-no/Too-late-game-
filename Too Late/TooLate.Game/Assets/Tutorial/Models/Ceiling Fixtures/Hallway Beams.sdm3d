@@ -1,0 +1,13 @@
+!Model
+Id: e5e4a3ec-74d2-5fac-accb-861840f72d55
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Ceiling Fixtures/Hallway Beams.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    759c1f65dc3255cda43fc1a74d867545:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+Modifiers: {}

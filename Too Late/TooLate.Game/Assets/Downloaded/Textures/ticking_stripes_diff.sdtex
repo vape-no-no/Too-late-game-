@@ -1,0 +1,7 @@
+!Texture
+Id: 91e0d01b-7fa8-521e-b2e0-060fdc2682c7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/ticking_stripes/ticking_stripes_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

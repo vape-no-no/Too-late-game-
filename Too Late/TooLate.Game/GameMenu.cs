@@ -96,11 +96,9 @@ internal sealed class GameMenu
     /// <param name="title">The main menu title; updated here while the main menu is shown.</param>
     /// <param name="onStart">Starts a round at the difficulty just picked (<see cref="GameOptions.Difficulty"/>).</param>
     /// <param name="onHowToPlay">Starts the "How to play" hallway.</param>
-    /// <param name="difficultyInfo">One line about a difficulty for its button (how long the light lasts...).</param>
     /// <param name="optionsChanged">Called after the player changed a setting in <paramref name="options"/>.</param>
     public GameMenu(SpriteFont font, SpriteFont titleFont, MenuTitle title, GameOptions options, Action onStart,
-        Action onHowToPlay, Func<Difficulty, string> difficultyInfo, Action onResume, Action onMainMenu, Action onQuit,
-        Action optionsChanged)
+        Action onHowToPlay, Action onResume, Action onMainMenu, Action onQuit, Action optionsChanged)
     {
         this.font = font;
         this.options = options;
@@ -129,19 +127,17 @@ internal sealed class GameMenu
         // ---- Difficulty: picked every time a round is started from the main menu ----
         var difficultyTitle = Text(titleFont, "DIFFICULTY", 44, Bone);
         difficultyTitle.HorizontalAlignment = HorizontalAlignment.Center;
-        var difficultyHint = Text(font, "How long your flashlight lasts before the dark", 18, Faint);
-        difficultyHint.HorizontalAlignment = HorizontalAlignment.Center;
-        difficultyHint.Margin = new Thickness(0, 2, 0, 18);
+        difficultyTitle.Margin = new Thickness(0, 0, 0, 18);
         var difficultyContent = new StackPanel
         {
             Orientation = Orientation.Vertical,
             HorizontalAlignment = HorizontalAlignment.Center,
-            Children = { difficultyTitle, difficultyHint },
+            Children = { difficultyTitle },
         };
         foreach (var difficulty in new[] { Difficulty.Easy, Difficulty.Medium, Difficulty.Hard })
         {
             var choice = difficulty;
-            difficultyContent.Children.Add(DifficultyButton(choice.ToString(), difficultyInfo(choice), () =>
+            difficultyContent.Children.Add(DifficultyButton(choice.ToString(), () =>
             {
                 options.Difficulty = choice;
                 options.Save();
@@ -536,17 +532,13 @@ internal sealed class GameMenu
         return button;
     }
 
-    /// <summary>A difficulty choice: its name (underlined when it was the last one picked) and a line about it.</summary>
-    private Button DifficultyButton(string name, string info, Action onClick, Func<bool> isSelected)
+    /// <summary>A difficulty choice: just its name, underlined when it was the last one picked.</summary>
+    private Button DifficultyButton(string name, Action onClick, Func<bool> isSelected)
     {
         var button = MakeButton(name, 28, onClick, isSelected);
         button.Width = 460;
         button.HorizontalAlignment = HorizontalAlignment.Center;
         button.Margin = new Thickness(0, 0, 0, 4);
-        var detail = Text(font, info, 17, Faint);
-        detail.HorizontalAlignment = HorizontalAlignment.Center;
-        detail.Margin = new Thickness(0, 4, 0, 0);
-        ((StackPanel)button.Content).Children.Add(detail);
         return button;
     }
 

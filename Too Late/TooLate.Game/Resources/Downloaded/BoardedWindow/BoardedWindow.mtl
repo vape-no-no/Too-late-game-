@@ -1,0 +1,12 @@
+newmtl WindowFramePaint
+Kd 0.8 0.8 0.8
+
+newmtl GrimyGlass
+Kd 0.8 0.8 0.8
+
+newmtl BoardsPeelingTimber
+Kd 0.8 0.8 0.8
+
+newmtl Iron
+Kd 0.8 0.8 0.8
+

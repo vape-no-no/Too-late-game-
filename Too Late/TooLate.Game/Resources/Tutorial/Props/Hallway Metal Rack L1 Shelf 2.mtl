@@ -1,0 +1,17 @@
+newmtl RustyMetal
+Kd 0.8 0.8 0.8
+
+newmtl BluePaintedMetal
+Kd 0.8 0.8 0.8
+
+newmtl BrownPlanks
+Kd 0.8 0.8 0.8
+
+newmtl GreenPaintedMetal
+Kd 0.8 0.8 0.8
+
+newmtl RoughWood
+Kd 0.8 0.8 0.8
+
+newmtl RustyWhiteMetal
+Kd 0.8 0.8 0.8

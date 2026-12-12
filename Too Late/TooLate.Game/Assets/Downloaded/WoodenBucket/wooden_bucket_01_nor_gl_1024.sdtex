@@ -1,0 +1,7 @@
+!Texture
+Id: 1ace4421-9754-404d-b399-43e2d8d9c770
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBucket/textures/wooden_bucket_01_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

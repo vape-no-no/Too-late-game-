@@ -1,0 +1,8 @@
+!Texture
+Id: ad72e723-b7a5-51c8-97d5-8b32a6d08f65
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/textures/modular_electric_cables_boxes_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

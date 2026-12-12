@@ -1,0 +1,17 @@
+!Model
+Id: 2cb7e78d-4ab5-5f54-85da-257d3a3aa68c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RolledMattress/RolledMattress.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4af71b2822e455e9879d027f86c5047f:
+        Name: TickingStripes
+        MaterialInstance:
+            Material: e5d60727-77f9-5a8e-9e89-007e83fa34df:Materials/Props/TickingStripes
+    fd1e3285e13156298e0d3142230de719:
+        Name: Hessian
+        MaterialInstance:
+            Material: 8bbecbda-0d9e-5540-a815-8fe16b2ea73b:Materials/Props/Hessian
+Skeleton: null
+Modifiers: {}

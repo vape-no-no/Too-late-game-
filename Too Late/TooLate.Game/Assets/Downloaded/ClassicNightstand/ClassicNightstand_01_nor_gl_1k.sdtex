@@ -1,0 +1,7 @@
+!Texture
+Id: 73f39528-4f10-4f0d-bf0b-45a7f7838a63
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ClassicNightstand/textures/ClassicNightstand_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 5533fbd2-230f-4f8d-9fad-79d3c32f51a1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 903c918f-86f3-40b4-bc20-94ea22e57d27
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandPlane/textures/hand_plane_no4_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

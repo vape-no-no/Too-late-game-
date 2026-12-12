@@ -1,0 +1,8 @@
+!Texture
+Id: e3daa304-f2ec-4510-87bc-2fb7cab8ca4a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlasticCrate/textures/plastic_crate_02_arm_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

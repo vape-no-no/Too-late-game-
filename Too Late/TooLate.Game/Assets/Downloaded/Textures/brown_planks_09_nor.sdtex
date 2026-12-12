@@ -1,0 +1,7 @@
+!Texture
+Id: 778b189e-3bf8-5992-9050-6ae05bbc5b6a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/brown_planks_09/brown_planks_09_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

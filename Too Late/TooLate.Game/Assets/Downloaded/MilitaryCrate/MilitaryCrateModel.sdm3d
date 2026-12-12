@@ -1,0 +1,13 @@
+!Model
+Id: 58dafdb2-3e13-47d0-b4c5-4cfe137d6d28
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MilitaryCrate/MilitaryCrate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d40254f71c14459caa55fc5f064eb16f:
+        Name: wooden_military_crate
+        MaterialInstance:
+            Material: b3616ef9-b12c-4a7f-af84-e608e4edfb74:Downloaded/MilitaryCrate/wooden_military_crate
+Modifiers: {}

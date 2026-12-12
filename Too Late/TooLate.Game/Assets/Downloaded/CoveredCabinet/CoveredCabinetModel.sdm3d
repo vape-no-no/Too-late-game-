@@ -1,0 +1,13 @@
+!Model
+Id: 3040c5bb-27ef-53b5-8df0-699f52c3dd92
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CoveredCabinet/CoveredCabinet.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    74c200ebea935126a77f0f648f8c778c:
+        Name: LinenDustSheet
+        MaterialInstance:
+            Material: 5df8fb54-4264-59f1-8e96-2349465315c8:Materials/Props/LinenDustSheet
+Skeleton: null
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 98ea52df-800a-47c9-9848-91ef18a5ec82
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VictorianArmchair/textures/Armchair_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

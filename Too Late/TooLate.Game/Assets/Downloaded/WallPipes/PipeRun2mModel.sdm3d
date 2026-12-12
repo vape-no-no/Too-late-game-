@@ -1,0 +1,13 @@
+!Model
+Id: fa56e271-9f34-57d9-b1de-a2a5869172a3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPipes/PipeRun2m.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    570b2303297450148b6eca6971ffc82f:
+        Name: modular_pipes_metal
+        MaterialInstance:
+            Material: 38ff8722-b50f-5dbb-a538-9122e4e9e26a:Downloaded/WallPipes/modular_pipes_metal
+Modifiers: {}

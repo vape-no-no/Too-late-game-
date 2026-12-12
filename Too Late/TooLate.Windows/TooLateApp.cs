@@ -27,9 +27,18 @@ internal static class WinTimer
     internal static extern uint timeEndPeriod(uint milliseconds);
 }
 
-/// <summary>The game, starting in the window mode and frame rate limit saved in the settings.</summary>
+/// <summary>
+/// The game, starting in the window mode and frame rate limit saved in the settings, with the scene loading behind
+/// the game's own loading screen.
+/// </summary>
 internal sealed class TooLateGame : Game
 {
+    protected override void Initialize()
+    {
+        base.Initialize();
+        LoadingScreen.Install(this);
+    }
+
     protected override void BeginRun()
     {
         base.BeginRun();

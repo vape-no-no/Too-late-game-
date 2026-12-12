@@ -1,0 +1,17 @@
+!Model
+Id: 354871cb-13db-4fca-9d43-8b4e091396b6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilLamp/OilLampModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    76cad0a274d65fafabda8ad18909fe5d:
+        Name: vintage_oil_lamp_glass
+        MaterialInstance:
+            Material: 21ee8829-9f67-4d27-8fc8-351280d1c2da:Downloaded/OilLamp/vintage_oil_lamp_glass
+    fad439e96e2b508ba799265e57ce5632:
+        Name: vintage_oil_lamp
+        MaterialInstance:
+            Material: c0f84b5f-403e-4964-aece-e0189298adb8:Downloaded/OilLamp/vintage_oil_lamp
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 9d27d0ce-ec54-4554-ad3f-5af775b1b8c5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PaintedCupboard/textures/painted_wooden_cabinet_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

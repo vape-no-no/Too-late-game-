@@ -1,0 +1,7 @@
+!Texture
+Id: 59945970-51a5-5b5d-a771-5b1a115eee67
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_table/wood_table_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

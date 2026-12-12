@@ -1,0 +1,13 @@
+!Model
+Id: c72f2019-7f55-5dd3-b8d8-1c5ad9dbddf3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Water Stain End Wall Edge.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    893debe06eac59fbaf216a66bc664f23:
+        Name: Hallway_Water_Stain_Edge
+        MaterialInstance:
+            Material: 1aa047f0-6538-5627-9cf1-6c0d1d87ad8d:Tutorial/Materials/Hallway Water Stain Edge
+Modifiers: {}

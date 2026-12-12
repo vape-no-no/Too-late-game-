@@ -1,0 +1,7 @@
+!Texture
+Id: ec946ae7-7eb9-4cfa-b9e3-57ba7cb62469
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MantelClock/textures/mantel_clock_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

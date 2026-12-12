@@ -1,0 +1,13 @@
+!Model
+Id: a618e6c9-cf5c-4842-90df-9156cfcbb0d4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PaintedHutch/PaintedHutch.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    381754b44eaa53469933030da095cbcf:
+        Name: painted_wooden_cabinet_02
+        MaterialInstance:
+            Material: bcf67044-7bdc-4188-8760-423c99dedea7:Downloaded/PaintedHutch/painted_wooden_cabinet_02
+Modifiers: {}

@@ -1,0 +1,8 @@
+!Texture
+Id: 6eb43da1-d5e2-40aa-a5e0-6748c3d8cdac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookLying_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,13 @@
+!Model
+Id: 877f4a8b-765d-4142-9c46-19b17f7b9692
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ClawHammer/ClawHammer.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d165946353f7435da45d4323da32e34a:
+        Name: wooden_hammer_01
+        MaterialInstance:
+            Material: 6f84cec7-61a5-4a30-bd83-7d3210ebcab2:Downloaded/ClawHammer/wooden_hammer_01
+Modifiers: {}

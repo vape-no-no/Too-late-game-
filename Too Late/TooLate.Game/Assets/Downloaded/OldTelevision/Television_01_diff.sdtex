@@ -1,0 +1,7 @@
+!Texture
+Id: 087ee49e-1f09-424f-879e-a8cfe9ba71f5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldTelevision/textures/Television_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

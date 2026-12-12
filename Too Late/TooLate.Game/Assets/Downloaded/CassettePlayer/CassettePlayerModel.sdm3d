@@ -1,0 +1,21 @@
+!Model
+Id: 77bf000b-4e6e-4744-ab51-b78dde22592c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CassettePlayer/CassettePlayerModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    edf68c47af2c5bd49f5a192f8a586e0d:
+        Name: cassette_player_body
+        MaterialInstance:
+            Material: e4a059fd-f253-4513-890a-f65ff0c3c2d6:Downloaded/CassettePlayer/cassette_player_body
+    68cf0d0ca8615573a7cdce8b9df4df9f:
+        Name: cassette_player_flap
+        MaterialInstance:
+            Material: f8ab0b2e-9d36-4a74-910a-058dd7146287:Downloaded/CassettePlayer/cassette_player_flap
+    c765f15c5e605838806502fbf6c89672:
+        Name: cassette_player_tape
+        MaterialInstance:
+            Material: 44de9dff-f092-4ad8-8711-37e13946fcc6:Downloaded/CassettePlayer/cassette_player_tape
+Modifiers: {}

@@ -1,0 +1,17 @@
+!Model
+Id: d8eb2dc3-91c1-49a9-959b-b9bcbbcb7cee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PlankCrates/CrateGreen70.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fbb9db10580547b1adc6ef152d8f8ada:
+        Name: Wood
+        MaterialInstance:
+            Material: 4c930eb3-e50d-484f-b655-aaf8504d9be1:Downloaded/PlankCrates/Crate_GreenPlanks
+    ceb24578e9eb4a5196fbb6f154a8098f:
+        Name: Nails
+        MaterialInstance:
+            Material: 05d8dcfc-ce5e-4de2-a3bb-1f0df5413b94:Downloaded/PlankCrates/Nails_CrateGreen70
+Modifiers: {}

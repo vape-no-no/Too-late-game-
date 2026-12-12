@@ -1,0 +1,7 @@
+!Texture
+Id: e2594d7b-8270-4efc-8d6e-825c2b309b25
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilCan/textures/small_oil_can_01_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

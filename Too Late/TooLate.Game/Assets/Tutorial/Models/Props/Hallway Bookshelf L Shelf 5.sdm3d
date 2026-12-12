@@ -1,0 +1,37 @@
+!Model
+Id: 49144f2f-2336-5d9b-bbb5-32eee10e7465
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 5.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7797222c1bb35f5ea472ddb13013e489:
+        Name: BluePaintedMetal
+        MaterialInstance:
+            Material: aed6d98d-9479-40d9-ba3a-d6710b8e8b5e:Materials/Props/BluePaintedMetal
+    2014570f92c75151adf7a5f2fb3f7314:
+        Name: RadiatorCreamPaint
+        MaterialInstance:
+            Material: e0bc833c-d369-50bc-b855-fa4df7362655:Materials/Props/RadiatorCreamPaint
+    a24bfa2aac9e58689fccd314c19941ed:
+        Name: PaintedPlanks
+        MaterialInstance:
+            Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
+    6d365974820d5b5aa58984de98a84bbf:
+        Name: GreyWool
+        MaterialInstance:
+            Material: ab12fef6-5474-548e-a23c-e52caed9956b:Materials/Props/GreyWool
+    315119e915625e2a8675814deda4bdaa:
+        Name: BrownPlanks
+        MaterialInstance:
+            Material: 2aea6e26-88f1-4f26-a24c-180e3d323f18:Materials/Props/BrownPlanks
+    84b5aff850285e519d2ac6a57bb2c662:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+    2e0c528ab0775925ab73b6772c8570ea:
+        Name: PineDoor
+        MaterialInstance:
+            Material: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
+Modifiers: {}

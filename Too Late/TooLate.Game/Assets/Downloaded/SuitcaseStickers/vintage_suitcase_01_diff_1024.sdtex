@@ -1,0 +1,7 @@
+!Texture
+Id: db5afc67-02be-450a-8a47-48b141fb5d77
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SuitcaseStickers/textures/vintage_suitcase_01_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 1a78efdb-cf12-4cec-816a-6232841f71bd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AmmoCrate/textures/old_military_crate_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

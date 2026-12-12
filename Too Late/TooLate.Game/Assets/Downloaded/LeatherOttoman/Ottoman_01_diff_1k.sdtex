@@ -1,0 +1,7 @@
+!Texture
+Id: 812f45bb-8b36-433c-ad1b-71bf37ee39c8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherOttoman/textures/Ottoman_01_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

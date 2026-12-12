@@ -1,0 +1,7 @@
+!Texture
+Id: f3245f18-ea7d-5136-8089-c77eaaa2408e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rusty_metal_04/rusty_metal_04_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

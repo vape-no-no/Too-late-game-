@@ -1,0 +1,13 @@
+!Model
+Id: eedf4738-cea0-4cf5-9433-38cbe333b234
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AdjustableWrench/AdjustableWrench.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    39f29765113a41ac8747d09650dc9c3e:
+        Name: adjustable_wrench
+        MaterialInstance:
+            Material: cba72651-74be-40ab-bf71-73c61b9d30ce:Downloaded/AdjustableWrench/adjustable_wrench
+Modifiers: {}

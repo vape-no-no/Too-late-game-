@@ -1,0 +1,13 @@
+!Model
+Id: 5d424b3c-ed34-54a9-a769-fd4725a2ca5c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Cardboard Box.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4b414c59b61e5060879664608f577656:
+        Name: cardboard_box_01
+        MaterialInstance:
+            Material: 5a4df76c-bdd6-4fcf-9a39-c31e76a4cf4f:Downloaded/CardboardBox/cardboard_box_01
+Modifiers: {}

@@ -1,0 +1,13 @@
+!Model
+Id: 2a90dc89-0d84-5f39-a9e2-4053a58e00ae
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Shell/Hallway Wall End.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3e82a3fad93a57578d66ec017bb7a5fc:
+        Name: RoomWall
+        MaterialInstance:
+            Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 1e79c3c6-db98-538b-b08c-44558ce6ca99
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/hessian_230/hessian_230_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

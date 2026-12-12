@@ -1,0 +1,7 @@
+!Texture
+Id: 9b8486d0-4f82-433a-ad25-6d637035925f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalStool/textures/metal_stool_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

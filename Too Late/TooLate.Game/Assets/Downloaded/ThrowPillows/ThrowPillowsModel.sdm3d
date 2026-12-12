@@ -1,0 +1,13 @@
+!Model
+Id: 09a439c9-3246-55c4-a7e5-2fccc0f8c1de
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ThrowPillows/ThrowPillows.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4c631528541356b0884b5a6e1e116333:
+        Name: throw_pillows_01
+        MaterialInstance:
+            Material: fedb1e38-7f33-53ad-bb3b-c73dc17413e0:Downloaded/ThrowPillows/throw_pillows_01
+Skeleton: null
+Modifiers: {}

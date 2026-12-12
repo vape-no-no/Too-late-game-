@@ -1,0 +1,17 @@
+!Model
+Id: 954ccd26-b3ad-5918-9aa3-5830163b78ce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Damage/Hallway Ceiling Hole.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7ed6f240d7c85a1faff5694e4ee113dd:
+        Name: WeatheredPlanks
+        MaterialInstance:
+            Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
+    99f35f5cfc3a59159f45cd3944a5ba77:
+        Name: WornPlaster
+        MaterialInstance:
+            Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
+Modifiers: {}

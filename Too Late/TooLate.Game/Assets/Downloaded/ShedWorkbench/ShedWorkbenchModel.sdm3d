@@ -1,0 +1,13 @@
+!Model
+Id: 8e8ffdaa-ede2-499a-96ce-aa4ad97dbf61
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ShedWorkbench/ShedWorkbench.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1ddc839ded145cc896c19cb306100dc8:
+        Name: WoodenTable_03
+        MaterialInstance:
+            Material: d4c4ada2-25bc-4d32-9962-f12bc848331e:Downloaded/ShedWorkbench/ShedWorkbench_paint
+Modifiers: {}

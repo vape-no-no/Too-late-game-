@@ -1,0 +1,7 @@
+!Texture
+Id: 61311c2a-0a30-4e93-a86c-a918728d8ba6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SuitcaseOlive/textures/vintage_suitcase_02_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

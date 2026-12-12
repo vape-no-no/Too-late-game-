@@ -1,0 +1,13 @@
+!Model
+Id: 187b370c-0389-4492-b9a0-88796e81a397
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBowlSmall/WoodenBowlSmallModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0711e7fa51a65f94ac524ec00239dc5a:
+        Name: wooden_bowl_02
+        MaterialInstance:
+            Material: e5e94f3b-d4c4-4de7-a26b-4ef6aaefb437:Downloaded/WoodenBowlSmall/wooden_bowl_02
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 948c0c57-c4f8-58e0-9886-9a3464066176
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FuseBox/textures/power_box_01_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

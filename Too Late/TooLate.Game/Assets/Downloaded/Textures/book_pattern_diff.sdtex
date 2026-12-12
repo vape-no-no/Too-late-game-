@@ -1,0 +1,7 @@
+!Texture
+Id: 61fb705b-8191-589b-8b19-773fb0e62b84
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/book_pattern/book_pattern_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

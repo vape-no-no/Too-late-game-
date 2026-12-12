@@ -1,0 +1,13 @@
+!Model
+Id: 8d493d2e-776c-58a3-9b5b-a1f915a6290b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Fixtures/Hallway Conduit.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    273510fc74ab59f7b7de9bb54bd6fc94:
+        Name: RustyWhiteMetal
+        MaterialInstance:
+            Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
+Modifiers: {}

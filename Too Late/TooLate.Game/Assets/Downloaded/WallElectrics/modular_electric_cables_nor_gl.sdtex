@@ -1,0 +1,7 @@
+!Texture
+Id: 8433d096-47dd-5c24-95a6-faf0144ef2f4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/textures/modular_electric_cables_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

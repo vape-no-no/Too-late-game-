@@ -1,0 +1,7 @@
+!Texture
+Id: 82e14c96-6a7e-40c6-8b1d-f21fd220502f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StreetRat/textures/street_rat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

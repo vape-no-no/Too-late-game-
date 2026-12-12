@@ -1,0 +1,13 @@
+!Model
+Id: 8fc0e3ab-ab4a-5a89-99f2-89eaa8e23037
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Table/Hallway Table.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    db62f370ba1f59c9820634f6c4b92d32:
+        Name: ShelfBoardWood
+        MaterialInstance:
+            Material: c1972474-d2c6-5a41-a9f5-7bd1a20eda3d:Materials/Props/ShelfBoardWood
+Modifiers: {}

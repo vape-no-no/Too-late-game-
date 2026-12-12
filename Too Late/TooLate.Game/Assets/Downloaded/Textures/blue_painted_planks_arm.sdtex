@@ -1,0 +1,8 @@
+!Texture
+Id: 7fe4123f-878a-5fcd-86e3-fe7bfc2edf4a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/blue_painted_planks/blue_painted_planks_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

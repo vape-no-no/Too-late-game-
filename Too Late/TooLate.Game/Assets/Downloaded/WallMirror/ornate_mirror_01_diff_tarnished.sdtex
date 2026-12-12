@@ -1,0 +1,7 @@
+!Texture
+Id: c36bbac0-69c0-4bd3-8648-adf7669f6ee8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirror/textures/ornate_mirror_01_diff_tarnished.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

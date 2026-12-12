@@ -1,0 +1,8 @@
+!Texture
+Id: 76bc08d1-b547-4350-8c6d-ad5c18c4bd26
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Crowbar/textures/crowbar_01_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

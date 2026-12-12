@@ -1,0 +1,8 @@
+!Texture
+Id: 40fb0ea2-7575-4261-a3e5-caa66f159dcd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrameEasel/textures/standing_picture_frame_01_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

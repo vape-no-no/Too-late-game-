@@ -1,0 +1,13 @@
+!Model
+Id: 226d2cf5-a64a-40f8-9339-ee3ebada2817
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Pliers/Pliers.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f4e3be1798364a50a15175ebbb3a0107:
+        Name: pliers
+        MaterialInstance:
+            Material: ecb9c0be-1e11-491a-896d-4f34b95544da:Downloaded/Pliers/pliers
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: 803e0e38-42c9-5894-9b79-aeee98bbcc7a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/velour_velvet/velour_velvet_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

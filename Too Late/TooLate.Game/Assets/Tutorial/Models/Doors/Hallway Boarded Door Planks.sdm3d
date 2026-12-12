@@ -1,0 +1,17 @@
+!Model
+Id: f55dd47a-2f3d-5f9d-997f-c0f92f24b3a8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Doors/Hallway Boarded Door Planks.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    58c9ea78797754e2a04a0ed131280596:
+        Name: WeatheredPlanks
+        MaterialInstance:
+            Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
+    0728d9a59fd8525fb5d78f9411340a80:
+        Name: DarkRustyIron
+        MaterialInstance:
+            Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
+Modifiers: {}

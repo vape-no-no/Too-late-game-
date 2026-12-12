@@ -1,0 +1,13 @@
+!Model
+Id: f02b811f-1d9a-4017-a1e9-5e5bdcac95be
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandSaw/HandSaw.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6488e73e511049ee9a17924040e88e9a:
+        Name: handsaw_wood
+        MaterialInstance:
+            Material: 5c48b062-92f2-47fb-aedd-837e3f41c0a8:Downloaded/HandSaw/handsaw_wood
+Modifiers: {}

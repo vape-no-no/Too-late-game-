@@ -1,0 +1,17 @@
+!Model
+Id: 1948032c-5cc1-575d-aa0b-3120cbba798c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HangingShadeLamp/HangingShadeLamp.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f1d3b1b9628d5142a91bb03b1f54f674:
+        Name: hanging_industrial_lamp
+        MaterialInstance:
+            Material: 69708b60-efd1-52e8-9477-a7c257bf9e51:Downloaded/HangingShadeLamp/hanging_industrial_lamp
+    bc8bf6822a02553a929aa0107f306a1b:
+        Name: hanging_industrial_lamp_glass
+        MaterialInstance:
+            Material: 8d32ed01-4a74-554e-9510-89cd573259fc:Downloaded/HangingShadeLamp/hanging_industrial_lamp_glass
+Modifiers: {}

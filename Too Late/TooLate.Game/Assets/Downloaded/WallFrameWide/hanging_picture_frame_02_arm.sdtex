@@ -1,0 +1,8 @@
+!Texture
+Id: 1c3bebc7-977b-42a1-89f1-ef7bfdb70f8c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameWide/textures/hanging_picture_frame_02_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

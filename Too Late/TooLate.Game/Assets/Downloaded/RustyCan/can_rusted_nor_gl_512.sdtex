@@ -1,0 +1,7 @@
+!Texture
+Id: e61fa76f-3ef8-4307-9075-854381072111
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RustyCan/textures/can_rusted_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,17 @@
+!Model
+Id: af311a96-ac12-4d14-a7f6-acc703f24215
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/MovingBox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    04ca383f465c45c59d84691a7b854535:
+        Name: Cardboard
+        MaterialInstance:
+            Material: c2a8a9e5-0afb-4835-abe4-99d678878016:Downloaded/CardboardBoxes/CardboardBrown
+    bb16a101130d49158739fc728d401259:
+        Name: Tape
+        MaterialInstance:
+            Material: b7d3df84-7f1c-4545-9e1f-845aae379e9c:Downloaded/CardboardBoxes/Tape_MovingBox
+Modifiers: {}

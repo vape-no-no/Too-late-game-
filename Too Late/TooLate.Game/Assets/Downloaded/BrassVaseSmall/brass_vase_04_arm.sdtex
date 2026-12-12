@@ -1,0 +1,8 @@
+!Texture
+Id: 250ef89b-1a45-45a4-a2fa-7db8c6b3625b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassVaseSmall/textures/brass_vase_04_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

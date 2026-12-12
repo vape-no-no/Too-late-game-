@@ -1,0 +1,7 @@
+!Texture
+Id: 71d48915-a7b0-42c6-bf7d-ff3d8f9ceb7f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedPlate/textures/carved_wooden_plate_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

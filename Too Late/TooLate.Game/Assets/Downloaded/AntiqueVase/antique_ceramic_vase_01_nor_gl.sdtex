@@ -1,0 +1,7 @@
+!Texture
+Id: 72a56da3-7050-44ac-9c8f-77039a7313c0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AntiqueVase/textures/antique_ceramic_vase_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

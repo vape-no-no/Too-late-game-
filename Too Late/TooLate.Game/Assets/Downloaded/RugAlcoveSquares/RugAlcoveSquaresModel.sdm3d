@@ -1,0 +1,17 @@
+!Model
+Id: 61f09b6f-de73-55b8-8aa8-8e3929aa0720
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RugAlcoveSquares/RugAlcoveSquares.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    388fdf364af75ecb8cd7f1926a27862f:
+        Name: RugSquares
+        MaterialInstance:
+            Material: 85977b8a-1be9-5f9b-bb70-9fdecb450bf5:Materials/Props/RugSquares
+    82b0f5fd904e514692498818d3066545:
+        Name: RugNavyWool
+        MaterialInstance:
+            Material: e1386521-3210-5483-aee5-d2648760a3ab:Materials/Props/RugNavyWool
+Skeleton: null
+Modifiers: {}

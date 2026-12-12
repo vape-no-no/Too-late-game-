@@ -1,0 +1,7 @@
+!Texture
+Id: 00b83b26-ec18-5936-a8d8-c2b76c63fcd9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PullChainBulb/textures/pull_chain_light_socket_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

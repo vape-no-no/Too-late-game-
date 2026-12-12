@@ -1,0 +1,7 @@
+!Texture
+Id: 77845d3a-0bc2-4e7d-bd34-8c274b01e607
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookSingle_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,17 @@
+!Model
+Id: d07737d6-6c5f-59c3-9790-19f25276c03c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/WallSwitchConduit.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c8fc34be1905586696c374569671009b:
+        Name: modular_electric_cables_boxes
+        MaterialInstance:
+            Material: 07b2ca21-6004-5c08-b4b5-b08c95b4a2d9:Downloaded/WallElectrics/modular_electric_cables_boxes
+    dd10031ea8185c61a5cd74d21fc70129:
+        Name: modular_electric_cables
+        MaterialInstance:
+            Material: 003cfd16-74e0-5762-8710-189397babaac:Downloaded/WallElectrics/modular_electric_cables
+Modifiers: {}

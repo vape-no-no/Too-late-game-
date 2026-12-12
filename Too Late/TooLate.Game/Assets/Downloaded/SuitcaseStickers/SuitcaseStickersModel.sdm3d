@@ -1,0 +1,13 @@
+!Model
+Id: 832e80de-1ba7-483d-9b56-27641ce97585
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SuitcaseStickers/SuitcaseStickers.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cdc38e7d55bf4905a66a4f476421f2dc:
+        Name: vintage_suitcase_01
+        MaterialInstance:
+            Material: 446460c1-059c-480b-afb3-ca57acd0d90d:Downloaded/SuitcaseStickers/vintage_suitcase_01
+Modifiers: {}

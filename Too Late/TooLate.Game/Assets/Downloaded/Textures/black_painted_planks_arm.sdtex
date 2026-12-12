@@ -1,0 +1,8 @@
+!Texture
+Id: 2efc6b09-dad3-5942-9c9f-14080fd4badb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/black_painted_planks/black_painted_planks_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

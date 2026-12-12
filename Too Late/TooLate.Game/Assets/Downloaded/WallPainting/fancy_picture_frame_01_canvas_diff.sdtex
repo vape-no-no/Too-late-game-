@@ -1,0 +1,7 @@
+!Texture
+Id: b5e27952-2ed3-4c8f-ac34-6200d3b05c82
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPainting/textures/fancy_picture_frame_01_canvas_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,13 @@
+!Model
+Id: 8c4f5ba6-ba36-4963-8568-93cd7d8af09b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CardboardBoxes/ArchiveBox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    64cc110d99274c51a4669dca65acc0f5:
+        Name: Cardboard
+        MaterialInstance:
+            Material: f76fc2a9-e2aa-4197-a756-6d89c5541f30:Downloaded/CardboardBoxes/CardboardGrey
+Modifiers: {}

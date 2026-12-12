@@ -1,0 +1,8 @@
+!Texture
+Id: 334856d7-4556-49cc-a3ce-236003c7bd42
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LoosePapers/textures/office_notepads_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 7a14c8bb-a7c6-4164-b5ba-ec5e40bcd7fc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DrawerChest/textures/vintage_wooden_drawer_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: e5c2627a-9fbc-4ed2-b402-056eb1a5519f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WornStool/textures/wooden_stool_01_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

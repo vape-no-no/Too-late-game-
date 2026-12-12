@@ -1,0 +1,7 @@
+!Texture
+Id: c3c16387-020d-4111-9713-56bff68c8dee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowCharcoal_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

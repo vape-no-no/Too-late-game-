@@ -1,0 +1,13 @@
+!Model
+Id: 5161c839-90a5-5897-a86d-930e2ba2282a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Doors/Hallway Side Door.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fc35589bbba85be2a96463f3bda41ba0:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+Modifiers: {}

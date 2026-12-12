@@ -1,0 +1,13 @@
+!Model
+Id: d17d2b40-993c-4c4b-bd9e-062950e05ef5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SmallWoodTable/SmallWoodTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e6bb42a84b995d74a853c56c5a9b476a:
+        Name: small_wooden_table_01
+        MaterialInstance:
+            Material: c43a4437-6f4e-4395-8e78-efe6cb0eba52:Downloaded/SmallWoodTable/small_wooden_table_01
+Modifiers: {}

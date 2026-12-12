@@ -136,6 +136,8 @@ public sealed class GameOptions
 
         var flashlight = context.Entity.Get<Flashlight>();
         if (flashlight != null) flashlight.Quality = Quality;
+        var textures = context.Services.GetService<TextureStreamer>();
+        if (textures != null) textures.Quality = Quality;
 
         if (context.Game is Game game)
         {

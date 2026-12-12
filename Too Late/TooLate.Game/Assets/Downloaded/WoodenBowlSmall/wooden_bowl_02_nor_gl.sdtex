@@ -1,0 +1,7 @@
+!Texture
+Id: 9014cfaf-151e-4525-8267-8669a30583d3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBowlSmall/textures/wooden_bowl_02_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

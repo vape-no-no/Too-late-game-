@@ -1,0 +1,13 @@
+!Model
+Id: 1ffe1274-48c2-42b0-b971-0088a8b20fd3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TeaSet/TeapotModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2ebfab5510695d10a7be0de0d7687b16:
+        Name: tea_set_01
+        MaterialInstance:
+            Material: adc0f25a-aebc-428f-8b0b-14d9f7e72973:Downloaded/TeaSet/tea_set_01
+Modifiers: {}

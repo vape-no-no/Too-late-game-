@@ -1,0 +1,8 @@
+!Texture
+Id: a70e2017-9b2f-5439-a245-b14834c8b56a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/hessian_230/hessian_230_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

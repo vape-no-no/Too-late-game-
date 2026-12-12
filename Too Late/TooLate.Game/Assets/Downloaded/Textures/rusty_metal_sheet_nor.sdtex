@@ -1,0 +1,7 @@
+!Texture
+Id: 039c19ab-55aa-5e89-93a2-e9d54a104b0a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rusty_metal_sheet/rusty_metal_sheet_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

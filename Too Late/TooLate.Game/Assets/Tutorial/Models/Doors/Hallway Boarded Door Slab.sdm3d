@@ -1,0 +1,21 @@
+!Model
+Id: 5c40619e-9243-509d-af87-0abcf2dcb300
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Doors/Hallway Boarded Door Slab.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    200fce506ddb5c1d9d3367ea7bd601d4:
+        Name: PineDoor
+        MaterialInstance:
+            Material: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
+    db1bf2b4d1d75831a0f24e8a47a44173:
+        Name: DarkRustyIron
+        MaterialInstance:
+            Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
+    efe457cd9575599ab15dd328d836ec1e:
+        Name: Hallway_Hollow
+        MaterialInstance:
+            Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
+Modifiers: {}

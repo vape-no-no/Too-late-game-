@@ -1,0 +1,13 @@
+!Model
+Id: f16819f3-1706-47ba-952b-80b33e0a51a2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GrandfatherClock/GrandfatherClockModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ee8edffa9e04591abe207bed9f7d8711:
+        Name: vintage_grandfather_clock_01
+        MaterialInstance:
+            Material: 6faf72bf-76f3-4c6a-af58-1cf0d07e7d4d:Downloaded/GrandfatherClock/vintage_grandfather_clock_01
+Modifiers: {}

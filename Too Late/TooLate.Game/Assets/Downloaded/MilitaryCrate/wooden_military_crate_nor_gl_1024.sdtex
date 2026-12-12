@@ -1,0 +1,7 @@
+!Texture
+Id: 31cb10be-5e7f-4cc5-8f1c-1bedbb2260d2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MilitaryCrate/textures/wooden_military_crate_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 04069050-7e65-466d-afe1-e4baa82e4e22
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TrashBag/textures/trashbag_nor_gl_1024.jpg
+Type: !NormalMapTextureType
+    InvertY: true

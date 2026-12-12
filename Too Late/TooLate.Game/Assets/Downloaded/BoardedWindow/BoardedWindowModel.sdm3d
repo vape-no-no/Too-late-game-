@@ -1,0 +1,25 @@
+!Model
+Id: 5fcd9502-3bd0-549f-8ed9-b8dcdaa544c5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BoardedWindow/BoardedWindow.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    48167d6858125426b5c0fc8fd72b0057:
+        Name: WindowFramePaint
+        MaterialInstance:
+            Material: f11e696e-e65c-586e-afa1-daa35cef2445:Materials/Props/WindowFramePaint
+    76262e3949c755cb935d53e3ac36d722:
+        Name: GrimyGlass
+        MaterialInstance:
+            Material: 702a2ecd-9cb0-51d1-814d-842e3a6fcb27:Materials/Props/GrimyGlass
+    9f31375ccb475e87b3046615bdd146b5:
+        Name: BoardsPeelingTimber
+        MaterialInstance:
+            Material: d49e2386-886e-5c1c-ae16-d330161a65de:Materials/Props/BoardsPeelingTimber
+    b02bee3581015ae3ae55eb45ca06c9ef:
+        Name: Iron
+        MaterialInstance:
+            Material: c0e4fd38-6992-5eee-89ab-e789be07f773:Downloaded/BoardedWindow/BoardedWindowIron
+Modifiers: {}

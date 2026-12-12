@@ -1,0 +1,7 @@
+!Texture
+Id: 1a1605af-30a5-4704-af42-7bffebe4a040
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BinderNotebook/textures/binder_notebook_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+newmtl PineDoor
+Kd 0.8 0.8 0.8
+
+newmtl RustyMetal
+Kd 0.8 0.8 0.8
+
+newmtl Hallway_Hollow
+Kd 0.8 0.8 0.8

@@ -1,0 +1,7 @@
+!Texture
+Id: 1e10c971-19a8-4766-97b2-cbb43069a588
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FarmhouseTable/textures/painted_wooden_table_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

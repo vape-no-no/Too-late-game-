@@ -1,0 +1,7 @@
+!Texture
+Id: 2a77211d-270a-4a18-8feb-a07643a50e51
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseSmall/textures/ceramic_vase_04_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

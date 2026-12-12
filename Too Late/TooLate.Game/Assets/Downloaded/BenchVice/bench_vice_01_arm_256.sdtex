@@ -1,0 +1,8 @@
+!Texture
+Id: 25893ff6-b552-48b2-8159-83d96f00e33d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BenchVice/textures/bench_vice_01_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,17 @@
+!Model
+Id: cec58d7f-7022-5f08-ac3e-74feb116c26b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallElectrics/ConduitRunJunction.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2e127c768e7a5c439ca6e7c2d59ccd75:
+        Name: modular_electric_cables
+        MaterialInstance:
+            Material: 003cfd16-74e0-5762-8710-189397babaac:Downloaded/WallElectrics/modular_electric_cables
+    1eede45de70a56b1b0c5ff3f33d5696c:
+        Name: modular_electric_cables_boxes
+        MaterialInstance:
+            Material: 07b2ca21-6004-5c08-b4b5-b08c95b4a2d9:Downloaded/WallElectrics/modular_electric_cables_boxes
+Modifiers: {}

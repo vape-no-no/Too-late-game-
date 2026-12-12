@@ -1,0 +1,7 @@
+!Texture
+Id: 69bde057-6708-55a7-b2ae-5dc9d6407629
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallVent/textures/modular_airduct_rectangular_01_parts02_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,13 @@
+!Model
+Id: d319021b-bd46-549d-b165-cb413d380030
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Pipes/Hallway Valve.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8689413c320e583ea5140e6b2a7f0756:
+        Name: RustySheetMetal
+        MaterialInstance:
+            Material: 1468091e-42bc-5048-96fb-5fbce0080985:Materials/Props/RustySheetMetal
+Modifiers: {}

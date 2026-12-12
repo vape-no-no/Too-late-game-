@@ -1,0 +1,17 @@
+!Model
+Id: 8ac19bfe-2e4a-54ee-bcc0-4abbbf3463ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Trim/Hallway Trim End.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    05aee296b00452f4b037a8ec400a2caf:
+        Name: PaintedPlanks
+        MaterialInstance:
+            Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
+    a28bbf3c6ea757859d9d8933a557cc11:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+Modifiers: {}

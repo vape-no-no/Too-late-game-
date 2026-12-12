@@ -1,0 +1,8 @@
+!Texture
+Id: 6cea5ea8-1da2-5dd8-8ea5-329b6e29c11f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_cabinet_worn_long/wood_cabinet_worn_long_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

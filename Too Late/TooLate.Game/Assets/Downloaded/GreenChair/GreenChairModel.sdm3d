@@ -1,0 +1,13 @@
+!Model
+Id: c49a0a5f-6594-49df-b107-508fc28e19cc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GreenChair/GreenChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6b06e50845b85e29a6b959ee40af2e94:
+        Name: GreenChair_01
+        MaterialInstance:
+            Material: cf6f0dfb-a667-4d92-8a9f-2e47abb0deee:Downloaded/GreenChair/GreenChair_01
+Modifiers: {}

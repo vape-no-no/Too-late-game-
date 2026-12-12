@@ -1,0 +1,7 @@
+!Texture
+Id: 10274a45-1be3-4eb4-88ee-785000cbafed
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AlarmClock/textures/alarm_clock_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,13 @@
+!Model
+Id: a6330c9f-fe77-4f4a-9042-307469e61b11
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AntiqueVase/AntiqueVaseModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    03ba0de4c711582aafd07296d96b1f77:
+        Name: antique_ceramic_vase_01
+        MaterialInstance:
+            Material: 319da830-aa0f-4b1d-904c-c56a958e3e26:Downloaded/AntiqueVase/antique_ceramic_vase_01
+Modifiers: {}

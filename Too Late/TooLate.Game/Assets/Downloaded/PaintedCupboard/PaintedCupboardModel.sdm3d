@@ -1,0 +1,13 @@
+!Model
+Id: 7daee9d4-9fc2-43f4-babc-ce012df57cd7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PaintedCupboard/PaintedCupboard.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4a7d65a53cd35bf2b86e853c7c5efe06:
+        Name: painted_wooden_cabinet
+        MaterialInstance:
+            Material: 14300a09-84df-43a0-85a3-4bc335b6dac0:Downloaded/PaintedCupboard/painted_wooden_cabinet
+Modifiers: {}

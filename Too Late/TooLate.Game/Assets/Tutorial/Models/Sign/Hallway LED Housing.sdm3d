@@ -1,0 +1,17 @@
+!Model
+Id: 039889bd-b159-58a1-b370-d60d33d604a1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Sign/Hallway LED Housing.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ad782dc0b12557d2a47be3769d1093b9:
+        Name: Hallway_LED_Housing
+        MaterialInstance:
+            Material: 4a26552b-8cf8-5693-b9be-38eefe0e1109:Tutorial/Materials/Hallway LED Housing
+    56ee07b3e7c459d38f0cbbf4a9883583:
+        Name: Hallway_LED_Screw
+        MaterialInstance:
+            Material: 76813994-e5ae-5b21-9977-65b17acf1d80:Tutorial/Materials/Hallway LED Screw
+Modifiers: {}

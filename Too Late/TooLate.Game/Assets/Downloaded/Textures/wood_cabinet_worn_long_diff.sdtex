@@ -1,0 +1,7 @@
+!Texture
+Id: 83d84202-6d63-542d-b175-0326aebdf19f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/wood_cabinet_worn_long/wood_cabinet_worn_long_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

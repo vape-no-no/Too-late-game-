@@ -1,0 +1,7 @@
+!Texture
+Id: 1b6171f4-eeda-4488-9c52-e8db20e8684e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherOttoman/textures/Ottoman_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

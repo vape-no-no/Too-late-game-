@@ -1,0 +1,7 @@
+!Texture
+Id: 0999f05f-aa58-458a-95c7-887bf8b7f093
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowBrown_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

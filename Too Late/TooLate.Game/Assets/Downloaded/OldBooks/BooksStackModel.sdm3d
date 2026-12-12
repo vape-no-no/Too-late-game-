@@ -1,0 +1,13 @@
+!Model
+Id: a3d32ad8-0e36-42bb-a3e1-9b59c8989fc1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BooksStackModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8464b30bf356537498bb3ae79c6cc6fc:
+        Name: BooksStack
+        MaterialInstance:
+            Material: 46ae4e57-5606-463e-8008-ecfac993e4e1:Downloaded/OldBooks/BooksStack
+Modifiers: {}

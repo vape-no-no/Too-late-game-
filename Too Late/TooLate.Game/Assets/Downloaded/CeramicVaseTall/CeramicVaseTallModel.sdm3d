@@ -1,0 +1,13 @@
+!Model
+Id: 2890ec09-4033-4aa7-94f7-ad83b1f71162
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseTall/CeramicVaseTallModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    908be1e2894659a39e160e11a18e650d:
+        Name: ceramic_vase_01
+        MaterialInstance:
+            Material: 3b07d01a-1304-4d61-9e34-755f86ed5157:Downloaded/CeramicVaseTall/ceramic_vase_01
+Modifiers: {}

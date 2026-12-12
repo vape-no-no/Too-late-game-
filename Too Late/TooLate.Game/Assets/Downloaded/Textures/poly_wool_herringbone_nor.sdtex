@@ -1,0 +1,7 @@
+!Texture
+Id: 12211e54-01ee-550d-9b79-2e1f1557fdf1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/poly_wool_herringbone/poly_wool_herringbone_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

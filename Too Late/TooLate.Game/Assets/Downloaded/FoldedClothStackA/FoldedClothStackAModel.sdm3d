@@ -1,0 +1,21 @@
+!Model
+Id: 946e0caa-5a90-5f99-9710-9c4c999431d9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FoldedClothStackA/FoldedClothStackA.obj
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    27ac8b962d0d57e4a94bbc05008c77ae:
+        Name: GreyWool
+        MaterialInstance:
+            Material: ab12fef6-5474-548e-a23c-e52caed9956b:Materials/Props/GreyWool
+    3be1c2fe0a4b5b3e8a3e2dcbf953a944:
+        Name: PlaidWool
+        MaterialInstance:
+            Material: 564d3d94-c8d9-58f5-82cd-1a47ce571dab:Materials/Props/PlaidWool
+    c8ee35a744dd52899acb627fd1902748:
+        Name: MaroonVelvet
+        MaterialInstance:
+            Material: c4dac9f5-9189-5004-8f43-69bcc859deed:Materials/Props/MaroonVelvet
+Skeleton: null
+Modifiers: {}

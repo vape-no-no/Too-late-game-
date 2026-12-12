@@ -1,0 +1,7 @@
+!Texture
+Id: 16316df5-31e6-5da6-9669-6676c2489859
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/stained_pine/stained_pine_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

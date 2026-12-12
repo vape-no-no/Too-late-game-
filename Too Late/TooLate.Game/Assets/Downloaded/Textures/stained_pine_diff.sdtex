@@ -1,0 +1,7 @@
+!Texture
+Id: e628bc48-7cf0-50c3-bd07-78c026591525
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/stained_pine/stained_pine_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

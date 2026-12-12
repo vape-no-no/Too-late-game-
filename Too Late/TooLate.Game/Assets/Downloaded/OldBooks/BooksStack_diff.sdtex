@@ -1,0 +1,7 @@
+!Texture
+Id: f38908a9-b5a1-4f27-935e-f53c893d2293
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksStack_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

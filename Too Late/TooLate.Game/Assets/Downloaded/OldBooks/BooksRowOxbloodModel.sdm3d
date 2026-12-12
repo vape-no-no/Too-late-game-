@@ -1,0 +1,13 @@
+!Model
+Id: a7f311bb-9a79-4b8d-9c85-b4d1bc533a55
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/BooksRowOxbloodModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bb672e5f6bc95d6bb142c52413abb392:
+        Name: BooksRowOxblood
+        MaterialInstance:
+            Material: 5164b80d-40cf-4e54-91c3-6c254403ec2c:Downloaded/OldBooks/BooksRowOxblood
+Modifiers: {}

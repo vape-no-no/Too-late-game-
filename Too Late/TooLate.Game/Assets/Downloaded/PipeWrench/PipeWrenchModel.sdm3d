@@ -1,0 +1,13 @@
+!Model
+Id: 32498eee-4325-4538-b92c-2ee1b54fb16a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PipeWrench/PipeWrench.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    96df48e73afa40bcaca328539532b253:
+        Name: pipe_wrench
+        MaterialInstance:
+            Material: 309da425-612a-456f-991f-782fb6fcbcf2:Downloaded/PipeWrench/pipe_wrench
+Modifiers: {}

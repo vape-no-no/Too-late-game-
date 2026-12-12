@@ -1,0 +1,7 @@
+!Texture
+Id: 3aad2343-0dc1-4e6e-b266-62949e35036b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandPlane/textures/hand_plane_no4_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

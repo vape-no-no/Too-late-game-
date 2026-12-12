@@ -1,0 +1,8 @@
+!Texture
+Id: f90e1b1b-24a8-4630-bde7-3cb1a6436f00
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BinderNotebook/textures/binder_notebook_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

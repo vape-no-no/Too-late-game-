@@ -1,0 +1,7 @@
+!Texture
+Id: 0f77683f-c168-5be2-840e-8d821760593a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/rough_linen/rough_linen_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

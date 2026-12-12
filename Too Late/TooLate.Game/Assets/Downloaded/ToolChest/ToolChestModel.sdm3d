@@ -1,0 +1,13 @@
+!Model
+Id: ac6c567e-a779-473d-af5f-40947cdf7f1d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ToolChest/ToolChest.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6767d90df9ba4a8198893332ca556cdd:
+        Name: metal_tool_chest
+        MaterialInstance:
+            Material: 990f2c4c-780a-4827-aa94-162ebf897cd0:Downloaded/ToolChest/metal_tool_chest
+Modifiers: {}

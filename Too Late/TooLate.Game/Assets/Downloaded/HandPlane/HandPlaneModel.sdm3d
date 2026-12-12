@@ -1,0 +1,13 @@
+!Model
+Id: 135a7c20-109d-4526-ad46-1505c6289daf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HandPlane/HandPlane.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c19092f2ea3c44e697dd131ea9d90d4e:
+        Name: hand_plane_no4
+        MaterialInstance:
+            Material: e83c1226-e5a9-4bf0-adfb-6249ede46fce:Downloaded/HandPlane/hand_plane_no4
+Modifiers: {}

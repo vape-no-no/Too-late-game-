@@ -1,0 +1,8 @@
+!Texture
+Id: 43c93067-5d7a-41b2-8d8c-3004da89fce6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CassettePlayer/textures/cassette_player_body_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

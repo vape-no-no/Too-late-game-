@@ -1,0 +1,13 @@
+!Model
+Id: 18411a59-6248-436f-9cbe-53c732b42d79
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FarmhouseTable/FarmhouseDiningTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e593f4ab18bd58819dfbed33ec3feb86:
+        Name: painted_wooden_table
+        MaterialInstance:
+            Material: 8ec5ffff-8244-4394-a509-396c52d1f77e:Downloaded/FarmhouseTable/painted_wooden_table
+Modifiers: {}

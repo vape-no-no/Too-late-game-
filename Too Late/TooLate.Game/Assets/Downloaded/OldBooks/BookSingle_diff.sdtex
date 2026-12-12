@@ -1,0 +1,7 @@
+!Texture
+Id: d4edbb66-213b-4ae1-9fe4-5b18520f8294
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BookSingle_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

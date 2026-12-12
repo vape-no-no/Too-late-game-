@@ -1,0 +1,13 @@
+!Model
+Id: 5798f22f-593c-45ef-a791-37e33192575e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WornStool/WornStool.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    940a48cb69805eac8255b8e4d3b4832a:
+        Name: wooden_stool_01
+        MaterialInstance:
+            Material: fdd7a076-58f2-46a4-a670-d69987ac63b6:Downloaded/WornStool/wooden_stool_01
+Modifiers: {}

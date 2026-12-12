@@ -1,0 +1,7 @@
+!Texture
+Id: 64b3811e-946a-4d7c-9000-d282a3621f77
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RustyCan/textures/can_rusted_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

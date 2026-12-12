@@ -1,0 +1,13 @@
+!Model
+Id: 942c7ccf-3d2f-4730-84bc-dfe9f8cd5cc4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ClayJug/ClayJugModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6529399305a250859d8acc4a71950db9:
+        Name: jug_01
+        MaterialInstance:
+            Material: e9a32540-54d3-4781-947a-af7b71a48edc:Downloaded/ClayJug/jug_01
+Modifiers: {}

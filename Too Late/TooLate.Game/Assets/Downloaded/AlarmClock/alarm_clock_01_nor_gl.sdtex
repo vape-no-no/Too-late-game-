@@ -1,0 +1,7 @@
+!Texture
+Id: 4d9550e9-e5d6-46d6-88b3-f58239084072
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AlarmClock/textures/alarm_clock_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

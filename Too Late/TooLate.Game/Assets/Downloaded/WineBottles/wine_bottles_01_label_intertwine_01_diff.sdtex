@@ -1,0 +1,7 @@
+!Texture
+Id: 886a6173-d7b6-4baa-acbb-6a3b0bd949f8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottles/textures/wine_bottles_01_label_intertwine_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

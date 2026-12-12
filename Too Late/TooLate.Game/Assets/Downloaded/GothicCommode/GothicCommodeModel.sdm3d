@@ -1,0 +1,13 @@
+!Model
+Id: 70d93b6b-b0be-4ab9-a270-4493eb584e50
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GothicCommode/GothicCommode.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b723d6ce8f8251b8b2678ddd8e7629f2:
+        Name: GothicCommode_01
+        MaterialInstance:
+            Material: a4bd02dc-4215-46f1-93e1-41e80ea995a9:Downloaded/GothicCommode/GothicCommode_01
+Modifiers: {}

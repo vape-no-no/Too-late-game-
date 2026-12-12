@@ -1,0 +1,17 @@
+!Model
+Id: a9f7e01c-8ef5-47f3-8899-63f429917c00
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPainting/WallPaintingModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d354b161ccef566faba811c6712cfbbb:
+        Name: fancy_picture_frame_01
+        MaterialInstance:
+            Material: 11ac3a8d-07bc-4183-87b1-db5051aa1557:Downloaded/WallPainting/fancy_picture_frame_01
+    f11c1ce2c4a8588bb8c3d1fb7dd69f94:
+        Name: fancy_picture_frame_01_canvas
+        MaterialInstance:
+            Material: 50b1b223-d9e1-4175-8335-714dff14db82:Downloaded/WallPainting/fancy_picture_frame_01_canvas
+Modifiers: {}

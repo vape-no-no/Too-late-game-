@@ -1,0 +1,17 @@
+!Model
+Id: eee11013-b048-51b6-905f-c832e682a096
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallCageLamp/WallCageLamp.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2fdb390bf23c5ba7a71684b1c946eaa7:
+        Name: industrial_wall_lamp
+        MaterialInstance:
+            Material: 8f43b231-90d3-51f4-8b23-826943a2037c:Downloaded/WallCageLamp/industrial_wall_lamp
+    e78ec12f12ca5c23a37049c9b7b21819:
+        Name: industrial_wall_lamp_glass
+        MaterialInstance:
+            Material: 786cd391-997b-57d3-8326-1b79a7c60cb2:Downloaded/WallCageLamp/industrial_wall_lamp_glass
+Modifiers: {}

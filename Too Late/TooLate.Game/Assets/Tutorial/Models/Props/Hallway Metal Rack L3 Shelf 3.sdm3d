@@ -1,0 +1,33 @@
+!Model
+Id: e7e07808-2142-525a-8f55-5cfc1080056b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/Tutorial/Props/Hallway Metal Rack L3 Shelf 3.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    13a287485c8f5b0a942c17982cd82b60:
+        Name: SkirtingDarkPaint
+        MaterialInstance:
+            Material: deb040f7-c337-599f-9892-9828be171798:Materials/Props/SkirtingDarkPaint
+    1f42ccdfaa875a32844205095c0e3124:
+        Name: GreenPaintedMetal
+        MaterialInstance:
+            Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
+    bdaa6d8ff7b450e684cf3a48db5ceb38:
+        Name: StainedPine
+        MaterialInstance:
+            Material: 7dab7ae1-a5e8-55f1-9dd2-7f1b1b4a164b:Materials/Props/StainedPine
+    d335972261cd55e287271e3e404e3c9d:
+        Name: RoughWood
+        MaterialInstance:
+            Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
+    5bd24ea74f2959a39f23781152f2ab76:
+        Name: RustyMetal
+        MaterialInstance:
+            Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
+    aceebb72b448531588186d65863d6f76:
+        Name: DarkWood
+        MaterialInstance:
+            Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
+Modifiers: {}

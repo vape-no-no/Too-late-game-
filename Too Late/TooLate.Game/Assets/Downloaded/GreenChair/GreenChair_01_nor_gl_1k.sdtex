@@ -1,0 +1,7 @@
+!Texture
+Id: 9ee86f50-d07e-4986-a33a-f0fe62b15c93
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GreenChair/textures/GreenChair_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

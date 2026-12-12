@@ -1,0 +1,14 @@
+newmtl PaintedPlanks
+Kd 0.8 0.8 0.8
+
+newmtl BluePaintedMetal
+Kd 0.8 0.8 0.8
+
+newmtl GreenPaintedMetal
+Kd 0.8 0.8 0.8
+
+newmtl WornPlaster
+Kd 0.8 0.8 0.8
+
+newmtl DarkWood
+Kd 0.8 0.8 0.8

@@ -1,0 +1,7 @@
+!Texture
+Id: 88d587b9-c723-44ad-bd41-4765973870ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirror/textures/ornate_mirror_01_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

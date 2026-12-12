@@ -1,0 +1,7 @@
+!Texture
+Id: 309ecece-babb-5887-832e-88ac44677016
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/pegboard/pegboard_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: a07621aa-915e-4054-868f-e7d3ebf52754
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GallineraChair/textures/gallinera_chair_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

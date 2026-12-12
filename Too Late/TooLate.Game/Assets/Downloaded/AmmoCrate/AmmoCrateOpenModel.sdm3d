@@ -1,0 +1,13 @@
+!Model
+Id: a17b0a95-0555-4533-baab-269554cf6bf5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AmmoCrate/AmmoCrateOpen.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8ff100af77a7473b90916e23eb504725:
+        Name: military_crate_m_01
+        MaterialInstance:
+            Material: 930c1bdf-db63-45bc-93c3-87e7b6086f93:Downloaded/AmmoCrate/military_crate_m_01
+Modifiers: {}

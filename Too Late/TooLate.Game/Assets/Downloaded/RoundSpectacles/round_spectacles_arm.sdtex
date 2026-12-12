@@ -1,0 +1,8 @@
+!Texture
+Id: ba3f8af6-f9d0-45a5-a916-dfd50fbcf917
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundSpectacles/textures/round_spectacles_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 8a2f9d7e-927c-5e77-a47c-f8bccc978e5d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Textures/grimy_glass/grimy_glass_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

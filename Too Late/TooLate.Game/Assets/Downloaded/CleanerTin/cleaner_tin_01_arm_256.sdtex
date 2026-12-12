@@ -1,0 +1,8 @@
+!Texture
+Id: b8766330-17eb-4651-8b30-69c2734cc31c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CleanerTin/textures/cleaner_tin_01_arm_256.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

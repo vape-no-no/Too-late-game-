@@ -1,0 +1,7 @@
+!Texture
+Id: e7fc3479-736c-4965-bcf0-930186c3e181
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBroom/textures/wooden_broom_diff_1024.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

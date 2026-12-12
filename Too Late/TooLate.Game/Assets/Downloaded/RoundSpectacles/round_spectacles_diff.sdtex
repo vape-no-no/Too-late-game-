@@ -1,0 +1,7 @@
+!Texture
+Id: 5b24dfec-3eff-4dee-8960-aeed6b8a3d8d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundSpectacles/textures/round_spectacles_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

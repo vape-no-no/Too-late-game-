@@ -1,0 +1,8 @@
+!Texture
+Id: 7015e0a1-8575-4ea0-a05a-55c1e5b81caa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhilipsRadio/textures/philips_radio_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

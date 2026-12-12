@@ -1,0 +1,7 @@
+!Texture
+Id: a04afb72-a9cb-404a-ac1a-67dacbc3827c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Crowbar/textures/crowbar_01_nor_gl_512.jpg
+Type: !NormalMapTextureType
+    InvertY: true

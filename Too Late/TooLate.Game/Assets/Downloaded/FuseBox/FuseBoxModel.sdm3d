@@ -1,0 +1,13 @@
+!Model
+Id: 7ac34df3-ebdc-5a7a-9a7b-3d3d42e61782
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FuseBox/FuseBox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    99cbd878c93a524fa4629486b83b47d1:
+        Name: power_box_01
+        MaterialInstance:
+            Material: e4a29eb2-4750-5cd5-ab5e-f2fbec5b737d:Downloaded/FuseBox/power_box_01
+Modifiers: {}

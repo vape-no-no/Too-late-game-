@@ -1,0 +1,13 @@
+!Model
+Id: aab710a3-9ed0-42a3-af7b-df3daadcc13e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Sledgehammer/Sledgehammer.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0d764fca72284b189ef60b29ce9f543f:
+        Name: sledgehammer_01
+        MaterialInstance:
+            Material: a1c01022-74e5-4186-94cd-a7811b51b223:Downloaded/Sledgehammer/sledgehammer_01
+Modifiers: {}

@@ -1,0 +1,13 @@
+!Model
+Id: 21800809-8138-40cd-8284-ced3bb2e9e60
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalStool/MetalStool.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3fc4aea73ba35683acf78e5399284c36:
+        Name: metal_stool_02
+        MaterialInstance:
+            Material: 2cbf1171-2082-4b51-b619-0fd5c8b2368a:Downloaded/MetalStool/metal_stool_02
+Modifiers: {}

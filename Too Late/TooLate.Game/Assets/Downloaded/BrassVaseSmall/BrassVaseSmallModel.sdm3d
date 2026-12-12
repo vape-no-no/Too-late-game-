@@ -1,0 +1,13 @@
+!Model
+Id: 92be0bf6-0913-4e0c-976a-44e63d6fb72e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassVaseSmall/BrassVaseSmallModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    41b0c28b61ea5165a4127197a8b0f44d:
+        Name: brass_vase_04
+        MaterialInstance:
+            Material: 83c5694a-866a-4bf4-b2bd-958b2d3605d7:Downloaded/BrassVaseSmall/brass_vase_04
+Modifiers: {}

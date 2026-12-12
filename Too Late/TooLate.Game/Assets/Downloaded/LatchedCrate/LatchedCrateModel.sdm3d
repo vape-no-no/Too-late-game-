@@ -1,0 +1,13 @@
+!Model
+Id: 67fcc8a5-b419-418f-806d-9c556edaedd4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LatchedCrate/LatchedCrate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1af85b5eedb44423b5c978102e2ec1ac:
+        Name: wooden_crate_01
+        MaterialInstance:
+            Material: ce86cd1e-20f2-4d86-bc9b-b42926e25606:Downloaded/LatchedCrate/wooden_crate_01
+Modifiers: {}

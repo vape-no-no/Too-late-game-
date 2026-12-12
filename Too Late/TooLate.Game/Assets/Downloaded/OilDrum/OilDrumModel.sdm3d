@@ -1,0 +1,13 @@
+!Model
+Id: 59cc9325-481d-46d4-8211-cfecaf4f9be5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilDrum/OilDrum.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2317e4b92450418093deaf6d79bb304b:
+        Name: barrel_03
+        MaterialInstance:
+            Material: 840c7162-a2d3-4417-a6f3-f0f5c74aa1e7:Downloaded/OilDrum/barrel_03
+Modifiers: {}

@@ -1,0 +1,7 @@
+!Texture
+Id: cce5818a-11c6-49cc-a14f-cc341b0d5890
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/AntiqueVase/textures/antique_ceramic_vase_01_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

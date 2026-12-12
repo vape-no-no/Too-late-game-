@@ -1,0 +1,7 @@
+!Texture
+Id: 0a3147cc-c084-4927-b164-a30d5fb048e7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallPainting/textures/fancy_picture_frame_01_canvas_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

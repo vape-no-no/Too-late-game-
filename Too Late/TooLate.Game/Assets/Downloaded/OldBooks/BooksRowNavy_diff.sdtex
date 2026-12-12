@@ -1,0 +1,7 @@
+!Texture
+Id: e113f557-5ae5-4044-809f-2eefa1ed427d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OldBooks/textures/BooksRowNavy_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: fbdcb640-502b-4872-96e9-d4713550e3c9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallFrameOrnate/textures/hanging_picture_frame_03_artwork_rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

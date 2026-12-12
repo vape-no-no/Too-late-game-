@@ -46,10 +46,21 @@ public class Flashlight : SyncScript
     public float AngleOuter { get; set; } = 50f;
     /// <summary>Distance (meters) where the light has faded out.</summary>
     public float Range { get; set; } = 14f;
+    /// <summary>Flashlight shadow map size at Max quality (the lower quality levels use smaller maps).</summary>
     public LightShadowMapSize ShadowMapSize { get; set; } = LightShadowMapSize.XLarge;
+    /// <summary>Shadow edge softening at Max quality.</summary>
     public LightShadowMapFilterTypePcfSize ShadowFilterSize { get; set; } = LightShadowMapFilterTypePcfSize.Filter7x7;
-    public float ShadowDepthBias { get; set; } = 0.004f;
-    public float ShadowNormalOffset { get; set; } = 3f;
+    /// <summary>
+    /// Shadow depth bias in shadow map texels; every quality level gets the same number of its own (bigger or smaller)
+    /// texels. Too low: stripes or speckles ("shadow acne") on surfaces the beam grazes. Too high: shadows start away
+    /// from where things touch the floor or a wall, so the things look like they float.
+    /// </summary>
+    public float ShadowBias { get; set; } = 4f;
+    /// <summary>
+    /// How far (shadow map texels, at <see cref="ShadowNormalBiasDistance"/>) shadow lookups move off surfaces the beam
+    /// grazes; fights shadow acne there without pushing contact shadows away like a bigger <see cref="ShadowBias"/>.
+    /// </summary>
+    public float ShadowNormalBias { get; set; } = 3f;
     /// <summary>Brightness of the faint bounce light that lights the hand and the flashlight body.</summary>
     public float HandFillIntensity { get; set; } = 0.03f;
     /// <summary>Glow of the lens while the light is on.</summary>
@@ -144,6 +155,8 @@ public class Flashlight : SyncScript
     /// <summary>True while it lies on the floor for the main menu (<see cref="LayOnFloor"/>).</summary>
     [DataMemberIgnore]
     public bool IsOnFloor => onFloor;
+    /// <summary>Root entity of the flashlight's model (PlayerController leaves it out of its death proxies).</summary>
+    internal Entity ModelRoot => flashlight;
 
     /// <summary>
     /// Graphics quality (Settings menu): flashlight shadow resolution and softness, light shafts and ambient occlusion.
@@ -161,12 +174,21 @@ public class Flashlight : SyncScript
         }
     }
 
+    /// <summary>Near plane of Stride's spot light shadow projection (LightSpotShadowMapRenderer).</summary>
+    private const float SpotShadowNearPlane = 0.01f;
+    /// <summary>Size of Stride's shadow map atlas (ShadowMapRenderer: 4 x 1024): the unit of its normal offset.</summary>
+    private const float ShadowAtlasSize = 4096f;
+    /// <summary>Distance (meters) at which <see cref="ShadowNormalBias"/> is measured in texels.</summary>
+    private const float ShadowNormalBiasDistance = 2f;
+
     private const float LensZ = -0.112f; // front of the lens in flashlight space (-Z is forward)
     private const float TailZ = 0.081f;  // back of the tail cap
     /// <summary>Gap kept between the flashlight and walls/furniture when the hand lets go.</summary>
     private const float DropMargin = 0.03f;
     /// <summary>Radius of the kinematic sphere that keeps the dropped flashlight away from the falling head (the camera).</summary>
     private const float HeadRadius = 0.12f;
+    /// <summary>Radius of the flashlight's head: the dropped flashlight is swept as a capsule this wide (<see cref="OutOfGeometry"/>).</summary>
+    private const float DropProbeRadius = 0.023f;
     /// <summary>Physics groups of the dropped flashlight and of the head sphere: they collide with each other and the flashlight with the room, never with the player's capsule.</summary>
     private const CollisionFilterGroups DroppedGroup = CollisionFilterGroups.CustomFilter2;
     private const CollisionFilterGroups HeadGroup = CollisionFilterGroups.CustomFilter1;
@@ -200,6 +222,7 @@ public class Flashlight : SyncScript
     private float dropTime;
     private RigidbodyComponent dropBody;
     private Entity head;
+    private CapsuleColliderShape dropProbe;
     private Vector3 lastHeldPosition;
     private Vector3 heldVelocity;
 
@@ -238,9 +261,7 @@ public class Flashlight : SyncScript
             ProjectionPlaneDistance = 0.05f,
         };
         spot.Shadow.Enabled = true;
-        // Shadow map size and filter come from the quality level (ApplyQuality).
-        spot.Shadow.BiasParameters.DepthBias = ShadowDepthBias;
-        spot.Shadow.BiasParameters.NormalOffsetScale = ShadowNormalOffset;
+        // Shadow map size, filter and bias come from the quality level (ApplyQuality).
         if (Cookie == null) Log.Warning("Flashlight: no Cookie texture set, the beam has no pattern.");
 
         light = new LightComponent { Type = spot, Intensity = Intensity };
@@ -362,8 +383,8 @@ public class Flashlight : SyncScript
 
     /// <summary>
     /// The hand lets go as the player dies: the flashlight becomes a physics body that keeps the hand's motion, tumbles
-    /// to the floor and rolls. It collides with the room, the furniture and a sphere around the falling head (so it
-    /// never ends up in the view), but not with the player's capsule.
+    /// to the floor and rolls. It collides with the room, the furniture, the small props (PlayerController's death
+    /// proxies) and a sphere around the falling head (so it never ends up in the view), but not with the player's capsule.
     /// </summary>
     private void Drop()
     {
@@ -446,32 +467,27 @@ public class Flashlight : SyncScript
     }
 
     /// <summary>
-    /// Pulls the flashlight back towards the eyes when its held pose pokes into a wall or furniture (the hand reaches
-    /// past the player's capsule), so the physics body never starts inside anything.
+    /// Pulls the flashlight back towards the eyes when its held pose pokes into a wall, furniture or a prop (the hand
+    /// reaches past the player's capsule), so the physics body never starts inside anything: the whole flashlight (a
+    /// capsule as wide as its head, turned like it) is swept from the eyes, which PlayerController keeps clear, to the hand.
     /// </summary>
     private Vector3 OutOfGeometry(Vector3 position, Quaternion rotation)
     {
         var simulation = this.GetSimulation();
         if (simulation == null) return position;
 
-        var eye = player.EyePosition;
-        var shift = Vector3.Zero;
-        Span<Vector3> points = stackalloc Vector3[3];
-        points[0] = position + Vector3.Transform(new Vector3(0f, 0f, LensZ), rotation);
-        points[1] = position + Vector3.Transform(new Vector3(0f, 0f, TailZ), rotation);
-        points[2] = position;
-        foreach (var point in points)
-        {
-            var toPoint = point - eye;
-            var distance = toPoint.Length();
-            if (distance < 1e-4f) continue;
-            var direction = toPoint / distance;
-            var hit = simulation.Raycast(eye, point + direction * DropMargin, CollisionFilterGroups.DefaultFilter, Room);
-            if (!hit.Succeeded) continue;
-            var needed = hit.Point - direction * DropMargin - point;
-            if (needed.LengthSquared() > shift.LengthSquared()) shift = needed;
-        }
-        return position + shift;
+        dropProbe ??= new CapsuleColliderShape(false, DropProbeRadius, TailZ - LensZ - 2f * DropProbeRadius, ShapeOrientation.UpZ);
+        var middle = Vector3.Transform(new Vector3(0f, 0f, 0.5f * (LensZ + TailZ)), rotation);
+        var from = player.EyePosition;
+        var to = position + middle;
+        var path = to - from;
+        var length = path.Length();
+        if (length < 1e-4f) return position;
+        var turn = Matrix.RotationQuaternion(rotation);
+        var hit = simulation.ShapeSweep(dropProbe, turn * Matrix.Translation(from), turn * Matrix.Translation(to + path / length * DropMargin),
+            CollisionFilterGroups.DefaultFilter, Room);
+        if (!hit.Succeeded) return position;
+        return from + path / length * Math.Max(hit.HitFraction * (length + DropMargin) - DropMargin, 0f) - middle;
     }
 
     private float RandomRange(float min, float max) => min + (float)random.NextDouble() * (max - min);
@@ -581,15 +597,28 @@ public class Flashlight : SyncScript
     private void ApplyQuality()
     {
         var level = Quality;
+        // A bigger map costs almost nothing (one depth-only pass), but its smaller texels allow a smaller bias, so
+        // shadows stay attached at the lower levels too; the filter (texture reads per lit pixel) is what costs.
         (spot.Shadow.Size, var filter) = level switch
         {
-            QualityLevel.Low => (LightShadowMapSize.Small, LightShadowMapFilterTypePcfSize.Filter3x3),
-            QualityLevel.Medium => (LightShadowMapSize.Medium, LightShadowMapFilterTypePcfSize.Filter5x5),
-            QualityLevel.High => (LightShadowMapSize.Large, LightShadowMapFilterTypePcfSize.Filter5x5),
+            QualityLevel.Low => (LightShadowMapSize.Medium, LightShadowMapFilterTypePcfSize.Filter3x3),
+            QualityLevel.Medium => (LightShadowMapSize.Large, LightShadowMapFilterTypePcfSize.Filter5x5),
+            QualityLevel.High => (LightShadowMapSize.XLarge, LightShadowMapFilterTypePcfSize.Filter5x5),
             _ => (ShadowMapSize, ShadowFilterSize),
         };
         if (spot.Shadow.Filter is not LightShadowMapFilterTypePcf pcf || pcf.FilterSize != filter)
             spot.Shadow.Filter = new LightShadowMapFilterTypePcf { FilterSize = filter };
+
+        // Bias in texels of this level's map. Stride caps a spot light's map at 1024 x the size factor (Small 256 ...
+        // XLarge 2048), which the flashlight's cone always reaches on a window of 1280 px or more.
+        var resolution = 1024f * MathF.Pow(2f, (int)spot.Shadow.Size - (int)LightShadowMapSize.Large);
+        var texelPerMeter = 2f * MathF.Tan(MathUtil.DegreesToRadians(AngleOuter * 0.5f)) / resolution; // texel width / distance
+        // Stride subtracts DepthBias from the projected depth before the perspective divide, which shifts the compared
+        // depth by a fixed fraction of the distance to the light: fraction = DepthBias / (near + DepthBias).
+        var fraction = Math.Clamp(ShadowBias * texelPerMeter, 0f, 0.5f);
+        spot.Shadow.BiasParameters.DepthBias = SpotShadowNearPlane * fraction / (1f - fraction);
+        // The normal offset is in world units: 2 * NormalOffsetScale / atlas size * (1 - N.L).
+        spot.Shadow.BiasParameters.NormalOffsetScale = ShadowNormalBias * texelPerMeter * ShadowNormalBiasDistance * ShadowAtlasSize * 0.5f;
 
         lightShaftsAllowed = level >= QualityLevel.High;
         if (lightShaft != null)

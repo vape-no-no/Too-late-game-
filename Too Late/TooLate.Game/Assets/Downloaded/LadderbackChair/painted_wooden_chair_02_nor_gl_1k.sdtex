@@ -1,0 +1,7 @@
+!Texture
+Id: 36f340de-9f7d-4c25-8c80-c9078e78c0e6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LadderbackChair/textures/painted_wooden_chair_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

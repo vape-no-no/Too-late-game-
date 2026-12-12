@@ -1,0 +1,7 @@
+!Texture
+Id: 6a819850-548c-4968-8618-1ee647bd1416
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TapeMeasure/textures/measuring_tape_01_diff_512.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

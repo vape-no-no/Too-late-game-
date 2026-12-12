@@ -1,0 +1,8 @@
+!Texture
+Id: 8fcfad9a-fdb4-44a8-ac24-9c7848e8e7cc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OilLamp/textures/vintage_oil_lamp_glass_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false
