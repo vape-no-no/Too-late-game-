@@ -1,0 +1,15 @@
+!Model
+Id: 3d491ef3-f087-447e-953c-05c64f98b86a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TeaSetLo/TeapotLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b6f44864366951e381686bd04fddc01a:
+        Name: tea_set_01
+        MaterialInstance:
+            Material: adc0f25a-aebc-428f-8b0b-14d9f7e72973:Downloaded/TeaSet/tea_set_01
+Modifiers: {}
+~SourceHashes:
+    ab30b9eae86c5578870a5f6398485bd6~../../../Resources/Downloaded/TeaSetLo/TeapotLo.obj: d4c27a08f8fd8ccfeadcb0fe16ca4c74

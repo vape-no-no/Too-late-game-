@@ -1,0 +1,15 @@
+!Model
+Id: 6efdc54d-bc68-5b5b-ba79-b59ba2483bf7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/HallMirrorBronze.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ca70d0249d995f46ab640271388c1d47:
+        Name: HallMirrorBronzeMat
+        MaterialInstance:
+            Material: 8b84ae16-e68a-5a1e-8efc-5ab2e63a0fab:Downloaded/WallMirrors/HallMirrorBronzeMat
+Modifiers: {}
+~SourceHashes:
+    5fe28f4e4d47512797fb3e2d72d888e8~../../../Resources/Downloaded/WallMirrors/HallMirrorBronze.obj: a78ce917d82b51fd5b87b1424159a5f5

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: acac1372-8f77-586c-a1d5-e028e3026453:Tutorial/Materials/Hallway LED Ring LED
 Modifiers: {}
+~SourceHashes:
+    5acd0e85eff96545d8ef92e4227a08de~../../../../Resources/Tutorial/Table/Hallway LED 01.obj: a879843f73cf868ff5d961c9cb2ca562

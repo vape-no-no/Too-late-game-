@@ -1,0 +1,7 @@
+!Texture
+Id: 5ee1ac60-aeb0-5e41-b2ab-a7faaae8182b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/NewspaperMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

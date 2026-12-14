@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e27bd1ac-f710-4ded-9b71-b9d2df11fd94:Downloaded/WickerBasket/wicker_basket_01
 Modifiers: {}
+~SourceHashes:
+    c805439c5bb840cf2c127d3306af147e~../../../Resources/Downloaded/WickerBasket/WickerBasket.obj: 138ed31833dd92cfbacb49498da1b671

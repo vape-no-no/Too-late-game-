@@ -13,7 +13,8 @@ namespace TooLate;
 
 /// <summary>
 /// Dev-only mod menu, opened with the <see cref="GameAction.ModMenu"/> key (F1 by default) during a round (the round pauses while it is open):
-/// where the battery spawns, how much battery time is left, and a battery ESP marker.
+/// where the battery spawns, how much battery time is left, a battery ESP marker, and buttons to start dying or to switch
+/// the TVs' static on.
 /// Owned by <see cref="GameManager"/> (see <see cref="GameManager.ModMenuEnabled"/>).
 /// The panel sits on the right side without dimming the screen, so the room and the ESP marker stay visible.
 /// </summary>
@@ -169,6 +170,11 @@ internal sealed class ModMenu
         startDying.HorizontalAlignment = HorizontalAlignment.Center;
         startDying.Margin = new Thickness(0, 14, 0, 0);
 
+        // ---- TV static: every TV switches on right now (again: its time starts over) and the menu closes ----
+        var tvStatic = MakeButton(font, "TV static", game.TvStaticNow);
+        tvStatic.HorizontalAlignment = HorizontalAlignment.Center;
+        tvStatic.Margin = new Thickness(0, 4, 0, 0);
+
         panel = new Border
         {
             HorizontalAlignment = HorizontalAlignment.Right,
@@ -185,7 +191,7 @@ internal sealed class ModMenu
                 {
                     Orientation = Orientation.Vertical,
                     HorizontalAlignment = HorizontalAlignment.Center,
-                    Children = { title, hint, spotLabel, spotRow, spotNow, batteryHeader, batterySlider, espRow, startDying },
+                    Children = { title, hint, spotLabel, spotRow, spotNow, batteryHeader, batterySlider, espRow, startDying, tvStatic },
                 },
             },
         };

@@ -1,0 +1,54 @@
+!MaterialAsset
+Id: 64e47f96-abed-46d6-b7cd-4acba8ca198d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Attributes:
+    Surface: !MaterialNormalMapFeature
+        NormalMap: !ComputeTextureColor
+            Texture: 15826dbe-b60d-47c1-975b-ab77da80905d:Downloaded/BreadLoafBoard/bread_loaf_board_2_nor_gl
+            FallbackValue:
+                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+            Scale: {X: 1.0, Y: 1.0}
+            Offset: {X: 0.0, Y: 0.0}
+            Swizzle: null
+        IsXYNormal: true
+        ScaleAndBias: true
+    MicroSurface: !MaterialGlossinessMapFeature
+        GlossinessMap: !ComputeBinaryScalar
+            Operator: Add
+            LeftChild: !ComputeBinaryScalar
+                Operator: Multiply
+                LeftChild: !ComputeTextureScalar
+                    Texture: eed1a00d-dd90-4dd9-93b4-13bfe12a2818:Downloaded/BreadLoafBoard/bread_loaf_board_2_arm
+                    FallbackValue:
+                        Value: 1.0
+                    Scale: {X: 1.0, Y: 1.0}
+                    Offset: {X: 0.0, Y: 0.0}
+                    Channel: G
+                RightChild: !ComputeFloat
+                    Value: 0.3
+            RightChild: !ComputeFloat
+                Value: 0.7
+        Invert: true
+    Diffuse: !MaterialDiffuseMapFeature
+        DiffuseMap: !ComputeTextureColor
+            Texture: 2bb8a809-9e95-4454-b9a5-9d1bc88076ac:Downloaded/BreadLoafBoard/bread_loaf_board_2_diff
+            FallbackValue:
+                Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+            Scale: {X: 1.0, Y: 1.0}
+            Offset: {X: 0.0, Y: 0.0}
+            Swizzle: null
+    DiffuseModel: !MaterialDiffuseLambertModelFeature {}
+    Specular: !MaterialSpecularMapFeature
+        SpecularMap: !ComputeColor
+            Value: {R: 1.0, G: 1.0, B: 1.0, A: 1.0}
+        Intensity: !ComputeFloat
+            Value: 0.02
+    SpecularModel: !MaterialSpecularMicrofacetModelFeature
+        Fresnel: !MaterialSpecularMicrofacetFresnelSchlick {}
+        Visibility: !MaterialSpecularMicrofacetVisibilitySmithSchlickGGX {}
+        NormalDistribution: !MaterialSpecularMicrofacetNormalDistributionGGX {}
+        Environment: !MaterialSpecularMicrofacetEnvironmentGGXLUT {}
+    Overrides:
+        UVScale: {X: 1.0, Y: 1.0}
+Layers: {}

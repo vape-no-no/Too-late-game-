@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 11c4fa47-a16e-4994-8f25-001e3c0c8400:Materials/Room/RoomFloor
 Modifiers: {}
+~SourceHashes:
+    de0a6b708ce011b1558517084c71b2af~../../../../Resources/Tutorial/Shell/Hallway Floor.obj: 7190b8cd08a04d947af6a669028fb3d8

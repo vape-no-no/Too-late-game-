@@ -1,0 +1,8 @@
+!Texture
+Id: a7b6b1ca-52c7-5bc6-b865-491901144a59
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Gold Drape Rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,15 @@
+!Model
+Id: c90a2fb5-f984-45dc-9283-08f2ea2deafd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicCredenza/MusicCredenza.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cb0575f87b5d55b584665b4dcd912c2c:
+        Name: chinese_commode
+        MaterialInstance:
+            Material: bc5c65c6-2f50-42cf-a713-a97c963c60a4:Downloaded/MusicCredenza/chinese_commode
+Modifiers: {}
+~SourceHashes:
+    34fe5d2f389d516ea4579f341aac005c~../../../Resources/Downloaded/MusicCredenza/MusicCredenza.obj: db623271284abf177cbeca26acf31e28

@@ -1,0 +1,7 @@
+!Texture
+Id: e3f64328-c214-5dfe-a683-8b063b33c07c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloorVase/textures/FloorVaseGlaze_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 0b5a20e7-27c4-4741-8caf-0ce6df8ff439
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ButterDish/textures/butter_dish_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 44e1efe4-818d-4372-addf-bcb9d9ce6f9d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/Succulent_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,19 @@
+!Model
+Id: f4cc7f80-9c35-4570-a35f-4063fb05ca90
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassCandelabra/BrassCandelabraThree.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    62f7b525098f5046bee9f08e75384833:
+        Name: brass_candleholders_02
+        MaterialInstance:
+            Material: 02829efd-dc57-46e4-a6c6-6d61ed6c9d90:Downloaded/BrassCandelabra/brass_candleholders_02
+    4ccefcce97a35fe2887941bac36ba735:
+        Name: brass_candleholders_candles
+        MaterialInstance:
+            Material: 3876f321-bfd9-4775-9f24-7643f5c655aa:Downloaded/BrassCandelabra/brass_candleholders_candles
+Modifiers: {}
+~SourceHashes:
+    273f69b856ab5a9d84344dcf00d71039~../../../Resources/Downloaded/BrassCandelabra/BrassCandelabraThree.obj: 3dfe8f94a1dde1a006684aceb9d15e3d

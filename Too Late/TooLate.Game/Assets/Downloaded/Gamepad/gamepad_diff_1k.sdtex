@@ -1,0 +1,7 @@
+!Texture
+Id: 1701c508-c359-455c-94cb-47e849afb064
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Gamepad/textures/gamepad_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

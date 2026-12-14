@@ -1,0 +1,7 @@
+!Texture
+Id: 10c791fe-cd58-56da-a142-870763a79bc5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/GiftBoxMediumMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

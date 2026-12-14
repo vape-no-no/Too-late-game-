@@ -1,0 +1,8 @@
+!Texture
+Id: 945ef20f-309e-4eef-a239-d3115cfb4d7c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastTurkey/textures/roast_turkey_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

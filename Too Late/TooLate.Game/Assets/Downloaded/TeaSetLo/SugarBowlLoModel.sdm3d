@@ -1,0 +1,15 @@
+!Model
+Id: d1b5abb7-7b65-493e-ab0e-f76746888b61
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TeaSetLo/SugarBowlLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8a3b2a9b1f9357b3a44c92e4019d8587:
+        Name: tea_set_01
+        MaterialInstance:
+            Material: adc0f25a-aebc-428f-8b0b-14d9f7e72973:Downloaded/TeaSet/tea_set_01
+Modifiers: {}
+~SourceHashes:
+    9c3504455dcf53b5b144c3e07db378b6~../../../Resources/Downloaded/TeaSetLo/SugarBowlLo.obj: 62e1b69f6031bad7d4d2aad91d75b9d7

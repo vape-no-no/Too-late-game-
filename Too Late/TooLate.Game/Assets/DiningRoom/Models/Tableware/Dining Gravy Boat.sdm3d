@@ -1,0 +1,15 @@
+!Model
+Id: 8f65a9ce-ef3d-466a-b88c-a25e97b957a5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Gravy Boat.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f4a2cd30e4e252da82eb99a6a63bb105:
+        Name: GravyBoat1
+        MaterialInstance:
+            Material: f19c3adb-b410-4362-b384-f875278243e0:DiningRoom/Materials/Dining Gravy Boat1
+Modifiers: {}
+~SourceHashes:
+    d5577523a6cb5acabb9dbeec7f9cc8b8~../../../../Resources/DiningRoom/Tableware/Dining Gravy Boat.obj: 66fd9831ea408deefc6c1606e80fdf3d

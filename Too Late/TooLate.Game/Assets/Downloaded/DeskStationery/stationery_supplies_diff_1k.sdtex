@@ -1,0 +1,7 @@
+!Texture
+Id: 1f120418-0d98-493a-b26f-6548b61e5a8f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DeskStationery/textures/stationery_supplies_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

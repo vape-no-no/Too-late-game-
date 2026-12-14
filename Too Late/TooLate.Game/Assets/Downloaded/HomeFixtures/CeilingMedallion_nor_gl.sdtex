@@ -1,0 +1,7 @@
+!Texture
+Id: a9202aad-c39a-593a-82f0-126a49eec080
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/CeilingMedallion_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

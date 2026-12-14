@@ -1,0 +1,7 @@
+!Texture
+Id: c5795eca-b7fd-4927-9c59-5e902c571e2f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/gravy_boat_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

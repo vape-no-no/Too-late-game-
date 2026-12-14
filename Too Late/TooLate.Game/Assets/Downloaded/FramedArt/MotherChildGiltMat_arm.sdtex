@@ -1,0 +1,8 @@
+!Texture
+Id: 9c2b89ba-7966-53c0-971d-16f42e80de15
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MotherChildGiltMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

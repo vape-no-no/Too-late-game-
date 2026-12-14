@@ -1,0 +1,7 @@
+!Texture
+Id: 546540f7-0198-4d2a-bdb8-cebc6b2f8985
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherLoungeChair/textures/modern_arm_chair_01_pillow_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 9c2aac24-b04b-4ac7-b24a-8ffe59072a5e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SaladBowl/textures/salad_bowl_2_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -13,6 +13,9 @@ ResourceFolders:
 RootAssets:
     - 70cf3ed8-069d-4a18-af6a-d5e4483a31b6:UI/EndTitle
     - a70c0236-3831-40c1-a65d-03d2a4235303:UI/MenuTitle
+    - 782a86b5-3cc8-411e-9ecd-b6bfde96de1b:UI/LevelCard01
+    - afbea5e4-27f0-43cd-9e63-4f3a902bf3d9:UI/LevelCard02
+    - 8a52d0a3-6459-4a1d-a091-916502ac2cfa:UI/LevelPath
     - e2d5fe04-c51b-4ed2-97fe-d8de9fdd8f6b:Audio/BodyHit1
     - 2fc82bfa-33c6-49b5-95df-b365db3b5431:Audio/BodyHit2
     - 4c367300-f717-4938-a361-4c92973fd825:Audio/BodyHit3

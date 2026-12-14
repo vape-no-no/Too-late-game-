@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
 Modifiers: {}
+~SourceHashes:
+    70e7ef0ceca8794b3a1f907b9146f5c2~../../../../Resources/Tutorial/Doors/Hallway Side Door Slab.obj: 7b7726b65d5954fa3646a643d78353be

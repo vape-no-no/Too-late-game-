@@ -1,0 +1,7 @@
+!Texture
+Id: ad0bb9ad-4237-4240-9c82-eab8a1925c80
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/tablecloth_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

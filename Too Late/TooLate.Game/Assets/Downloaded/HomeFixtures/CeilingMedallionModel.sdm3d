@@ -1,0 +1,15 @@
+!Model
+Id: ebf1653a-0582-5260-b39d-77a3147fe742
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/CeilingMedallion.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0e624b5c13e5588a86aa69154e3af9d7:
+        Name: CeilingMedallion
+        MaterialInstance:
+            Material: 536537e5-6ef4-50d6-8cda-8abc622a9a1f:Downloaded/HomeFixtures/CeilingMedallion
+Modifiers: {}
+~SourceHashes:
+    ffed76d6d94958b8923b84dc7421faaa~../../../Resources/Downloaded/HomeFixtures/CeilingMedallion.obj: 6993948f6d7f00d15b60e17f28fa7069

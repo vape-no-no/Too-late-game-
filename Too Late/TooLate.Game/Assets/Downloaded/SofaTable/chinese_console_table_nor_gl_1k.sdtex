@@ -1,0 +1,7 @@
+!Texture
+Id: 59a73390-f360-4b29-8e2f-b9d61ba0ba21
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SofaTable/textures/chinese_console_table_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

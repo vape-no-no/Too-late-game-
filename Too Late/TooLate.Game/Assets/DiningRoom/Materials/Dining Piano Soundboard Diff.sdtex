@@ -1,0 +1,7 @@
+!Texture
+Id: fb7f435f-421b-4301-a69a-b54563a3c88e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Music/textures/dining_piano_soundboard_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

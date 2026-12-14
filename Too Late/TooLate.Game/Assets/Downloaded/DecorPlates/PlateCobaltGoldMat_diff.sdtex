@@ -1,0 +1,7 @@
+!Texture
+Id: d69f81dc-5267-5475-9de5-7337700fb323
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateCobaltGoldMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

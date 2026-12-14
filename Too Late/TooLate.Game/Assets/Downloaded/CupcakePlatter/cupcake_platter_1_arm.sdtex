@@ -1,0 +1,8 @@
+!Texture
+Id: 4a427b28-6736-400d-9e6b-92d32eb7b8b5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CupcakePlatter/textures/cupcake_platter_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 41307436-bb35-5fec-991d-1d69ce178816:Downloaded/PullChainBulbLo/DustyGlass
 Modifiers: {}
+~SourceHashes:
+    e8fca79560cae3df93f9789d11f6c9fe~../../../Resources/Downloaded/PullChainBulbLo/PullChainBulbLo.obj: 8c53974687461b2446515aa1d7da7682

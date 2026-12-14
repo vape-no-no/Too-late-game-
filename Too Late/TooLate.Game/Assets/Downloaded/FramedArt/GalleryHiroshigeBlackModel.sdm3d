@@ -1,0 +1,15 @@
+!Model
+Id: 7a64da75-ff88-5b80-84e0-8cffef1efc34
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/GalleryHiroshigeBlack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    420b7c56558b57f78029edea67d0692f:
+        Name: GalleryHiroshigeBlackMat
+        MaterialInstance:
+            Material: b5616587-a252-5470-a437-9db201acba9c:Downloaded/FramedArt/GalleryHiroshigeBlackMat
+Modifiers: {}
+~SourceHashes:
+    9bf012edc044561382568eab05a5e614~../../../Resources/Downloaded/FramedArt/GalleryHiroshigeBlack.obj: 5a62a51ca512bf4d04601f4c69835390

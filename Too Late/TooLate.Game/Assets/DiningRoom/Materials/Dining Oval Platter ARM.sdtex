@@ -1,0 +1,8 @@
+!Texture
+Id: 2c1f6e32-25c1-4a48-ac4f-9e3ead29d3ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/oval_platter_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

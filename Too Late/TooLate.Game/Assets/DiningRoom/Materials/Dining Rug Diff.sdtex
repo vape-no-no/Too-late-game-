@@ -1,0 +1,7 @@
+!Texture
+Id: 9d8aa568-1086-42fc-8414-cdd631829a0c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Hall Decor/textures/dining_rug_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

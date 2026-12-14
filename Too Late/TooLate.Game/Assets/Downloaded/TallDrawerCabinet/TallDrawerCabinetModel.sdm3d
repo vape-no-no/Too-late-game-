@@ -1,0 +1,15 @@
+!Model
+Id: a515912c-d96c-4e14-900b-650e11eef5f9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallDrawerCabinet/TallDrawerCabinet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    590b3e6c7a4b51159ea733834eaaff8b:
+        Name: drawer_cabinet
+        MaterialInstance:
+            Material: a1ece0a1-9858-4812-abfc-fabdb464a9a8:Downloaded/TallDrawerCabinet/drawer_cabinet
+Modifiers: {}
+~SourceHashes:
+    53fcd71a0d2152ec81aca66f61398c95~../../../Resources/Downloaded/TallDrawerCabinet/TallDrawerCabinet.obj: e46238028a1790cc7756a72b869d8dc1

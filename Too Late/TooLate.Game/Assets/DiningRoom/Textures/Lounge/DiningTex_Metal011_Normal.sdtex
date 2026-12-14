@@ -1,0 +1,7 @@
+!Texture
+Id: db1df133-c560-4771-9207-ed15808fde2e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Metal011_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

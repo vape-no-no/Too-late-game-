@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 2d1f5fdf-2429-4846-9ccb-50fbd2321490:Downloaded/OldBooks/BookLying
 Modifiers: {}
+~SourceHashes:
+    43d7f516aa4efdcb5a9f101166b70499~../../../Resources/Downloaded/OldBooks/BookLyingModel.obj: 38b33c1b43a56a5ff9638e977b35a4b6

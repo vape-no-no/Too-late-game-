@@ -1,0 +1,15 @@
+!Model
+Id: a9f7e084-ca1c-5be4-9e7c-030e70c03ca5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/PoppyFieldCanvas.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4a7debc5afb7571695b5b3aa0f8efcc9:
+        Name: PoppyFieldCanvasMat
+        MaterialInstance:
+            Material: b0fa7b24-1c8d-5a19-b32f-6f8be365ecd2:Downloaded/FramedArt/PoppyFieldCanvasMat
+Modifiers: {}
+~SourceHashes:
+    0b6805ff44105a86a5538de7de36a55d~../../../Resources/Downloaded/FramedArt/PoppyFieldCanvas.obj: 3da4fbd36cb57b527fd9cd7e2cb65398

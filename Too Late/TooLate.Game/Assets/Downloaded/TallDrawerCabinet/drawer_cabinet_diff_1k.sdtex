@@ -1,0 +1,7 @@
+!Texture
+Id: 01633746-1756-4f61-9243-a6e8ca4f1d19
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallDrawerCabinet/textures/drawer_cabinet_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

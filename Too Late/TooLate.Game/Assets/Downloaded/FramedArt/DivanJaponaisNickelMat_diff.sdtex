@@ -1,0 +1,7 @@
+!Texture
+Id: a8581d6a-86d5-55a0-b776-712feb126509
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/DivanJaponaisNickelMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

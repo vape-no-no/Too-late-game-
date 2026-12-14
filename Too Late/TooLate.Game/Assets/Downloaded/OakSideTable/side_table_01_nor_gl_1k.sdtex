@@ -1,0 +1,7 @@
+!Texture
+Id: 42b9f686-69a4-450b-b735-0e9107644336
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OakSideTable/textures/side_table_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 95988cb8-45fd-513e-ac4f-2222596dbb28
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/HallMirrorOvalGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

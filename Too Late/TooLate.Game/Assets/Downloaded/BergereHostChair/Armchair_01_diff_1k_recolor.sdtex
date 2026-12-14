@@ -1,0 +1,7 @@
+!Texture
+Id: 30e83a2b-f997-44f6-8ea4-a5d299f12281
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BergereHostChair/textures/Armchair_01_diff_1k_recolor.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

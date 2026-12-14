@@ -1,0 +1,7 @@
+!Texture
+Id: 537ad99b-59a9-5964-8866-482f78ed13dd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameSilverSmallMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

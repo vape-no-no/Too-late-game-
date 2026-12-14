@@ -1,0 +1,7 @@
+!Texture
+Id: 4e7838fe-2a45-509b-8c2d-fc5980db39ba
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/DogBowlMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 6a3229b5-afb9-5183-8827-4846a487972b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/SchoolBackpackMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

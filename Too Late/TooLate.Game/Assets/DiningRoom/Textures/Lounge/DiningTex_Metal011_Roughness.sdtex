@@ -1,0 +1,8 @@
+!Texture
+Id: ff87a949-489f-43c7-a243-9826513c6e0e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Metal011_Roughness.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

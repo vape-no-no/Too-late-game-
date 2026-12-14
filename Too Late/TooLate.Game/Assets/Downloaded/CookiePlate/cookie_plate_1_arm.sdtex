@@ -1,0 +1,8 @@
+!Texture
+Id: 66e9f15a-0907-4b44-a8d4-3d19b5243c9c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CookiePlate/textures/cookie_plate_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -23,3 +23,5 @@ Materials:
         MaterialInstance:
             Material: c3ac4867-b516-526e-9256-6d7b0cdab7ea:Tutorial/Materials/Hallway Dead Glass
 Modifiers: {}
+~SourceHashes:
+    3956fc7156b72b5c480bdb1b99e60b44~../../../../Resources/Tutorial/Ceiling Fixtures/Hallway Broken Bulb.obj: 244b62a962fc075ec90c6c008fe9a0c8

@@ -1,0 +1,15 @@
+!Model
+Id: cc134ceb-05f1-5afe-8eaa-68bb8f51e9eb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateButterflies.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    42333f92e8455df38555a42d0061bda7:
+        Name: PlateButterfliesMat
+        MaterialInstance:
+            Material: 04fcf32e-ed7a-5b0d-a47e-779253988fd1:Downloaded/DecorPlates/PlateButterfliesMat
+Modifiers: {}
+~SourceHashes:
+    2b2f093f3f4a58e5b2763209a12395b6~../../../Resources/Downloaded/DecorPlates/PlateButterflies.obj: f706c2d3a7243a0b16744f15adc67a70

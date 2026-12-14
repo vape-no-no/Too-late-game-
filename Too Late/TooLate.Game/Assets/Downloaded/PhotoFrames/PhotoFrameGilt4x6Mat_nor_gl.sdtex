@@ -1,0 +1,7 @@
+!Texture
+Id: 614a759f-dd40-5f58-b2e4-f14be802e544
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameGilt4x6Mat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

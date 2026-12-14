@@ -1,0 +1,7 @@
+!Texture
+Id: 7b19fe89-ac25-435a-9a7e-79c3f0a8cfb1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/AroidPotLeaves_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

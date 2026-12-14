@@ -1,0 +1,15 @@
+!Model
+Id: 53d92499-0e05-4de1-b0f1-fc660626ed8f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Decanter.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dc06156a041e50719747a48fe63cd23e:
+        Name: Decanter
+        MaterialInstance:
+            Material: 9ebbc47d-431c-4a84-983f-0104041cc5aa:DiningRoom/Materials/Dining Decanter
+Modifiers: {}
+~SourceHashes:
+    ef9e5969d069511e95e025b973a0d0f2~../../../../Resources/DiningRoom/Tableware/Dining Decanter.obj: 2e980463a755bd2e77224f42d26bb824

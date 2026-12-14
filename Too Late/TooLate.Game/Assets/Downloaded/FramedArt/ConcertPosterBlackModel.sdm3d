@@ -1,0 +1,15 @@
+!Model
+Id: 0246dd81-330e-5166-a1ce-a26ca074b5f5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/ConcertPosterBlack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    833100f730795bf18ababaad0f10c420:
+        Name: ConcertPosterBlackMat
+        MaterialInstance:
+            Material: 11d77264-9f62-5822-aba0-d341d89db32b:Downloaded/FramedArt/ConcertPosterBlackMat
+Modifiers: {}
+~SourceHashes:
+    f01637e988a455dabde9dfdc6794ee41~../../../Resources/Downloaded/FramedArt/ConcertPosterBlack.obj: e7a47bb9ff8b8da65347d0e4fc57ebfb

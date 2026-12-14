@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 5a4df76c-bdd6-4fcf-9a39-c31e76a4cf4f:Downloaded/CardboardBox/cardboard_box_01
 Modifiers: {}
+~SourceHashes:
+    1c1adb3931346a6ba77b027d3cf30d5b~../../../../Resources/Tutorial/Props/Hallway Cardboard Box.obj: c85877c7f55b74c084c592bfc24a4e04

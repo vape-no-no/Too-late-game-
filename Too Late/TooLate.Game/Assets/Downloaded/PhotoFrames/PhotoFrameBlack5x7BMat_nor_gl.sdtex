@@ -1,0 +1,7 @@
+!Texture
+Id: f55f1ff4-9782-56ec-b1f3-46e223943079
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameBlack5x7BMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

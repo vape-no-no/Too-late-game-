@@ -1,0 +1,7 @@
+!Texture
+Id: 9eadfd81-24f3-4f28-8f20-879c8578623a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Keyboard_Top_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

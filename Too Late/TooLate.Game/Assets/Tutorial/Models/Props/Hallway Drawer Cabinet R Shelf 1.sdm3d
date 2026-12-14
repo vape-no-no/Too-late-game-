@@ -39,3 +39,5 @@ Materials:
         MaterialInstance:
             Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
 Modifiers: {}
+~SourceHashes:
+    b77e73d0612dae379b95bdc99af87a85~../../../../Resources/Tutorial/Props/Hallway Drawer Cabinet R Shelf 1.obj: 4bf788ac34ff438fa63224742c776b8a

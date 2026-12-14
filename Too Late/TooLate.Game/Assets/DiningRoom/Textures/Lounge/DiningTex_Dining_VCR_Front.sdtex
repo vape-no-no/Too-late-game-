@@ -1,0 +1,7 @@
+!Texture
+Id: a4137972-9b06-4fce-887a-dea3779cddf5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_VCR_Front.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

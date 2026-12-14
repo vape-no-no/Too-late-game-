@@ -1,0 +1,19 @@
+!Model
+Id: 64fa415f-22cc-4fa8-9156-9bbb991ac1be
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageHutch/VintageBuffet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4e73f62b7d8d5f2fa365e25c54def458:
+        Name: vintage_cabinet_01_a
+        MaterialInstance:
+            Material: 54073415-a04f-4fb3-813f-9dd736e77196:Downloaded/VintageHutch/vintage_cabinet_01_a
+    3e6e9488ac525666906d6cd0241491b2:
+        Name: vintage_cabinet_01_b
+        MaterialInstance:
+            Material: b86e44da-bde5-4016-b545-3b40471d0f51:Downloaded/VintageHutch/vintage_cabinet_01_b
+Modifiers: {}
+~SourceHashes:
+    f8d2eac3b4b55480903c0c6b0e27fbc9~../../../Resources/Downloaded/VintageHutch/VintageBuffet.obj: 95bbdbaad12e08a8da8e1a8955316144

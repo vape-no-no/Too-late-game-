@@ -1,0 +1,9 @@
+newmtl ChessBoardInlay
+Kd 0.8 0.8 0.8
+
+newmtl ChessPiecesIvory
+Kd 0.8 0.8 0.8
+
+newmtl ChessPiecesEbony
+Kd 0.8 0.8 0.8
+

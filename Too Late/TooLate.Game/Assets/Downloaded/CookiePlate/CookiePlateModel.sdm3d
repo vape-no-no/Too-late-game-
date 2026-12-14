@@ -1,0 +1,19 @@
+!Model
+Id: f6bc0b0c-052c-48f0-a8d3-7a0f273efedf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CookiePlate/CookiePlateModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9364e2d3b10453ac9ca25c985a36a4f4:
+        Name: CookiePlateMat1
+        MaterialInstance:
+            Material: 66186a9c-81d6-46bf-9e68-3839169081da:Downloaded/CookiePlate/CookiePlateMat1
+    86bc41fdd94254a58c4c3b065fb3a1a6:
+        Name: CookiePlateMat2
+        MaterialInstance:
+            Material: feb39b15-18fe-468a-9ac3-e87337649f8b:Downloaded/CookiePlate/CookiePlateMat2
+Modifiers: {}
+~SourceHashes:
+    628abd97dd815432987da9df0f6c2941~../../../Resources/Downloaded/CookiePlate/CookiePlateModel.obj: 440d42aa8d25192efa83c991e865f540

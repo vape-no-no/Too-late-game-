@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 8ec5ffff-8244-4394-a509-396c52d1f77e:Downloaded/FarmhouseTable/painted_wooden_table
 Modifiers: {}
+~SourceHashes:
+    f1afb8a5e7a3b480eb33a3d6c893f935~../../../Resources/Downloaded/FarmhouseTable/FarmhouseDiningTable.obj: bbf96b573f60371973ca93cc9245e941

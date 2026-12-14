@@ -1,0 +1,15 @@
+!Model
+Id: e3835325-375b-590a-ba1c-3aa96c4385d6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameSilverOrnate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    87c1dedae97456a9b7a3185bcaf91a26:
+        Name: PhotoFrameSilverOrnateMat
+        MaterialInstance:
+            Material: ee243eca-6ca1-519f-bd3e-e67abed46cb1:Downloaded/PhotoFrames/PhotoFrameSilverOrnateMat
+Modifiers: {}
+~SourceHashes:
+    7fa21b85e54f57e8a92a9f3c221e1ec3~../../../Resources/Downloaded/PhotoFrames/PhotoFrameSilverOrnate.obj: f67cc8759c58af60c8c9d34008c67c5c

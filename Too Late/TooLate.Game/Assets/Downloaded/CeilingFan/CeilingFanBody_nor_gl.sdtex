@@ -1,0 +1,7 @@
+!Texture
+Id: 5410398e-e3b4-51ba-91b0-8f69947ac3fd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeilingFan/textures/CeilingFanBody_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

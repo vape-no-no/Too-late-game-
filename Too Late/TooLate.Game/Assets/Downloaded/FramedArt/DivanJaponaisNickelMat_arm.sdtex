@@ -1,0 +1,8 @@
+!Texture
+Id: fc1ea0a2-5407-5beb-b55c-b7922713cb8c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/DivanJaponaisNickelMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

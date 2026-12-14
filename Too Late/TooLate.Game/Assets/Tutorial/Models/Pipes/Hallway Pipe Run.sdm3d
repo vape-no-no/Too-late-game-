@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
 Modifiers: {}
+~SourceHashes:
+    a8c24cad79b109944f467975fa1ff17f~../../../../Resources/Tutorial/Pipes/Hallway Pipe Run.obj: 12fdca995105a85fe06c1400864eaebd

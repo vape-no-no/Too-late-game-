@@ -1,0 +1,7 @@
+!Texture
+Id: 5c7ef1fe-61e5-55c3-9e51-fe31b3f79a8e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/SchoolBackpackMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,23 @@
+!Model
+Id: 0de8c145-c2b5-44b2-bccf-41c561947801
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GrandPiano/GrandPiano.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a545d18f4e8d534dbe68a81a4481a13e:
+        Name: PianoBrass
+        MaterialInstance:
+            Material: 459af922-65e3-4ca3-b0e6-985bdaa69974:Downloaded/GrandPiano/PianoBrass
+    e6968bf59c695d9f89792e6665fe9cfb:
+        Name: PianoBlack
+        MaterialInstance:
+            Material: fe661fdc-ddce-4dae-ac8e-916732a2de21:Downloaded/GrandPiano/PianoBlack
+    b8a81bdc1aff515f89490932934fc766:
+        Name: PianoKeysWhite
+        MaterialInstance:
+            Material: 07a295e3-7d86-4b67-85cc-dda48e09aa2c:Downloaded/GrandPiano/PianoKeysWhite
+Modifiers: {}
+~SourceHashes:
+    2a0c3587eea15f44b4d01784219ca7f5~../../../Resources/Downloaded/GrandPiano/GrandPiano.obj: d1754a6544511514d880a0becb673e27

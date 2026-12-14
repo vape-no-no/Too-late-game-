@@ -1,0 +1,15 @@
+!Model
+Id: dacc2fe4-62d4-59fd-99f1-1142358ccf45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/BeachSainteAdresseNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    431913647fb9530ea36a6a0d92632932:
+        Name: BeachSainteAdresseNickelMat
+        MaterialInstance:
+            Material: 86f193a5-1d36-510b-9124-c82ced24b590:Downloaded/FramedArt/BeachSainteAdresseNickelMat
+Modifiers: {}
+~SourceHashes:
+    15b2c14541ca581982cfcc5b5d7e3ba4~../../../Resources/Downloaded/FramedArt/BeachSainteAdresseNickel.obj: 3acf135c99b610816661d3aabcb67f39

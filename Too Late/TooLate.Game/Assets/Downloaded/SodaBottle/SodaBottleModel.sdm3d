@@ -1,0 +1,15 @@
+!Model
+Id: 7569b1ee-1a81-4005-aec3-bea318fb2277
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SodaBottle/SodaBottleModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    af34de6ac2d355268c3301f6217519f0:
+        Name: SodaBottleMat
+        MaterialInstance:
+            Material: 6aa51448-1689-4528-a24a-6fb633cf906d:Downloaded/SodaBottle/SodaBottleMat
+Modifiers: {}
+~SourceHashes:
+    4c8297cf37675af598b21302245fa728~../../../Resources/Downloaded/SodaBottle/SodaBottleModel.obj: a3dcdf6cfeadcd459de5f34608c61f4d

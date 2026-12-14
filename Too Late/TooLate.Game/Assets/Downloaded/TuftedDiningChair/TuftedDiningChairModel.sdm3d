@@ -1,0 +1,15 @@
+!Model
+Id: 9cb5e6c9-6d73-4825-be3b-456dedabb2f8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TuftedDiningChair/TuftedDiningChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    116febd234a65374a64966b2ebb09f53:
+        Name: dining_chair_02
+        MaterialInstance:
+            Material: 28a54194-e8fd-4824-aced-5962a72fac44:Downloaded/TuftedDiningChair/dining_chair_02
+Modifiers: {}
+~SourceHashes:
+    4110af4ed8e15b2f92d2d7df0ecfcafe~../../../Resources/Downloaded/TuftedDiningChair/TuftedDiningChair.obj: 9b3eaf764d1bc8717e5141f0a4736592

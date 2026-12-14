@@ -1,0 +1,7 @@
+!Texture
+Id: 1735f9d9-1da8-436b-96c5-e0f0966a8010
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairCubeShelf/textures/wooden_display_shelves_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

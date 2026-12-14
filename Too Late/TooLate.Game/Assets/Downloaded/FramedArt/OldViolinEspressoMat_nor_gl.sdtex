@@ -1,0 +1,7 @@
+!Texture
+Id: d1f79392-b284-5e72-a891-0d8f1594c37d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/OldViolinEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

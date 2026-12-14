@@ -1,0 +1,8 @@
+!Texture
+Id: 25d170fd-e940-4165-9f92-d54a41f7c90e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/napkin_folded_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

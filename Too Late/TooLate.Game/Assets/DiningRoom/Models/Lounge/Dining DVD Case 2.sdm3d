@@ -1,0 +1,19 @@
+!Model
+Id: e357d691-bbce-42c3-ac50-a4adb121e1ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_DVD_Case_2.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b64f9d17415f5f88bd88329cd60d1ada:
+        Name: DiningDVDCasePlastic
+        MaterialInstance:
+            Material: 9d8d019c-e5c5-4b25-bb1d-7c73a92b2475:DiningRoom/Materials/Dining DVD Case Plastic
+    abdc5c4c624d509fbc501495b8f7662e:
+        Name: DiningMovieCoversSingle
+        MaterialInstance:
+            Material: 9a62a2a3-cf03-4286-b7a5-bc74798929df:DiningRoom/Materials/Dining Movie Covers Single
+Modifiers: {}
+~SourceHashes:
+    b10faea597ff57b8b92c621fe3099f71~../../../../Resources/DiningRoom/Lounge/Dining_DVD_Case_2.obj: 0a202dddb2d2d722e74b61e881eee614

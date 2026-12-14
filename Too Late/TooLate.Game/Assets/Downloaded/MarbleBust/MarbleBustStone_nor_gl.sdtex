@@ -1,0 +1,7 @@
+!Texture
+Id: b31a6cff-5f21-5182-971d-2f0f64c5689d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MarbleBust/textures/MarbleBustStone_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

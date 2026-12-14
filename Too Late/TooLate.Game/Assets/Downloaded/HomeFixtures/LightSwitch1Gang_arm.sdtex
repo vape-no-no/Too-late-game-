@@ -1,0 +1,8 @@
+!Texture
+Id: 47a786a2-9ce4-54d6-88e4-cc4d6b176ee5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/LightSwitch1Gang_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,15 @@
+!Model
+Id: 43278780-a1b7-44a8-b2ca-7f65b1bbbf0e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GlazedHam/GlazedHamModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    601f3c6ac8cb523c92cd1b7c1f73b5d6:
+        Name: GlazedHamMat
+        MaterialInstance:
+            Material: f02a1169-b439-4366-bddd-106bf1359aa9:Downloaded/GlazedHam/GlazedHamMat
+Modifiers: {}
+~SourceHashes:
+    e030d38c7a4851dabc7155a4a57669e5~../../../Resources/Downloaded/GlazedHam/GlazedHamModel.obj: 52f25d33deabd91e9e2533171ce98db2

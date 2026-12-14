@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 5362a52e-b009-592b-92fb-f4a8a59511bb:Downloaded/ToolBoard/ToolBoardIron
 Modifiers: {}
+~SourceHashes:
+    7f5018889933da1abb4e1e731e613ba8~../../../Resources/Downloaded/ToolBoard/ToolBoard.obj: 7f297f48a6862b3bcbc87fdf6cb7bde9

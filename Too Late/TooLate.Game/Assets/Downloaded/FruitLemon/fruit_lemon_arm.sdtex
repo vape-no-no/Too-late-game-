@@ -1,0 +1,8 @@
+!Texture
+Id: a0f4dbb1-2c89-47a5-a997-f2656e45094d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLemon/textures/fruit_lemon_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

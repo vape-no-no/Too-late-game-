@@ -1,0 +1,7 @@
+!Texture
+Id: 6e5953c2-8397-4d49-98b7-ff66b4ba6680
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadBasket/textures/bread_basket_3_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

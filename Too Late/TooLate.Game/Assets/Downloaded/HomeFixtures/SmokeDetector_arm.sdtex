@@ -1,0 +1,8 @@
+!Texture
+Id: 9991e6a9-bc8f-5056-88c4-1396bdd4dd16
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/SmokeDetector_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,27 @@
+!Model
+Id: 7a9580e1-e4aa-430e-b430-6e144df24be8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadBasket/BreadBasketModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    46117d6644e35df9af04169135dfc32b:
+        Name: BreadBasketMat1
+        MaterialInstance:
+            Material: 77d8f3ee-ab3d-4e4c-95f8-4d869a37779e:Downloaded/BreadBasket/BreadBasketMat1
+    955f98c72f4d5648bd8763defb01a9b0:
+        Name: BreadBasketMat2
+        MaterialInstance:
+            Material: 0558bb89-4362-402b-8900-a22743b8fa02:Downloaded/BreadBasket/BreadBasketMat2
+    47062a6f4aaf5e1f881a1c0fc0528151:
+        Name: BreadBasketMat3
+        MaterialInstance:
+            Material: b2f0b342-06fb-4cfe-a4e5-900cbdcdab79:Downloaded/BreadBasket/BreadBasketMat3
+    94699b231439557fac553afcdb1eea67:
+        Name: BreadBasketMat4
+        MaterialInstance:
+            Material: bd911ff5-7a50-47c6-9461-fb6c29e271ce:Downloaded/BreadBasket/BreadBasketMat4
+Modifiers: {}
+~SourceHashes:
+    6548d0d07be9541894509399ebbbabbc~../../../Resources/Downloaded/BreadBasket/BreadBasketModel.obj: f6b2e1045b3732b87a9666f5a601dcdd

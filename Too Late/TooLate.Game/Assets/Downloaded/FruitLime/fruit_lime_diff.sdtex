@@ -1,0 +1,7 @@
+!Texture
+Id: 0f9516e2-99b9-4318-b32c-29dafe94b546
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLime/textures/fruit_lime_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

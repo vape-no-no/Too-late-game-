@@ -1,0 +1,7 @@
+!Texture
+Id: 6b09b45b-f62e-58b5-b219-7015dd8711b5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/GiftBoxMediumMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

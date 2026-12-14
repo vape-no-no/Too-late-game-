@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: a8e2535b-0d9a-4c08-89df-450db4545aa7:Materials/Props/RustyWhiteMetal
 Modifiers: {}
+~SourceHashes:
+    4b2fd1221ec28f0bc5166ba65afd5900~../../../../Resources/Tutorial/Fixtures/Hallway Conduit.obj: 81b14236da13e9446fe99c7adb7dc237

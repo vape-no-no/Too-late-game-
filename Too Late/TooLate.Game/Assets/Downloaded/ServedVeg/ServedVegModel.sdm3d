@@ -1,0 +1,23 @@
+!Model
+Id: cb5a14fa-5667-4992-acf4-8a867026fd3b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedVeg/ServedVegModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d89fc431543655d2a535822a2b8c7f1e:
+        Name: ServedVegMat1
+        MaterialInstance:
+            Material: b0d2dc17-6788-4373-8005-a9bb13a964f7:Downloaded/ServedVeg/ServedVegMat1
+    8f59057498d457c399ca147b7fccee05:
+        Name: ServedVegMat2
+        MaterialInstance:
+            Material: c96ab776-6eda-43ac-a099-bacbe8731e00:Downloaded/ServedVeg/ServedVegMat2
+    3e7727dd1ac75e3294b5dcebe20cad45:
+        Name: ServedVegMat3
+        MaterialInstance:
+            Material: 8656a9d5-3cfa-4cbf-b489-98e26a93431b:Downloaded/ServedVeg/ServedVegMat3
+Modifiers: {}
+~SourceHashes:
+    6bacbe280a435e69935fa796d9d7dd35~../../../Resources/Downloaded/ServedVeg/ServedVegModel.obj: 1ff62c3784d69e58c2193838cea70b62

@@ -1,0 +1,15 @@
+!Model
+Id: 7f48b3dd-a671-5e49-bd61-4caebe04d4e3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateBlueWillow.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    51d92f4aaae351059490e09c268a967f:
+        Name: PlateBlueWillowMat
+        MaterialInstance:
+            Material: 9c5424e7-f8d5-5f45-9e9d-d0676e17b404:Downloaded/DecorPlates/PlateBlueWillowMat
+Modifiers: {}
+~SourceHashes:
+    b0e53111d7625ff3956225cc02de13c3~../../../Resources/Downloaded/DecorPlates/PlateBlueWillow.obj: af8b9fa4547ff705e527c1f16f637f51

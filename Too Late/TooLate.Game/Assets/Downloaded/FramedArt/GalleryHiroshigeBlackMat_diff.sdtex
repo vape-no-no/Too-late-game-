@@ -1,0 +1,7 @@
+!Texture
+Id: 27306e88-0f37-5848-8827-1586e99e2988
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GalleryHiroshigeBlackMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

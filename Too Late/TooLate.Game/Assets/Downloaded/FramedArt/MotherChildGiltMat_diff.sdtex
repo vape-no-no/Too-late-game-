@@ -1,0 +1,7 @@
+!Texture
+Id: 88d353bf-4701-51b6-a2b2-9a1cfc760c57
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MotherChildGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

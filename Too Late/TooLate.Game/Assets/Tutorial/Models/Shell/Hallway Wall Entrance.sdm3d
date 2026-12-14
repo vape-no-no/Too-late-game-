@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
 Modifiers: {}
+~SourceHashes:
+    5465eb345038bac4400ed9d7213bd4ed~../../../../Resources/Tutorial/Shell/Hallway Wall Entrance.obj: bd7b78d620590e5002a4880d492be38e

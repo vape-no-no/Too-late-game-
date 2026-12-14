@@ -1,0 +1,9 @@
+newmtl PianoBrass
+Kd 0.8 0.8 0.8
+
+newmtl PianoBlack
+Kd 0.8 0.8 0.8
+
+newmtl PianoKeysWhite
+Kd 0.8 0.8 0.8
+

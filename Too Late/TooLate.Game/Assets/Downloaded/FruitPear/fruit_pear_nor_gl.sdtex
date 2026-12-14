@@ -1,0 +1,7 @@
+!Texture
+Id: c617e9c9-ac67-4170-b5c1-bfc4d04785b5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPear/textures/fruit_pear_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

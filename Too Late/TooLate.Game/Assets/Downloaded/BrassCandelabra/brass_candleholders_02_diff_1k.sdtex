@@ -1,0 +1,7 @@
+!Texture
+Id: 45fd3212-e3f1-47e9-805d-b2261b9cf7ee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassCandelabra/textures/brass_candleholders_02_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,30 @@
+newmtl PianoSoundboard
+Kd 0.8 0.8 0.8
+
+newmtl PianoPlate
+Kd 0.8 0.8 0.8
+
+newmtl PianoPlateLetters
+Kd 0.8 0.8 0.8
+
+newmtl PianoSteel
+Kd 0.8 0.8 0.8
+
+newmtl PianoBrassParts
+Kd 0.8 0.8 0.8
+
+newmtl PianoBridge
+Kd 0.8 0.8 0.8
+
+newmtl PianoBridgeCap
+Kd 0.8 0.8 0.8
+
+newmtl PianoDamperWood
+Kd 0.8 0.8 0.8
+
+newmtl PianoFeltBlack
+Kd 0.8 0.8 0.8
+
+newmtl PianoFeltRed
+Kd 0.8 0.8 0.8
+

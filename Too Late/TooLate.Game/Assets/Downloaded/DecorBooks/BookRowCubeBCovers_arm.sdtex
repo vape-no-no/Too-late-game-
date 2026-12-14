@@ -1,0 +1,8 @@
+!Texture
+Id: 26e82e8e-e32f-5633-9546-a9677aad8a5d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowCubeBCovers_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

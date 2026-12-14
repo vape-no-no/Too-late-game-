@@ -1,0 +1,7 @@
+!Texture
+Id: 27d10f26-1cf5-50f4-8236-a6fe9b7e1296
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/BruantPosterEspressoMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

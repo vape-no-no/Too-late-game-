@@ -1,0 +1,8 @@
+!Texture
+Id: 5a9593c2-cd8b-4b8e-8edb-26ef57448563
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadLoafBoard/textures/bread_loaf_board_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

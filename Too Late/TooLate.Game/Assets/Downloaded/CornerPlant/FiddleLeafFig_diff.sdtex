@@ -1,0 +1,7 @@
+!Texture
+Id: 10e4163c-7b21-4ccd-9cec-cc89c381f3ff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CornerPlant/textures/FiddleLeafFig_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

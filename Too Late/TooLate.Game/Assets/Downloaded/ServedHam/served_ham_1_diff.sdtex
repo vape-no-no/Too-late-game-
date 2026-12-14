@@ -1,0 +1,7 @@
+!Texture
+Id: 2c292ec4-7573-4996-b1ed-560e6b68c30c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedHam/textures/served_ham_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

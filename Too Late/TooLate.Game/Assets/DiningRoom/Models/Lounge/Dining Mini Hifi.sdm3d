@@ -1,0 +1,23 @@
+!Model
+Id: 285a6258-6bd8-40df-8fc5-b5ff7516b63f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Mini_Hifi.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b33652ca759859128becb7038dc35804:
+        Name: DiningMiniHifiBody
+        MaterialInstance:
+            Material: ae7f9209-0981-4a62-9622-b41ee18b7b59:DiningRoom/Materials/Dining Mini Hifi Body
+    9518ded131e754cfbf305857408c4f69:
+        Name: DiningMiniHifiFront
+        MaterialInstance:
+            Material: 8354bd23-97b2-4aad-a47e-de113cb474e2:DiningRoom/Materials/Dining Mini Hifi Front
+    e977a0b9e7b65ebc93cef9c91ddaccc4:
+        Name: DiningMiniHifiSpeakerFront
+        MaterialInstance:
+            Material: 5bd67fba-6a8f-4161-9a93-96e4f0b4f84f:DiningRoom/Materials/Dining Mini Hifi Speaker Front
+Modifiers: {}
+~SourceHashes:
+    89d35c21d2f757ba8c6de2042e2b8d93~../../../../Resources/DiningRoom/Lounge/Dining_Mini_Hifi.obj: 09c2b72fe27b741504cd968c605c2220

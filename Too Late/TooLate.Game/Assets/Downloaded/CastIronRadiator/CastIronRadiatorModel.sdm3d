@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 105df80a-043c-58fa-94a8-f2b2e8ff8907:Downloaded/CastIronRadiator/CastIronRadiatorIron
 Modifiers: {}
+~SourceHashes:
+    b35c436fede6773e776c54bfdedd38f1~../../../Resources/Downloaded/CastIronRadiator/CastIronRadiator.obj: 65b7294f52022b4ba855d26c0e086cdf

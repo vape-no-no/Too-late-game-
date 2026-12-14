@@ -1,0 +1,7 @@
+!Texture
+Id: f6440a79-8753-524a-8d9c-ba4e460ec080
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HorseHeadBookend/textures/HorseHeadBronze_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

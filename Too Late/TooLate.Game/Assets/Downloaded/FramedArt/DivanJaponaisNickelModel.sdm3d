@@ -1,0 +1,15 @@
+!Model
+Id: 8eee9a7d-a8f3-582f-821f-c31f99f35a39
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/DivanJaponaisNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f60442e421d157c2bbc5702674eafbdb:
+        Name: DivanJaponaisNickelMat
+        MaterialInstance:
+            Material: e25ef3fc-901f-50a5-a034-70b17d5d7127:Downloaded/FramedArt/DivanJaponaisNickelMat
+Modifiers: {}
+~SourceHashes:
+    cdec5d8f1426562bad17dd7871e92f4c~../../../Resources/Downloaded/FramedArt/DivanJaponaisNickel.obj: b22f4cc76fb554f6125df3f2c53cd574

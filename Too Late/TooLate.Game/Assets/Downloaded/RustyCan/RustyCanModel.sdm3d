@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: ccd98231-1955-4afe-afb9-13a7fd9749c7:Downloaded/RustyCan/can_rusted
 Modifiers: {}
+~SourceHashes:
+    078546feac837b3397f06daae37e6a80~../../../Resources/Downloaded/RustyCan/RustyCan.obj: 5628b8b14e8dae0d7b6869684c1da511

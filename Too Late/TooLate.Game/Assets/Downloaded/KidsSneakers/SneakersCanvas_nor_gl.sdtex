@@ -1,0 +1,7 @@
+!Texture
+Id: 6bd3d234-364b-5bf1-af5d-154b2ae13365
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/KidsSneakers/textures/SneakersCanvas_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

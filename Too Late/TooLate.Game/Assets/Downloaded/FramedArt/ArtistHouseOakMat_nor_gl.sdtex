@@ -1,0 +1,7 @@
+!Texture
+Id: a716d588-3439-57ba-a2eb-a1522b4c5438
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ArtistHouseOakMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 89faba8e-f756-4471-8b0a-f9950e602570
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairFlowerPot/textures/AzaleaPink_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

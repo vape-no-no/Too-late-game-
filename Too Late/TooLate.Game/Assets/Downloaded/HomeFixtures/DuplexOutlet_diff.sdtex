@@ -1,0 +1,7 @@
+!Texture
+Id: 5e5b3d14-540b-5ad6-bfe7-e8af7a34885b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/DuplexOutlet_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

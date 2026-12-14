@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e171f271-d20b-4cc2-99e0-627a61c47dcd:Downloaded/OldBooks/BooksRowNavy
 Modifiers: {}
+~SourceHashes:
+    71a4c746cb8c977d8b14b242bc08a1a9~../../../Resources/Downloaded/OldBooks/BooksRowNavyModel.obj: f50c4486ad797e12836b6670ce2d159e

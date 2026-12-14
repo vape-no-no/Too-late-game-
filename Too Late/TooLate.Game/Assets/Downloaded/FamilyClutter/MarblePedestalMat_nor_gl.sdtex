@@ -1,0 +1,7 @@
+!Texture
+Id: 40b58b44-106d-5d0e-a944-894ecb031822
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/MarblePedestalMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c2a8a9e5-0afb-4835-abe4-99d678878016:Downloaded/CardboardBoxes/CardboardBrown
 Modifiers: {}
+~SourceHashes:
+    d6a2238d4aa1b5747d9fb2cf2160137b~../../../Resources/Downloaded/CardboardBoxes/FlatBox.obj: bad1992ae3ba28b64377dcd5d3abd438

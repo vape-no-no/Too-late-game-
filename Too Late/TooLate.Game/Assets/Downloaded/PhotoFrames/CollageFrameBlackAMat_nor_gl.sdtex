@@ -1,0 +1,7 @@
+!Texture
+Id: e7f7bc4e-37f3-5087-9eba-5227951f3dce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameBlackAMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

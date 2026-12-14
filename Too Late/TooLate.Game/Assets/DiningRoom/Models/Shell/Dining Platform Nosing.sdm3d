@@ -1,0 +1,15 @@
+!Model
+Id: 469ea804-34ec-5821-9c01-64122296cdc8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Platform Nosing.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b5d8c7efbe1558e597b6c2ea4a8aee57:
+        Name: StairWood
+        MaterialInstance:
+            Material: 00219d67-1856-56cf-b564-d768377f7178:DiningRoom/Materials/Dining Shell Stair Oak
+Modifiers: {}
+~SourceHashes:
+    201be60253aa50aa8818777bac066d29~../../../../Resources/DiningRoom/Shell/Dining Platform Nosing.obj: 29124a5afb7225f424fea0eeb2a50ad0

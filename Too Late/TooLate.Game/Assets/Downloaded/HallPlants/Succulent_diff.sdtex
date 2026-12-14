@@ -1,0 +1,7 @@
+!Texture
+Id: e0b23b70-dd2e-4d85-b80b-77662c5cab7b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/Succulent_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 1521b779-d053-4e8b-a06c-e006db906b3b:Downloaded/OldTyre/old_tyre
 Modifiers: {}
+~SourceHashes:
+    a04ba6b9bbd413578036caa425e42954~../../../Resources/Downloaded/OldTyre/OldTyre.obj: 7623947ef282eeab10e5393618060fc6

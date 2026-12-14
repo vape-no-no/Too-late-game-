@@ -1,0 +1,19 @@
+!Model
+Id: 314b02ce-f0b0-4729-9bb4-e3910dac0533
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RolledArmSofa/RolledArmSofa.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    72f2f903e3d955d29e1181e5174306cf:
+        Name: sofa_03
+        MaterialInstance:
+            Material: 345027f7-b9f5-4836-a834-613cfc7b8e87:Downloaded/RolledArmSofa/sofa_03
+    7182f11c0cec5a299a4ea45fbb514d17:
+        Name: sofa_03_fringe
+        MaterialInstance:
+            Material: 326b2bb4-dc73-4f9f-895f-c1842f6d0baf:Downloaded/RolledArmSofa/sofa_03_fringe
+Modifiers: {}
+~SourceHashes:
+    fdfdf295f3d05348858aa48cdbb7f78a~../../../Resources/Downloaded/RolledArmSofa/RolledArmSofa.obj: bd6e0ef9afd0414a88439983d46f9d99

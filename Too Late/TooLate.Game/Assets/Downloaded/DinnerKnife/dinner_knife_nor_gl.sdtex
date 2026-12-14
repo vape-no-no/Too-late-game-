@@ -1,0 +1,7 @@
+!Texture
+Id: cc650c35-6a3f-4236-b134-d48075f9d281
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerKnife/textures/dinner_knife_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

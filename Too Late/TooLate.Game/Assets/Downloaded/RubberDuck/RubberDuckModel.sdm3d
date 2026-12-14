@@ -1,0 +1,15 @@
+!Model
+Id: 6ffd6df1-4159-5ee5-925f-71aab1ba2b97
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberDuck/RubberDuck.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5354d2a2057a5594a3b00ba90cd420d0:
+        Name: RubberDuckVinyl
+        MaterialInstance:
+            Material: 4ab51b80-887d-5820-9c83-7e03f0b1a088:Downloaded/RubberDuck/RubberDuckVinyl
+Modifiers: {}
+~SourceHashes:
+    694f8c7c0d5858bb8d597418ee845acd~../../../Resources/Downloaded/RubberDuck/RubberDuck.obj: 788e17d8746e57d439185dfb33423d3d

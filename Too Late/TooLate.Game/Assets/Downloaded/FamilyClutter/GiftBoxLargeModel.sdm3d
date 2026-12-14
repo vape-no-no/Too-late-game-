@@ -1,0 +1,15 @@
+!Model
+Id: 501924e8-1045-57d9-a5f7-82486e09e19a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/GiftBoxLarge.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    19ea6ace14f05d48a8e484760e00c347:
+        Name: GiftBoxLargeMat
+        MaterialInstance:
+            Material: 16d3fef2-908f-5896-a526-a27a25a11d16:Downloaded/FamilyClutter/GiftBoxLargeMat
+Modifiers: {}
+~SourceHashes:
+    b89f10019ff55698b15398cc39abf2b0~../../../Resources/Downloaded/FamilyClutter/GiftBoxLarge.obj: 25c7fd98966d08ac650962f0fb4116cb

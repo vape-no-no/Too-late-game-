@@ -1,0 +1,15 @@
+!Model
+Id: 4de97ccc-e245-5ca2-9093-0ac8b2d18f4c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/BruantPosterEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    02beb1f932d35483830f693ba6e043e5:
+        Name: BruantPosterEspressoMat
+        MaterialInstance:
+            Material: 0c5a520e-0598-58f0-85d2-7b2ba4c91a36:Downloaded/FramedArt/BruantPosterEspressoMat
+Modifiers: {}
+~SourceHashes:
+    73e6f6814d77585c8d90a97d96e9aef0~../../../Resources/Downloaded/FramedArt/BruantPosterEspresso.obj: 8e264c9479d1f49e7304dbb2f906f01e

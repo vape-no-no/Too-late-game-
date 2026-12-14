@@ -1,0 +1,7 @@
+!Texture
+Id: 34133e93-d1e5-5970-b85a-fe8d4692eb3e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/LightSwitch2Gang_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

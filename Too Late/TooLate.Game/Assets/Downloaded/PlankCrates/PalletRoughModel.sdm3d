@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 222e1277-9cdd-462a-9487-5500c191fca5:Downloaded/PlankCrates/Nails_PalletRough
 Modifiers: {}
+~SourceHashes:
+    59b0eba57c54e1af9375c1e0c9dd1a96~../../../Resources/Downloaded/PlankCrates/PalletRough.obj: 8da441f47510095bcc7fdabc9640714d

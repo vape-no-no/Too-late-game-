@@ -1,0 +1,7 @@
+!Texture
+Id: efc1d910-a95b-5eef-bba4-b585d58693f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeWhale/textures/BronzeWhalePatina_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 081e77ce-a3c8-4e63-a7d5-3dbb0fdc9e54
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SaladBowl/textures/salad_bowl_2_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

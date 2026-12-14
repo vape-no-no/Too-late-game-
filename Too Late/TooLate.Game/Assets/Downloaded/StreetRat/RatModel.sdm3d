@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 8aed4d7f-e92a-473f-a41f-9a382e1d3e95:Downloaded/StreetRat/street_rat
 Modifiers: {}
+~SourceHashes:
+    ac04947a9abfae54e2fe876f6a2fa64d~../../../Resources/Downloaded/StreetRat/RatModel.obj: 7011bd407f4fd20b75f5980cd4aa5b03

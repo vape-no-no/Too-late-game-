@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: a9b4e466-0716-437f-af71-dd37043d44a8:Downloaded/Screwdrivers/screwdrivers_02
 Modifiers: {}
+~SourceHashes:
+    8552f71996c966d032aad82fffd610c2~../../../Resources/Downloaded/Screwdrivers/Screwdrivers.obj: d807a51685dea4308b43271e038cf1e1

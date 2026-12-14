@@ -1,0 +1,15 @@
+!Model
+Id: 2a2364af-1cd1-4a6e-b08b-7519e2424a43
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Sage.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4059f3ef36c45d26a9e3fdfae13732ab:
+        Name: DiningPillowSageFabric
+        MaterialInstance:
+            Material: 959ab503-c3e2-49ca-baad-145562286b38:DiningRoom/Materials/Dining Pillow Sage Fabric
+Modifiers: {}
+~SourceHashes:
+    275d9fdbe3ac56ba97f43e1c3e0bad63~../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Sage.obj: 8a22e4fa9543efc7513a8bf66945f13e

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: f0004973-6ae8-4fae-bffd-a26ed936344f:Downloaded/Jerrycan/metal_jerrycan_green
 Modifiers: {}
+~SourceHashes:
+    8bbe564cd973171d188110578078838e~../../../Resources/Downloaded/Jerrycan/Jerrycan.obj: 7addb7ee4c8ac774ddcf9c8c012f0278

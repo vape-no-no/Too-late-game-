@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 38ff8722-b50f-5dbb-a538-9122e4e9e26a:Downloaded/WallPipes/modular_pipes_metal
 Modifiers: {}
+~SourceHashes:
+    020f4e1f68efe389e6c5ebe98b9d7f3c~../../../Resources/Downloaded/WallPipes/PipeRiserValve.obj: 8d429b0929f52d192bd732efcb69473f

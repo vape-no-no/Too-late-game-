@@ -1,0 +1,15 @@
+!Model
+Id: 8d8cbb6d-c0c8-476f-bf8a-9bc47cb7febf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Hall Decor/Dining Rug.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0d47ddadb5f95aba8836b5fca63d5c78:
+        Name: DiningRug
+        MaterialInstance:
+            Material: 11d927a7-e55e-494f-a11a-cbf31e7b3643:DiningRoom/Materials/Dining Rug
+Modifiers: {}
+~SourceHashes:
+    f4cd0332d80b5f56bda7bbf8093021fd~../../../../Resources/DiningRoom/Hall Decor/Dining Rug.obj: f10bf0901c516c670fc63d2c63e93342

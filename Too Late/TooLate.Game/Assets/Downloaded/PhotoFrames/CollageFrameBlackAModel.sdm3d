@@ -1,0 +1,15 @@
+!Model
+Id: 5891ee7a-80e2-5052-bfdb-a0f7a7dc35f1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/CollageFrameBlackA.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6f2bdc0f5f6958d4bf45aed14afb27bb:
+        Name: CollageFrameBlackAMat
+        MaterialInstance:
+            Material: cdeb1c54-0254-5df0-a935-24ae1f818422:Downloaded/PhotoFrames/CollageFrameBlackAMat
+Modifiers: {}
+~SourceHashes:
+    1089de95bdae5d3d84c197aba84ac874~../../../Resources/Downloaded/PhotoFrames/CollageFrameBlackA.obj: 29cc9c724ce26fc8aa8b5858640f74b0

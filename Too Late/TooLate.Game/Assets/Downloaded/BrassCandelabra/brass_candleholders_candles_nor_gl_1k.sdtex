@@ -1,0 +1,7 @@
+!Texture
+Id: 216d91d3-00c7-401a-b4cb-2ba7a299929e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassCandelabra/textures/brass_candleholders_candles_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

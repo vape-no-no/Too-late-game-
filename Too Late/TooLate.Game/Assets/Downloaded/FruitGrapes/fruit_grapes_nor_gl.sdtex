@@ -1,0 +1,7 @@
+!Texture
+Id: 69fca48d-49c9-47b1-8687-43b51499539e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitGrapes/textures/fruit_grapes_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

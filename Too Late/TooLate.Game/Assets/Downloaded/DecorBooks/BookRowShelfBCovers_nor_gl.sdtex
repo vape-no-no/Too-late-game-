@@ -1,0 +1,7 @@
+!Texture
+Id: 7bb03d4f-86bf-50b2-8698-5ec79356367b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowShelfBCovers_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,15 @@
+!Model
+Id: dc5c4e1a-1d86-49d8-9fe4-c41b31bba09f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChicken/RoastChickenModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5883320b7a9f5168bd636c2973ebe861:
+        Name: RoastChickenMat
+        MaterialInstance:
+            Material: 55e912b6-8567-42b5-b59e-5097ed006c48:Downloaded/RoastChicken/RoastChickenMat
+Modifiers: {}
+~SourceHashes:
+    217935dd0bdd59f1a1adf9bb024b4249~../../../Resources/Downloaded/RoastChicken/RoastChickenModel.obj: 1a8220c9ff8e5b7b4472ce23f28e5b0c

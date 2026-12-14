@@ -1,0 +1,7 @@
+!Texture
+Id: b9fc5140-ce61-4f75-9c13-9c87fe61f892
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CranberrySauce/textures/cranberry_sauce_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

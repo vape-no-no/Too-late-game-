@@ -1,0 +1,8 @@
+!Texture
+Id: af7493fc-01e7-57f9-b686-03366dd37194
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/DomeCeilingLight_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

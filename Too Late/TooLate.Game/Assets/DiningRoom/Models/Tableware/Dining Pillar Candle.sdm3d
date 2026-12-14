@@ -1,0 +1,15 @@
+!Model
+Id: 73c4ce00-9f4a-4b1f-89c2-3bb10b0acd04
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Pillar Candle.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dfe4132e6a6659ec9396e0e27aace6aa:
+        Name: PillarCandle
+        MaterialInstance:
+            Material: 6f78590c-1e6a-4b9c-b283-95c42bb4280b:DiningRoom/Materials/Dining Pillar Candle
+Modifiers: {}
+~SourceHashes:
+    2ac84f6063aa52a49f44df944a48086c~../../../../Resources/DiningRoom/Tableware/Dining Pillar Candle.obj: 36e8d03bb953409532ef96aa9183bc19

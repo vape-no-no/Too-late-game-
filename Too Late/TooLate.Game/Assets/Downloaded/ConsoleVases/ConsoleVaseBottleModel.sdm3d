@@ -1,0 +1,15 @@
+!Model
+Id: ceafaf34-b605-5496-bc60-bd0242899f1b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/ConsoleVaseBottle.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c069e362720050e1ac84f89200968f5b:
+        Name: ConsoleVaseBottle
+        MaterialInstance:
+            Material: 615fe608-0b01-59c0-84ea-37a329f86036:Downloaded/ConsoleVases/ConsoleVaseBottle
+Modifiers: {}
+~SourceHashes:
+    2c0d761d65945ba8ada2e44673dad030~../../../Resources/Downloaded/ConsoleVases/ConsoleVaseBottle.obj: 030caf4be3ef24f95a9a3b49b99ac9ca

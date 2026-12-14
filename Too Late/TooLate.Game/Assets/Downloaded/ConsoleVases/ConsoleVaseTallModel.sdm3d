@@ -1,0 +1,15 @@
+!Model
+Id: 9930f570-9eef-5ef1-a1ad-f52c1bfac83f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/ConsoleVaseTall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2ded2a99bcc75faeae92f571d0a9a150:
+        Name: ConsoleVaseTall
+        MaterialInstance:
+            Material: 84b10b2f-b001-517b-b531-954088ffc3b7:Downloaded/ConsoleVases/ConsoleVaseTall
+Modifiers: {}
+~SourceHashes:
+    0b9db6603cf25250b6bbfd5bcb0add29~../../../Resources/Downloaded/ConsoleVases/ConsoleVaseTall.obj: 9e9a4175af66533d6f94949f2438f3f7

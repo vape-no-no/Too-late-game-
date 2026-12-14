@@ -1,0 +1,8 @@
+!Texture
+Id: 599c2e8e-8104-5fac-aba9-70a77ac17589
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateBlueWillowMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

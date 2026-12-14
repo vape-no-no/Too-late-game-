@@ -1,0 +1,7 @@
+!Texture
+Id: 11a087b0-aeac-48fe-a014-2578bd8b0f44
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/plate_stack_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

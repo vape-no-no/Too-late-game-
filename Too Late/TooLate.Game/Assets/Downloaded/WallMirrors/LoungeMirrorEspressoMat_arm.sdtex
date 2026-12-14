@@ -1,0 +1,8 @@
+!Texture
+Id: f9bd7476-0670-509d-8d54-9e0b17e2e0ed
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/LoungeMirrorEspressoMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

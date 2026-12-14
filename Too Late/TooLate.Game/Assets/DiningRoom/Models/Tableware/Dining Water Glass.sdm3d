@@ -1,0 +1,15 @@
+!Model
+Id: a2b0e944-67e5-4b04-9682-570a0d52bf3a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Water Glass.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fc40092d37dc5332b7c6c7b7a9b3993d:
+        Name: WaterGlass
+        MaterialInstance:
+            Material: b259e878-7fe0-4065-8a4a-1daa2bdba913:DiningRoom/Materials/Dining Water Glass
+Modifiers: {}
+~SourceHashes:
+    2571d7669c3a52b9b0e6b03037a4c556~../../../../Resources/DiningRoom/Tableware/Dining Water Glass.obj: 11f074c6c293688ce001731ec7301bc0

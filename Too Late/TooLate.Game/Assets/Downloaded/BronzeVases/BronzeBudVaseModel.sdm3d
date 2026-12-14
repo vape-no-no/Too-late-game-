@@ -1,0 +1,15 @@
+!Model
+Id: aea3d386-ace3-5ea9-90bc-96263b3ed45c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/BronzeBudVase.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    285321bc7de85ff4afb27414a121c25a:
+        Name: BronzeBudVase
+        MaterialInstance:
+            Material: a8d51b4c-e829-5617-892e-87881cad75c6:Downloaded/BronzeVases/BronzeBudVase
+Modifiers: {}
+~SourceHashes:
+    55274773ab805466b6569b2abfe21cf4~../../../Resources/Downloaded/BronzeVases/BronzeBudVase.obj: aee3ed44868f7db5675e2b0e3743fdc3

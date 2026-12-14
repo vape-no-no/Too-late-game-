@@ -1,0 +1,19 @@
+!Model
+Id: dcd6a135-1e64-4549-a0bb-3bdf5dafe7af
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Tower_Speaker.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cd187712739c5933a0ee0ad73c5ace42:
+        Name: DiningTowerSpeakerBody
+        MaterialInstance:
+            Material: ff0bcb54-3e0c-4396-8bc3-414c29997818:DiningRoom/Materials/Dining Tower Speaker Body
+    e68ad4c3cd895e0880b0cada37d2b538:
+        Name: DiningTowerSpeakerFront
+        MaterialInstance:
+            Material: 0f14badf-9c20-42de-b91b-3bbf1fe24d16:DiningRoom/Materials/Dining Tower Speaker Front
+Modifiers: {}
+~SourceHashes:
+    62ff4260d814594db96bf181d61bba3c~../../../../Resources/DiningRoom/Lounge/Dining_Tower_Speaker.obj: 9be34f1ac95a6804de630ad06356e7a4

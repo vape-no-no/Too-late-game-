@@ -1,0 +1,15 @@
+!Model
+Id: bd2b0b90-74d4-49de-b708-3eb633402b70
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/Metronome.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b3e6cc87bf0d51aab20a96bf7fa53392:
+        Name: Metronome
+        MaterialInstance:
+            Material: 9608b22b-4695-4abd-a734-1248c313c9df:Downloaded/MusicProps/Metronome
+Modifiers: {}
+~SourceHashes:
+    350eb9e8ab045cb5b98f47a624c82298~../../../Resources/Downloaded/MusicProps/Metronome.obj: 1c94e365e48ef2b1780d555ee0445294

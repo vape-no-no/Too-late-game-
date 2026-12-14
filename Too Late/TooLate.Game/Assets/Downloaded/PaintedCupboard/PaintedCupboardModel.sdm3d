@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 14300a09-84df-43a0-85a3-4bc335b6dac0:Downloaded/PaintedCupboard/painted_wooden_cabinet
 Modifiers: {}
+~SourceHashes:
+    798b9328b0c2d34d15a5294e5340fca7~../../../Resources/Downloaded/PaintedCupboard/PaintedCupboard.obj: 3271de640fa3d0b7d45a02d396e46bc5

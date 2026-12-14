@@ -1,0 +1,15 @@
+!Model
+Id: 9c7e4f58-1011-4fb8-bdc0-7be33d86578e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassGoblet/BrassGobletModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fb24b0636fb45e38b4cad63b58da3de7:
+        Name: BrassGobletMat
+        MaterialInstance:
+            Material: 241e2b22-bb2d-4b0b-98bd-6cf85bf6f796:Downloaded/BrassGoblet/BrassGobletMat
+Modifiers: {}
+~SourceHashes:
+    dffb88b2c2ab56369e07b3c05ff2a96e~../../../Resources/Downloaded/BrassGoblet/BrassGobletModel.obj: b648b554d7d49721736fc0a815057cb6

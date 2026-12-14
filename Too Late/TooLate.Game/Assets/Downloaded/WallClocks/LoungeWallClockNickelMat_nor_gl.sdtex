@@ -1,0 +1,7 @@
+!Texture
+Id: bf1da595-b4b7-5e01-b311-7b69f7581280
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/LoungeWallClockNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

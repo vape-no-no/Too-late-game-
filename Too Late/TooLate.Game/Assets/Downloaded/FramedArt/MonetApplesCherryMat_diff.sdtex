@@ -1,0 +1,7 @@
+!Texture
+Id: 053cc854-7556-5e67-9bf2-5b4bc566ab6c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MonetApplesCherryMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

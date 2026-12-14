@@ -35,3 +35,5 @@ Materials:
         MaterialInstance:
             Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
 Modifiers: {}
+~SourceHashes:
+    bb37686a39eb176155811b74714ee323~../../../../Resources/Tutorial/Props/Hallway Drawer Cabinet R Shelf 2.obj: 8eabc0a8c9d683ca206cf89ba8d6c144

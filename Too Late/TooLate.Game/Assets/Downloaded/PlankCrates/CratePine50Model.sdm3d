@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 7196e3bb-be14-48bc-a436-975796e54309:Downloaded/PlankCrates/Nails_CratePine50
 Modifiers: {}
+~SourceHashes:
+    16e7b1028a2880c73aaaf261c86d2345~../../../Resources/Downloaded/PlankCrates/CratePine50.obj: 39aa9e14819be743244b02c67abc5074

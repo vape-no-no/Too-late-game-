@@ -1,0 +1,7 @@
+!Texture
+Id: 2c9069c1-6e41-4442-bf82-e4ef0d9602dd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/AroidPotPot_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

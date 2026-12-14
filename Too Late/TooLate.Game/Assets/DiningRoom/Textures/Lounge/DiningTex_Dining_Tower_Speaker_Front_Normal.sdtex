@@ -1,0 +1,7 @@
+!Texture
+Id: cd084ac4-8d97-4196-bd54-e3cc2f041e84
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Tower_Speaker_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

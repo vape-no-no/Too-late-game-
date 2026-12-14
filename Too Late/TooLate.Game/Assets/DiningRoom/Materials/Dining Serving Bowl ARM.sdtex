@@ -1,0 +1,8 @@
+!Texture
+Id: 3d58ac57-86d2-4f18-86e0-38959a86a9c0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/serving_bowl_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

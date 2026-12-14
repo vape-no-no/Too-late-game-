@@ -1,0 +1,7 @@
+!Texture
+Id: e4d77575-42cc-4e76-b7f7-2c30131b74c2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/AroidPotLeaves_diff.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 2452d5ff-2797-4b8c-9838-4ce391847456
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SodaBottle/textures/soda_bottle_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

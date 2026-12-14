@@ -1,0 +1,7 @@
+!Texture
+Id: 61cdfccd-ef66-5b36-b1ac-6455d0f39850
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/HeadeMagnoliasGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

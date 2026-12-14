@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 978ac1cc-846e-5d8a-b020-b49c450719f7:Tutorial/Materials/Hallway Soot
 Modifiers: {}
+~SourceHashes:
+    06faf7799320b918ca3ff2d0d1bfee66~../../../../Resources/Tutorial/Damage/Hallway Soot.obj: 922acdea268442993b7c7621241405a6

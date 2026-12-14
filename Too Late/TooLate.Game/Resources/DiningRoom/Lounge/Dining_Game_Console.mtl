@@ -1,0 +1,6 @@
+newmtl DiningGameConsoleBody
+Kd 0.8 0.8 0.8
+
+newmtl DiningGameConsoleFront
+Kd 0.8 0.8 0.8
+

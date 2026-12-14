@@ -1,0 +1,19 @@
+!Model
+Id: 50f1424d-eeef-54c1-8b64-e8a519a5087e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Wall East.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cff564c96dfe5bda9766e1fe940525c1:
+        Name: HallWallpaper
+        MaterialInstance:
+            Material: 069685c3-c192-53ad-bc41-daf89c20bf25:DiningRoom/Materials/Dining Shell Claret Wallpaper
+    6cf2adb4b18b55ba921ee36616573e4a:
+        Name: LoungePaint
+        MaterialInstance:
+            Material: a46a5fcf-7891-5f53-9dda-1c33870364a4:DiningRoom/Materials/Dining Shell Tuscan Wall Paint
+Modifiers: {}
+~SourceHashes:
+    0f436c3e342e5c12bf2615000f3d9dae~../../../../Resources/DiningRoom/Shell/Dining Hall Wall East.obj: ce2012af521a796445a72b8d057884d8

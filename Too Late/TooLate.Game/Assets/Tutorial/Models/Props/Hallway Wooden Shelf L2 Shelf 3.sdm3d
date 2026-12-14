@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 4b096ca1-9b2b-4d1c-9055-91281a4f9c70:Materials/Props/GreenPaintedMetal
 Modifiers: {}
+~SourceHashes:
+    a615c3332396742cc65cb35cd4c345c8~../../../../Resources/Tutorial/Props/Hallway Wooden Shelf L2 Shelf 3.obj: 07e44c2fb38ea5052bbec5d9119ea0c1

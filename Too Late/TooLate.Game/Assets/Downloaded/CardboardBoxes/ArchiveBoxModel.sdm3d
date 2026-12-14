@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: f76fc2a9-e2aa-4197-a756-6d89c5541f30:Downloaded/CardboardBoxes/CardboardGrey
 Modifiers: {}
+~SourceHashes:
+    c0815d3a4f89fa7ac362cc1969e953d7~../../../Resources/Downloaded/CardboardBoxes/ArchiveBox.obj: ac3cfaf20d7c091b2ac4b71c712b8c55

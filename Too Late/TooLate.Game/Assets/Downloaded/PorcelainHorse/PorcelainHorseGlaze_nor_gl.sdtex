@@ -1,0 +1,7 @@
+!Texture
+Id: 242fd552-23b9-5fcd-be84-77db55448c95
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PorcelainHorse/textures/PorcelainHorseGlaze_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

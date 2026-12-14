@@ -1,0 +1,7 @@
+!Texture
+Id: d6a5f218-9181-5721-8b26-7fc1db6e4c10
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/DogBowlMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 4519259e-be6f-4e74-a4c4-96b220b664d4:Downloaded/WallMirror/ornate_mirror_01
 Modifiers: {}
+~SourceHashes:
+    39641d2f9b703d37e36ce37a5e3766ef~../../../Resources/Downloaded/WallMirror/WallMirrorModel.obj: 9c1dfad5736f42f2e2212ebd34b1badd

@@ -1,0 +1,15 @@
+!Model
+Id: 2f3ca6bd-dd0d-4348-b233-7dd2bb619b9c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SwivelLeatherChair/SwivelLeatherChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3029668108615d5e94e5f82371100ca3:
+        Name: mid_century_lounge_chair
+        MaterialInstance:
+            Material: dc9ab5d0-9af7-4af9-87db-fefeb735b6c4:Downloaded/SwivelLeatherChair/mid_century_lounge_chair
+Modifiers: {}
+~SourceHashes:
+    5e4a2b8c97b05d64a13512b97813d20f~../../../Resources/Downloaded/SwivelLeatherChair/SwivelLeatherChair.obj: e89f4e803dbacc063a4aeb5c9386083c

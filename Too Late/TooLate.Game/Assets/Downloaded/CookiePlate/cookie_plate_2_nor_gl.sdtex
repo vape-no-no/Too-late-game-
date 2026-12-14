@@ -1,0 +1,7 @@
+!Texture
+Id: e9b83d03-4e66-4211-aca1-726fe96f0da2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CookiePlate/textures/cookie_plate_2_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

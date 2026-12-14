@@ -1,0 +1,7 @@
+!Texture
+Id: e7dbffb0-e584-58c0-b9e4-d4c37a6dfa66
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/textures/ChessPiecesEbony_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

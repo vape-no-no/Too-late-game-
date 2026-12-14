@@ -1,0 +1,15 @@
+!Model
+Id: 24dbdad0-fe6d-4051-ad80-a38796117f18
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/PracticeAmp.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    33104dc33a1d5043a523f5815f184bd5:
+        Name: PracticeAmp
+        MaterialInstance:
+            Material: cdfcad8b-b35c-4b0a-aab9-f31b092cc26e:Downloaded/MusicProps/PracticeAmp
+Modifiers: {}
+~SourceHashes:
+    44286c51ec795cc6981723d5db0dd0f5~../../../Resources/Downloaded/MusicProps/PracticeAmp.obj: 1dcf0b484abf13f90b19c54567ed7f6b

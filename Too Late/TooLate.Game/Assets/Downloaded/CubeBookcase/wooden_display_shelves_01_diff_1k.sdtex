@@ -1,0 +1,7 @@
+!Texture
+Id: db03ce38-4f6d-4c6a-b777-d0b7fde89b2c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CubeBookcase/textures/wooden_display_shelves_01_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

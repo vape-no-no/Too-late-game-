@@ -1,0 +1,15 @@
+!Model
+Id: 362a03e7-2662-4b9f-a444-059711ca0a75
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Salad Plate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2fc4e824c625594ab419e493bf671014:
+        Name: SaladPlate
+        MaterialInstance:
+            Material: aa07502d-56b3-4dec-9b34-a1543a387826:DiningRoom/Materials/Dining Salad Plate
+Modifiers: {}
+~SourceHashes:
+    7294e3eaf8ad5d519de749620c32486a~../../../../Resources/DiningRoom/Tableware/Dining Salad Plate.obj: 029d46f890a7ddb9fe9517101dd528ef

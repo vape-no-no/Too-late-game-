@@ -1,0 +1,19 @@
+!Model
+Id: 61f7e233-a640-4e52-acb7-1537586ba8cc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Board_Game.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    aa74e3b887a45e4d987c657e836ec90b:
+        Name: DiningBoardGameSide
+        MaterialInstance:
+            Material: 6c6b4233-8f0b-46f0-960d-3c149f67932c:DiningRoom/Materials/Dining Board Game Side
+    1579112212bd5b18846d51109ec7ab2f:
+        Name: DiningBoardGameLid
+        MaterialInstance:
+            Material: 3f6e1ae9-db06-4221-b6ca-5d9d98fdd0ed:DiningRoom/Materials/Dining Board Game Lid
+Modifiers: {}
+~SourceHashes:
+    41e1db06c0a1516dba93383979c00863~../../../../Resources/DiningRoom/Lounge/Dining_Board_Game.obj: b44e77e7847627b34fa023da2e073944

@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: f843680e-0870-4fe1-9c14-44eebfe69de4:Downloaded/WineBottles/wine_bottles_01_clearwater
 Modifiers: {}
+~SourceHashes:
+    4c982da81ec49c793bed3936ef831126~../../../Resources/Downloaded/WineBottles/WineBottleAlsaceModel.obj: 8c8c2ff7ae367f9c982f5c0897bf1948

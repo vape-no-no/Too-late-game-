@@ -1,0 +1,7 @@
+!Texture
+Id: 09661848-6714-42fb-b729-36205e8b1f4f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerFork/textures/dinner_fork_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

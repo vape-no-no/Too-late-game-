@@ -1,0 +1,15 @@
+!Model
+Id: 87cee1c8-25fd-43b4-9e20-15521cb011d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OfficeNotepads/StickyNoteStack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    817be81050fe5685bd6cf9cca0ed1481:
+        Name: office_notepads
+        MaterialInstance:
+            Material: bf06943e-e873-45a1-adc4-074ecda23433:Downloaded/OfficeNotepads/office_notepads
+Modifiers: {}
+~SourceHashes:
+    cc34b2a0cb395542b80e897c1eef0eb4~../../../Resources/Downloaded/OfficeNotepads/StickyNoteStack.obj: ed6d5c2c8bbe9011dbc48a28a4543f41

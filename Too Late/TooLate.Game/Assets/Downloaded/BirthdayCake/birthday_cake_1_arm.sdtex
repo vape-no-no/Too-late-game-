@@ -1,0 +1,8 @@
+!Texture
+Id: 67643585-68d6-46d3-9698-13a75239cc40
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BirthdayCake/textures/birthday_cake_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

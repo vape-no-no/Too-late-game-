@@ -1,0 +1,15 @@
+!Model
+Id: 280d7a42-e9fd-5d0d-8b16-8c6a71a92648
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameWalnutSmall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    56c95c93f9195d45afffa3e1932136b5:
+        Name: PhotoFrameWalnutSmallMat
+        MaterialInstance:
+            Material: 3ba929b1-9ab9-52fd-918f-52cc8c0e3e36:Downloaded/PhotoFrames/PhotoFrameWalnutSmallMat
+Modifiers: {}
+~SourceHashes:
+    0021fb04cbc95efba0e1d30a952869ee~../../../Resources/Downloaded/PhotoFrames/PhotoFrameWalnutSmall.obj: a851e8567e093e6d7027406803a34bbe

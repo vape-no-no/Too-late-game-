@@ -1,0 +1,8 @@
+!Texture
+Id: f89846d9-16de-43c2-bf0e-4e955d2fbfc5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLime/textures/fruit_lime_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

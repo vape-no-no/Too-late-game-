@@ -1,0 +1,8 @@
+!Texture
+Id: f9e6055a-d772-4eac-8571-833becfd3c36
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPomegranate/textures/fruit_pomegranate_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

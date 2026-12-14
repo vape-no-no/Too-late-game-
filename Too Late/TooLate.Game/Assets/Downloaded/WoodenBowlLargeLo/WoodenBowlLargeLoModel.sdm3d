@@ -1,0 +1,15 @@
+!Model
+Id: c469658b-a7e8-4dab-8523-940f4d778ed1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WoodenBowlLargeLo/WoodenBowlLargeLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    878707edc71e51d584a37d271cebb549:
+        Name: wooden_bowl_01
+        MaterialInstance:
+            Material: b728b1a1-486b-4273-a5a3-019361098409:Downloaded/WoodenBowlLarge/wooden_bowl_01
+Modifiers: {}
+~SourceHashes:
+    04a810b54fe25a14b64f489ede87c3bd~../../../Resources/Downloaded/WoodenBowlLargeLo/WoodenBowlLargeLo.obj: 42213dd5005b2f07e5970b9c2297364e

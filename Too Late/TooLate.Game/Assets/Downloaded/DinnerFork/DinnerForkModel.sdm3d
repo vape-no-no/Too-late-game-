@@ -1,0 +1,15 @@
+!Model
+Id: 881fcfa8-fd65-476a-85e6-82376fbac70c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerFork/DinnerForkModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bba729c49bb958928d2eaa7598749a22:
+        Name: DinnerForkMat
+        MaterialInstance:
+            Material: 5827e43b-389a-46f0-bc65-ad3209faaaba:Downloaded/DinnerFork/DinnerForkMat
+Modifiers: {}
+~SourceHashes:
+    21f1e8560e4f535387bbf27ca4ea2ad9~../../../Resources/Downloaded/DinnerFork/DinnerForkModel.obj: 35fb699a46e27cea9276dee393d3c9aa

@@ -1,0 +1,7 @@
+!Texture
+Id: bbec491e-5dfa-4c70-92f4-5fda3fbd87d2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerFork/textures/dinner_fork_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

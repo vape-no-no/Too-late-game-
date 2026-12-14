@@ -1,0 +1,15 @@
+!Model
+Id: c283583c-aed2-5157-a1a0-7fd042a6efba
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/Thermostat.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cb01fbf42fa452c1a014bbe1af173d0c:
+        Name: Thermostat
+        MaterialInstance:
+            Material: ef390bf1-11c0-5db3-894b-5dba64da672c:Downloaded/HomeFixtures/Thermostat
+Modifiers: {}
+~SourceHashes:
+    76e1b1a49035546888b9ae4ac8a4c49c~../../../Resources/Downloaded/HomeFixtures/Thermostat.obj: d7130b49d43cb0faeb866a69ade53494

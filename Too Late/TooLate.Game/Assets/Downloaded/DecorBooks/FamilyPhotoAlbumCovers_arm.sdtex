@@ -1,0 +1,8 @@
+!Texture
+Id: 2d140e04-90ce-5d7f-8c28-1c8d8cc85656
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/FamilyPhotoAlbumCovers_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

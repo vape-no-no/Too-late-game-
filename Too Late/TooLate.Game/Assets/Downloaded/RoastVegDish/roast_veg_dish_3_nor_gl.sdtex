@@ -1,0 +1,7 @@
+!Texture
+Id: b028c123-b2af-495e-adb6-518dac169b65
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastVegDish/textures/roast_veg_dish_3_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

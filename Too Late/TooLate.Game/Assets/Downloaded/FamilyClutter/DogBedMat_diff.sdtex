@@ -1,0 +1,7 @@
+!Texture
+Id: 69b8acdd-84f6-5b3d-96f7-68a5fb2e7174
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/DogBedMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

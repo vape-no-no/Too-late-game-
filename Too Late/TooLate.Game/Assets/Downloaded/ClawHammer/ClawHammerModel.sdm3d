@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 6f84cec7-61a5-4a30-bd83-7d3210ebcab2:Downloaded/ClawHammer/wooden_hammer_01
 Modifiers: {}
+~SourceHashes:
+    406fcd59f3aa1205aca69902ae40de26~../../../Resources/Downloaded/ClawHammer/ClawHammer.obj: 1fee5fa41ce354a8d24aa882cf581744

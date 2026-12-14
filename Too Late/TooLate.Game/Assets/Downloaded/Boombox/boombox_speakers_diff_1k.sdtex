@@ -1,0 +1,7 @@
+!Texture
+Id: eb4d3d47-aca1-4f6b-92b3-69480e0d094b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Boombox/textures/boombox_speakers_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: 828ff6f2-0a94-5385-9b50-ba4e1f1b255d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberDuck/textures/RubberDuckVinyl_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

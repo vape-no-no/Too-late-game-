@@ -1,0 +1,51 @@
+!Model
+Id: 5acb9ec6-a9b4-4e1e-a5ff-c33be276db19
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Music/Dining Piano Interior.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7cb2b265ecb75386b524ec0fb1a652ad:
+        Name: PianoSoundboard
+        MaterialInstance:
+            Material: d0bb63eb-91e2-4fac-98b0-3549afd2dfc1:DiningRoom/Materials/Dining Piano Soundboard
+    e4c9352657755bb6a20d62ac8af9831e:
+        Name: PianoPlate
+        MaterialInstance:
+            Material: db8aae28-0c3b-48bd-8ecf-138ba6060a26:DiningRoom/Materials/Dining Piano Plate
+    aa035673a6755e7cb17a107d2e94f5da:
+        Name: PianoPlateLetters
+        MaterialInstance:
+            Material: 26afacf9-9735-40fa-8b5c-6abfb8dc2722:DiningRoom/Materials/Dining Piano Plate Letters
+    b38b30baf9a957cc994464e6f87be105:
+        Name: PianoSteel
+        MaterialInstance:
+            Material: 4f2dca31-d1d6-45e6-a6fb-7bb0e090d95a:DiningRoom/Materials/Dining Piano Pins Steel
+    e4754eb4c0f45f01b7f40dfd50870b63:
+        Name: PianoBrassParts
+        MaterialInstance:
+            Material: 1c054b9c-84fb-4c54-b8f1-071741ceb8f3:DiningRoom/Materials/Dining Piano Brass Pins
+    0e12c39cbd055deb95966f02bccc6553:
+        Name: PianoBridge
+        MaterialInstance:
+            Material: 4bd6c91c-1e74-4d99-9a48-56bf531ab988:DiningRoom/Materials/Dining Piano Bridge Maple
+    46d6bbd43ae35a77a69cb5233ffc3b89:
+        Name: PianoBridgeCap
+        MaterialInstance:
+            Material: d1c4f1ff-5799-4836-a617-8ff4553ab7f9:DiningRoom/Materials/Dining Piano Bridge Cap
+    c9fbc8a9a0485cc5b74485c1794409f7:
+        Name: PianoDamperWood
+        MaterialInstance:
+            Material: cc429b5b-fe23-4d5d-bffe-ee80fed9165b:DiningRoom/Materials/Dining Piano Damper Wood
+    7c5c58c8ec3453da8a3bf36602dce224:
+        Name: PianoFeltBlack
+        MaterialInstance:
+            Material: 859aba65-5907-4e7d-980a-dc54daeed635:DiningRoom/Materials/Dining Piano Felt Black
+    f6affa80b8535e89b4aa0fbe98a211c7:
+        Name: PianoFeltRed
+        MaterialInstance:
+            Material: 6f824b7f-e4fe-450f-b0f0-d77a9c82bd2a:DiningRoom/Materials/Dining Piano Felt Red
+Modifiers: {}
+~SourceHashes:
+    c871b932477b53a28407dc23b8d8ea3b~../../../../Resources/DiningRoom/Music/Dining Piano Interior.obj: 52992702421f0120fa836a3f82a43865

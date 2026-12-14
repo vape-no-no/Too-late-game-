@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: d054a868-154f-5a9b-b077-250afcf3fbd6:Tutorial/Materials/Hallway LED Ring Band
 Modifiers: {}
+~SourceHashes:
+    bf5e19b7f7468d313fbe40df8ddcd845~../../../../Resources/Tutorial/Table/Hallway LED Ring Band.obj: 7cf5f35f4ef3ca1af0943379912e8528

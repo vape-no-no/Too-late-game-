@@ -1,0 +1,8 @@
+!Texture
+Id: 95ee921f-4f9e-4b3a-8ff1-dc5d92e6ec7f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Fabric026_Roughness.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

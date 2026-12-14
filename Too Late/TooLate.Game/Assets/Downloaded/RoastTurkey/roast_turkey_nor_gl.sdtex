@@ -1,0 +1,7 @@
+!Texture
+Id: e8bdf4c4-b0f7-401f-95ad-52f8dedc780c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastTurkey/textures/roast_turkey_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,15 @@
+!Model
+Id: 0285bf2a-357c-55cb-b342-1253b9119aeb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/GalleryBalconyNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    669f7fda700d56c19754b6cd47565cb2:
+        Name: GalleryBalconyNickelMat
+        MaterialInstance:
+            Material: 9cd315f4-2bc1-5913-90cb-2cd78f731449:Downloaded/FramedArt/GalleryBalconyNickelMat
+Modifiers: {}
+~SourceHashes:
+    913c079bb6405070b40494086d54d92e~../../../Resources/Downloaded/FramedArt/GalleryBalconyNickel.obj: bd331199a4661fb112669cdb2b43af3b

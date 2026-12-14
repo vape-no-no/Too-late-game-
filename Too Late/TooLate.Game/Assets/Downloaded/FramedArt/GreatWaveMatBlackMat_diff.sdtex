@@ -1,0 +1,7 @@
+!Texture
+Id: 4435e6d6-ac92-5c29-993a-ab8acfb10a1b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GreatWaveMatBlackMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,19 @@
+!Model
+Id: aee25e8c-6742-4fc0-9d62-943172e56ab4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_PC_Tower.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8e0f52e4c0f3532699bd223d80c4d536:
+        Name: DiningPCTowerBody
+        MaterialInstance:
+            Material: 2c6d61de-55d1-4de2-aca2-160f484efae1:DiningRoom/Materials/Dining PC Tower Body
+    fea95e06548a5d70a54d1e6b5e170b74:
+        Name: DiningPCTowerFront
+        MaterialInstance:
+            Material: fb3d6621-3eef-4084-98e2-f470863b8876:DiningRoom/Materials/Dining PC Tower Front
+Modifiers: {}
+~SourceHashes:
+    2a6d01d555e25062b8b8bdb925560878~../../../../Resources/DiningRoom/Lounge/Dining_PC_Tower.obj: d01117914e851423979b249fc038ee46

@@ -1,0 +1,23 @@
+!Model
+Id: 4b654844-b807-4874-b873-8087b439fc5c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Music/Dining Piano Strings.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dfcd44e6a1e4530f98eea7bb761026d4:
+        Name: PianoStrings
+        MaterialInstance:
+            Material: 888fb6bb-fad5-4054-b069-dc9b095b2a5a:DiningRoom/Materials/Dining Piano Strings Steel
+    d3243fa141b05982910c62ba6d514b82:
+        Name: PianoStringsBack
+        MaterialInstance:
+            Material: 4913e79b-f0ce-4aeb-b8a7-4300bec56438:DiningRoom/Materials/Dining Piano Strings Back Scale
+    145a872405ce5285ba45b19ec1ac3d14:
+        Name: PianoCopper
+        MaterialInstance:
+            Material: f62cc823-1a8c-4fc4-9d12-08f017cfc8c7:DiningRoom/Materials/Dining Piano Strings Copper
+Modifiers: {}
+~SourceHashes:
+    fc1853b4044a58349f987fc62f11e380~../../../../Resources/DiningRoom/Music/Dining Piano Strings.obj: 6cb65cd63755037df02af193a20abecc

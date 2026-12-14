@@ -1,0 +1,7 @@
+!Texture
+Id: 796c7ebc-2566-4c7f-9e16-9d08618dc553
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/ElectricGuitar_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

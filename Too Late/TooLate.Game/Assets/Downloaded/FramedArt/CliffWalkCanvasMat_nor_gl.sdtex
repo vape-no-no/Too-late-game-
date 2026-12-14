@@ -1,0 +1,7 @@
+!Texture
+Id: 563c493b-156b-5280-b243-a6aa7d195435
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CliffWalkCanvasMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: fa0d6eaf-be78-401c-bd7f-ed7cc1f21284
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedHam/textures/served_ham_2_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

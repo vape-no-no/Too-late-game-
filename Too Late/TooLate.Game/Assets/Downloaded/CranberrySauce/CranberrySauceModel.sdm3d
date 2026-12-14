@@ -1,0 +1,15 @@
+!Model
+Id: 031c9795-8e28-4353-9531-02ade9e2337a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CranberrySauce/CranberrySauceModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    050d73bf92195cebbc2d8fd1c79275b6:
+        Name: CranberrySauceMat
+        MaterialInstance:
+            Material: c1849237-9f0c-49c3-a9cc-4741ac4b8358:Downloaded/CranberrySauce/CranberrySauceMat
+Modifiers: {}
+~SourceHashes:
+    409fba5e205c57abbbd9fb0213a402e4~../../../Resources/Downloaded/CranberrySauce/CranberrySauceModel.obj: adcf09e1380451801af049bab0e2d57c

@@ -1,0 +1,7 @@
+!Texture
+Id: 9e4402d0-a3b4-5473-8dbf-079b71c7e417
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameEspressoFMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

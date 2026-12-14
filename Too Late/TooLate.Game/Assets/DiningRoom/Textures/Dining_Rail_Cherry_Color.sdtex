@@ -1,0 +1,7 @@
+!Texture
+Id: 3fc22f5c-5a2f-5f38-aa5f-18df861ac651
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Balustrade/textures/Dining_Rail_Cherry_Color.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

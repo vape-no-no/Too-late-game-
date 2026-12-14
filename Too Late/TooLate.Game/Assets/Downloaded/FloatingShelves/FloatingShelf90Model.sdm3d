@@ -1,0 +1,15 @@
+!Model
+Id: 03412095-df78-566b-bca7-faedcd0d81fc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloatingShelves/FloatingShelf90.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fbe43fb6ec6a5db498580bc7d8aa0bee:
+        Name: FloatingShelf90Mat
+        MaterialInstance:
+            Material: 9a1abd30-7ff3-5e51-bb33-3ace29019ee0:Downloaded/FloatingShelves/FloatingShelf90Mat
+Modifiers: {}
+~SourceHashes:
+    edebb5c7001d5b69a63c71243a951b58~../../../Resources/Downloaded/FloatingShelves/FloatingShelf90.obj: e0505a3a0b85b1cf1b95a70cb8906467

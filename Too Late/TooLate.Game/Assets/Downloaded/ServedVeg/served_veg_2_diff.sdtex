@@ -1,0 +1,7 @@
+!Texture
+Id: ddacceb4-a9b3-41c6-a7a8-6b460ea81bcb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedVeg/textures/served_veg_2_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

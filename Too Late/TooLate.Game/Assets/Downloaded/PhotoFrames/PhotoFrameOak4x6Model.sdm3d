@@ -1,0 +1,15 @@
+!Model
+Id: 3d293668-b148-5fac-a285-82c85e66914f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameOak4x6.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    eb1296100831593ea593aaff9ef70287:
+        Name: PhotoFrameOak4x6Mat
+        MaterialInstance:
+            Material: d8c35c78-dad4-5cd6-a846-1045ade78fa7:Downloaded/PhotoFrames/PhotoFrameOak4x6Mat
+Modifiers: {}
+~SourceHashes:
+    1a87b2f158ab5435a1076a29941fe206~../../../Resources/Downloaded/PhotoFrames/PhotoFrameOak4x6.obj: 7b14303b35466ad96125f2fb8cd776ce

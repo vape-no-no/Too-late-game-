@@ -1,0 +1,8 @@
+!Texture
+Id: 33d9a66c-339f-4f38-859e-3c3750dd94ed
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/ElectricGuitar_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: ce354954-0213-57f3-830e-5c716d606152
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/SquareWallClockEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

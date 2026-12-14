@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: f503b606-20aa-43f0-867f-ed1fa43a13ba:Downloaded/LeatherOttoman/Ottoman_01
 Modifiers: {}
+~SourceHashes:
+    7ed95bf85c301ed51a302d258b4aab72~../../../Resources/Downloaded/LeatherOttoman/LeatherOttoman.obj: 87fd0a140972a9650aa0767a8aabd729

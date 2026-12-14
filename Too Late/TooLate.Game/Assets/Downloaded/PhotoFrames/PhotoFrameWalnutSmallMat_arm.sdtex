@@ -1,0 +1,8 @@
+!Texture
+Id: 24a9ba95-c5a5-51fa-beaa-cf71dde589ea
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameWalnutSmallMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,8 @@
+!Texture
+Id: 23e055e8-ee35-42e1-a7fc-e904c0d40034
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBowl/textures/fruit_bowl_5_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

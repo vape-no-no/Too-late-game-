@@ -1,0 +1,8 @@
+!Texture
+Id: 2b477226-674a-462d-8228-ec844bc8adbe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastPotatoDish/textures/roast_potato_dish_2_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

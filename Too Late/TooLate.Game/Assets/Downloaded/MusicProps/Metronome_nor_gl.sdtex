@@ -1,0 +1,7 @@
+!Texture
+Id: 64291bd6-b8dc-4c1d-8919-60a194de06d1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/Metronome_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

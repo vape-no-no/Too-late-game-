@@ -1,0 +1,15 @@
+!Model
+Id: 52901f51-86f7-5591-b53e-d4d7072e25b1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/DogBed.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ba40f8b7f332515c904e506e067f993c:
+        Name: DogBedMat
+        MaterialInstance:
+            Material: 042b4910-09ff-5bbd-a7fe-1a5810c7291f:Downloaded/FamilyClutter/DogBedMat
+Modifiers: {}
+~SourceHashes:
+    76e7c26ec98b5346883afa0d7b1e9351~../../../Resources/Downloaded/FamilyClutter/DogBed.obj: bf4f76aa7c33394c9e563c3e8e13c914

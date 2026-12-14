@@ -1,0 +1,7 @@
+!Texture
+Id: 8168d865-a704-553d-9877-d003220114cf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameNickelEMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

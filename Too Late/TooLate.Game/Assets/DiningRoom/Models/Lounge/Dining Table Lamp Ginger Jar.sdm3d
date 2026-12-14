@@ -1,0 +1,23 @@
+!Model
+Id: 97358645-a8db-4893-a033-bbe50828e25c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Ginger_Jar.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    08d89973dff952d0abbf97e3d03121e7:
+        Name: DiningLampCeramicSage
+        MaterialInstance:
+            Material: a7343c1f-f69e-45a1-b52c-3f822ef9c551:DiningRoom/Materials/Dining Lamp Ceramic Sage
+    fed0ef25f590591aabb72ef7caaa7e94:
+        Name: DiningLampFittings
+        MaterialInstance:
+            Material: 91cacd15-6103-42d4-9295-083182845b20:DiningRoom/Materials/Dining Lamp Fittings
+    1361176c2faa545c973db099c01d92c5:
+        Name: DiningLampShadeLinen
+        MaterialInstance:
+            Material: e9396b15-4a0d-4ac4-9afd-385f74043de2:DiningRoom/Materials/Dining Lamp Shade Linen
+Modifiers: {}
+~SourceHashes:
+    1b4c1d9820fa593fbf82bb9bc57f780e~../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Ginger_Jar.obj: 519ed8b437e3bb784e15fb8f76d21b28

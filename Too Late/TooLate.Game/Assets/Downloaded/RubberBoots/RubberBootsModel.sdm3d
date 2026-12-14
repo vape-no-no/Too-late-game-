@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 1d44d853-4390-498a-8599-db5bc8c92711:Downloaded/RubberBoots/rubber_boots_dirty
 Modifiers: {}
+~SourceHashes:
+    6639c7df4c31de1131e0a1e39b37f2d6~../../../Resources/Downloaded/RubberBoots/RubberBoots.obj: 350812b8b380e41f87c874f7330cf39a

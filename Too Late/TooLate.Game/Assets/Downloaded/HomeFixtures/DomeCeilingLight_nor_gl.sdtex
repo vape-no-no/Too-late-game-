@@ -1,0 +1,7 @@
+!Texture
+Id: 87d754ed-8add-57af-98c6-0dff894f610f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/DomeCeilingLight_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

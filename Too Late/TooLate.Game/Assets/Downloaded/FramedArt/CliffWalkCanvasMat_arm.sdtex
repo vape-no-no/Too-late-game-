@@ -1,0 +1,8 @@
+!Texture
+Id: e3372644-3822-5731-b805-0d88a76f7f9d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CliffWalkCanvasMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

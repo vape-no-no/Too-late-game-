@@ -1,0 +1,15 @@
+!Model
+Id: e39a2c8f-957e-45cf-b5b6-99c8bec04341
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BoosterCushions/BoosterCushions.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    be393a615d085a6b881f2667b69af221:
+        Name: throw_pillows_01
+        MaterialInstance:
+            Material: 7f49437e-5268-45b5-b6b1-ec603e0f0bf9:Downloaded/BoosterCushions/throw_pillows_01
+Modifiers: {}
+~SourceHashes:
+    6bdb858a6f5b558daccfc7e898910e6d~../../../Resources/Downloaded/BoosterCushions/BoosterCushions.obj: 09339bfdc65da36d6362a45248d67d69

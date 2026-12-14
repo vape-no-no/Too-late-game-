@@ -1,0 +1,19 @@
+!Model
+Id: 3f511e29-3b47-5db6-898e-8ed6b9607a60
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Opening Header.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fae9e164cb305aed84cb6ff70ab81b04:
+        Name: Ceiling
+        MaterialInstance:
+            Material: e81e4110-a4e5-5c1d-9cd4-b5a3bc83051b:DiningRoom/Materials/Dining Shell Ceiling Plaster
+    455def92e0dd5bfabf025e46ef355429:
+        Name: LoungePaint
+        MaterialInstance:
+            Material: a46a5fcf-7891-5f53-9dda-1c33870364a4:DiningRoom/Materials/Dining Shell Tuscan Wall Paint
+Modifiers: {}
+~SourceHashes:
+    b7254e9f8a2d5cb18e850d725a939da1~../../../../Resources/DiningRoom/Shell/Dining Opening Header.obj: 77f2229f86e51bb9ab97aae66af2d7c9

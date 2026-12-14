@@ -1,0 +1,7 @@
+!Texture
+Id: e8a73e7b-1122-405e-a107-e23166d6d845
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallBookcaseWalnut/textures/wooden_bookshelf_worn_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

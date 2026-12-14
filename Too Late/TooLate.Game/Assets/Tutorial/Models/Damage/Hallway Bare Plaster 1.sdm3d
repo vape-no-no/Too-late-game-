@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
 Modifiers: {}
+~SourceHashes:
+    d040ed6e2e0899c3c74b1c94263c451c~../../../../Resources/Tutorial/Damage/Hallway Bare Plaster 1.obj: 212ebeb863fcbbaa32c838a564100f65

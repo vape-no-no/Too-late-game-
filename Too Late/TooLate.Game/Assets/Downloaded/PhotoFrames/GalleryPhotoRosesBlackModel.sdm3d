@@ -1,0 +1,15 @@
+!Model
+Id: 5c4a758a-3843-520c-9b1e-02fd49642bbb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/GalleryPhotoRosesBlack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    602df7dca5745121a1e5f55c8b73c0f7:
+        Name: GalleryPhotoRosesBlackMat
+        MaterialInstance:
+            Material: 9e5b62e4-f1ee-5996-9233-432c2329a305:Downloaded/PhotoFrames/GalleryPhotoRosesBlackMat
+Modifiers: {}
+~SourceHashes:
+    43143f2fd9dd54199f0d194d3bc0a562~../../../Resources/Downloaded/PhotoFrames/GalleryPhotoRosesBlack.obj: a44d9eb0482c8878d3c51d19b5f6ff37

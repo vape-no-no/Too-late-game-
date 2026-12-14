@@ -1,0 +1,7 @@
+!Texture
+Id: 854cc5eb-ec04-4509-bef2-f2b1e6a165f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_TV_Remote_Top_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

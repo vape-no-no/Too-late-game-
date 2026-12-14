@@ -1,0 +1,15 @@
+!Model
+Id: 5f999239-fe52-58f4-8a0f-6df71ddb76b9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/ArtistHouseOak.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    420d607c22915c67a2514310baafd714:
+        Name: ArtistHouseOakMat
+        MaterialInstance:
+            Material: eede9e5b-8455-5454-bad5-98707bc57fee:Downloaded/FramedArt/ArtistHouseOakMat
+Modifiers: {}
+~SourceHashes:
+    31a70094cb7759b6a2ddda16bfc2ccaa~../../../Resources/Downloaded/FramedArt/ArtistHouseOak.obj: 601435ba52147fd9879f8e86a81ba945

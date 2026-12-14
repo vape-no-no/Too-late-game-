@@ -1,0 +1,15 @@
+!Model
+Id: fae1e98f-3e0e-571b-92aa-75aad2e3bf3a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/TungTungSahurGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e8838d49f9d65d62a6c468f037403246:
+        Name: TungTungSahurGiltMat
+        MaterialInstance:
+            Material: 05c8a5b7-66af-5af0-9489-f231e71882eb:Downloaded/FramedArt/TungTungSahurGiltMat
+Modifiers: {}
+~SourceHashes:
+    a4c89c6015235c8589e731b748639af0~../../../Resources/Downloaded/FramedArt/TungTungSahurGilt.obj: 7bf7515ac46849b979fac883d0cbef87

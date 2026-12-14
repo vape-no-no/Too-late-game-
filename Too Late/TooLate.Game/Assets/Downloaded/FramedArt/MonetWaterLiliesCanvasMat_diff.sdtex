@@ -1,0 +1,7 @@
+!Texture
+Id: 5192531d-49d4-56a7-8d71-2acec863676a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MonetWaterLiliesCanvasMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

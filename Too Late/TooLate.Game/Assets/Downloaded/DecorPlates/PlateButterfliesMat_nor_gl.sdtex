@@ -1,0 +1,7 @@
+!Texture
+Id: 31a670d4-69f1-5a1f-8dca-cfa24c03b0ce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateButterfliesMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

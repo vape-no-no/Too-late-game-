@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
 Modifiers: {}
+~SourceHashes:
+    f1411536ba05d3a7f94c43bbb49b07aa~../../../../Resources/Tutorial/Doors/Hallway Entrance Door.obj: 47eb269b5f9c0a0b58dfad6b50d24751

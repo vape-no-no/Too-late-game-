@@ -1,0 +1,15 @@
+!Model
+Id: a11ca65a-f1e8-4d10-8523-ac04edc488ea
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/Cello.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6d036a3b074d597db5eba24897f2ecf2:
+        Name: Cello
+        MaterialInstance:
+            Material: 3b278bbf-333e-4495-a1f4-769eaa85e9c4:Downloaded/MusicProps/Cello
+Modifiers: {}
+~SourceHashes:
+    74c0c654845e5b4ca81ebb76f22eb26f~../../../Resources/Downloaded/MusicProps/Cello.obj: 4d70d107a0d4a1b64370234637ff9efa

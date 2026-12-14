@@ -1,0 +1,15 @@
+!Model
+Id: 003dd643-7ffc-5a71-924d-1c1c48901263
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/CollageFrameEspressoF.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a185218af39a50c2a1da7e7b2e553694:
+        Name: CollageFrameEspressoFMat
+        MaterialInstance:
+            Material: 28c375ac-6feb-5adf-bfc7-d888a9a07386:Downloaded/PhotoFrames/CollageFrameEspressoFMat
+Modifiers: {}
+~SourceHashes:
+    e3b954462cd45e02b31528b3b7f6245b~../../../Resources/Downloaded/PhotoFrames/CollageFrameEspressoF.obj: 88461cf855e6dce17291953f4baecbe8

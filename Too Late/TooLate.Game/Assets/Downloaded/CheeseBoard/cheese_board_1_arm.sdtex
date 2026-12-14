@@ -1,0 +1,8 @@
+!Texture
+Id: d64783e4-d0b7-49e7-bc59-56a91c0a1a7e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CheeseBoard/textures/cheese_board_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

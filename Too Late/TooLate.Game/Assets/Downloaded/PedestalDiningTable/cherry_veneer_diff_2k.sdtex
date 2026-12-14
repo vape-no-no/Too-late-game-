@@ -1,0 +1,7 @@
+!Texture
+Id: 588f3879-4132-4674-907a-e2024ef4231a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PedestalDiningTable/textures/cherry_veneer_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: 33cedd79-615c-52f4-8650-e9b9e3265e3c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/textures/BronzeCandleSconceDoubleMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

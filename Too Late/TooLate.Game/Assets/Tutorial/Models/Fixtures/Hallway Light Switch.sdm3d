@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: db45f593-8ac9-593d-a4c9-7802ce08dc1c:Tutorial/Materials/Hallway Bakelite
 Modifiers: {}
+~SourceHashes:
+    429cc008fba1e3c7293fcb79c89d9d08~../../../../Resources/Tutorial/Fixtures/Hallway Light Switch.obj: d9d680943d7ed2609bf6ec8eec980986

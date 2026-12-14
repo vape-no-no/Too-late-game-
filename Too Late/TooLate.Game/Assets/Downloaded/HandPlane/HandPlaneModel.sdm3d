@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e83c1226-e5a9-4bf0-adfb-6249ede46fce:Downloaded/HandPlane/hand_plane_no4
 Modifiers: {}
+~SourceHashes:
+    e2c457a785f835deb445841f52197109~../../../Resources/Downloaded/HandPlane/HandPlane.obj: 4dd41d36a394e0878e32e24f37d2d1a2

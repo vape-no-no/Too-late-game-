@@ -3,11 +3,13 @@ Id: 3040c5bb-27ef-53b5-8df0-699f52c3dd92
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Source: !file ../../../Resources/Downloaded/CoveredCabinet/CoveredCabinet.obj
+Skeleton: null
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
 Materials:
     74c200ebea935126a77f0f648f8c778c:
         Name: LinenDustSheet
         MaterialInstance:
             Material: 5df8fb54-4264-59f1-8e96-2349465315c8:Materials/Props/LinenDustSheet
-Skeleton: null
 Modifiers: {}
+~SourceHashes:
+    8a2ba7bf82ba21b5baf5e6a6ca889130~../../../Resources/Downloaded/CoveredCabinet/CoveredCabinet.obj: 93ecb097fe1c31337407594f2bd88c89

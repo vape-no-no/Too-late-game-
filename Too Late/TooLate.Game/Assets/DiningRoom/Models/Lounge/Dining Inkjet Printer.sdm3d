@@ -1,0 +1,23 @@
+!Model
+Id: 01a88a54-f200-4980-9da6-4e7840b405bf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Inkjet_Printer.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3b3c6062fb4e5a5886ade1c1493c659c:
+        Name: DiningInkjetPrinterBody
+        MaterialInstance:
+            Material: 88dafdd6-3ecc-4249-9643-04d58ee05ee3:DiningRoom/Materials/Dining Inkjet Printer Body
+    b36d6492d5cd5529b4ad7a4e2f75cc45:
+        Name: DiningInkjetPrinterFront
+        MaterialInstance:
+            Material: b207aaf4-6091-4970-8e84-b33cd3a2431f:DiningRoom/Materials/Dining Inkjet Printer Front
+    a048526b954c56bfaa234dc193bf232b:
+        Name: DiningPrinterPaper
+        MaterialInstance:
+            Material: 3cc21cf2-bd90-451d-a6e1-6b583eaae239:DiningRoom/Materials/Dining Printer Paper
+Modifiers: {}
+~SourceHashes:
+    0d440849f3e25f488c1b9bca47cf0178~../../../../Resources/DiningRoom/Lounge/Dining_Inkjet_Printer.obj: ca017993ce13b422a5f591c8fbb029ea

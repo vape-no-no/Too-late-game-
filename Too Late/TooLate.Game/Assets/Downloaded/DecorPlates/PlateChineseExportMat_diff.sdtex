@@ -1,0 +1,7 @@
+!Texture
+Id: ef895294-775f-55e8-bd68-018130b34902
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateChineseExportMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

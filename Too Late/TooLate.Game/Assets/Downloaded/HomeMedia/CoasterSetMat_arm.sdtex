@@ -1,0 +1,8 @@
+!Texture
+Id: 44d43928-99fb-5ba0-8b43-104fda3ada39
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/textures/CoasterSetMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,15 @@
+!Model
+Id: a20e79ce-9be4-510d-934d-5da250042dd9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/TvStatic/CrtTelevisionStaticScreen.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    29678c61bb3256309a77471d6160e741:
+        Name: TvStaticScreen
+        MaterialInstance:
+            Material: 8827c2ec-3362-59fe-bd81-242d3b492470:TvStatic/Materials/TvStaticScreen
+Modifiers: {}
+~SourceHashes:
+    a3916e0a49095237b1e2d6644e4d9210~../../../Resources/TvStatic/CrtTelevisionStaticScreen.obj: 7e76075c917086434473bbc478bdc419

@@ -1,0 +1,15 @@
+!Model
+Id: 487d525c-27ce-475a-a7cb-ba36def85346
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChesterLoveseat/ChesterLoveseat.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    eb936a7942e156b0a18d8a433ac55d12:
+        Name: sofa_02
+        MaterialInstance:
+            Material: 3b32abd5-bbed-460f-b687-8a02a415faa3:Downloaded/ChesterLoveseat/sofa_02
+Modifiers: {}
+~SourceHashes:
+    294504e8ff725c8783b4dd711e28c0c1~../../../Resources/Downloaded/ChesterLoveseat/ChesterLoveseat.obj: 83694e108eb2fa593e83d5de28ec0aaa

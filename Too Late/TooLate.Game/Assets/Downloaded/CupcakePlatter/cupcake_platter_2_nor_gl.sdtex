@@ -1,0 +1,7 @@
+!Texture
+Id: 96833610-3051-4095-9390-a3b598d57604
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CupcakePlatter/textures/cupcake_platter_2_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 500e9bbe-04e6-410f-a7dd-a7372be4cbb0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/kids_cup_2_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 990f2c4c-780a-4827-aa94-162ebf897cd0:Downloaded/ToolChest/metal_tool_chest
 Modifiers: {}
+~SourceHashes:
+    b8dff4ace45615a1c804a74b2426a0cc~../../../Resources/Downloaded/ToolChest/ToolChest.obj: 183a751cb86bd8b4975e21251fc9a647

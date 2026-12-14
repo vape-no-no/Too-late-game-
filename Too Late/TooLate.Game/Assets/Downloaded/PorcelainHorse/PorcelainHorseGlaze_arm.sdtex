@@ -1,0 +1,8 @@
+!Texture
+Id: f199bd6b-3516-5489-be60-dc4798204c00
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PorcelainHorse/textures/PorcelainHorseGlaze_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

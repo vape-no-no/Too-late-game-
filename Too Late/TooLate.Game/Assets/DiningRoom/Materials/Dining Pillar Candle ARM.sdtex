@@ -1,0 +1,8 @@
+!Texture
+Id: 047aaa53-4b1e-4d25-8ab1-036ad0992cb1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/pillar_candle_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

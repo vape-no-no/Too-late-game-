@@ -1,0 +1,15 @@
+!Model
+Id: 3b81ae35-5ee5-58d0-bac7-07979d9c4053
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/GiftBow.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fb90aaa53ee4505c96bfc6552fd84ae9:
+        Name: GiftBowMat
+        MaterialInstance:
+            Material: 53b8002a-5aae-5841-be34-4179198bbda3:Downloaded/FamilyClutter/GiftBowMat
+Modifiers: {}
+~SourceHashes:
+    1e0a2eee19df5e6f858723b09c503588~../../../Resources/Downloaded/FamilyClutter/GiftBow.obj: a558278d47dbe81ee3541e9f2dcb9437

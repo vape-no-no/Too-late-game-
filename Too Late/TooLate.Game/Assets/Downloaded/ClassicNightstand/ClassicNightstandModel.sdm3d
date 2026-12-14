@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 2a990725-2dea-496d-9661-f0bc3a7e4422:Downloaded/ClassicNightstand/ClassicNightstand_01
 Modifiers: {}
+~SourceHashes:
+    c1e42a81849c4a312c704d89cba46bde~../../../Resources/Downloaded/ClassicNightstand/ClassicNightstand.obj: 8dec37a72fe35e1aa5a2d5dbbde99282

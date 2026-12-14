@@ -1,0 +1,15 @@
+!Model
+Id: 7395349f-6a8f-5377-8924-c7d0496fe97a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/DecorBowlSage.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    01019b8a8c2551ae8cbb12b357a947d8:
+        Name: DecorBowlSageMat
+        MaterialInstance:
+            Material: 07779382-041a-5231-ae52-37812cd35f20:Downloaded/DecorBowls/DecorBowlSageMat
+Modifiers: {}
+~SourceHashes:
+    285cd7ae3099569e88b9a56ff485fd10~../../../Resources/Downloaded/DecorBowls/DecorBowlSage.obj: 6a4e7b0a727eec13d803ab2b19e9cd2f

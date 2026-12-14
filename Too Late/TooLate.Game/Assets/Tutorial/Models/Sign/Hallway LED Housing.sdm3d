@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 76813994-e5ae-5b21-9977-65b17acf1d80:Tutorial/Materials/Hallway LED Screw
 Modifiers: {}
+~SourceHashes:
+    ed47366e757afbb5a8bbb91231ad66b2~../../../../Resources/Tutorial/Sign/Hallway LED Housing.obj: 45df310203da01e4bd62f5ba6fb2e76b

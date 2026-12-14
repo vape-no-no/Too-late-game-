@@ -1,0 +1,7 @@
+!Texture
+Id: fb8884cc-004a-5e57-807f-abb0ab32523b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/SmokeDetector_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

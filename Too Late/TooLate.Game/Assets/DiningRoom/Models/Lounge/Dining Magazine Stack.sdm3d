@@ -1,0 +1,19 @@
+!Model
+Id: 56518ee9-a7c9-4197-b1ab-50850a6445a0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Magazine_Stack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    157ef42879495df4bf92400f8174cce7:
+        Name: DiningMagazinePages
+        MaterialInstance:
+            Material: b701857c-6d43-463b-8ed6-dd34c5f7dc1c:DiningRoom/Materials/Dining Magazine Pages
+    a72da1509b235b8499f0c55dc121446b:
+        Name: DiningMagazineCovers
+        MaterialInstance:
+            Material: 4a22c766-5f61-422c-addd-eb3de63c688e:DiningRoom/Materials/Dining Magazine Covers
+Modifiers: {}
+~SourceHashes:
+    1d00d7f1da375de7bf3bf4254317ab8b~../../../../Resources/DiningRoom/Lounge/Dining_Magazine_Stack.obj: 060ec742a2d3b4b8ad0f9f4c5570157a

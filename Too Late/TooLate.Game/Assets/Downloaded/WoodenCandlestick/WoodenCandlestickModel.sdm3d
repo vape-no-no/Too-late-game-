@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 0aa1d37a-6ce5-4df1-875f-5a3344f8e232:Downloaded/WoodenCandlestick/wooden_candlestick
 Modifiers: {}
+~SourceHashes:
+    d382ee441ee2037f62bc9dce0abcc154~../../../Resources/Downloaded/WoodenCandlestick/WoodenCandlestickModel.obj: 48439851d9c1ead61b056377209015b5

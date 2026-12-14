@@ -1,0 +1,7 @@
+!Texture
+Id: 64c5d575-a311-526b-9677-fec37ba95053
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/OvalPortraitGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

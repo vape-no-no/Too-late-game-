@@ -1,0 +1,7 @@
+!Texture
+Id: 264d041a-77a7-5c9b-882e-20a31e6cefb2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/InnessCatskillGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

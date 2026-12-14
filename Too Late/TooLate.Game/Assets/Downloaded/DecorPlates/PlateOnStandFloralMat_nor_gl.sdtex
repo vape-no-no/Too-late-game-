@@ -1,0 +1,7 @@
+!Texture
+Id: 31a950c0-c7e1-5cfe-b325-fc55820a3a16
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateOnStandFloralMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

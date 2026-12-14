@@ -1,0 +1,8 @@
+!Texture
+Id: cb15d9c5-6da5-4c4a-a421-218965f48633
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/AroidPotPot_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

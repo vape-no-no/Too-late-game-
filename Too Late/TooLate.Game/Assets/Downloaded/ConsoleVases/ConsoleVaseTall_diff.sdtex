@@ -1,0 +1,7 @@
+!Texture
+Id: f17fb44f-0bf9-5147-a344-553489aadb08
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/textures/ConsoleVaseTall_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

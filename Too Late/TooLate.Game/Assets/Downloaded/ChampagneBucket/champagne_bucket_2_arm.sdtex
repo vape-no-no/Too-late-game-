@@ -1,0 +1,8 @@
+!Texture
+Id: 04d00a0f-21c4-4ea7-9ed1-30f0f45c4285
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChampagneBucket/textures/champagne_bucket_2_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 0d6a53ef-8e05-49e6-a153-fc8b87fdf673:Downloaded/BenchVice/bench_vice_01
 Modifiers: {}
+~SourceHashes:
+    8a5820a77ad4dc71e871beaa7dfbd3ce~../../../Resources/Downloaded/BenchVice/BenchVice.obj: 396758859dc14f85901006270139cce6

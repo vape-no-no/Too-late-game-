@@ -1,0 +1,15 @@
+!Model
+Id: a5a9fa51-6f28-4c61-8c83-ed25a4eeca5f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Music/Dining Music Book Stack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f12e8eb06a76550ea9e9f927be1f00c8:
+        Name: Dining Sheet Music
+        MaterialInstance:
+            Material: 116ebe29-1682-4388-be7c-c660f4b621dd:DiningRoom/Materials/Dining Sheet Music
+Modifiers: {}
+~SourceHashes:
+    155d82188e865f11b5f66d362d20ed8e~../../../../Resources/DiningRoom/Music/Dining Music Book Stack.obj: b790765b5715ac3cd084a65aaa1268b4

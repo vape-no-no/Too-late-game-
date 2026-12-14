@@ -1,0 +1,7 @@
+!Texture
+Id: 05a08d8b-315c-4728-8a0c-93ea7b4a2c11
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GameConsole/textures/gaming_console_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

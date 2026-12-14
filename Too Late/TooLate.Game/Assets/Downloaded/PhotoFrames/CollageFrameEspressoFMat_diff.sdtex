@@ -1,0 +1,7 @@
+!Texture
+Id: 5b5c6f34-5226-5ce3-824a-17e450036a83
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameEspressoFMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

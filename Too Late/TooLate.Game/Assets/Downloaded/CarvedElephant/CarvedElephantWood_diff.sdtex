@@ -1,0 +1,7 @@
+!Texture
+Id: f5eec8d4-e5dc-5e4b-96f3-ca30358b8bff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedElephant/textures/CarvedElephantWood_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

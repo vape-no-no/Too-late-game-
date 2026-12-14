@@ -1,0 +1,15 @@
+!Model
+Id: 685591f2-ef04-487a-8e2f-b8b0c0d764e2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundPedestalTable/RoundPedestalTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    67b68247261251ff808c170697c2e79e:
+        Name: round_wooden_table_01
+        MaterialInstance:
+            Material: 391d5f84-8ee5-4c0e-981a-c526763ee2fd:Downloaded/RoundPedestalTable/round_wooden_table_01
+Modifiers: {}
+~SourceHashes:
+    1ad27ce77aac572bb820d0009370eb88~../../../Resources/Downloaded/RoundPedestalTable/RoundPedestalTable.obj: 7662459ee8e86ab99076b2b909df8977

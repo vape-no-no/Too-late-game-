@@ -1,0 +1,23 @@
+!Model
+Id: 432f47ed-2486-4941-8c23-b9e6a54cad86
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedHam/ServedHamModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    863cebb339cb506cb1214ce52dc21527:
+        Name: ServedHamMat1
+        MaterialInstance:
+            Material: eb9c88e4-d467-4d60-af1f-aa8464bca488:Downloaded/ServedHam/ServedHamMat1
+    b66b54b61e2d56d080367326d0c29253:
+        Name: ServedHamMat2
+        MaterialInstance:
+            Material: 47f5ba0b-35af-4774-b4fb-05e71622aada:Downloaded/ServedHam/ServedHamMat2
+    699fc257249152dea8989d395c73066e:
+        Name: ServedHamMat3
+        MaterialInstance:
+            Material: a90fdc04-018d-4098-9137-fe258027241a:Downloaded/ServedHam/ServedHamMat3
+Modifiers: {}
+~SourceHashes:
+    4aa54c7c7d32544db67a467283bcfcd1~../../../Resources/Downloaded/ServedHam/ServedHamModel.obj: 8f94b8798d20d1450a2c408fb5f1c9d4

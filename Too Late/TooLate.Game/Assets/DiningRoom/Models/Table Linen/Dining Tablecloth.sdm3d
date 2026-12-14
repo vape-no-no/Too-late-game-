@@ -1,0 +1,15 @@
+!Model
+Id: 2b11d5bd-8186-4261-91f0-b20173fb4363
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Table Linen/Dining Tablecloth.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9db01dff267952fba45b040847e87d15:
+        Name: Tablecloth
+        MaterialInstance:
+            Material: 0bcccfcc-c44f-4217-bed4-3956e820ff22:DiningRoom/Materials/Dining Tablecloth
+Modifiers: {}
+~SourceHashes:
+    01e5061881605ee394f91b01e995ef44~../../../../Resources/DiningRoom/Table Linen/Dining Tablecloth.obj: f956e59e5934eafb1c93fdd952ddb243

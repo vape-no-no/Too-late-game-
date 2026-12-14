@@ -1,0 +1,7 @@
+!Texture
+Id: 3c177fdd-9e74-4800-a4fc-d0d7a8056ee9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedMixed/textures/served_mixed_4_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

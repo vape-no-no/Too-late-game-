@@ -1,0 +1,8 @@
+!Texture
+Id: 3df71dd0-e8b6-5d53-913b-6757823b9396
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Herringbone ARM.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

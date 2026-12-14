@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c1e120b7-8896-4644-ba91-d7907a6fe3cc:Downloaded/CementBag/cement_bag
 Modifiers: {}
+~SourceHashes:
+    b9306ee24c00eb807968623dbd2afc11~../../../Resources/Downloaded/CementBag/CementBag.obj: ec8658532690dc5b3c3ab77102e59208

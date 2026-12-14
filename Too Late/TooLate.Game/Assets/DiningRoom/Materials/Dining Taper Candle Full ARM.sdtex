@@ -1,0 +1,8 @@
+!Texture
+Id: 91ee8360-0922-4509-b80e-b5c37d046e5b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/taper_candle_full_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

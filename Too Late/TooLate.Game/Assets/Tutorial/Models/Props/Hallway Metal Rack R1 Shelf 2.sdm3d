@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
 Modifiers: {}
+~SourceHashes:
+    c75c00a2f62bbac0039f4effa34ca89c~../../../../Resources/Tutorial/Props/Hallway Metal Rack R1 Shelf 2.obj: 43b4e6e9213a44b2236d6a5bbe3fb63a

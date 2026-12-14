@@ -1,0 +1,7 @@
+!Texture
+Id: 0a51b34d-83cc-5390-8bea-1b7d013c11ca
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ColeNewEnglandCherryMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

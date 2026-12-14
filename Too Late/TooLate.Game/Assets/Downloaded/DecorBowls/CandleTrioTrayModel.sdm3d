@@ -1,0 +1,15 @@
+!Model
+Id: 4c58aab5-08fe-54a7-a88c-54b82e14a172
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/CandleTrioTray.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    131e552f9064501eab6994a63b7ad066:
+        Name: CandleTrioTrayMat
+        MaterialInstance:
+            Material: bc209787-855e-5513-9c21-d7fdc0b68ade:Downloaded/DecorBowls/CandleTrioTrayMat
+Modifiers: {}
+~SourceHashes:
+    28bd6621d48750888a8affba9d9687ee~../../../Resources/Downloaded/DecorBowls/CandleTrioTray.obj: ae0ab78ae98a46c5ae65dcb4c9c3b6d7

@@ -1,0 +1,8 @@
+!Texture
+Id: 9d20d026-6f37-4626-ad51-ac40b65f18db
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedConsole/textures/ClassicConsole_01_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

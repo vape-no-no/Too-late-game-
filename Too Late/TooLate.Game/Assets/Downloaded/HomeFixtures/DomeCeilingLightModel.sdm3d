@@ -1,0 +1,15 @@
+!Model
+Id: 0b28b957-7b19-5dc6-8383-a67a34f0e775
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/DomeCeilingLight.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b60c3bc7e4535359b2c1cce63232e4ec:
+        Name: DomeCeilingLight
+        MaterialInstance:
+            Material: e8ff256e-9b43-52d8-af11-88ab36cc252a:Downloaded/HomeFixtures/DomeCeilingLight
+Modifiers: {}
+~SourceHashes:
+    fa9ead494ada59caa0084a92e6904c3c~../../../Resources/Downloaded/HomeFixtures/DomeCeilingLight.obj: 79e38b8859bf08036e16c817fbec0934

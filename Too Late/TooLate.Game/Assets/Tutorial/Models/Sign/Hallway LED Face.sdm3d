@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 80e1eb5d-4563-548e-a6b3-19128e7d35fa:Tutorial/Materials/Hallway LED Face
 Modifiers: {}
+~SourceHashes:
+    4096ee8d3a020e32879d20d1d3ea24b3~../../../../Resources/Tutorial/Sign/Hallway LED Face.obj: 548f2992bbdf98ebd99e0500e80c94db

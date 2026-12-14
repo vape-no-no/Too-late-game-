@@ -1,0 +1,8 @@
+!Texture
+Id: 5768c0e9-d223-504b-b3e1-e5af5e9f3311
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/textures/ChessBoardInlay_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

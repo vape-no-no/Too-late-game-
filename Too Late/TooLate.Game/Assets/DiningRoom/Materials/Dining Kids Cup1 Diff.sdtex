@@ -1,0 +1,7 @@
+!Texture
+Id: f9d6e59d-47ef-4f9d-946b-b611a7e6d858
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/kids_cup_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

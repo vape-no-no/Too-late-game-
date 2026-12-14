@@ -1,0 +1,7 @@
+!Texture
+Id: 351734ff-701e-5463-9174-405a644c4d9c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/NewspaperMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

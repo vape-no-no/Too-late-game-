@@ -1,0 +1,8 @@
+!Texture
+Id: 41f3210d-dc1d-4a03-8484-2b045c4b95b4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassCandelabra/textures/brass_candleholders_02_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

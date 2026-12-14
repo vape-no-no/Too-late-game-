@@ -1,0 +1,8 @@
+!Texture
+Id: 5e1dcb8c-180e-51ae-b9b3-966eb0e0390c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/InnessCatskillGiltMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

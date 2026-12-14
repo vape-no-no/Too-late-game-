@@ -1,0 +1,15 @@
+!Model
+Id: b0302106-680c-5ac6-916f-30973b16e15f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/KidsSneakers/KidsSneakers.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7dfece097a5b5eda9b88574fa3b3f7bd:
+        Name: SneakersCanvas
+        MaterialInstance:
+            Material: 10f2bc64-e1dc-5beb-a959-aac2a3e98089:Downloaded/KidsSneakers/SneakersCanvas
+Modifiers: {}
+~SourceHashes:
+    92c4d97874ee57259fd3dc4071202b21~../../../Resources/Downloaded/KidsSneakers/KidsSneakers.obj: 6d1da344fd9f78d9b6de21c431b12efa

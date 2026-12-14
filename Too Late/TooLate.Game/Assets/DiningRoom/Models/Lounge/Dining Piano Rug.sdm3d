@@ -1,0 +1,15 @@
+!Model
+Id: 6ca9642e-aa8c-4937-882b-a31a0e953595
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Piano_Rug.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ddb39bd6faa052ffa20c139ca7b39491:
+        Name: DiningPianoRugPile
+        MaterialInstance:
+            Material: e6a3a11d-2125-4748-bf50-6c2bb80fab1f:DiningRoom/Materials/Dining Piano Rug Pile
+Modifiers: {}
+~SourceHashes:
+    9574b74704bb5a9ba325cb2f6d00a7e8~../../../../Resources/DiningRoom/Lounge/Dining_Piano_Rug.obj: 4be6f7c269b9fd7865fb104e172b5dd9

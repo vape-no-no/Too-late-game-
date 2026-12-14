@@ -1,0 +1,15 @@
+!Model
+Id: c05b5ca8-7130-5863-a4b6-14874a6c33ba
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Lounge Crown Molding Front.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    afd7e1db47955a0f92c329aeed58b1c9:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    21497fcf77a256a2882accaafc680db8~../../../../Resources/DiningRoom/Shell/Dining Lounge Crown Molding Front.obj: b6dea7308ccfa7dbf85fbbc20ab00097

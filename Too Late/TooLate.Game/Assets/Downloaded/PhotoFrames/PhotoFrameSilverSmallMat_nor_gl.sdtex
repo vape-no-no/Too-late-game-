@@ -1,0 +1,7 @@
+!Texture
+Id: 02fdde99-5468-5233-849e-8543827985eb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameSilverSmallMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

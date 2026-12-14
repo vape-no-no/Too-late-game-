@@ -1,0 +1,15 @@
+!Model
+Id: f0e5fd75-44ab-5fdd-b75b-c34b8f40487b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/CaillebotteRainyDayGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    79da64f4464550f5ad4c16fe9626ddb9:
+        Name: CaillebotteRainyDayGiltMat
+        MaterialInstance:
+            Material: 862c7500-e4f7-5f0f-b625-2896d49e3c46:Downloaded/FramedArt/CaillebotteRainyDayGiltMat
+Modifiers: {}
+~SourceHashes:
+    01f26f2887745332a988fd5f7e7f0891~../../../Resources/Downloaded/FramedArt/CaillebotteRainyDayGilt.obj: 284ad567fc3d0af46f20b9ce860ea37f

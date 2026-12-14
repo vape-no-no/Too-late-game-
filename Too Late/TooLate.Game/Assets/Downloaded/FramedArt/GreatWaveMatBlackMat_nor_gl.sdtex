@@ -1,0 +1,7 @@
+!Texture
+Id: 6661e6de-235d-53c3-ae4c-e5fc00d7ed1d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GreatWaveMatBlackMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: f5303351-9a17-4697-a7aa-a322b527fd12:Downloaded/OilCan/small_oil_can_01
 Modifiers: {}
+~SourceHashes:
+    00897d61948cf187fabe2759b615ce57~../../../Resources/Downloaded/OilCan/OilCan.obj: db80b1ebd54d56f7ca686eb12b73a324

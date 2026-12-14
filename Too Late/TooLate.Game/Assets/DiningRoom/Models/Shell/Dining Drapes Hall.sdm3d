@@ -1,0 +1,19 @@
+!Model
+Id: 343fde89-5445-5919-9672-9ee8399ef1de
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Drapes Hall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    35c840f60eee57deb69d175ddf01f6df:
+        Name: DrapeGold
+        MaterialInstance:
+            Material: 2b08fc6f-310e-5cf8-b90a-a45a06747e61:DiningRoom/Materials/Dining Shell Gold Drape
+    d7b6488185c15e509dcd13f57775e65b:
+        Name: Bronze
+        MaterialInstance:
+            Material: 25bfeebf-060c-57d1-b451-13a7e7ca543b:DiningRoom/Materials/Dining Shell Oil Rubbed Bronze
+Modifiers: {}
+~SourceHashes:
+    264e863582055caea792034fffb02199~../../../../Resources/DiningRoom/Shell/Dining Drapes Hall.obj: 6908550c5b549b091784596d5b549b23

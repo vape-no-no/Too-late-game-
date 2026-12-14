@@ -1,0 +1,7 @@
+!Texture
+Id: 0b50e861-3e9e-5a37-98e1-7c1e103d1f98
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowShelfBCovers_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

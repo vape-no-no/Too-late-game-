@@ -1,0 +1,15 @@
+!Model
+Id: 23416a40-be82-49be-815f-81712e081076
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/Orchid.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bc7e279a22f858b3af770b8fe8ecfa75:
+        Name: Orchid
+        MaterialInstance:
+            Material: 4bd01621-83ae-4eba-b009-5f1497a0584f:Downloaded/HallPlants/Orchid
+Modifiers: {}
+~SourceHashes:
+    b908eaf8a9e950d79fb06b6dafc540eb~../../../Resources/Downloaded/HallPlants/Orchid.obj: 0aa6e20a849b1055a46777cced1a4db9

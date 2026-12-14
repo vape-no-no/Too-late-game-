@@ -1,0 +1,15 @@
+!Model
+Id: fe97de8f-f91f-5129-b348-7649ce223172
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/MonetApplesCherry.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a165c357385a50fb826a94d0745508d3:
+        Name: MonetApplesCherryMat
+        MaterialInstance:
+            Material: f047b266-b08b-547d-a9ca-c187d30f3e0a:Downloaded/FramedArt/MonetApplesCherryMat
+Modifiers: {}
+~SourceHashes:
+    3d89f4abbd4e5abb9b6c19ba6046f272~../../../Resources/Downloaded/FramedArt/MonetApplesCherry.obj: d6dcee8aac1a0c448568fb6c465b7602

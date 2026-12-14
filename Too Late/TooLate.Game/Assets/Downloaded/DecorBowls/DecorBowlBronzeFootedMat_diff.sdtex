@@ -1,0 +1,7 @@
+!Texture
+Id: 9c402783-1f96-5625-a720-9063ea6a762a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlBronzeFootedMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

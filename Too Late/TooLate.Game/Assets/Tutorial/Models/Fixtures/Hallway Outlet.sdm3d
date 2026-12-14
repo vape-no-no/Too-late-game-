@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
 Modifiers: {}
+~SourceHashes:
+    3a3edd5a81f76e178e7a2fcb953eba77~../../../../Resources/Tutorial/Fixtures/Hallway Outlet.obj: 37321b38a13ac14155763c2071882242

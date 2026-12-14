@@ -1,0 +1,15 @@
+!Model
+Id: 64af5e3c-1ae7-4858-914a-72112f14a1b2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Mouse.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    eea5c980602250a1bc8a9c2f14ec6a68:
+        Name: DiningMouseBody
+        MaterialInstance:
+            Material: b7995a8a-9436-4e1b-9f99-280cfd945bc6:DiningRoom/Materials/Dining Mouse Body
+Modifiers: {}
+~SourceHashes:
+    ee0dc821f8d85245a544e5d1799c2ced~../../../../Resources/DiningRoom/Lounge/Dining_Mouse.obj: d75fb014a47948ddfa318f4dca546995

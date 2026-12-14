@@ -1,0 +1,15 @@
+!Model
+Id: 501107fb-3fd9-5dee-88eb-bbcde86a7be7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateOnStandTalavera.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0fdefea30b1352f1a418f257c8caf8dd:
+        Name: PlateOnStandTalaveraMat
+        MaterialInstance:
+            Material: fb5a8bd3-f78d-547b-82f6-a36b3e24f779:Downloaded/DecorPlates/PlateOnStandTalaveraMat
+Modifiers: {}
+~SourceHashes:
+    9c660dcac64c55ebaf9603f63404d166~../../../Resources/Downloaded/DecorPlates/PlateOnStandTalavera.obj: adee43f66e50f8e65db03662dac1f559

@@ -1,0 +1,7 @@
+!Texture
+Id: 93d3df67-25a7-5d40-bfb3-5b0cfc679187
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/textures/BronzeVaseTall_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

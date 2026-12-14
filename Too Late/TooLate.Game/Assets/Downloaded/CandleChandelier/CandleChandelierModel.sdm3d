@@ -1,0 +1,15 @@
+!Model
+Id: 4da62762-9d5a-4e16-a983-b3d21f559da1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CandleChandelier/CandleChandelier.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cdb4e8033116565699530fb5d6d8faeb:
+        Name: Chandelier_03
+        MaterialInstance:
+            Material: a139abf8-e6c5-43de-9383-72daa2b71110:Downloaded/CandleChandelier/Chandelier_03
+Modifiers: {}
+~SourceHashes:
+    5fb9c0f24276562a8e84b543c4cd73ee~../../../Resources/Downloaded/CandleChandelier/CandleChandelier.obj: 92182053860c5a705bd78bc4de073637

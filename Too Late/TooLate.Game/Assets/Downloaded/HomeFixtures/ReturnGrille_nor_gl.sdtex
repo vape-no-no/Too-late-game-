@@ -1,0 +1,7 @@
+!Texture
+Id: 02bc3ddc-4947-5bee-8168-ced93ade1335
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/ReturnGrille_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

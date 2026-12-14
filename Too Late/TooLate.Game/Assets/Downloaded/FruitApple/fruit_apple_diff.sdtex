@@ -1,0 +1,7 @@
+!Texture
+Id: 7c970e9d-13f6-4a7f-8d3d-f8e72486a027
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitApple/textures/fruit_apple_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

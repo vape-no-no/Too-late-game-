@@ -1,0 +1,10 @@
+!Texture
+Id: afbea5e4-27f0-43cd-9e63-4f3a902bf3d9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/LevelSelect/LevelCard02.png
+IsCompressed: false
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+GenerateMipmaps: true
+IsStreamable: false

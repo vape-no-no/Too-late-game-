@@ -1,0 +1,15 @@
+!Model
+Id: 374e76d0-f07b-433f-afd3-292cefbf9662
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/Succulent.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1092b11599525f5c864c3ad090192de6:
+        Name: Succulent
+        MaterialInstance:
+            Material: 04c1da63-4047-4b48-a17d-c25cc66f3e2b:Downloaded/HallPlants/Succulent
+Modifiers: {}
+~SourceHashes:
+    6805da3314375a259791a1c978816e10~../../../Resources/Downloaded/HallPlants/Succulent.obj: 317dddf5369b3921206495a147f72e28

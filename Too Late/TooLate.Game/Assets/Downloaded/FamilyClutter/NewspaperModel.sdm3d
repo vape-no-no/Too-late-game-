@@ -1,0 +1,15 @@
+!Model
+Id: 42de2383-6e73-521a-b11e-450fa5f2e951
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/Newspaper.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c048452a71d2512b86605d4c6add825a:
+        Name: NewspaperMat
+        MaterialInstance:
+            Material: cc5c3d3e-3b5c-506e-b0ba-f194b7f148cb:Downloaded/FamilyClutter/NewspaperMat
+Modifiers: {}
+~SourceHashes:
+    f35858dceba75e55ab7e29af6317a89a~../../../Resources/Downloaded/FamilyClutter/Newspaper.obj: fa2636c5f800e4f06e6440903ae887fc

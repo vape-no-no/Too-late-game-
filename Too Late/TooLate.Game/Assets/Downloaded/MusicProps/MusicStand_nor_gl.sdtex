@@ -1,0 +1,7 @@
+!Texture
+Id: fa893843-fa12-4065-9b78-fc92e737afa9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/MusicStand_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

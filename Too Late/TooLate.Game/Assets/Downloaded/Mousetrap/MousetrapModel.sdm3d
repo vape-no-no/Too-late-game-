@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 7d4929ea-d67f-47fb-be8c-4e6b6564df37:Downloaded/Mousetrap/mousetrap
 Modifiers: {}
+~SourceHashes:
+    dff61192ea5515e6ffdad21b9e6d5390~../../../Resources/Downloaded/Mousetrap/MousetrapModel.obj: abeb64945ab387d518eb92f4ac47985b

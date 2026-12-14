@@ -1,0 +1,7 @@
+!Texture
+Id: 950d7094-f74a-58a9-9e8c-e683985fed98
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloatingShelves/textures/FloatingShelf90Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

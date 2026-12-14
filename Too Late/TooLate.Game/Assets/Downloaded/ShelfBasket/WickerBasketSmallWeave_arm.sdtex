@@ -1,0 +1,8 @@
+!Texture
+Id: 551a918a-e8ad-53be-b19c-89a774308324
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ShelfBasket/textures/WickerBasketSmallWeave_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

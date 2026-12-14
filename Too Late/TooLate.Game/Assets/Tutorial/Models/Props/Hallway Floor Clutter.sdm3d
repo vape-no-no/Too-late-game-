@@ -23,3 +23,5 @@ Materials:
         MaterialInstance:
             Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
 Modifiers: {}
+~SourceHashes:
+    acbabdd81cc9311665f95fea9af0bc1b~../../../../Resources/Tutorial/Props/Hallway Floor Clutter.obj: a013a8d0643197dc45ba191ada37469d

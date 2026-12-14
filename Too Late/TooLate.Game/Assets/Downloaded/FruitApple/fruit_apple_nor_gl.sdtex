@@ -1,0 +1,7 @@
+!Texture
+Id: 8941d542-00c4-4f62-a9cb-daa08cf6a118
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitApple/textures/fruit_apple_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

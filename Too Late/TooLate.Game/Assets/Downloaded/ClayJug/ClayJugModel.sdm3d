@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e9a32540-54d3-4781-947a-af7b71a48edc:Downloaded/ClayJug/jug_01
 Modifiers: {}
+~SourceHashes:
+    690e695d63ab490e45473610e6fe78c2~../../../Resources/Downloaded/ClayJug/ClayJugModel.obj: eeacd2bd9e1f5bead4f938641ec46143

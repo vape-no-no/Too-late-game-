@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 17efd41e-eb02-4a2e-b7b7-aa07ceff3f1e:Downloaded/LadderbackChair/painted_wooden_chair_02
 Modifiers: {}
+~SourceHashes:
+    cca9aa13bcffed030146e4dcfe01747c~../../../Resources/Downloaded/LadderbackChair/LadderbackChair.obj: 604ddc6c8c7a3cb3a43a3bd9e094bcf4

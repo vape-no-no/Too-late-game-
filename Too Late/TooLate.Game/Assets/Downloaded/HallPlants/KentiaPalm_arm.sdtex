@@ -1,0 +1,8 @@
+!Texture
+Id: 3b172ff9-9119-447b-88a2-28be38f9e3db
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/KentiaPalm_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

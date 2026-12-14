@@ -1,0 +1,8 @@
+!Texture
+Id: fc001672-1e12-4fe0-b34d-b62960cf19e3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/AroidPotLeaves_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

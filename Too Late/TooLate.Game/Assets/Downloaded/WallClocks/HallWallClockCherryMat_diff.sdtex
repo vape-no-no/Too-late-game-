@@ -1,0 +1,7 @@
+!Texture
+Id: ee87d50f-60b2-55fc-9365-5928d2356feb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/HallWallClockCherryMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,9 @@
+newmtl DiningMiniHifiBody
+Kd 0.8 0.8 0.8
+
+newmtl DiningMiniHifiFront
+Kd 0.8 0.8 0.8
+
+newmtl DiningMiniHifiSpeakerFront
+Kd 0.8 0.8 0.8
+

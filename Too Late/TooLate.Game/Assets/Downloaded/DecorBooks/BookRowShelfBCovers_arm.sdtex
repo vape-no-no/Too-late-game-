@@ -1,0 +1,8 @@
+!Texture
+Id: 306329f1-3ad3-5b81-92b6-5d9485ab8a7d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowShelfBCovers_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

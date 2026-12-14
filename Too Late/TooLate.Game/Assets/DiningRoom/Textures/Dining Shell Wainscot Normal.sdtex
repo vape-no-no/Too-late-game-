@@ -1,0 +1,7 @@
+!Texture
+Id: 72dfa9f1-7244-55bf-9633-722be1151440
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Wainscot Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: a1b4688e-c72f-5994-95d6-8cbe945c59ec
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlBronzeFootedMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

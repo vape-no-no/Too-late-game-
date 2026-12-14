@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
 Modifiers: {}
+~SourceHashes:
+    3c411626957e4e4ce2264e92513bb7ee~../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 4.obj: 310fbcc9133e03843f949390b5f5786f

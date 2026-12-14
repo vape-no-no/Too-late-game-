@@ -1,0 +1,8 @@
+!Texture
+Id: bb9da601-9079-4583-a64d-c451c2120e8a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedChicken/textures/served_chicken_3_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

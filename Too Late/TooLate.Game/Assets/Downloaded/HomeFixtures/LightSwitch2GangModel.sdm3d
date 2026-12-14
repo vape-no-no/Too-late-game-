@@ -1,0 +1,15 @@
+!Model
+Id: 9b76bf24-7055-56bc-a4fd-2b9b82737201
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/LightSwitch2Gang.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d782b370d86550b688bcc5030dc2ea24:
+        Name: LightSwitch2Gang
+        MaterialInstance:
+            Material: b60f55ae-ef44-5c1a-83d6-aea9ac860eb1:Downloaded/HomeFixtures/LightSwitch2Gang
+Modifiers: {}
+~SourceHashes:
+    f2400f8700905b1c98387662d6071826~../../../Resources/Downloaded/HomeFixtures/LightSwitch2Gang.obj: 4c21a0e2a0d53fe3dd2da44928ad3784

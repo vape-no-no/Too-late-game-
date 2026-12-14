@@ -1,0 +1,7 @@
+!Texture
+Id: bbc4f2a9-6028-5bd1-b69a-d12f22eb8e63
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ComoleraGrapesBronzeMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

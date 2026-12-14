@@ -52,6 +52,9 @@ public class GameAudio : SyncScript
     /// <summary>Set by <see cref="GameManager"/> every frame: true in the pause and mod menus. Gameplay sounds are silent then.</summary>
     public static bool Paused { get; set; }
 
+    /// <summary>Where the listener (the camera) is, for 3D sounds that fade out by distance; null before the game runs.</summary>
+    public static Vector3? ListenerPosition => current?.Entity.Transform.WorldMatrix.TranslationVector;
+
     private readonly Random random = new();
     private SoundSet uiHover, uiClick, footsteps, land, cloth, creak, heartbeat, heartBoom, bodyHit, floorThud;
     private EmitterSet flashlightHit, flashlightTap, flickerClick;

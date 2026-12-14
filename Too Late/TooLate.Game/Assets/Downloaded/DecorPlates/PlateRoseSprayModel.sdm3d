@@ -1,0 +1,15 @@
+!Model
+Id: 4fe530c7-3a6d-54c4-88c3-56aa85896f95
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateRoseSpray.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2b2292c50bcc5f96acd7b6c41302aa2e:
+        Name: PlateRoseSprayMat
+        MaterialInstance:
+            Material: 1e82a323-1253-5930-8f0b-78e49a770128:Downloaded/DecorPlates/PlateRoseSprayMat
+Modifiers: {}
+~SourceHashes:
+    3af9752c491b5206af498c2e3b45f8f6~../../../Resources/Downloaded/DecorPlates/PlateRoseSpray.obj: d26d5c16acafe02eb1d142a2315d6929

@@ -1,0 +1,7 @@
+!Texture
+Id: e08e973c-059c-5286-b8f8-e0c1affedbd4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/BeachSainteAdresseNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

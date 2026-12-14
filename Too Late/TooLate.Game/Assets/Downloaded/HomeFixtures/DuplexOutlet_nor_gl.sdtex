@@ -1,0 +1,7 @@
+!Texture
+Id: 19bae824-b404-5c87-b8a8-26273381ce02
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/DuplexOutlet_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

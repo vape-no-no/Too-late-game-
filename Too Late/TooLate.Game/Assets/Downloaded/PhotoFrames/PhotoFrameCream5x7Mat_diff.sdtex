@@ -1,0 +1,7 @@
+!Texture
+Id: 5e89810d-5e4c-5253-8e8e-642c8c7c675f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameCream5x7Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

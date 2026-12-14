@@ -1,0 +1,15 @@
+!Model
+Id: 02cd8f90-55e1-5bf5-9607-0004b55d3462
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Crown Molding West.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9e6b7987372356f89835d60afe5ea922:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    318c1a445c91553692ff37f3eb6ce2eb~../../../../Resources/DiningRoom/Shell/Dining Hall Crown Molding West.obj: fb8a293e9b6afd413641cebb8f01bafa

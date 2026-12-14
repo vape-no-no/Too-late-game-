@@ -1,0 +1,7 @@
+!Texture
+Id: 3505fd8d-d4c3-5cd8-8577-a22c29fc7da2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/LoungeMirrorEspressoMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

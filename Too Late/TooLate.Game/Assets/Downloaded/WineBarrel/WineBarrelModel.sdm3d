@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 82725482-aa3f-4eaa-9e6d-4f8516bfce41:Downloaded/WineBarrel/wine_barrel_01
 Modifiers: {}
+~SourceHashes:
+    adfd9a9fdf565f8a3f88bb7feda47d1f~../../../Resources/Downloaded/WineBarrel/WineBarrel.obj: cbe96ddb4c1bea92d3cf1086fc6a5c0c

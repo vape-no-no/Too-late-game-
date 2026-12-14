@@ -1,0 +1,7 @@
+!Texture
+Id: 16dc1dcd-4f4c-4289-bda5-882258807087
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastPotatoDish/textures/roast_potato_dish_2_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

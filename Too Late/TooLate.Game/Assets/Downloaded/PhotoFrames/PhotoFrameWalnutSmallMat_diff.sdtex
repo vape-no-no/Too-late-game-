@@ -1,0 +1,7 @@
+!Texture
+Id: 62fabcf8-8ae7-54b1-8d0e-3038f89fb3ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameWalnutSmallMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 4d0823f4-8be4-463b-9b3f-fc79c0d054c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Porcelain001_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

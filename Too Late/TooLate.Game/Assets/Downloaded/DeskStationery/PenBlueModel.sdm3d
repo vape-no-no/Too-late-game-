@@ -1,0 +1,15 @@
+!Model
+Id: d167d194-5a76-44fe-bfeb-c6a4efd897d5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DeskStationery/PenBlue.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0ed52d1e9c7454eeb70e04bb794aa545:
+        Name: stationery_supplies
+        MaterialInstance:
+            Material: b902b1be-74b2-4ccf-8c15-ca8f5e801740:Downloaded/DeskStationery/stationery_supplies
+Modifiers: {}
+~SourceHashes:
+    5b779b6417695fca9383b57ca2518338~../../../Resources/Downloaded/DeskStationery/PenBlue.obj: 721c1422952a866e2011cb50a2436ed5

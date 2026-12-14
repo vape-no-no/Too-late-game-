@@ -1,0 +1,15 @@
+!Model
+Id: e4073277-492a-516a-af8f-0fb2ab7f0ea3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameCherry5x7.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4442bdd35f6653238bd3614765a90ad6:
+        Name: PhotoFrameCherry5x7Mat
+        MaterialInstance:
+            Material: 37eaad19-33c1-56c9-9b21-46659792a0d3:Downloaded/PhotoFrames/PhotoFrameCherry5x7Mat
+Modifiers: {}
+~SourceHashes:
+    8a233ac51f875ce2a53f56e1c78dfe6d~../../../Resources/Downloaded/PhotoFrames/PhotoFrameCherry5x7.obj: 34753ea9f5d571e40a07ce11d07cc6da

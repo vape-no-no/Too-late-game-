@@ -1,0 +1,15 @@
+!Model
+Id: 033116d2-4019-4f27-a87d-3e98d10fa050
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/Ukulele.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1181ebf265a75432babf04cf19bf4165:
+        Name: Ukulele
+        MaterialInstance:
+            Material: 07d424c0-3d7b-472e-b080-3bf97964b353:Downloaded/MusicProps/Ukulele
+Modifiers: {}
+~SourceHashes:
+    58ee65d00cca54e29db303aa5133d35e~../../../Resources/Downloaded/MusicProps/Ukulele.obj: 5d8ebe220ee7c1dcfac2964e5f15b208

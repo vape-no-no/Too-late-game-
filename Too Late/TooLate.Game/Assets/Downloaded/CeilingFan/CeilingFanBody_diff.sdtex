@@ -1,0 +1,7 @@
+!Texture
+Id: 3269ce0a-5488-5b07-a133-a052e93a1744
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeilingFan/textures/CeilingFanBody_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

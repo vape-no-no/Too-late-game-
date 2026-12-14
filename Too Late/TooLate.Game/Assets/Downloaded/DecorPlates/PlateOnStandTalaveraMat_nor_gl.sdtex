@@ -1,0 +1,7 @@
+!Texture
+Id: 1679269d-4db8-5b1a-a34f-1113ce8bffc7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateOnStandTalaveraMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,15 @@
+!Model
+Id: e09ba44b-108c-5311-ae11-2e99ce3a19a7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MarbleBust/MarbleBust.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    32a1359c14fb55f4b7c8825ad097f839:
+        Name: MarbleBustStone
+        MaterialInstance:
+            Material: 7d1dbc91-052b-5e38-b06e-06f9c312f40e:Downloaded/MarbleBust/MarbleBustStone
+Modifiers: {}
+~SourceHashes:
+    5b59bc7c4f8d5199bc58bc6dc257663b~../../../Resources/Downloaded/MarbleBust/MarbleBust.obj: 232d0d5b96a03f31dae4f8b3991ecedd

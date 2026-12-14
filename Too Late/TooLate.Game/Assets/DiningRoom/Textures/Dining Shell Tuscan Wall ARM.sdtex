@@ -1,0 +1,8 @@
+!Texture
+Id: bd3452bb-0a9e-585e-a716-da27fcd7340c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Tuscan Wall ARM.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

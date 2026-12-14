@@ -1,0 +1,7 @@
+!Texture
+Id: 8df65628-7494-4b39-aeb7-11d6852cfa55
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBowl/textures/fruit_bowl_3_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

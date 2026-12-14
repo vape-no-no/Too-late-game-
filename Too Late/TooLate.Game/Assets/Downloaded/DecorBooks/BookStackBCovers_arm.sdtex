@@ -1,0 +1,8 @@
+!Texture
+Id: 1653ba9b-e6ed-5304-b121-2f511e6f22bd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookStackBCovers_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

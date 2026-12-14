@@ -1,0 +1,7 @@
+!Texture
+Id: b22036b9-d3c9-4fde-8aec-b06b7e550204
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Subwoofer_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

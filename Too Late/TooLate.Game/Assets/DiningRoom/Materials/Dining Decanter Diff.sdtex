@@ -1,0 +1,7 @@
+!Texture
+Id: 65222055-a115-4220-bef2-4cfa9ac50391
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/decanter_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

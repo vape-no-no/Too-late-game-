@@ -1,0 +1,8 @@
+!Texture
+Id: 8084d64e-c421-48f3-91de-6617fd204830
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/Ukulele_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

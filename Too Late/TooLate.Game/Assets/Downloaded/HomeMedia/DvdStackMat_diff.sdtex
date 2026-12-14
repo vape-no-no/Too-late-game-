@@ -1,0 +1,7 @@
+!Texture
+Id: dcd8e917-25d0-5f7c-ba4d-d649c5eba916
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/textures/DvdStackMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

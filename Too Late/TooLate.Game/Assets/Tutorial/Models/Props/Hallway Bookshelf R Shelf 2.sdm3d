@@ -35,3 +35,5 @@ Materials:
         MaterialInstance:
             Material: 3a303dae-8c84-4fbc-8a11-4412c85334c7:Materials/Props/RoughWood
 Modifiers: {}
+~SourceHashes:
+    23081683f655ed7814d12f3b91ddbd80~../../../../Resources/Tutorial/Props/Hallway Bookshelf R Shelf 2.obj: a1cf478cabccd7ba2bfe39daf63fc806

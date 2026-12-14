@@ -1,0 +1,15 @@
+!Model
+Id: 4dfb8853-bd66-5f68-a63a-6237730ab578
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/LoungeMirrorNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e5ba3501c076531a9a42e09f402709be:
+        Name: LoungeMirrorNickelMat
+        MaterialInstance:
+            Material: 6418d9cc-1d9b-576c-8493-ec6af636a1e5:Downloaded/WallMirrors/LoungeMirrorNickelMat
+Modifiers: {}
+~SourceHashes:
+    27ad3fa34ef85004a40db961f341a038~../../../Resources/Downloaded/WallMirrors/LoungeMirrorNickel.obj: 9d12d2dfe98004bbc4c6e13dad1bc732

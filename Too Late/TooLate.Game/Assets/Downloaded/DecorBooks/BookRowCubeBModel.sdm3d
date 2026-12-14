@@ -1,0 +1,15 @@
+!Model
+Id: 8ab620a2-3bc2-5c9d-8d43-e27f8f543ed5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/BookRowCubeB.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cbc7dda5026e5a44b21cbab9ce733e39:
+        Name: BookRowCubeBCovers
+        MaterialInstance:
+            Material: 3a46a2bf-cd37-5d0e-af05-169cfeb2c2e7:Downloaded/DecorBooks/BookRowCubeBCovers
+Modifiers: {}
+~SourceHashes:
+    e315b8053bc75fc8b4a5ff45480ed4a1~../../../Resources/Downloaded/DecorBooks/BookRowCubeB.obj: 1211c5e8d021ed82cb683fde37905723

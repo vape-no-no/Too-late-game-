@@ -1,0 +1,7 @@
+!Texture
+Id: 124726e9-99c0-5243-b917-c19134e25290
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Wallpaper Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

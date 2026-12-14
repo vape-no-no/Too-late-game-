@@ -1,0 +1,8 @@
+!Texture
+Id: d78d0eaf-b8ed-55ee-a127-c245807bce47
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/OvalPortraitGiltMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

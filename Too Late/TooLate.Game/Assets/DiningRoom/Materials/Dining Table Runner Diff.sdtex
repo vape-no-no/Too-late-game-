@@ -1,0 +1,7 @@
+!Texture
+Id: 1d984cf8-37f3-4560-93eb-25b6cf76f4de
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/table_runner_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

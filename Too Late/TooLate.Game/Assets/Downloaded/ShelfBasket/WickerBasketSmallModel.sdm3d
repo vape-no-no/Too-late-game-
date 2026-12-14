@@ -1,0 +1,15 @@
+!Model
+Id: 845c2288-756f-54bb-b830-fd4b06674ed7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ShelfBasket/WickerBasketSmall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6faa8658bb6254b0a5ec8adfc925b15c:
+        Name: WickerBasketSmallWeave
+        MaterialInstance:
+            Material: 5f7da604-b732-55f0-9e84-dc35a6c4cdbb:Downloaded/ShelfBasket/WickerBasketSmallWeave
+Modifiers: {}
+~SourceHashes:
+    3edd383ba2c75f7384d8b5af9e971116~../../../Resources/Downloaded/ShelfBasket/WickerBasketSmall.obj: 5a99e6568a758ed6b032a05237b7e15b

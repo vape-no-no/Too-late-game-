@@ -1,0 +1,15 @@
+!Model
+Id: d6c6f1e6-9c92-4271-9017-8a1bf4afe101
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerSpoon/DinnerSpoonModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a18cef1c64de5c7e9e251070db93eedf:
+        Name: DinnerSpoonMat
+        MaterialInstance:
+            Material: 9905a4b5-0c80-4c44-8d1a-6bd70b28d415:Downloaded/DinnerSpoon/DinnerSpoonMat
+Modifiers: {}
+~SourceHashes:
+    2fa4126523f9529c9411337c07126d75~../../../Resources/Downloaded/DinnerSpoon/DinnerSpoonModel.obj: 3ec5bc50079f67f2f63df20c7cadc7ea

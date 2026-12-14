@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c43a4437-6f4e-4395-8e78-efe6cb0eba52:Downloaded/SmallWoodTable/small_wooden_table_01
 Modifiers: {}
+~SourceHashes:
+    efc9b5aa3a53bcdcbe6b5a3b41615d67~../../../Resources/Downloaded/SmallWoodTable/SmallWoodCoffeeTable.obj: f417ed64f46ab5f4974443524aa5078c

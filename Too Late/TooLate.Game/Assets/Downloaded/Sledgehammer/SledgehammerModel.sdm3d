@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: a1c01022-74e5-4186-94cd-a7811b51b223:Downloaded/Sledgehammer/sledgehammer_01
 Modifiers: {}
+~SourceHashes:
+    b9b30c9d7c2fdd6bb34b55339226a475~../../../Resources/Downloaded/Sledgehammer/Sledgehammer.obj: ee0cd76ad416101611e9eacac3591464

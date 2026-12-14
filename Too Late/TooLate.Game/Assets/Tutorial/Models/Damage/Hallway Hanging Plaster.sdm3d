@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
 Modifiers: {}
+~SourceHashes:
+    3e80a57f101faa1802c29a129d9c677f~../../../../Resources/Tutorial/Damage/Hallway Hanging Plaster.obj: e4dd7f48668c03e06d5d50581c646b79

@@ -1,0 +1,7 @@
+!Texture
+Id: 00f97977-0746-5761-972d-e1708b1e82f0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/TungTungSahurGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

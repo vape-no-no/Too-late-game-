@@ -23,3 +23,5 @@ Materials:
         MaterialInstance:
             Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
 Modifiers: {}
+~SourceHashes:
+    e1da7e820b7bfb1ef1521cc3e4f511fc~../../../../Resources/Tutorial/Props/Hallway Bookshelf R Shelf 1.obj: 5257227e9b762337de386f0335f087e3

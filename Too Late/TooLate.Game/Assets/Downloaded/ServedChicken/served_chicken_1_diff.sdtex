@@ -1,0 +1,7 @@
+!Texture
+Id: e93abf42-3024-4748-b24d-3ea14af94422
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedChicken/textures/served_chicken_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

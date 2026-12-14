@@ -1,0 +1,7 @@
+!Texture
+Id: ecaa195a-3032-5f8a-875d-eb0e5ca66388
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/textures/CdStackMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

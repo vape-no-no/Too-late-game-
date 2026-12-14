@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
 Modifiers: {}
+~SourceHashes:
+    86a656c418fc3ed9de28f1ff9e4fa702~../../../../Resources/Tutorial/Damage/Hallway Wall Hole.obj: 1047718bd947bead4256e0cb6cf50df8

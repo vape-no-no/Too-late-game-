@@ -1,0 +1,7 @@
+!Texture
+Id: 2a8b24ec-c651-4a9d-954a-c8ff042dea90
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundChromeTable/textures/coffee_table_round_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

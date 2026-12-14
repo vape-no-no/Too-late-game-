@@ -1,0 +1,7 @@
+!Texture
+Id: 9a1889bf-906f-4638-a046-7e53807af2a6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadLoafBoard/textures/bread_loaf_board_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: bcda1499-b82b-5989-a58a-fff3351ea379
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowLongBCovers_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

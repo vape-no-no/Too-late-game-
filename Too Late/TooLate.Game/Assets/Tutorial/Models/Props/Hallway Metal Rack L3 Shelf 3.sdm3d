@@ -31,3 +31,5 @@ Materials:
         MaterialInstance:
             Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
 Modifiers: {}
+~SourceHashes:
+    b04e967dd7b6cdc195b25db98f9c2e18~../../../../Resources/Tutorial/Props/Hallway Metal Rack L3 Shelf 3.obj: 0af18dac91b5455af86c5ed1d8568934

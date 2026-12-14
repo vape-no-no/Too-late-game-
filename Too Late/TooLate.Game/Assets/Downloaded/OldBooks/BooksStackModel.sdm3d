@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 46ae4e57-5606-463e-8008-ecfac993e4e1:Downloaded/OldBooks/BooksStack
 Modifiers: {}
+~SourceHashes:
+    df28f2a2343373760f89b202a3359b36~../../../Resources/Downloaded/OldBooks/BooksStackModel.obj: 7aed3ac95aab1cc248605e0d71eabef5

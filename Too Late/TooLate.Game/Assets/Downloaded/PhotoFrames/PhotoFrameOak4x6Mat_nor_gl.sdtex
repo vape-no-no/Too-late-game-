@@ -1,0 +1,7 @@
+!Texture
+Id: fd2824dc-8c80-5432-8dda-7775017e4bfa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameOak4x6Mat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

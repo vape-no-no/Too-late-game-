@@ -1,0 +1,7 @@
+!Texture
+Id: ebc13024-6a2a-49b7-88a5-6505b4740bdf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundPedestalTable/textures/round_wooden_table_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 32795d71-8907-5999-b5ef-a853959b13df
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/LongchampRacesCherryMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

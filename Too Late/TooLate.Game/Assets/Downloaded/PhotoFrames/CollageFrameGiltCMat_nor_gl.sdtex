@@ -1,0 +1,7 @@
+!Texture
+Id: b1f3dadb-f2f2-5041-8ee7-c3e1c86cf4a0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameGiltCMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

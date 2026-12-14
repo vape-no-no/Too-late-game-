@@ -1,0 +1,7 @@
+!Texture
+Id: c0154d4f-aff2-49a2-9035-ef75c3b0046e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPomegranate/textures/fruit_pomegranate_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

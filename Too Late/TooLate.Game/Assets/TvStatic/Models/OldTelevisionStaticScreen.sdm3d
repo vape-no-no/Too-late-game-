@@ -1,0 +1,15 @@
+!Model
+Id: a818772a-b186-5f81-8157-99de281fdbe8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/TvStatic/OldTelevisionStaticScreen.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    695f915cd89d589685404f3799df84d6:
+        Name: TvStaticScreen
+        MaterialInstance:
+            Material: 8827c2ec-3362-59fe-bd81-242d3b492470:TvStatic/Materials/TvStaticScreen
+Modifiers: {}
+~SourceHashes:
+    ee00759839f35bb1912873d38e2e700c~../../../Resources/TvStatic/OldTelevisionStaticScreen.obj: 21f17aa3e1fa576138179971d926f5e2

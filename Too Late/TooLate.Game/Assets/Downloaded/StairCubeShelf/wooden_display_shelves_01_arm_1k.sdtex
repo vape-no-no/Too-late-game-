@@ -1,0 +1,8 @@
+!Texture
+Id: 21feba65-b32a-47e5-b865-56173fcabd46
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairCubeShelf/textures/wooden_display_shelves_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

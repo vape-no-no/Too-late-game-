@@ -1,0 +1,15 @@
+!Model
+Id: f76c4234-d0cc-5536-8aa3-19fa2766813f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/MonetWaterLiliesCanvas.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    de6f4499775553788ad0aa67f08c2801:
+        Name: MonetWaterLiliesCanvasMat
+        MaterialInstance:
+            Material: 6b91254c-cc02-54dc-9f4a-f25bcb455692:Downloaded/FramedArt/MonetWaterLiliesCanvasMat
+Modifiers: {}
+~SourceHashes:
+    5c0dd0e50ff4543880845c98c0fcf6e9~../../../Resources/Downloaded/FramedArt/MonetWaterLiliesCanvas.obj: 0c7ca871c06b61d0d1bc3b2e3dcff3a8

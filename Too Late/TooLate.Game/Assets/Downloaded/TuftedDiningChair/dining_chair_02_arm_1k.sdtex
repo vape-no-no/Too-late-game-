@@ -1,0 +1,8 @@
+!Texture
+Id: 7092ed85-e20a-46f6-bb8a-9dbbab7214c6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TuftedDiningChair/textures/dining_chair_02_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,8 @@
+!Texture
+Id: a7d0107a-287a-4162-90bc-0d7abc7c1683
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SodaBottle/textures/soda_bottle_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

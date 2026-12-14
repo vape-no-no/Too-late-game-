@@ -1,0 +1,23 @@
+!Model
+Id: ae149473-317d-4210-950c-1c3cc2fe3746
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CupcakePlatter/CupcakePlatterModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1885407e0af952139488655d6138e383:
+        Name: CupcakePlatterMat1
+        MaterialInstance:
+            Material: 8ef0cb51-9535-45b9-b6be-388f412ffc7b:Downloaded/CupcakePlatter/CupcakePlatterMat1
+    29f691bc768455e7bef1e402320f5576:
+        Name: CupcakePlatterMat2
+        MaterialInstance:
+            Material: 7d8776b4-20f8-4588-b46a-81edfb0e0c98:Downloaded/CupcakePlatter/CupcakePlatterMat2
+    41f51130e3ba52d488b71181aeb77dec:
+        Name: CupcakePlatterMat3
+        MaterialInstance:
+            Material: 7a368344-6b6b-4332-bd91-2dc75154b6a3:Downloaded/CupcakePlatter/CupcakePlatterMat3
+Modifiers: {}
+~SourceHashes:
+    e9da73ad10f05c75b149cf09a04bc9c8~../../../Resources/Downloaded/CupcakePlatter/CupcakePlatterModel.obj: b2d6fe5b4a00686cba6d17ee2ab22e54

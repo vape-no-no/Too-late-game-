@@ -1,0 +1,7 @@
+!Texture
+Id: 78cb58fa-0689-4135-9dfa-71e8f5d6a7c8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CrtTelevision/textures/television_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

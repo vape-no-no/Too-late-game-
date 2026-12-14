@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 44bbad75-11f5-45af-bdea-be6ec865ad62:Downloaded/MetalRack/worn_metal_rack
 Modifiers: {}
+~SourceHashes:
+    6a6942eeb6ae887892edd36203503326~../../../Resources/Downloaded/MetalRack/MetalRackShelf.obj: 1dd0a086021e01d07e46632fc9d494cd

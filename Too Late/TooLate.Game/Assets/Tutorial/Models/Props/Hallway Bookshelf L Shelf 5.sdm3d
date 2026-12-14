@@ -35,3 +35,5 @@ Materials:
         MaterialInstance:
             Material: 4837f1f6-b6cf-40a0-bfb6-3c4646d615c3:Materials/Props/PineDoor
 Modifiers: {}
+~SourceHashes:
+    13200f385fccd11ade27ea9b12e9a281~../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 5.obj: cce7b1e07c5d907952435911f5ca4ab7

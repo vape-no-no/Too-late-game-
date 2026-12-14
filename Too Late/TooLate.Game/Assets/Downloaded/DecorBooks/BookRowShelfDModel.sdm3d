@@ -1,0 +1,15 @@
+!Model
+Id: aae07445-0d0a-5f5c-aa8d-f0d40ffc9bf6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/BookRowShelfD.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    72962aafe8b9524aab0583c1da241c02:
+        Name: BookRowShelfDCovers
+        MaterialInstance:
+            Material: 44a0598f-6674-50de-8765-e0016436edcb:Downloaded/DecorBooks/BookRowShelfDCovers
+Modifiers: {}
+~SourceHashes:
+    aac8c9766d755e97a5d76ff21fc2d697~../../../Resources/Downloaded/DecorBooks/BookRowShelfD.obj: a5b8d466b07e32fae46d4f9ce74ea0f3

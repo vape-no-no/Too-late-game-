@@ -1,0 +1,7 @@
+!Texture
+Id: e17a5913-58e5-42a7-a227-3872d73ed1f5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLime/textures/fruit_lime_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

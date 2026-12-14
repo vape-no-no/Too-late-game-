@@ -1,0 +1,7 @@
+!Texture
+Id: 868d3a10-dd85-430d-b626-8a7334373c8e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Porcelain001_Color.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

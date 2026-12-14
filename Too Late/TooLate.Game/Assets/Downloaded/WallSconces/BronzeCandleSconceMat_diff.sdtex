@@ -1,0 +1,7 @@
+!Texture
+Id: 89bc99ad-fc88-5bbb-82f2-a0109e34893d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/textures/BronzeCandleSconceMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

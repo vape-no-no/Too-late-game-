@@ -1,0 +1,15 @@
+!Model
+Id: db318270-23f1-4a2c-8acf-f9a7bb452058
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarrotCake/CarrotCakeModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dc185314db7858afa1cc7e934ca92102:
+        Name: CarrotCakeMat
+        MaterialInstance:
+            Material: e7a1680e-9e00-40f1-b944-e45a9d9b8c7b:Downloaded/CarrotCake/CarrotCakeMat
+Modifiers: {}
+~SourceHashes:
+    d2ef2fcfa09c571495fd0a557739da7d~../../../Resources/Downloaded/CarrotCake/CarrotCakeModel.obj: cf6bb6834864c4440c4ca29b2de3b86a

@@ -1,0 +1,7 @@
+!Texture
+Id: 2513c8a1-a1fc-4c5a-abd7-754be98532c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CheeseBoard/textures/cheese_board_5_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

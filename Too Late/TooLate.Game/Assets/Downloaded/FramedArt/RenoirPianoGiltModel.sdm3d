@@ -1,0 +1,15 @@
+!Model
+Id: 8d25c71c-d3b0-51d7-b05b-993ae587d5fe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/RenoirPianoGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9d5d743256ef5beab5f6fa337d8548da:
+        Name: RenoirPianoGiltMat
+        MaterialInstance:
+            Material: 075a3bd1-9a3d-5838-be52-c274f19eacd0:Downloaded/FramedArt/RenoirPianoGiltMat
+Modifiers: {}
+~SourceHashes:
+    88ddab510c875c1d8bd4ffe3ec1f45f2~../../../Resources/Downloaded/FramedArt/RenoirPianoGilt.obj: 3a7f95300629dfe19ee49097005cb3f1

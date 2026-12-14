@@ -1,0 +1,7 @@
+!Texture
+Id: 7b2c0197-770b-5de4-adc6-d644243e50df
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameOak4x6Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

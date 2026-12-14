@@ -1,0 +1,7 @@
+!Texture
+Id: 14b2ee51-8791-40e0-a6a9-6c224b9549a2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_CD_Spines.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

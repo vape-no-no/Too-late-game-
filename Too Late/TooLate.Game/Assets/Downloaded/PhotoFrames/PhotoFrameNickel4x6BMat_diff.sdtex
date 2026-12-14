@@ -1,0 +1,7 @@
+!Texture
+Id: 12c7e816-0476-53c1-a388-f3b8326d7d89
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameNickel4x6BMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

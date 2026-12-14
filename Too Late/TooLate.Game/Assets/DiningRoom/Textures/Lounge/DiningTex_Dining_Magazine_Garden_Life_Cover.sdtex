@@ -1,0 +1,7 @@
+!Texture
+Id: 002c9210-e863-4f42-95fe-73b0b016d100
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Magazine_Garden_Life_Cover.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

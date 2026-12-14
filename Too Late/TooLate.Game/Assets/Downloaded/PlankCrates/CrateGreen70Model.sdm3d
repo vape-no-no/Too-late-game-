@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 05d8dcfc-ce5e-4de2-a3bb-1f0df5413b94:Downloaded/PlankCrates/Nails_CrateGreen70
 Modifiers: {}
+~SourceHashes:
+    9647b0f9547c8d8691cd975f93b66f7f~../../../Resources/Downloaded/PlankCrates/CrateGreen70.obj: 6b6ad26a2ee252bfa5ef74b355ce5627

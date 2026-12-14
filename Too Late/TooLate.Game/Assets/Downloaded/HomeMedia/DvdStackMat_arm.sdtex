@@ -1,0 +1,8 @@
+!Texture
+Id: 1296bcd7-f298-5d78-89d6-c43d7c270744
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/textures/DvdStackMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

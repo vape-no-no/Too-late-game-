@@ -1,0 +1,7 @@
+!Texture
+Id: e337dfc8-19a6-4558-a1ef-0f55b0c6cdc4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/napkin_crumpled_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

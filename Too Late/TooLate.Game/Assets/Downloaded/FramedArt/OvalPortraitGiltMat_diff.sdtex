@@ -1,0 +1,7 @@
+!Texture
+Id: 4dc1d8a3-e897-5cf6-a82b-2ee3b1f11e2b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/OvalPortraitGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

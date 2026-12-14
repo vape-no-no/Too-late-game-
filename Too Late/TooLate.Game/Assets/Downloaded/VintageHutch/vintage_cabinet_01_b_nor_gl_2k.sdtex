@@ -1,0 +1,7 @@
+!Texture
+Id: 3107dafc-7ae7-4844-95b7-9f42e76269db
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageHutch/textures/vintage_cabinet_01_b_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

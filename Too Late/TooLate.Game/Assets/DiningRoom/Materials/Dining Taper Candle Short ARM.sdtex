@@ -1,0 +1,8 @@
+!Texture
+Id: 55be0e75-76fa-401c-a7b8-c3fd512cbd5b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/taper_candle_short_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

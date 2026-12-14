@@ -1,0 +1,7 @@
+!Texture
+Id: 6c6d5b8a-351c-57b4-ae99-48c2619d6597
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/textures/ConsoleVaseBottle_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

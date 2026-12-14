@@ -1,0 +1,15 @@
+!Model
+Id: bdf29c24-0e52-551c-82d7-997edba813cf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/CoasterSet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    031406adb6cc5ec2ba3f46d89d5e7d5c:
+        Name: CoasterSetMat
+        MaterialInstance:
+            Material: a2e95a14-cae1-5c53-a0e9-18032dd93148:Downloaded/HomeMedia/CoasterSetMat
+Modifiers: {}
+~SourceHashes:
+    22ceee1f281c5ed08e1730374ca3734e~../../../Resources/Downloaded/HomeMedia/CoasterSet.obj: 74047cd315f17aaae7afce69cfd5e551

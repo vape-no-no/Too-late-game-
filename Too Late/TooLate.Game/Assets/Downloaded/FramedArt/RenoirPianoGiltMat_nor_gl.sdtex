@@ -1,0 +1,7 @@
+!Texture
+Id: 781e30e4-710e-5b65-8afa-246b613ef076
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/RenoirPianoGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

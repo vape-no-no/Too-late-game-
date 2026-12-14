@@ -1,0 +1,7 @@
+!Texture
+Id: 316b1aaf-aedd-577c-986f-0e822d6bf22c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameBlackAMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

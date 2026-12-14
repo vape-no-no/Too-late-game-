@@ -1,0 +1,19 @@
+!Model
+Id: 97b5c115-5319-4aa1-bd56-5a97abdd9d4b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PedestalDiningTable/PedestalDiningTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2e4049e1b5d850758c5e5c233991de60:
+        Name: PedestalTable_cherry_top
+        MaterialInstance:
+            Material: 4bc067f2-4291-45ce-aa3e-d634152be389:Downloaded/PedestalDiningTable/PedestalTable_cherry_top
+    24fa319db5b65bc4a3d51997600868f1:
+        Name: round_wooden_table_01
+        MaterialInstance:
+            Material: 48adcc55-bc4b-44ae-9e8d-941bff118082:Downloaded/PedestalDiningTable/round_wooden_table_01
+Modifiers: {}
+~SourceHashes:
+    b0710988b56558aebc2dbe823699a9fe~../../../Resources/Downloaded/PedestalDiningTable/PedestalDiningTable.obj: e05d780d770a92d04099e74b70c9f9c8

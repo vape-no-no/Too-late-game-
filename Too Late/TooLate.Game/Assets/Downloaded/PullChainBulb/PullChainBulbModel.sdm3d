@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: be0935af-17a6-5962-99b8-2419a9ef4e22:Downloaded/PullChainBulb/lightbulb_01_base
 Modifiers: {}
+~SourceHashes:
+    9899178088a05853f8b19c0e842c69d3~../../../Resources/Downloaded/PullChainBulb/PullChainBulb.obj: 319318eb69e9bad2aa020cb2e3201316

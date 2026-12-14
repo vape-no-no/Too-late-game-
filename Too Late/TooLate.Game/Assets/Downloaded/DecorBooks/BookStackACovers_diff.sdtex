@@ -1,0 +1,7 @@
+!Texture
+Id: 6e8ab3cc-b4e3-5f10-b652-9fbc6ab2ad2f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookStackACovers_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

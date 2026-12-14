@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: d4c4ada2-25bc-4d32-9962-f12bc848331e:Downloaded/ShedWorkbench/ShedWorkbench_paint
 Modifiers: {}
+~SourceHashes:
+    82b50b77f884f29ffea0d83150c7c4d2~../../../Resources/Downloaded/ShedWorkbench/ShedWorkbench.obj: 1f9c6daf48eb90baa1394146dd8b88ff

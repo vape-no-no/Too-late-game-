@@ -3,6 +3,7 @@ Id: b0b4d662-d3f0-5d96-9bcd-406de9e9889d
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Source: !file ../../../Resources/Downloaded/RolledRugStanding/RolledRugStanding.obj
+Skeleton: null
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
 Materials:
     5490350250a452348b266e136ae09022:
@@ -13,5 +14,6 @@ Materials:
         Name: JuteMat
         MaterialInstance:
             Material: ea9cbdc2-ead6-5534-821d-af9b7ccadf64:Materials/Props/JuteMat
-Skeleton: null
 Modifiers: {}
+~SourceHashes:
+    c814905f048c64f0df3f4797307f73d6~../../../Resources/Downloaded/RolledRugStanding/RolledRugStanding.obj: f4d25bd97b49ecfdb4d5b4bad2608e1e

@@ -1,0 +1,39 @@
+!Model
+Id: ed7e9f6b-427e-429d-9ce3-aa51c067db39
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBowl/FruitBowlModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e023adf8fedb585ebd522599188461f1:
+        Name: FruitBowlMat1
+        MaterialInstance:
+            Material: 636cb698-0492-407e-aed8-893c40ec5eb0:Downloaded/FruitBowl/FruitBowlMat1
+    9d683a66fe1d58df9826c2f20a20b87e:
+        Name: FruitBowlMat2
+        MaterialInstance:
+            Material: d4693fb6-e9d8-458e-8874-3958a09eed4a:Downloaded/FruitBowl/FruitBowlMat2
+    a574bf1cb1485cbb86196f379c7667f1:
+        Name: FruitBowlMat3
+        MaterialInstance:
+            Material: cde818dc-a1f7-49ba-b9b0-d0d4c0886429:Downloaded/FruitBowl/FruitBowlMat3
+    1e1c31ed8795596a98323df3150b1e30:
+        Name: FruitBowlMat4
+        MaterialInstance:
+            Material: c1bae72a-647f-44b2-8f5b-d0f4fef3159e:Downloaded/FruitBowl/FruitBowlMat4
+    99f28bd0f45a5a4cb577d866af05c631:
+        Name: FruitBowlMat5
+        MaterialInstance:
+            Material: 9e1c2a61-ed40-420b-a82e-d0013ec4f2f6:Downloaded/FruitBowl/FruitBowlMat5
+    782ce4bdb5425ea8a65c75f1d35533ea:
+        Name: FruitBowlMat6
+        MaterialInstance:
+            Material: 6f9d465b-fc93-40f3-92e8-aa6c988fc2ec:Downloaded/FruitBowl/FruitBowlMat6
+    499bef2dd5af5c5299c5cd7c70ab3939:
+        Name: FruitBowlMat7
+        MaterialInstance:
+            Material: b395bae0-fc45-4acf-b627-d971366bd68e:Downloaded/FruitBowl/FruitBowlMat7
+Modifiers: {}
+~SourceHashes:
+    a2943edd78d95ce386515ed5317fca52~../../../Resources/Downloaded/FruitBowl/FruitBowlModel.obj: 7793abc8072e9081a8832e6c00844cf9

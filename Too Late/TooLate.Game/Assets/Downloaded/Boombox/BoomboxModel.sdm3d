@@ -1,0 +1,19 @@
+!Model
+Id: 44780808-61ce-4e65-8feb-853304bc2f8b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Boombox/Boombox.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    84549b973e2059c8805e04810d4f665e:
+        Name: boombox
+        MaterialInstance:
+            Material: e446dcc1-fb62-483b-bece-0be1263323eb:Downloaded/Boombox/boombox
+    fce41d61de4c57dd8b781b69f68eeae8:
+        Name: boombox_speakers
+        MaterialInstance:
+            Material: b3ac1104-7cd3-4063-af2f-2855b26609b3:Downloaded/Boombox/boombox_speakers
+Modifiers: {}
+~SourceHashes:
+    47c2fff9b42b51e1a42e90b6f873abfa~../../../Resources/Downloaded/Boombox/Boombox.obj: 6d147b8df2aec4903b4d9d5424b444fa

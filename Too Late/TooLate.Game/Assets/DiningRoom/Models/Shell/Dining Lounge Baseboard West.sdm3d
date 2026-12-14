@@ -1,0 +1,15 @@
+!Model
+Id: b1d0ad01-e1b3-51b1-870b-693620b8c92d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Lounge Baseboard West.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6159e92325cc5eeb9f062dcf81a81d3f:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    d05a8b2a52155b70acb5e6b665f14ec9~../../../../Resources/DiningRoom/Shell/Dining Lounge Baseboard West.obj: a075daa4dcadd1e3b72b0108b7d598e6

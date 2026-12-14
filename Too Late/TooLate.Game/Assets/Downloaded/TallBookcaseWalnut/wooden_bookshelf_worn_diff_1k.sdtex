@@ -1,0 +1,7 @@
+!Texture
+Id: a59bb92a-e648-43be-8255-9f81a648ed52
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallBookcaseWalnut/textures/wooden_bookshelf_worn_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

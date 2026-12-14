@@ -1,0 +1,15 @@
+!Model
+Id: 6ca86613-c595-556f-8c03-75b3365b604e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/MailStack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    356a157025465c99bc79f1bb0c5e2e05:
+        Name: MailStackMat
+        MaterialInstance:
+            Material: 49749641-c99e-5745-9d35-8ba953a24b7a:Downloaded/FamilyClutter/MailStackMat
+Modifiers: {}
+~SourceHashes:
+    d8d6df37fc8b574cb8acf844451a5c7f~../../../Resources/Downloaded/FamilyClutter/MailStack.obj: df53f06e1584610167bb618a2700f1e9

@@ -1,0 +1,19 @@
+!Model
+Id: d086e812-69da-440e-bc79-578b936c7d8b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Keyboard.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1d53599d4eae53afb89eb378f2baa2d3:
+        Name: DiningKeyboardBody
+        MaterialInstance:
+            Material: 73b2c006-3392-44e7-9f6f-ef976fa29748:DiningRoom/Materials/Dining Keyboard Body
+    2ba48bd511b85b788731c0e13961a662:
+        Name: DiningKeyboardTop
+        MaterialInstance:
+            Material: 4b259ac8-af62-4872-8f56-9658f48c6a95:DiningRoom/Materials/Dining Keyboard Top
+Modifiers: {}
+~SourceHashes:
+    6d9be0b4c47e5a94a137c4acf1f2654c~../../../../Resources/DiningRoom/Lounge/Dining_Keyboard.obj: 8914d61348aa579be430bfee30acc30a

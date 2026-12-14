@@ -1,0 +1,8 @@
+!Texture
+Id: bf30c77f-0759-590a-8084-3a3c5b4df962
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Ceiling Rough.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

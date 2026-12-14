@@ -1,0 +1,19 @@
+!Model
+Id: 7a2fbddf-74da-4987-a5d4-2a3f3104e0d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_TV_Remote.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    38f276924f2d5b6b9c68e3b77de9c1bc:
+        Name: DiningTVRemoteBody
+        MaterialInstance:
+            Material: 17888da0-0088-44ee-803a-69199b1df423:DiningRoom/Materials/Dining TV Remote Body
+    aa0bae0f2e665b3a8398c9b71b9c9462:
+        Name: DiningTVRemoteTop
+        MaterialInstance:
+            Material: e12f8fe7-7cfd-45d6-9825-2ada49e9a882:DiningRoom/Materials/Dining TV Remote Top
+Modifiers: {}
+~SourceHashes:
+    3e442cbace875c06a63a76466c17a054~../../../../Resources/DiningRoom/Lounge/Dining_TV_Remote.obj: b8443ff47da219de4ca1c8dfe60d4f85

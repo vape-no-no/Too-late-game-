@@ -1,0 +1,15 @@
+!Model
+Id: a61a8b9f-7c83-5475-8526-546f45cfb861
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/FamilyPhotoAlbum.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7c67e662fa91532794a90b0b8d551596:
+        Name: FamilyPhotoAlbumCovers
+        MaterialInstance:
+            Material: 1dcf6f8f-d59d-5f29-b6f7-0aa1f4b797d8:Downloaded/DecorBooks/FamilyPhotoAlbumCovers
+Modifiers: {}
+~SourceHashes:
+    0094ca6db3dd5115a47b3593f761e729~../../../Resources/Downloaded/DecorBooks/FamilyPhotoAlbum.obj: e668e2f547c61746fe472b32a43bec2f

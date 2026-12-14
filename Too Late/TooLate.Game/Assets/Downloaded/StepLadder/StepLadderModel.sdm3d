@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 91ec9e9f-dfbb-4185-8a64-e36d2170e929:Downloaded/StepLadder/wooden_ladder_02
 Modifiers: {}
+~SourceHashes:
+    9079f29c015d96be93d3e8ffd2785a1e~../../../Resources/Downloaded/StepLadder/StepLadder.obj: 2879807e6b552bcc4c6351905a5afb3e

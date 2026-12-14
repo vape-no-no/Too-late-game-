@@ -1,0 +1,7 @@
+!Texture
+Id: 59bbd3ad-9dd7-409c-a7dd-ce236303e680
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/PracticeAmp_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

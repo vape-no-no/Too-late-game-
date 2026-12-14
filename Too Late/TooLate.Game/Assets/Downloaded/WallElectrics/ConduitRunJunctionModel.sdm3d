@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 07b2ca21-6004-5c08-b4b5-b08c95b4a2d9:Downloaded/WallElectrics/modular_electric_cables_boxes
 Modifiers: {}
+~SourceHashes:
+    f5797a5801d556304e8ffdde7aada381~../../../Resources/Downloaded/WallElectrics/ConduitRunJunction.obj: 6427911d7e4a8f31a638c225a74e616a

@@ -1,0 +1,19 @@
+!Model
+Id: 49e049ba-28eb-4f99-b811-460e044f9aca
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Reading_Floor_Lamp.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bf9feb3b7de35d3b9b64b870a53060bd:
+        Name: DiningReadingLampNickel
+        MaterialInstance:
+            Material: 3a72b745-5fee-4406-a011-1232854a9306:DiningRoom/Materials/Dining Reading Lamp Nickel
+    b212bc629f2d5d3d868dc8ad49746863:
+        Name: DiningReadingLampShade
+        MaterialInstance:
+            Material: a6d96086-df82-4452-8855-12fcc81287a8:DiningRoom/Materials/Dining Reading Lamp Shade
+Modifiers: {}
+~SourceHashes:
+    b345c242ee6b539aae299f6e13d75beb~../../../../Resources/DiningRoom/Lounge/Dining_Reading_Floor_Lamp.obj: 20e5c283b2fa0b502d14c1bd2e6f8f51

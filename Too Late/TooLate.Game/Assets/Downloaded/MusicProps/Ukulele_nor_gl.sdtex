@@ -1,0 +1,7 @@
+!Texture
+Id: 47004911-26d7-4fb7-87c4-b0e3267f2df0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/Ukulele_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

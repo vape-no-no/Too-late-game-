@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
 Modifiers: {}
+~SourceHashes:
+    1730ac8f88710f448eae9dd566cbe09d~../../../../Resources/Tutorial/Props/Hallway Metal Rack L1 Shelf 4.obj: 4809914f504255c34d451d8c09dff3d4

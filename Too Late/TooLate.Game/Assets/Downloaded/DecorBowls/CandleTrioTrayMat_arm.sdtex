@@ -1,0 +1,8 @@
+!Texture
+Id: 31e0b4ae-a70a-5cc5-ad13-8869a64c1fbf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/CandleTrioTrayMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

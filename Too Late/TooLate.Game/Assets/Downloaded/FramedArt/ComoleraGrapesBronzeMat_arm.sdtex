@@ -1,0 +1,8 @@
+!Texture
+Id: c194a0a5-e4a4-544b-b3cf-b88158b9ece5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ComoleraGrapesBronzeMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

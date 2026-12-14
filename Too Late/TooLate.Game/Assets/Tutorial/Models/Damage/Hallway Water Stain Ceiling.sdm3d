@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: b4f68b2f-f026-500c-95c7-e9d05d75fa98:Tutorial/Materials/Hallway Water Stain
 Modifiers: {}
+~SourceHashes:
+    dfcfe0466def8943f779a1224554a7ab~../../../../Resources/Tutorial/Damage/Hallway Water Stain Ceiling.obj: 78889c5cec46b4178b264b8714c4269c

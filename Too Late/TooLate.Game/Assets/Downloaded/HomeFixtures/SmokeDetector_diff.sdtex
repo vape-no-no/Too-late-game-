@@ -1,0 +1,7 @@
+!Texture
+Id: 0e66a817-b605-5b13-93a0-c22d14073a71
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/SmokeDetector_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

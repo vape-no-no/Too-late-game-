@@ -1,0 +1,15 @@
+!Model
+Id: fa65fbb8-57fd-4f4d-bfa3-830d7d1d6e84
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Burgundy.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    56167cd92353556e83674a15399db5a6:
+        Name: DiningPillowBurgundyFabric
+        MaterialInstance:
+            Material: 6ba7759d-ba93-47f9-98d1-16ea540cab32:DiningRoom/Materials/Dining Pillow Burgundy Fabric
+Modifiers: {}
+~SourceHashes:
+    99c56047e37950d297c89fd46acf6e49~../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Burgundy.obj: eb3636ed3d27cd091c13ca9df62a7fe7

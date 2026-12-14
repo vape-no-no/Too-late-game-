@@ -1,0 +1,7 @@
+!Texture
+Id: fd4f53e1-bc45-4b4f-9fa5-3309ff710d45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ArmDeskLamp/textures/desk_lamp_arm_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

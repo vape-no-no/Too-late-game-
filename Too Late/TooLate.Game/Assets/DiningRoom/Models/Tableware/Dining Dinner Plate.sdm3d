@@ -1,0 +1,15 @@
+!Model
+Id: 56900b22-2c73-4975-8d4f-9447b58a1a96
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Dinner Plate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    df9138c5a9f254949122f63f1ab300dd:
+        Name: DinnerPlate
+        MaterialInstance:
+            Material: 32da9492-0976-42cd-858d-8560c6eb9b4a:DiningRoom/Materials/Dining Dinner Plate
+Modifiers: {}
+~SourceHashes:
+    ca5cc8924fe45492a4df74b0c3081b13~../../../../Resources/DiningRoom/Tableware/Dining Dinner Plate.obj: 70ba4d2c779272df2262e018ae3b6c48

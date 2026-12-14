@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 7f7b7457-321b-454e-85f0-377052061ce2:Downloaded/WallFrameOrnate/hanging_picture_frame_03_artwork
 Modifiers: {}
+~SourceHashes:
+    77571a04e6e2281553248da4f62d8d56~../../../Resources/Downloaded/WallFrameOrnate/WallFrameOrnateModel.obj: de0cbf2813d58dcb77e35d5d9ad11cff

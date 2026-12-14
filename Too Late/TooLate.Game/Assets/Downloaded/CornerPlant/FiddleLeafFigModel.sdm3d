@@ -1,0 +1,15 @@
+!Model
+Id: 02df31db-9c55-4a4d-8d01-715d57fdca6c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CornerPlant/FiddleLeafFig.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    19463cc3531b52fe975a48ea5374972f:
+        Name: FiddleLeafFig
+        MaterialInstance:
+            Material: efeea4aa-688d-4aa7-bcf9-b970940fc203:Downloaded/CornerPlant/FiddleLeafFig
+Modifiers: {}
+~SourceHashes:
+    f0566f7805f25cbe90b69e9fb637b687~../../../Resources/Downloaded/CornerPlant/FiddleLeafFig.obj: 17a0d618a5bf95b08e140799bac51bf9

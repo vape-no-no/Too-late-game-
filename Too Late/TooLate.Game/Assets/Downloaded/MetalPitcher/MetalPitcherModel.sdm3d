@@ -1,0 +1,15 @@
+!Model
+Id: 74a83ccb-3007-4e2f-b80c-3545bbf3643a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalPitcher/MetalPitcherModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c6c1448bbd44566a8cc7e55d6511165c:
+        Name: MetalPitcherMat
+        MaterialInstance:
+            Material: d312a862-0456-4863-8dde-616bf73a6d46:Downloaded/MetalPitcher/MetalPitcherMat
+Modifiers: {}
+~SourceHashes:
+    514582ed59ec568ba9ba2f60f64977c1~../../../Resources/Downloaded/MetalPitcher/MetalPitcherModel.obj: 78eff17403ef668619d23b86d472581f

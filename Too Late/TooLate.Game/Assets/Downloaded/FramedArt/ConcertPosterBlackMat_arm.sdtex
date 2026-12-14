@@ -1,0 +1,8 @@
+!Texture
+Id: 71530d9c-4cde-51f9-b814-77353ecfd8d4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ConcertPosterBlackMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

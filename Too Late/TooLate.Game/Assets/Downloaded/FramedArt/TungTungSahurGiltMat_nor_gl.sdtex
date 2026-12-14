@@ -1,0 +1,7 @@
+!Texture
+Id: 24f94ba3-3b1f-51ae-a395-ed481b2cf39d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/TungTungSahurGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

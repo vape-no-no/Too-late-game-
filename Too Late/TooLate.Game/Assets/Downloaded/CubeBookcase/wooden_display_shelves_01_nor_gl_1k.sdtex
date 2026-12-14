@@ -1,0 +1,7 @@
+!Texture
+Id: bd882f7f-4079-4a04-8dbd-8547d216c025
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CubeBookcase/textures/wooden_display_shelves_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

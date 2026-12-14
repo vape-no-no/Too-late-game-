@@ -1,0 +1,8 @@
+!Texture
+Id: 3a03927d-61df-4628-8d59-c90b5fde3ca6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageHutch/textures/vintage_cabinet_01_b_rough_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

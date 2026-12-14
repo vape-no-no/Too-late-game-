@@ -1,0 +1,8 @@
+!Texture
+Id: 68427f34-cee7-5bec-be23-7c7491f3a34c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/textures/ConsoleVaseBottle_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: c02fd688-a49c-572d-82c1-6823ffc49b1f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/CandleTrioTrayMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

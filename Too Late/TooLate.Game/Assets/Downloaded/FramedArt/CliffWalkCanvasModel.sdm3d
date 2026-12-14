@@ -1,0 +1,15 @@
+!Model
+Id: c2b19f92-d1ee-5b5f-91c1-825a3c518e32
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/CliffWalkCanvas.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    63cfba8ff72e51e3bf1300d6dc677e40:
+        Name: CliffWalkCanvasMat
+        MaterialInstance:
+            Material: 8efed4ae-9b89-5735-979b-5afb1d654450:Downloaded/FramedArt/CliffWalkCanvasMat
+Modifiers: {}
+~SourceHashes:
+    6c0bc4b2bc7b5982aa1a37d5872a7a42~../../../Resources/Downloaded/FramedArt/CliffWalkCanvas.obj: b02643d60408b5de00ec4c3c51b94cab

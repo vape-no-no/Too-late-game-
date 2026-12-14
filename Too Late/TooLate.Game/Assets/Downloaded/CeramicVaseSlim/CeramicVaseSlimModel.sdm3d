@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: db1e7859-c1c6-4ef1-9815-fec487448c6c:Downloaded/CeramicVaseSlim/ceramic_vase_03
 Modifiers: {}
+~SourceHashes:
+    89ea71d017921765724c7b43fbbd0227~../../../Resources/Downloaded/CeramicVaseSlim/CeramicVaseSlimModel.obj: a0726b9517b91eb9aa2e57cc119f0713

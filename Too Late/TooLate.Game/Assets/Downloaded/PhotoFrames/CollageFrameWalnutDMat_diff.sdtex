@@ -1,0 +1,7 @@
+!Texture
+Id: 4a853fe8-c9e0-547a-9ec3-0f40169f999d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameWalnutDMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

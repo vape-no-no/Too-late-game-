@@ -1,0 +1,9 @@
+newmtl DiningLampBronzeBrushed
+Kd 0.8 0.8 0.8
+
+newmtl DiningLampFittings
+Kd 0.8 0.8 0.8
+
+newmtl DiningLampShadeOatmeal
+Kd 0.8 0.8 0.8
+

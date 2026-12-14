@@ -1,0 +1,7 @@
+!Texture
+Id: 5fdbac5a-3e78-4739-8ed7-c3237c96e75e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/AroidPotPot_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

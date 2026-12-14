@@ -1,0 +1,7 @@
+!Texture
+Id: 75977c40-c14d-52a4-a905-dc20f19eba6f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/LoungeMirrorEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

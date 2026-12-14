@@ -1,0 +1,19 @@
+!Model
+Id: 45f1c771-b5be-48da-8fa6-adc07f3fb6d9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Magazine_GardenLife.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    18cbfe38c609523c87c7564274df4296:
+        Name: DiningMagazinePages
+        MaterialInstance:
+            Material: b701857c-6d43-463b-8ed6-dd34c5f7dc1c:DiningRoom/Materials/Dining Magazine Pages
+    6c452612e661590cbe96a452678b4cde:
+        Name: DiningMagazineGardenLifeCover
+        MaterialInstance:
+            Material: 97e84efd-f92a-44bb-9fac-10ee3812da0d:DiningRoom/Materials/Dining Magazine Garden Life Cover
+Modifiers: {}
+~SourceHashes:
+    f113b826e9235985b4a97974e7ccb16d~../../../../Resources/DiningRoom/Lounge/Dining_Magazine_GardenLife.obj: eb4f353a0965dbb75d006b339b64c873

@@ -1,0 +1,7 @@
+!Texture
+Id: 1ba264a1-4d36-5001-85f9-a7f01f2338f7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/GalleryPhotoGardenEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

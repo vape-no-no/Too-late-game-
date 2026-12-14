@@ -1,0 +1,15 @@
+!Model
+Id: d82e6079-385c-486c-b302-6967ae39e28c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Mustard.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8d5963c71760537b9ba396b3f7d1e92b:
+        Name: DiningPillowMustardFabric
+        MaterialInstance:
+            Material: eba13723-bbc7-44e6-889b-c7e29e999be4:DiningRoom/Materials/Dining Pillow Mustard Fabric
+Modifiers: {}
+~SourceHashes:
+    e7173df5dbd358d485a0081ce24b4d5b~../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Mustard.obj: 9ba3ea04662ef550b0eb02d9689d1f58

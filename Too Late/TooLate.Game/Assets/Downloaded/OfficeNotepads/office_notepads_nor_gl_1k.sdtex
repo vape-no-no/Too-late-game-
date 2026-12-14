@@ -1,0 +1,7 @@
+!Texture
+Id: 2cfbbc98-d309-412c-8ced-e9bfccff8213
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OfficeNotepads/textures/office_notepads_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

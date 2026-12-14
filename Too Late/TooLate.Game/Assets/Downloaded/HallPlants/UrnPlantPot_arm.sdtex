@@ -1,0 +1,8 @@
+!Texture
+Id: e113635c-5fac-47f5-a2d6-e9e9bf296500
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/UrnPlantPot_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

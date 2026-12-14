@@ -1,0 +1,15 @@
+!Model
+Id: dfcd6079-1523-4424-b04a-b72d632c2535
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CubeBookcase/CubeBookcase.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5166f3f78a3b5bbc864543b62bd5400f:
+        Name: wooden_display_shelves_01
+        MaterialInstance:
+            Material: b37f61d0-5bbf-4fa1-884f-c083875563f7:Downloaded/CubeBookcase/wooden_display_shelves_01
+Modifiers: {}
+~SourceHashes:
+    9e3d6863e64056f0a5b81b4178c68532~../../../Resources/Downloaded/CubeBookcase/CubeBookcase.obj: 89cb2f06148b83b7e6eeeaeecde4a75e

@@ -1,0 +1,15 @@
+!Model
+Id: b70f8a39-de4e-41b2-ad1b-a045a55059a5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Hall Decor/Dining Ceiling Medallion.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    92e82ab764af5ebda8c266bb0b736853:
+        Name: DiningMedallion
+        MaterialInstance:
+            Material: f7fed71c-6ee5-4f86-95ce-8694fdba0db6:DiningRoom/Materials/Dining Ceiling Medallion
+Modifiers: {}
+~SourceHashes:
+    ee823e04aaf45b69a048ee32a2550ce5~../../../../Resources/DiningRoom/Hall Decor/Dining Ceiling Medallion.obj: 30cd6f0990eff810891e5c8796c32811

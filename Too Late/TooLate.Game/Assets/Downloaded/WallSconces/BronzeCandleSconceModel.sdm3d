@@ -1,0 +1,15 @@
+!Model
+Id: 7b73056a-b705-5c69-ae34-4bd8bf1bb5f0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/BronzeCandleSconce.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    af284aa23dba5b82af85fb9ddd949b8d:
+        Name: BronzeCandleSconceMat
+        MaterialInstance:
+            Material: 0855a660-6628-5ca5-a949-ef5c8e581c07:Downloaded/WallSconces/BronzeCandleSconceMat
+Modifiers: {}
+~SourceHashes:
+    ebecc3ca9bbf56ff833acab0a9d48127~../../../Resources/Downloaded/WallSconces/BronzeCandleSconce.obj: c840d125c621959fd98e559337ed397a

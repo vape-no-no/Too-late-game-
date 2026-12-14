@@ -1,0 +1,15 @@
+!Model
+Id: 8c1618d0-42e2-5986-8e26-8723544618f7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/OldViolinEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    40230fb48b335677b2f169cd72e5d62b:
+        Name: OldViolinEspressoMat
+        MaterialInstance:
+            Material: 04a37408-b797-51c1-add2-64fa9c3667e0:Downloaded/FramedArt/OldViolinEspressoMat
+Modifiers: {}
+~SourceHashes:
+    dcf0624a0e10586a8cd1458c802a3a03~../../../Resources/Downloaded/FramedArt/OldViolinEspresso.obj: 3c919e8e05ccde758c77c401c2b9eef8

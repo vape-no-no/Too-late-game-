@@ -1,0 +1,19 @@
+!Model
+Id: 30497475-b6cf-4dfc-991a-311503781918
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ArmDeskLamp/ArmDeskLamp.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    70fb6635f1fe5e03a50df80eec96b45b:
+        Name: desk_lamp_arm_01
+        MaterialInstance:
+            Material: fae5e502-09d6-4256-9395-852b10e475eb:Downloaded/ArmDeskLamp/desk_lamp_arm_01
+    8e4b7782acbd5b849d82512e56d3ee04:
+        Name: desk_lamp_arm_01_light
+        MaterialInstance:
+            Material: a27df790-079a-4337-92b0-38f78cfbfe1e:Downloaded/ArmDeskLamp/desk_lamp_arm_01_light
+Modifiers: {}
+~SourceHashes:
+    a9912b786b815344a7483ea57128a196~../../../Resources/Downloaded/ArmDeskLamp/ArmDeskLamp.obj: 2a70d9dedcf17c5d3165e504a3ae935d

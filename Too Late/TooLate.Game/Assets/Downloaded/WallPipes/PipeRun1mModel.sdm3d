@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 38ff8722-b50f-5dbb-a538-9122e4e9e26a:Downloaded/WallPipes/modular_pipes_metal
 Modifiers: {}
+~SourceHashes:
+    548939344b0ebc23f387765783f9ef85~../../../Resources/Downloaded/WallPipes/PipeRun1m.obj: 89baa256b376cc0efa8d269aad9a78bf

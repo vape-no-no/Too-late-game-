@@ -1,0 +1,7 @@
+!Texture
+Id: b2ed7999-ecc2-4519-8ee0-40c33b0508f3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Plastic013A_Color.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

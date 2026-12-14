@@ -1,0 +1,7 @@
+!Texture
+Id: 076dfd37-e9f5-4616-9099-23f2be7381b9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastVegDish/textures/roast_veg_dish_3_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

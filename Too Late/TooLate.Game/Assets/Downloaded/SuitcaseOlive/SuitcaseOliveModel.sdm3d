@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 6468e605-c964-4f2f-b4a6-095a973ff7fa:Downloaded/SuitcaseOlive/vintage_suitcase_02
 Modifiers: {}
+~SourceHashes:
+    6e50ac4a1dc85571ad6f2ec6ae0a21ad~../../../Resources/Downloaded/SuitcaseOlive/SuitcaseOlive.obj: 1465892b6223dab8b1d4e34b4d1a375b

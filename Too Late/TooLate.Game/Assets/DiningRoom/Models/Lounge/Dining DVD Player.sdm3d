@@ -1,0 +1,19 @@
+!Model
+Id: 07c5f5b8-5d83-4127-a54d-be51f27a7bff
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_DVD_Player.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5e7d39c7732551ddb215781612a0ec39:
+        Name: DiningDVDPlayerBody
+        MaterialInstance:
+            Material: 47ce2589-c1bc-4de1-af5b-289c381ba266:DiningRoom/Materials/Dining DVD Player Body
+    f68f7f772d145f8699726d79c56b0b52:
+        Name: DiningDVDPlayerFront
+        MaterialInstance:
+            Material: fe000e15-e5a6-4181-ae69-a12423c558de:DiningRoom/Materials/Dining DVD Player Front
+Modifiers: {}
+~SourceHashes:
+    64a73131bc705701981a6bc69f1cc360~../../../../Resources/DiningRoom/Lounge/Dining_DVD_Player.obj: acb9df698ef5d63e9c952fb9a64b2325

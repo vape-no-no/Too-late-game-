@@ -1,0 +1,19 @@
+!Model
+Id: 824f3f52-e057-53ef-9df6-2829679a6921
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeilingFan/CeilingFan.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f2e2ef8784645b24b8454e926aaf6377:
+        Name: CeilingFanBody
+        MaterialInstance:
+            Material: 1ee6426f-1672-596f-907d-013b98547833:Downloaded/CeilingFan/CeilingFanBody
+    7e46cacc20a85248963ae175845f663e:
+        Name: CeilingFanBlades
+        MaterialInstance:
+            Material: 36c5c18d-2e5d-5ed4-beb2-8375937462ba:Downloaded/CeilingFan/CeilingFanBlades
+Modifiers: {}
+~SourceHashes:
+    8affbe76be41516989a8732f376afcb8~../../../Resources/Downloaded/CeilingFan/CeilingFan.obj: e7d4f7712e815078f6b05782628d2b14

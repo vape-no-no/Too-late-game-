@@ -1,0 +1,7 @@
+!Texture
+Id: 73a4e3fa-5d99-5dba-863b-83d1555d78ee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameNickel5x7Mat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

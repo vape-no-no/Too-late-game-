@@ -1,0 +1,15 @@
+!Model
+Id: 705702f3-fd7e-58c8-bcf8-6da1d077c3d5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/ConsoleVaseRound.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8f611e50158c540a8db6484e29624489:
+        Name: ConsoleVaseRound
+        MaterialInstance:
+            Material: 52d94e5c-e74a-5e6c-b8e1-8e81b50cc118:Downloaded/ConsoleVases/ConsoleVaseRound
+Modifiers: {}
+~SourceHashes:
+    4cbbf5af3a0a517ebdaa1f4943f33fbb~../../../Resources/Downloaded/ConsoleVases/ConsoleVaseRound.obj: b71118fa2e61b808638f478b83280913

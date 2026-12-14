@@ -1,0 +1,7 @@
+!Texture
+Id: 71a90dee-f432-5926-993f-808e04873736
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameCherryBMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

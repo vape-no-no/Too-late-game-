@@ -1,0 +1,15 @@
+!Model
+Id: 8cecd554-34f3-513c-ab9b-aa144cb36bc6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/ComoleraGrapesBronze.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    22c118808d445f58aa1a11015cf0eafa:
+        Name: ComoleraGrapesBronzeMat
+        MaterialInstance:
+            Material: c3d81b92-329d-5637-a9dc-f5f487db1591:Downloaded/FramedArt/ComoleraGrapesBronzeMat
+Modifiers: {}
+~SourceHashes:
+    fefc11f086d155f8bcf8b7301cb198e5~../../../Resources/Downloaded/FramedArt/ComoleraGrapesBronze.obj: 24fed439511c4be2d9e0548f5f22e9e0

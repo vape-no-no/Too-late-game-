@@ -1,0 +1,8 @@
+!Texture
+Id: 340cb783-6a1e-5f1b-b05e-1d4efc9c8082
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PocketWatch/textures/PocketWatchBrass_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

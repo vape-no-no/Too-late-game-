@@ -1,0 +1,7 @@
+!Texture
+Id: 342fac66-06cf-5cf7-8ecf-0b46ad4cd1d3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Tuscan Wall Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

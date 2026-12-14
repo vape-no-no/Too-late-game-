@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 7efa2e96-e3be-4659-8f80-7415f5a69c36:Downloaded/OldApple/food_apple_01
 Modifiers: {}
+~SourceHashes:
+    f606f93984787e6df68a034154050778~../../../Resources/Downloaded/OldApple/OldAppleModel.obj: 847a6258883601f965cd673c1da48ffc

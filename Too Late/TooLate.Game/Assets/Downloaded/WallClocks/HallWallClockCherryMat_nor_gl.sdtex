@@ -1,0 +1,7 @@
+!Texture
+Id: 5072e7a1-1b2d-5d0f-840e-075a6cf797c0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/HallWallClockCherryMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

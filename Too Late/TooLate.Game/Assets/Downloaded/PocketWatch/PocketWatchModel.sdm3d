@@ -1,0 +1,15 @@
+!Model
+Id: 0e950291-ba00-5166-b272-1905998ea40f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PocketWatch/PocketWatch.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ba99972b44c85d988e5c4fa250217492:
+        Name: PocketWatchBrass
+        MaterialInstance:
+            Material: adbfe776-6d49-59ec-ad2f-841b78889006:Downloaded/PocketWatch/PocketWatchBrass
+Modifiers: {}
+~SourceHashes:
+    e74c9f18eba45ff6956567954fdc8757~../../../Resources/Downloaded/PocketWatch/PocketWatch.obj: 0843c155d564926606bfcb877bb90e69

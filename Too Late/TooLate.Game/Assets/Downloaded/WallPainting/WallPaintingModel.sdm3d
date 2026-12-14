@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 50b1b223-d9e1-4175-8335-714dff14db82:Downloaded/WallPainting/fancy_picture_frame_01_canvas
 Modifiers: {}
+~SourceHashes:
+    d571ec9cba8e9fa45bc8758aeefa6d20~../../../Resources/Downloaded/WallPainting/WallPaintingModel.obj: a234985c43b31630474f06c7b0a2e083

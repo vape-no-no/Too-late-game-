@@ -1,0 +1,8 @@
+!Texture
+Id: dc877b4f-854b-5365-9b0a-907f6c6acc5a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/textures/ChessPiecesIvory_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

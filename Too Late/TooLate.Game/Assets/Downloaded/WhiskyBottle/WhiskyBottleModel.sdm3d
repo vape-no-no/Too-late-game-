@@ -1,0 +1,15 @@
+!Model
+Id: 4cc38a34-e38b-4e24-9632-0da236b78538
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WhiskyBottle/WhiskyBottleModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    320dc2d8a97c57da884515120df40ba8:
+        Name: WhiskyBottleMat
+        MaterialInstance:
+            Material: 3abe88c2-b3a1-4a5f-bcd4-15704a457ae2:Downloaded/WhiskyBottle/WhiskyBottleMat
+Modifiers: {}
+~SourceHashes:
+    c5e896c6312b5038a5e73de541ed3165~../../../Resources/Downloaded/WhiskyBottle/WhiskyBottleModel.obj: 3a66f18b64176fd959d4bc68f86cf4ed

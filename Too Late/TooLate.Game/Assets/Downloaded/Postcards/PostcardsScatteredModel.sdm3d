@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: ca7e69f9-6b67-470b-84e7-825497b7bf56:Downloaded/Postcards/postcard_set_01
 Modifiers: {}
+~SourceHashes:
+    d1d719f7d0b50ced52f49be8b5c27c61~../../../Resources/Downloaded/Postcards/PostcardsScatteredModel.obj: 2dd29aeaa9b9ba2349c2ac7181499fbf

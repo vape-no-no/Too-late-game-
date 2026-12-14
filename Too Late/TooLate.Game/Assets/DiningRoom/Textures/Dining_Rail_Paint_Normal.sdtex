@@ -1,0 +1,7 @@
+!Texture
+Id: 748f8242-12c0-5ed0-89a0-5f4607859042
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Balustrade/textures/Dining_Rail_Paint_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

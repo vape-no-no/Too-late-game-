@@ -1,0 +1,7 @@
+!Texture
+Id: fc60e706-16a5-4b17-98d0-8b7b596d5c54
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChampagneBucket/textures/champagne_bucket_2_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

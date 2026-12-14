@@ -1,0 +1,8 @@
+!Texture
+Id: 76867645-ecb6-5712-8fc7-9a29b6fdf388
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlSageMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,8 @@
+!Texture
+Id: 324ef90a-8dda-537a-8ac0-54b6def7b5be
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GalleryHiroshigeBlackMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

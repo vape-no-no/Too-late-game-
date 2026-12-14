@@ -1,0 +1,7 @@
+!Texture
+Id: 06a11615-bd9d-47f0-b923-3df4c5c6e0d1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CandleChandelier/textures/Chandelier_03_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,19 @@
+!Model
+Id: 5d95c0a8-5cf5-4272-984c-a4b863307c86
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Magazine_Homestyle.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fb00c8e1b41d59fab5cc3fa6a61a1b00:
+        Name: DiningMagazinePages
+        MaterialInstance:
+            Material: b701857c-6d43-463b-8ed6-dd34c5f7dc1c:DiningRoom/Materials/Dining Magazine Pages
+    15a8b7d652075e0aa8bf65f64db94e14:
+        Name: DiningMagazineHomestyleCover
+        MaterialInstance:
+            Material: 0b009c42-f8bf-4811-aab9-0f82fd2369f3:DiningRoom/Materials/Dining Magazine Homestyle Cover
+Modifiers: {}
+~SourceHashes:
+    43cd4d73c4725e6e90313f35c2da3b17~../../../../Resources/DiningRoom/Lounge/Dining_Magazine_Homestyle.obj: 708e4785eec870368bcb0a86a8c4b426

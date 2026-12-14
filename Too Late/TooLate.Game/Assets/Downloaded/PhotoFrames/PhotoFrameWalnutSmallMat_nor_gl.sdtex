@@ -1,0 +1,7 @@
+!Texture
+Id: df5a9ba9-18df-5410-95a0-06ecacbc3f6c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameWalnutSmallMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

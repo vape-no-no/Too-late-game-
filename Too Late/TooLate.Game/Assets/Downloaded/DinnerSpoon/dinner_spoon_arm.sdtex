@@ -1,0 +1,8 @@
+!Texture
+Id: 5dbe0850-5db8-407b-8a66-4418b6a241a8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerSpoon/textures/dinner_spoon_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

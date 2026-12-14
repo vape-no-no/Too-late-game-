@@ -1,0 +1,7 @@
+!Texture
+Id: 5d2cdbea-78c5-41ae-899b-71aa9e1c8267
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherLoungeChair/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

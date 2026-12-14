@@ -1,0 +1,7 @@
+!Texture
+Id: 45eb116c-e2a9-558b-b28e-f08355c482ac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/textures/ChessPiecesIvory_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

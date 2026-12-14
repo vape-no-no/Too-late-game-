@@ -1,0 +1,15 @@
+!Model
+Id: 7961e4f0-e517-5f29-8e2f-21cb0f946ffe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Lounge Floor.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e6d47aeabf2c5905af6fe6d8dfa8d7e0:
+        Name: LoungeCarpet
+        MaterialInstance:
+            Material: 7f40c683-6375-582f-8891-7358e7968c5d:DiningRoom/Materials/Dining Shell Oatmeal Carpet
+Modifiers: {}
+~SourceHashes:
+    3d13c9bdc192508e88bfcea3c5869aab~../../../../Resources/DiningRoom/Shell/Dining Lounge Floor.obj: b67ca368db848a50e36c51bca8729267

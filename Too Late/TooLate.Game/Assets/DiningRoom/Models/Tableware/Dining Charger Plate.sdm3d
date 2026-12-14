@@ -1,0 +1,15 @@
+!Model
+Id: 90a02693-909d-4474-87e2-5d685fa445d6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Charger Plate.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3518a45a46405959aa7fff0cbb1ca6c7:
+        Name: ChargerPlate
+        MaterialInstance:
+            Material: b845d6e3-7656-429c-8e0e-72636999d89f:DiningRoom/Materials/Dining Charger Plate
+Modifiers: {}
+~SourceHashes:
+    74df5465498c5789a5c4cb4c7143d148~../../../../Resources/DiningRoom/Tableware/Dining Charger Plate.obj: eb2521fdc79b820f7067161903f3074c

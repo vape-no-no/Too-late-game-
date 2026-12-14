@@ -1,0 +1,7 @@
+!Texture
+Id: 6f567a15-cda8-4b23-a2f1-48c083312e22
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Hall Decor/textures/dining_rug_nor.jpg
+Type: !NormalMapTextureType
+    InvertY: true

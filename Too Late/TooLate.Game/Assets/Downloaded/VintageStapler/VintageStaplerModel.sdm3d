@@ -1,0 +1,15 @@
+!Model
+Id: e036d033-2c46-4c77-a5e8-44b7f22d8da0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageStapler/VintageStapler.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6c21ac5582b259a2b6fcf68fd620f7df:
+        Name: vintage_stapler
+        MaterialInstance:
+            Material: 3ee600cc-52a5-4630-a0bf-73f06846f701:Downloaded/VintageStapler/vintage_stapler
+Modifiers: {}
+~SourceHashes:
+    34614ebc39505aac8c328b44a4c98b01~../../../Resources/Downloaded/VintageStapler/VintageStapler.obj: e9d3e818d5ab76163af27b1d7cc5168c

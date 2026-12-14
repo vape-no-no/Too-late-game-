@@ -1,0 +1,7 @@
+!Texture
+Id: 41ac795b-4d83-4f36-a249-a7285a6245cf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageStapler/textures/vintage_stapler_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

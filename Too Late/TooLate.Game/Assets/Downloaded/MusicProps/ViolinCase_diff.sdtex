@@ -1,0 +1,7 @@
+!Texture
+Id: a470daa2-e733-4f1b-b661-0ccc56b31876
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/ViolinCase_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

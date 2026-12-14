@@ -1,0 +1,15 @@
+!Model
+Id: e0d42663-aa3a-561b-a50f-e01ad310f03a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameSilverSmall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cd7043d745e95413b7ddd301ad4fa745:
+        Name: PhotoFrameSilverSmallMat
+        MaterialInstance:
+            Material: f0c52a98-513c-5b7f-b3f8-ac245d899fd2:Downloaded/PhotoFrames/PhotoFrameSilverSmallMat
+Modifiers: {}
+~SourceHashes:
+    abddef5afeb653e2827a30cd69401c0b~../../../Resources/Downloaded/PhotoFrames/PhotoFrameSilverSmall.obj: c80c8219f5a958d7e66d9271268cf465

@@ -1,0 +1,7 @@
+!Texture
+Id: 10913daf-54e8-4e4f-b193-1630e292afcd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/taper_candle_short_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

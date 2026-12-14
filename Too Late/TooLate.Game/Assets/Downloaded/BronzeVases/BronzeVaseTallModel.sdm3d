@@ -1,0 +1,15 @@
+!Model
+Id: 63900723-b5b6-5ca2-bbf1-dbe1a50bdaeb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/BronzeVaseTall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f9fb0c5e1cc7539fa165f2fb09310926:
+        Name: BronzeVaseTall
+        MaterialInstance:
+            Material: fcc8af66-a115-5d50-b71d-b59e2ff644ae:Downloaded/BronzeVases/BronzeVaseTall
+Modifiers: {}
+~SourceHashes:
+    f8f79ed08493554b9b047b5c524078e2~../../../Resources/Downloaded/BronzeVases/BronzeVaseTall.obj: bd7590a0c93c0bce1b358c95b62da980

@@ -1,0 +1,15 @@
+!Model
+Id: b4bc0e56-3db7-4e28-9ed6-0504f9c7938c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ApplePie/ApplePieModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    985d72303296585fb4c8d8dd246f8d27:
+        Name: ApplePieMat
+        MaterialInstance:
+            Material: 6a02be63-069d-4ec0-a33e-05d6b4ff1ce0:Downloaded/ApplePie/ApplePieMat
+Modifiers: {}
+~SourceHashes:
+    ead6d1c1d9555ba9a9b787c79d236e53~../../../Resources/Downloaded/ApplePie/ApplePieModel.obj: 012a5bdd4e2196efdc501f9522b9c693

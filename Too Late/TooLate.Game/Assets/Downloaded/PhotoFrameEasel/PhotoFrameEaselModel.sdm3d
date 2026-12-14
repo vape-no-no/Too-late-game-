@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 768f9c82-5766-48b9-b82c-4b468f711dda:Downloaded/PhotoFrameEasel/standing_picture_frame_01
 Modifiers: {}
+~SourceHashes:
+    991a6853cc275e0ce5af6a2337c6f236~../../../Resources/Downloaded/PhotoFrameEasel/PhotoFrameEaselModel.obj: da08e63082c0fc5189e663c96f3fcec0

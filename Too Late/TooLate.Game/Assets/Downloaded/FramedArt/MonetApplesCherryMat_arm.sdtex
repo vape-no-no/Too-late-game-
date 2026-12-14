@@ -1,0 +1,8 @@
+!Texture
+Id: a373272c-174f-55fc-b442-7ac86f5f9104
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MonetApplesCherryMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

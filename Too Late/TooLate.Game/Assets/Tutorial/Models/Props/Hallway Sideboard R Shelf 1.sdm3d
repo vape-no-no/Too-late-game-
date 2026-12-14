@@ -35,3 +35,5 @@ Materials:
         MaterialInstance:
             Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
 Modifiers: {}
+~SourceHashes:
+    908ad56dea0844f59fbccc0edb0a1a34~../../../../Resources/Tutorial/Props/Hallway Sideboard R Shelf 1.obj: 7fafcee3eea947640b360dce013a3286

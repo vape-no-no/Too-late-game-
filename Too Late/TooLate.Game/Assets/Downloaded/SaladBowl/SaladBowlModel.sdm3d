@@ -1,0 +1,19 @@
+!Model
+Id: 3a1a448a-f215-4609-99f0-63f7b3a7a04a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SaladBowl/SaladBowlModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    eea862559cba56bd8faa92fc790ec066:
+        Name: SaladBowlMat1
+        MaterialInstance:
+            Material: 0c18a639-7f0c-4b40-970c-10836e026a3c:Downloaded/SaladBowl/SaladBowlMat1
+    73eb16fbc017574aa50e8bf2246ddea5:
+        Name: SaladBowlMat2
+        MaterialInstance:
+            Material: 0273979f-7701-450f-866f-450687bfb211:Downloaded/SaladBowl/SaladBowlMat2
+Modifiers: {}
+~SourceHashes:
+    21f05c597edc5fd885ec1957bfcef47d~../../../Resources/Downloaded/SaladBowl/SaladBowlModel.obj: 798c3e69e3e45b626a848a4deaa89f96

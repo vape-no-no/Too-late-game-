@@ -1,0 +1,15 @@
+!Model
+Id: 93dc085b-6613-5ef2-b553-ce3d62c9c5e2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Baseboard East.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d40c7e2ebb135df2beedbcbd42236f84:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    65fffb8f8bb7599e9e13c9f0670d4fdd~../../../../Resources/DiningRoom/Shell/Dining Hall Baseboard East.obj: 7aa548afb0e11e09fb5a58d73309467e

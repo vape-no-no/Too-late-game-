@@ -1,0 +1,8 @@
+!Texture
+Id: 63ef80fe-7fda-5cd1-8d39-93ef0452640e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/textures/BronzeVaseTall_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

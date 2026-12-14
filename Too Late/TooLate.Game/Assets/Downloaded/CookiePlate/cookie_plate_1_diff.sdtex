@@ -1,0 +1,7 @@
+!Texture
+Id: 65ed5604-d33b-489c-a7d2-df83f4837913
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CookiePlate/textures/cookie_plate_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

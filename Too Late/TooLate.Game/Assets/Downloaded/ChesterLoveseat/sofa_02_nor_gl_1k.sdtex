@@ -1,0 +1,7 @@
+!Texture
+Id: 2eb702b4-3c45-4d34-885f-172ba669f4c1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChesterLoveseat/textures/sofa_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

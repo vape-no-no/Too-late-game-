@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: af9c8295-223d-4cbd-83d8-e9e3c60c093b:Downloaded/WallClock/wall_clock
 Modifiers: {}
+~SourceHashes:
+    3303aafbd5aef0344a7a670063a3f1bc~../../../Resources/Downloaded/WallClock/WallClockModel.obj: 277770913ecbebdac53c0409e6d22af0

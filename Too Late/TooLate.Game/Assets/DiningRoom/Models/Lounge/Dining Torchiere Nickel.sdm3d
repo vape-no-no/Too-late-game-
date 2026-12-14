@@ -1,0 +1,15 @@
+!Model
+Id: 46d4a871-495f-4b98-9291-20f186fe1643
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Torchiere_Nickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    30fe84cf4eee5a729aa401f8d73302db:
+        Name: DiningTorchiereNickelMetal
+        MaterialInstance:
+            Material: 65ac8537-ddff-431e-b980-4892bdc99718:DiningRoom/Materials/Dining Torchiere Nickel Metal
+Modifiers: {}
+~SourceHashes:
+    3dfaedb7e587505b82b4a7fb6cbc4f63~../../../../Resources/DiningRoom/Lounge/Dining_Torchiere_Nickel.obj: 757d211df74ce6c178e17f123ac350a6

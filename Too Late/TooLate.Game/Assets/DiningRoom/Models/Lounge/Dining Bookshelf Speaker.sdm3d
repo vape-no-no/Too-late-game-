@@ -1,0 +1,19 @@
+!Model
+Id: 1c40966b-a7bc-455a-9159-45d0466a414f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Bookshelf_Speaker.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    da524298254358098ce954749b4be14e:
+        Name: DiningBookshelfSpeakerBody
+        MaterialInstance:
+            Material: 05ae2a86-e54a-4d37-98ea-78b566e8c67a:DiningRoom/Materials/Dining Bookshelf Speaker Body
+    8203b5a9dbbc5e95bc2c2e9668e68f91:
+        Name: DiningBookshelfSpeakerFront
+        MaterialInstance:
+            Material: 8b04e32b-e19a-4258-8002-7261f3c5484d:DiningRoom/Materials/Dining Bookshelf Speaker Front
+Modifiers: {}
+~SourceHashes:
+    8bef2de796035b118368dc5a252b1c49~../../../../Resources/DiningRoom/Lounge/Dining_Bookshelf_Speaker.obj: e14309b561869a1047dbc41149198128

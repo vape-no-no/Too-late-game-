@@ -1,0 +1,7 @@
+!Texture
+Id: 0d113c83-ef9b-4a92-9456-6cdf9681a569
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Inkjet_Printer_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

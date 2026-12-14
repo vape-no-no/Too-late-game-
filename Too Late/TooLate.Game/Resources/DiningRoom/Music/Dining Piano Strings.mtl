@@ -1,0 +1,9 @@
+newmtl PianoStrings
+Kd 0.8 0.8 0.8
+
+newmtl PianoStringsBack
+Kd 0.8 0.8 0.8
+
+newmtl PianoCopper
+Kd 0.8 0.8 0.8
+

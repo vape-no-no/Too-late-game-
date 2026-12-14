@@ -1,0 +1,15 @@
+!Model
+Id: f853ab99-cadf-4577-b457-1c1ea2b728fa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairFlowerPot/AzaleaPotPink.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d23c731cc94f5a79aeea844b1654e753:
+        Name: AzaleaPink
+        MaterialInstance:
+            Material: a21ed128-9f3e-4a7e-9efb-53b64a1666c0:Downloaded/StairFlowerPot/AzaleaPink
+Modifiers: {}
+~SourceHashes:
+    6c2abc7ffb515ed5b7439966f8c429d7~../../../Resources/Downloaded/StairFlowerPot/AzaleaPotPink.obj: 22aade0f5d72b1c41871e3f367bd7635

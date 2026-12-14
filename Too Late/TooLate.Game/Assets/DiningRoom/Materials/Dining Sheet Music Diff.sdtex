@@ -1,0 +1,7 @@
+!Texture
+Id: 4adb51c2-21e5-47f6-8fb5-950cc5f32f1f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Music/textures/dining_sheet_music_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

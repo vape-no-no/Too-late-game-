@@ -1,0 +1,15 @@
+!Model
+Id: 083d800a-d175-4fa4-b599-0a012865de0f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SlatCabinet/SlatTvStand.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    487ce038de345d908a3104d8ea6bba72:
+        Name: modern_wooden_cabinet
+        MaterialInstance:
+            Material: de9bd00c-fb14-4253-b1eb-6b0b01383dd9:Downloaded/SlatCabinet/modern_wooden_cabinet
+Modifiers: {}
+~SourceHashes:
+    833481fbec435f6eb1ca23456bb89804~../../../Resources/Downloaded/SlatCabinet/SlatTvStand.obj: eae5c74eaa5cd498d31f7c7b84f4d31c

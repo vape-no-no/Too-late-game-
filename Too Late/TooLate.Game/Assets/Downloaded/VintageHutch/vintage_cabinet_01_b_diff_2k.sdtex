@@ -1,0 +1,7 @@
+!Texture
+Id: ee005ae4-df59-4446-b196-fc3ff012572d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageHutch/textures/vintage_cabinet_01_b_diff_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

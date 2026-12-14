@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: fcd25523-9f1c-51fa-9e8c-9c7c15d4e3fe:Downloaded/WallShelf/WallShelfIron
 Modifiers: {}
+~SourceHashes:
+    7b1c35eadf07af65a4f4bea8ea37baf3~../../../Resources/Downloaded/WallShelf/WallShelfSmall.obj: 10125c0e84a993cada2df6f99f035b4b

@@ -1,0 +1,7 @@
+!Texture
+Id: cb78b916-2a98-4aea-a310-75598a74393b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/VintageStapler/textures/vintage_stapler_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

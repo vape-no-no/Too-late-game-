@@ -1,0 +1,7 @@
+!Texture
+Id: a75e5be0-9561-55b1-be18-118c10d8788e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/FloorRegister_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

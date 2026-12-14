@@ -1,0 +1,15 @@
+!Model
+Id: 810f816b-d2d6-5adf-b32f-cc53dbb316fb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/SquareWallClockEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4d0a385476a55a23b720f7ceb3fbd64a:
+        Name: SquareWallClockEspressoMat
+        MaterialInstance:
+            Material: fd6917bc-7c8e-58ec-b02c-3890c5ff9c08:Downloaded/WallClocks/SquareWallClockEspressoMat
+Modifiers: {}
+~SourceHashes:
+    388735a62d2d5995a6992ef31604adbb~../../../Resources/Downloaded/WallClocks/SquareWallClockEspresso.obj: bf1bd823c9cbea86a6ca4c0cd41f403c

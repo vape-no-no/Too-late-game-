@@ -1,0 +1,7 @@
+!Texture
+Id: 869a25e7-2807-5890-a50e-380a2a484d3f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MonetApplesCherryMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

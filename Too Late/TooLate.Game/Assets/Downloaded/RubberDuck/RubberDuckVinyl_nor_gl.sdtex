@@ -1,0 +1,7 @@
+!Texture
+Id: 9dc28865-3eda-5f3d-9ca2-e28c62b5385b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RubberDuck/textures/RubberDuckVinyl_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

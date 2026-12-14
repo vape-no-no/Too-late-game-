@@ -1,0 +1,15 @@
+!Model
+Id: 08416a95-9e51-42d4-91cd-4ce94747dbd7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SlatCabinet/SlatConsole.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    22778c7d8d095781859542b701d93b21:
+        Name: modern_wooden_cabinet
+        MaterialInstance:
+            Material: de9bd00c-fb14-4253-b1eb-6b0b01383dd9:Downloaded/SlatCabinet/modern_wooden_cabinet
+Modifiers: {}
+~SourceHashes:
+    5dce033d68645d4dbe498234790f7dee~../../../Resources/Downloaded/SlatCabinet/SlatConsole.obj: 8b239c685ce27bec6c2d717a18c5ad3a

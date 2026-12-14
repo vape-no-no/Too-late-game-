@@ -1,0 +1,15 @@
+!Model
+Id: b95ab3e9-5e37-5c6d-8dda-cd3b6037c963
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateOnStandFloral.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    662bdffefbe75aae8f115242d2678931:
+        Name: PlateOnStandFloralMat
+        MaterialInstance:
+            Material: 2b790ddb-fdd7-5e75-8274-36aa22607ce4:Downloaded/DecorPlates/PlateOnStandFloralMat
+Modifiers: {}
+~SourceHashes:
+    bde4a80e4390533dbe295d37342c1aff~../../../Resources/Downloaded/DecorPlates/PlateOnStandFloral.obj: 64da053fffd0ae5e8877e47101399eaf

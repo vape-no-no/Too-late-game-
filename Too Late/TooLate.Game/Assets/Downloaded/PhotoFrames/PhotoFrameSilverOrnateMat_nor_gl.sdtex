@@ -1,0 +1,7 @@
+!Texture
+Id: 4a4dc361-0803-5b38-9a14-2b0bea0cf5bc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameSilverOrnateMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

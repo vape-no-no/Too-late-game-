@@ -1,0 +1,15 @@
+!Model
+Id: d1aa2921-4896-5db3-96e0-45316355abef
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFramePewterWide.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fb90e2c03ee259bab8827e5f1a49e3f0:
+        Name: PhotoFramePewterWideMat
+        MaterialInstance:
+            Material: f6733fa4-0051-5cf8-93f5-1fc5da44af38:Downloaded/PhotoFrames/PhotoFramePewterWideMat
+Modifiers: {}
+~SourceHashes:
+    3ad61b41d9b5588b94029af7b0f67a4e~../../../Resources/Downloaded/PhotoFrames/PhotoFramePewterWide.obj: e5c30ffcc9e247a09064c8304ae4aeb5

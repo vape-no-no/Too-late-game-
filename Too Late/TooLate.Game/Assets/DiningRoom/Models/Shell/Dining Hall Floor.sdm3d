@@ -1,0 +1,15 @@
+!Model
+Id: 13ebd8fd-c496-5631-8c87-7cee1d2b1abf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Floor.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8a0e81f51a885e22a8755d391f2da1fd:
+        Name: HallFloor
+        MaterialInstance:
+            Material: 4c37de63-5535-55e5-8b4f-db107977339b:DiningRoom/Materials/Dining Shell Herringbone Parquet
+Modifiers: {}
+~SourceHashes:
+    e9b30a29066a5ef6bc685fcd9979fde0~../../../../Resources/DiningRoom/Shell/Dining Hall Floor.obj: 3a54751e38d9523769ab150b814a604d

@@ -1,0 +1,8 @@
+!Texture
+Id: f8a63ca5-ae27-457c-b376-bc51a4357ac4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/salt_pepper_set_3_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

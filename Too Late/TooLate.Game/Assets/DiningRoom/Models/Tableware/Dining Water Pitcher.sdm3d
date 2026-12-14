@@ -1,0 +1,15 @@
+!Model
+Id: dd64b463-322d-4c8e-a1ec-c647d16f56b6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Water Pitcher.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2fa0ecfb6e815759a5ea9c85101ad3eb:
+        Name: WaterPitcher1
+        MaterialInstance:
+            Material: 1b6100bf-59b8-4b44-bddf-2a0c08b5de67:DiningRoom/Materials/Dining Water Pitcher1
+Modifiers: {}
+~SourceHashes:
+    ab1483c29f0c524abab38acd15326b6c~../../../../Resources/DiningRoom/Tableware/Dining Water Pitcher.obj: 0a951753d0a64a11fd2e4b332fab8059

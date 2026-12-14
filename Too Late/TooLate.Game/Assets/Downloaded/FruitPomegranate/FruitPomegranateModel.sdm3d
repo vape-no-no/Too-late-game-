@@ -1,0 +1,15 @@
+!Model
+Id: f6684ee5-6ec1-4b3a-998a-d40f1966c7ba
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPomegranate/FruitPomegranateModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d4bcacdee24155878c98018f9d31df46:
+        Name: FruitPomegranateMat
+        MaterialInstance:
+            Material: 4231ce54-e44d-4928-be20-e6acda9d0fab:Downloaded/FruitPomegranate/FruitPomegranateMat
+Modifiers: {}
+~SourceHashes:
+    54690aec11885abfbbf4425ea07e6208~../../../Resources/Downloaded/FruitPomegranate/FruitPomegranateModel.obj: 28b39143de72058c86d0bbac88dec712

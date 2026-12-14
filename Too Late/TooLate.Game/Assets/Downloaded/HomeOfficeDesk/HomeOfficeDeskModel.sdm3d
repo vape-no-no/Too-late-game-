@@ -1,0 +1,15 @@
+!Model
+Id: e79b666d-2cd3-4732-b195-542e69760614
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeOfficeDesk/HomeOfficeDesk.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0a133552bfcf5a379961cd908f7337d6:
+        Name: metal_office_desk
+        MaterialInstance:
+            Material: aaef33dd-2eae-4fbc-92f4-6a240c4f0260:Downloaded/HomeOfficeDesk/metal_office_desk
+Modifiers: {}
+~SourceHashes:
+    cacdd98f45105adbb9c62fd6b4781103~../../../Resources/Downloaded/HomeOfficeDesk/HomeOfficeDesk.obj: f97063d74a3b6bc64c1f2048982a915f

@@ -1,0 +1,8 @@
+!Texture
+Id: 45115bd4-b292-5344-8ae3-ecd706c73712
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/NewspaperMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

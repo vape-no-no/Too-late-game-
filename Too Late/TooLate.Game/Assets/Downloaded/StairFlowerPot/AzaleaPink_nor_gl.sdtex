@@ -1,0 +1,7 @@
+!Texture
+Id: b38fc3a8-d8e7-4615-b3ed-1c1e9d8d697a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairFlowerPot/textures/AzaleaPink_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

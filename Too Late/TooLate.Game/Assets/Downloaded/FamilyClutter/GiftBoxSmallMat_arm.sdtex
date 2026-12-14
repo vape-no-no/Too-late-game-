@@ -1,0 +1,8 @@
+!Texture
+Id: b60e5f13-5169-5bdc-80ae-ffafc219750d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/GiftBoxSmallMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

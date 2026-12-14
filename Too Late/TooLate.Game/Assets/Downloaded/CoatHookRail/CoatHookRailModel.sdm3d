@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 43699bae-a7e9-512f-abce-82f241ea80d7:Downloaded/CoatHookRail/CoatHookRailIron
 Modifiers: {}
+~SourceHashes:
+    c8baf42ae2b006e26b7c767267b63d5d~../../../Resources/Downloaded/CoatHookRail/CoatHookRail.obj: 8d1f9fd70d404af1862542f986f2098e

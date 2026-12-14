@@ -1,0 +1,10 @@
+!Texture
+Id: 8a52d0a3-6459-4a1d-a091-916502ac2cfa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Textures/LevelSelect/LevelPath.png
+IsCompressed: true
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+GenerateMipmaps: true
+IsStreamable: false

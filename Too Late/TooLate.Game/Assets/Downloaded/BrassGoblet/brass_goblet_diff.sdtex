@@ -1,0 +1,7 @@
+!Texture
+Id: 32fea487-79ed-4a03-8ee7-7d607b8a01f4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassGoblet/textures/brass_goblet_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

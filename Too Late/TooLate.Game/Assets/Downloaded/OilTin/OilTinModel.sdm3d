@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 136a55a8-38d3-4ff7-9a38-47b51023b8cf:Downloaded/OilTin/oil_tin
 Modifiers: {}
+~SourceHashes:
+    01e599690e4808eff63a9ac6ae8da5fb~../../../Resources/Downloaded/OilTin/OilTin.obj: 9eba91e0093a31766186c58354d7e4b9

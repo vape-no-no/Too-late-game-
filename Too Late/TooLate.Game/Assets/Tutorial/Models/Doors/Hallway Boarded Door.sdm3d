@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 7dab7ae1-a5e8-55f1-9dd2-7f1b1b4a164b:Materials/Props/StainedPine
 Modifiers: {}
+~SourceHashes:
+    bb1228e81176da3409b2c4e1ea7c3fe8~../../../../Resources/Tutorial/Doors/Hallway Boarded Door.obj: b3219ac7dc076ba6f43a4bf75144656e

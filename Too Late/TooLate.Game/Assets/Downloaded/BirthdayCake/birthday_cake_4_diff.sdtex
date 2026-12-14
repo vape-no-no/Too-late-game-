@@ -1,0 +1,7 @@
+!Texture
+Id: 19ee0957-695a-48d6-a1fb-9c7f3c0c19c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BirthdayCake/textures/birthday_cake_4_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

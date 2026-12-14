@@ -1,0 +1,7 @@
+!Texture
+Id: 7d2e1d9d-d960-549e-a2c8-a17e1a4b1fe8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/KeysBowlMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 0b507b45-8aa5-5bb3-a4d9-4773887d1e59
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GallerySnowBridgeEspressoMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

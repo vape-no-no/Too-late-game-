@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: adc0f25a-aebc-428f-8b0b-14d9f7e72973:Downloaded/TeaSet/tea_set_01
 Modifiers: {}
+~SourceHashes:
+    4cfe0bd54a675dd66ecf72c41b169adc~../../../Resources/Downloaded/TeaSet/TeacupModel.obj: 371ad925102031abea6e29e72e566a0b

@@ -1,0 +1,15 @@
+!Model
+Id: 820310bb-7d9d-4928-9a87-100180706d84
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Gamepad/Gamepad.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    277b65101133565f9b3431acf9c8f7e8:
+        Name: gamepad
+        MaterialInstance:
+            Material: 75d84569-7009-4714-9cfb-3f832dfce414:Downloaded/Gamepad/gamepad
+Modifiers: {}
+~SourceHashes:
+    68be00e03a22596ba30d131b032b3889~../../../Resources/Downloaded/Gamepad/Gamepad.obj: d690cf092b06632c9d2febdcfc5bac6a

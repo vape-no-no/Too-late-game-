@@ -1,0 +1,7 @@
+!Texture
+Id: 309ff18a-6a97-4662-85b8-5493ac6768a5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicCredenza/textures/chinese_commode_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

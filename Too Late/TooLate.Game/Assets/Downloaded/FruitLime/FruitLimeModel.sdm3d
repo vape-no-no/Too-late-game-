@@ -1,0 +1,15 @@
+!Model
+Id: 87df67b9-a052-49c4-83c0-789d740336a0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLime/FruitLimeModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    98e4dc72cbc153afabd8d18ac70f8efc:
+        Name: FruitLimeMat
+        MaterialInstance:
+            Material: c9c09e0e-71fb-4e6f-9971-3c3309941d2b:Downloaded/FruitLime/FruitLimeMat
+Modifiers: {}
+~SourceHashes:
+    75b0e20c0dd35ff0b42138b46a1bab64~../../../Resources/Downloaded/FruitLime/FruitLimeModel.obj: ee4cc84af3ae495f1c60344fd7dbac9e

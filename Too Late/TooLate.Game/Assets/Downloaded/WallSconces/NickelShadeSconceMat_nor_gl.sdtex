@@ -1,0 +1,7 @@
+!Texture
+Id: 7a039cf2-bc36-53d2-9f3b-cabd423b78e9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/textures/NickelShadeSconceMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,23 @@
+!Model
+Id: 6dc7af97-0599-4a71-8e91-b6b76f5b9c4e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadLoafBoard/BreadLoafBoardModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dacf641070b55b0c8f9c84fca3ebcd65:
+        Name: BreadLoafBoardMat1
+        MaterialInstance:
+            Material: 76e901a2-9624-4c42-ae9a-8c7fea9cbfe5:Downloaded/BreadLoafBoard/BreadLoafBoardMat1
+    2c00ac14151d5820a4eb112d6ad8857a:
+        Name: BreadLoafBoardMat2
+        MaterialInstance:
+            Material: 64e47f96-abed-46d6-b7cd-4acba8ca198d:Downloaded/BreadLoafBoard/BreadLoafBoardMat2
+    c1e4b6f012ef5c30835040174c0bed5f:
+        Name: BreadLoafBoardMat3
+        MaterialInstance:
+            Material: d6fc19cb-676d-4b84-862d-27125bcd2f2c:Downloaded/BreadLoafBoard/BreadLoafBoardMat3
+Modifiers: {}
+~SourceHashes:
+    ffdedca85cac5624a9acafd0d116871f~../../../Resources/Downloaded/BreadLoafBoard/BreadLoafBoardModel.obj: 6232c9a86f8f6f5e255d4ee6d4a63258

@@ -1,0 +1,15 @@
+!Model
+Id: c4197d79-9d88-5a19-8f38-eca4e1eeee45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/DogBowl.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8e65e3a3077b5fe4a22a54bad56638be:
+        Name: DogBowlMat
+        MaterialInstance:
+            Material: ac3e0ef7-0823-526f-9428-99ac8ced8a76:Downloaded/FamilyClutter/DogBowlMat
+Modifiers: {}
+~SourceHashes:
+    06d2c7c0773259c7b512fdc1d106e4ee~../../../Resources/Downloaded/FamilyClutter/DogBowl.obj: ab6d0d436437a9a014d0903cfe2becf7

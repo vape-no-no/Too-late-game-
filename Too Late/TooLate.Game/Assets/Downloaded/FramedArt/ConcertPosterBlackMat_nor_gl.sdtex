@@ -1,0 +1,7 @@
+!Texture
+Id: a56846a1-6c8b-5b20-9c9a-3df4e08b2f38
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ConcertPosterBlackMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

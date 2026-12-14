@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: a3647933-bd54-53ed-96ac-dec633729804:Downloaded/WallVent/modular_airduct_rectangular_01_parts01
 Modifiers: {}
+~SourceHashes:
+    15dd8cc8e496116dff3846b51b5ab71f~../../../Resources/Downloaded/WallVent/WallVent.obj: 74f943e0dbcf87097e594843a5a91622

@@ -1,0 +1,7 @@
+!Texture
+Id: 6bcdca07-7876-5c91-9cf1-945a27dbd3c6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateBlueWillowMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: f47c6aa1-2741-56ba-8d89-4889aa78ab91
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/textures/NickelBowlSconceMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

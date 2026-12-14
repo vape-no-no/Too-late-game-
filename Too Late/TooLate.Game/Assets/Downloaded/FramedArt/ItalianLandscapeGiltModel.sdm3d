@@ -1,0 +1,15 @@
+!Model
+Id: 8e54cdb1-da1e-5012-93ce-b55a2888930c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/ItalianLandscapeGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    60f7f935040853b38d469a6be69e2d88:
+        Name: ItalianLandscapeGiltMat
+        MaterialInstance:
+            Material: 2093b6da-e161-5c53-97c7-21d00fe4d52b:Downloaded/FramedArt/ItalianLandscapeGiltMat
+Modifiers: {}
+~SourceHashes:
+    46ef42989644585aa0526ee6283062e5~../../../Resources/Downloaded/FramedArt/ItalianLandscapeGilt.obj: a7286f1399028d2eca8c39850fa90799

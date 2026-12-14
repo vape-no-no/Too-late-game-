@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: eb6f57e9-28e5-45d6-9fe3-cbb17cc8cc1a:Downloaded/TallSideTable/side_table_tall_01
 Modifiers: {}
+~SourceHashes:
+    ccaf38937a55213595c80a7f40360db0~../../../Resources/Downloaded/TallSideTable/TallSideTable.obj: dfc1aa38ef7e0afb8d6c65a8364a328a

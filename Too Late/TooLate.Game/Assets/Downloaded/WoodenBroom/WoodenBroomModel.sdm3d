@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 9908ef17-1ead-4f9b-86c7-820bed753c53:Downloaded/WoodenBroom/wooden_broom
 Modifiers: {}
+~SourceHashes:
+    b44fc4de49ad1d044916e365c9b365d6~../../../Resources/Downloaded/WoodenBroom/WoodenBroom.obj: c9953fb547f2be62577ed6bc7d6b3199

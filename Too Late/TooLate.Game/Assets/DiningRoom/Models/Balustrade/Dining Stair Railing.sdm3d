@@ -1,0 +1,19 @@
+!Model
+Id: d48974e9-db9d-5bc2-9edd-d6c99b9560f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Balustrade/Dining Stair Railing.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    087f47096095540f9da026371f22daef:
+        Name: DiningRailPaint
+        MaterialInstance:
+            Material: 971dbd4b-c830-5982-8bbf-e4c8307a55d0:DiningRoom/Materials/Dining Rail Paint
+    5771c9dbc91a5985a7bd4e6a7c320187:
+        Name: DiningRailCherry
+        MaterialInstance:
+            Material: 64ccf117-11c5-5e9d-bc63-11a7ac44564c:DiningRoom/Materials/Dining Rail Cherry
+Modifiers: {}
+~SourceHashes:
+    d907e0045520569ab9cb613cdb4c5c80~../../../../Resources/DiningRoom/Balustrade/Dining Stair Railing.obj: 8a8b2a49543858209923d8dfef2cdd5d

@@ -1,0 +1,7 @@
+!Texture
+Id: dfcf8cf2-fef6-4113-bdf2-c94ed0bf7d06
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/pillar_candle_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

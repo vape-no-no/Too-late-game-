@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 70d02ae0-2047-4313-9ce1-3d79340f5776:Downloaded/LoosePapers/office_notepads
 Modifiers: {}
+~SourceHashes:
+    85a362e1e5dd082f9a56741e27e955bd~../../../Resources/Downloaded/LoosePapers/PapersScatteredModel.obj: 002f5c2d1f03edbfff6f37e2dbefc169

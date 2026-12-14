@@ -1,0 +1,15 @@
+!Model
+Id: ba60524a-3717-522b-b74d-d16cf7082e3a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Platform Face.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    70ff20cb7b1d5cf8b8571b7a62696c05:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    a36ed0f96a3352aeb17554bf12a3726b~../../../../Resources/DiningRoom/Shell/Dining Platform Face.obj: 96f85ceb74cdf501709cbd9c9d6f4005

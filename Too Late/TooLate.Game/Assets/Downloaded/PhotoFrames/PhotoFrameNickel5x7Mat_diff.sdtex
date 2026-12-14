@@ -1,0 +1,7 @@
+!Texture
+Id: d543ed0c-ef8d-5633-8199-d538bc63611a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameNickel5x7Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

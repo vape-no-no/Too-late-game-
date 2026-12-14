@@ -1,0 +1,7 @@
+!Texture
+Id: 5bc92b0e-5f2b-410c-a8a6-a2f779e3950e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LowHifiCabinet/textures/GothicCommode_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

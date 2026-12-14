@@ -1,0 +1,15 @@
+!Model
+Id: 8c72cc0b-cd32-4309-bf75-689737340a15
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PumpkinPie/PumpkinPieModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    eb4704875e3258ab83d65bb620b4f8b4:
+        Name: PumpkinPieMat
+        MaterialInstance:
+            Material: 7ad23ae0-06cd-49e8-9cd1-fd5cfaa282d0:Downloaded/PumpkinPie/PumpkinPieMat
+Modifiers: {}
+~SourceHashes:
+    3e03f130a7c55009bc1868e5c04277da~../../../Resources/Downloaded/PumpkinPie/PumpkinPieModel.obj: d8b6b31c6859e86c40a22e7c0ecfee34

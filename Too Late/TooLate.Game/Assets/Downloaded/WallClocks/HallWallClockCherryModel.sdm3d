@@ -1,0 +1,15 @@
+!Model
+Id: 054a303d-6ef1-5f49-93c5-57ae5bf66ca2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/HallWallClockCherry.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    25cc170eb0f55f3ea4170204f0e6465c:
+        Name: HallWallClockCherryMat
+        MaterialInstance:
+            Material: 8c995eaa-f586-59ed-b482-02d4d8028f40:Downloaded/WallClocks/HallWallClockCherryMat
+Modifiers: {}
+~SourceHashes:
+    f9e4a044ed1f50eabab048927af83b9e~../../../Resources/Downloaded/WallClocks/HallWallClockCherry.obj: e7957430d9da2432fa7fa720b1cc1ce9

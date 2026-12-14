@@ -1,0 +1,15 @@
+!Model
+Id: c1fa6479-9550-525f-b8ea-b5409f28a5e3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Chair Rail East.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ea7004148f4e5762b12267cbc0506ebb:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    46be0820685e51f69496bc76b4be063c~../../../../Resources/DiningRoom/Shell/Dining Hall Chair Rail East.obj: 0bd0c0817d35a9f841f45a25d8e86a92

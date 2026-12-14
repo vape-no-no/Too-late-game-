@@ -23,3 +23,5 @@ Materials:
         MaterialInstance:
             Material: c0e4fd38-6992-5eee-89ab-e789be07f773:Downloaded/BoardedWindow/BoardedWindowIron
 Modifiers: {}
+~SourceHashes:
+    cfb13685e43dc198fec497ba749cc9fc~../../../Resources/Downloaded/BoardedWindow/BoardedWindow.obj: 352894afc2114ab97251a832611ccfe0

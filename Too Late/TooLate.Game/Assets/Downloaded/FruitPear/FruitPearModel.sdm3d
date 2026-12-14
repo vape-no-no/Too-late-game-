@@ -1,0 +1,15 @@
+!Model
+Id: 60d74876-0225-44c3-8e76-62864535d98b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPear/FruitPearModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f9a45137fee25a8ea21f2043c8de6b0c:
+        Name: FruitPearMat
+        MaterialInstance:
+            Material: af26e3ad-2753-42a5-93c8-1586675de28f:Downloaded/FruitPear/FruitPearMat
+Modifiers: {}
+~SourceHashes:
+    e72d03f6f7335ddcb5e497e39dc87570~../../../Resources/Downloaded/FruitPear/FruitPearModel.obj: e68e84295d0d96b1e086ad78f9c994f7

@@ -1,0 +1,7 @@
+!Texture
+Id: 9f0c8bb2-0159-5e7b-8e5f-8a66462b3c20
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/LoungeWallClockNickelMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

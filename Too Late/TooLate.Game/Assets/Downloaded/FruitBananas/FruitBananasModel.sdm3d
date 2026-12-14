@@ -1,0 +1,15 @@
+!Model
+Id: dc86181d-29c6-49b7-b9f0-9c9ef7fe9d15
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBananas/FruitBananasModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    69dafd4fc9df58d193257548b5c6eccf:
+        Name: FruitBananasMat
+        MaterialInstance:
+            Material: c88461cd-b748-4384-95bf-18bc1bc93fe9:Downloaded/FruitBananas/FruitBananasMat
+Modifiers: {}
+~SourceHashes:
+    b4545533e9735ba7b29c486aaafac8f6~../../../Resources/Downloaded/FruitBananas/FruitBananasModel.obj: cda47b91cd526ba499f09bed22c59195

@@ -1,0 +1,7 @@
+!Texture
+Id: c8ba71bd-099c-5abd-a974-696bb15c32ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/MarblePedestalMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

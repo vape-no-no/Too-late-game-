@@ -1,0 +1,7 @@
+!Texture
+Id: d31c1124-bd9a-55c4-8d82-517977e7bb93
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MotherChildGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

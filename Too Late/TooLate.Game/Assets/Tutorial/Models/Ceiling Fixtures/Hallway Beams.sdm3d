@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
 Modifiers: {}
+~SourceHashes:
+    28218f43402f529b48f7f049971adae6~../../../../Resources/Tutorial/Ceiling Fixtures/Hallway Beams.obj: d1b678339cae5827f720fe69e77c6bb8

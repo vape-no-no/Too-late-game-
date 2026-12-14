@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 057c68ad-0ae1-44a3-8b83-435ae97ef6b1:Downloaded/WateringCan/watering_can_metal_01
 Modifiers: {}
+~SourceHashes:
+    175d07e57818299eeffb3b5b6c796c93~../../../Resources/Downloaded/WateringCan/WateringCan.obj: c8fb9ff5227fcd6d47fa5ec7735f1b7a

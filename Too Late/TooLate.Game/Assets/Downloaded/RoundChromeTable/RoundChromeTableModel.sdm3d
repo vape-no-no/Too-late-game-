@@ -1,0 +1,15 @@
+!Model
+Id: 4e699737-0701-48d3-9e9c-d83243d5725f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundChromeTable/RoundChromeTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dab2c1c1764455e8b452331d530291fa:
+        Name: coffee_table_round_01
+        MaterialInstance:
+            Material: e4fa53f6-e6d0-4579-9240-c44070413356:Downloaded/RoundChromeTable/coffee_table_round_01
+Modifiers: {}
+~SourceHashes:
+    a4724832698f51809342a2a96bf722e1~../../../Resources/Downloaded/RoundChromeTable/RoundChromeTable.obj: aaad0ea41e65b7b4f90facc9258bf1ad

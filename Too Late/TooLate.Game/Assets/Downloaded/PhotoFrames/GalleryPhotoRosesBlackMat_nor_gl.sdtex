@@ -1,0 +1,7 @@
+!Texture
+Id: ed5338ab-e96d-547a-abfb-3cf178a3de5a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/GalleryPhotoRosesBlackMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

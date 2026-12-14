@@ -1,0 +1,8 @@
+!Texture
+Id: 576cb16c-89dd-424c-8938-f3e04898210c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/PracticeAmp_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

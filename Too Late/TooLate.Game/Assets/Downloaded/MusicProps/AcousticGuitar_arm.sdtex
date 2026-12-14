@@ -1,0 +1,8 @@
+!Texture
+Id: 38208e10-a208-4de0-8f5d-26b50203cfdb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/AcousticGuitar_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

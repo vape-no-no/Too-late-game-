@@ -1,0 +1,7 @@
+!Texture
+Id: e2e24fc0-2cfb-4be5-978a-92716444307f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitOrange/textures/fruit_orange_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

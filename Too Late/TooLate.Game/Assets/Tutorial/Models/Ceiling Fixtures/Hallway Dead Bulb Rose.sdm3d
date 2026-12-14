@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: db45f593-8ac9-593d-a4c9-7802ce08dc1c:Tutorial/Materials/Hallway Bakelite
 Modifiers: {}
+~SourceHashes:
+    56e0a67d072570ef4f86ab0d35d06b1a~../../../../Resources/Tutorial/Ceiling Fixtures/Hallway Dead Bulb Rose.obj: edde2b767ad8d2cc177dd530fa489b8a

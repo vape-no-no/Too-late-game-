@@ -1,0 +1,15 @@
+!Model
+Id: 02d188dc-057a-5895-b178-1a2e5ad6e9ac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameCream5x7.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8c8ecdd55db35df2b5740ca6c84b4269:
+        Name: PhotoFrameCream5x7Mat
+        MaterialInstance:
+            Material: 4eea6fd5-0979-56c5-9744-d3a9df644834:Downloaded/PhotoFrames/PhotoFrameCream5x7Mat
+Modifiers: {}
+~SourceHashes:
+    4c1af4f54125527a8fe2b30cbff0e97b~../../../Resources/Downloaded/PhotoFrames/PhotoFrameCream5x7.obj: 6665da0e03dfd72284280eda71613177

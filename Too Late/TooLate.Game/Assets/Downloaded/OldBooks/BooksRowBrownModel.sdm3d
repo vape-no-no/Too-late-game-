@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 508c5f87-c482-449f-91b2-5652537eb727:Downloaded/OldBooks/BooksRowBrown
 Modifiers: {}
+~SourceHashes:
+    cb2997db0f416ad1532c3a75d44048c0~../../../Resources/Downloaded/OldBooks/BooksRowBrownModel.obj: fcce7143fad1da884b98d0892b698749

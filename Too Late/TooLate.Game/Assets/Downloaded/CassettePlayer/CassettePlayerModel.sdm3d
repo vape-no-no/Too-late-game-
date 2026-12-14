@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 44de9dff-f092-4ad8-8711-37e13946fcc6:Downloaded/CassettePlayer/cassette_player_tape
 Modifiers: {}
+~SourceHashes:
+    7b269f37df61330cfce80e888b92cee8~../../../Resources/Downloaded/CassettePlayer/CassettePlayerModel.obj: c84b0eb9ac302cbe32f025845c17c381

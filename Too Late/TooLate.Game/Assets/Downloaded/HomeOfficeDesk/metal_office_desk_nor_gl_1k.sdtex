@@ -1,0 +1,7 @@
+!Texture
+Id: 267c9645-201d-4f37-a7b0-a30d848ab29b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeOfficeDesk/textures/metal_office_desk_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

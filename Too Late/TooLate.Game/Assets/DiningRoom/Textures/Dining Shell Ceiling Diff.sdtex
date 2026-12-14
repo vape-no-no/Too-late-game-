@@ -1,0 +1,7 @@
+!Texture
+Id: 9e20c5ce-9cb8-505f-a33c-03c54ecbbc62
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Ceiling Diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

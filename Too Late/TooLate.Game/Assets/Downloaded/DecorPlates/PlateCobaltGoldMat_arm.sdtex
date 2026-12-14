@@ -1,0 +1,8 @@
+!Texture
+Id: 6a1bb75e-4a5b-5641-bd55-bd2723066a24
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateCobaltGoldMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

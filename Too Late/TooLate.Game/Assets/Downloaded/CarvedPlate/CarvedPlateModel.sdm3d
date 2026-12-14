@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 69951105-b92f-4df5-9579-e9841a724bd9:Downloaded/CarvedPlate/carved_wooden_plate
 Modifiers: {}
+~SourceHashes:
+    ab7ec5c6d56872e1108ef3050acec0c8~../../../Resources/Downloaded/CarvedPlate/CarvedPlateModel.obj: 34a2f883b45abdb78ef2a7fe3b363fd0

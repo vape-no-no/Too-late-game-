@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 6b66ab44-eb21-44c2-a0e4-7789bd99c21b:Downloaded/FoldingStool/folding_wooden_stool
 Modifiers: {}
+~SourceHashes:
+    589d07c7a1d472590cc3ec02336b361d~../../../Resources/Downloaded/FoldingStool/FoldingStool.obj: 11afe5bd765b2de1bb45767f4726d939

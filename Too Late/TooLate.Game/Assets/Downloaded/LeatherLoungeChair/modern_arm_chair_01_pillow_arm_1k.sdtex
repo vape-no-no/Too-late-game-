@@ -1,0 +1,8 @@
+!Texture
+Id: 5cf66919-7a27-4c81-983f-725c6d224cf4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherLoungeChair/textures/modern_arm_chair_01_pillow_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

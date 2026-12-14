@@ -1,0 +1,15 @@
+!Model
+Id: d67961b9-90b0-5243-b53d-f24eca67d833
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/PissarroMarneEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6c61eef7998f524a84b21792491d36e3:
+        Name: PissarroMarneEspressoMat
+        MaterialInstance:
+            Material: 25d00ccf-e12d-5a44-80b2-556953c02d55:Downloaded/FramedArt/PissarroMarneEspressoMat
+Modifiers: {}
+~SourceHashes:
+    0c6b657c917a5a538d43ce7881b0577a~../../../Resources/Downloaded/FramedArt/PissarroMarneEspresso.obj: e9c0505a0a65024ec572d813a5fda144

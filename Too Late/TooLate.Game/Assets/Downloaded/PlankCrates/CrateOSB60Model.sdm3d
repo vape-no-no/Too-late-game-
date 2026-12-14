@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: a2297bd2-1821-4637-b24e-759310e047c1:Downloaded/PlankCrates/Nails_CrateOSB60
 Modifiers: {}
+~SourceHashes:
+    73d1a57879b9a2c634cef335b66f7002~../../../Resources/Downloaded/PlankCrates/CrateOSB60.obj: f2a6e4245359a125eae52c3d94d07fde

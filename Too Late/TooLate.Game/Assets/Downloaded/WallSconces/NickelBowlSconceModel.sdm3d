@@ -1,0 +1,15 @@
+!Model
+Id: 5b1a0cbb-58f6-5b30-9e5f-1da49bebef1d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/NickelBowlSconce.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    02c738a0e84d54d587bc648e753e17fa:
+        Name: NickelBowlSconceMat
+        MaterialInstance:
+            Material: 938db143-e110-5276-b8c9-b19ae8dfd4a8:Downloaded/WallSconces/NickelBowlSconceMat
+Modifiers: {}
+~SourceHashes:
+    069a27c3a2f457b9bde94e06d425d9ae~../../../Resources/Downloaded/WallSconces/NickelBowlSconce.obj: 22afb9784dd14a9bc64cdb2c825091e2

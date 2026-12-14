@@ -1,0 +1,8 @@
+!Texture
+Id: 8835ab85-3595-4f9a-9fcc-2a8b82d6a25d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitGrapes/textures/fruit_grapes_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

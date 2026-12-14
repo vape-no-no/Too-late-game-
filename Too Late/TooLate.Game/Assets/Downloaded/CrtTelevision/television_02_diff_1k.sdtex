@@ -1,0 +1,7 @@
+!Texture
+Id: 116c74a9-c764-4e83-bcce-168950cd9fef
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CrtTelevision/textures/television_02_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: 1f41b16e-fe20-41f1-8030-dd0f60eb7815
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BergereHostChair/textures/Armchair_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

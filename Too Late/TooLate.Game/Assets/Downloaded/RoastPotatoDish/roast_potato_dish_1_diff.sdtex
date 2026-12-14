@@ -1,0 +1,7 @@
+!Texture
+Id: fe3b5cc3-d66c-4d72-819c-bae38b56a726
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastPotatoDish/textures/roast_potato_dish_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

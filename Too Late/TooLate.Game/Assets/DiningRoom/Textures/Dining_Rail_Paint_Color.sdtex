@@ -1,0 +1,7 @@
+!Texture
+Id: 611f8190-a574-5f22-8469-7f98a7d0cfcb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Balustrade/textures/Dining_Rail_Paint_Color.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

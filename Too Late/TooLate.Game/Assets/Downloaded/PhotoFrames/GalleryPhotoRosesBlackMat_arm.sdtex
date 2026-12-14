@@ -1,0 +1,8 @@
+!Texture
+Id: 453467de-a74c-5ea5-9fbe-5f66e8f2558c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/GalleryPhotoRosesBlackMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: f8305645-26d9-4afe-9544-742ab6a22024
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/PracticeAmp_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

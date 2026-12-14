@@ -1,0 +1,7 @@
+!Texture
+Id: 115be456-d5f8-4be4-8d03-4883735a0c54
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BirthdayCake/textures/birthday_cake_3_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

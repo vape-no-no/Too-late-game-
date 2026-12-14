@@ -1,0 +1,7 @@
+!Texture
+Id: bfc32a8a-a51a-4ed1-a771-d1d600749eb8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PedestalDiningTable/textures/cherry_veneer_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

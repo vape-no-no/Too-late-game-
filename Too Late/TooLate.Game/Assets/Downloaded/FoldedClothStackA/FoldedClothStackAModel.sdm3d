@@ -3,6 +3,7 @@ Id: 946e0caa-5a90-5f99-9710-9c4c999431d9
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Source: !file ../../../Resources/Downloaded/FoldedClothStackA/FoldedClothStackA.obj
+Skeleton: null
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
 Materials:
     27ac8b962d0d57e4a94bbc05008c77ae:
@@ -17,5 +18,6 @@ Materials:
         Name: MaroonVelvet
         MaterialInstance:
             Material: c4dac9f5-9189-5004-8f43-69bcc859deed:Materials/Props/MaroonVelvet
-Skeleton: null
 Modifiers: {}
+~SourceHashes:
+    c1af8a63128e0926cd498034911915eb~../../../Resources/Downloaded/FoldedClothStackA/FoldedClothStackA.obj: 100ef2761b95ee3fed81e869b784f69c

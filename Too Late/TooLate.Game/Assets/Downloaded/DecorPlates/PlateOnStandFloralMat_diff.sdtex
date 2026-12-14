@@ -1,0 +1,7 @@
+!Texture
+Id: 456651fa-4427-583a-8712-865ec7376528
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateOnStandFloralMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

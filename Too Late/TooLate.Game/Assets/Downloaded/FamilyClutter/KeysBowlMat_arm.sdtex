@@ -1,0 +1,8 @@
+!Texture
+Id: c40876be-d21a-5f51-9b2f-5d7d2ca4c60e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/KeysBowlMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,15 @@
+!Model
+Id: 32ec51eb-2725-5d1f-a77a-57053c08a897
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/CollageFrameWalnutD.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    376c1f7f71f9584eb35805e8d4a1f0db:
+        Name: CollageFrameWalnutDMat
+        MaterialInstance:
+            Material: f1f0e69a-cad2-59c2-9bc9-7c71b3ae661f:Downloaded/PhotoFrames/CollageFrameWalnutDMat
+Modifiers: {}
+~SourceHashes:
+    b469fed6ee555c23ae81854f9d705bd2~../../../Resources/Downloaded/PhotoFrames/CollageFrameWalnutD.obj: 5fd32e64b708fba3b6668fbcc62543f1

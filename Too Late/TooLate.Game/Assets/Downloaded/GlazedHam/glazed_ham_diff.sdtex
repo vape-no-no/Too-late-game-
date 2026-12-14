@@ -1,0 +1,7 @@
+!Texture
+Id: 1db37db2-9cb7-4fa6-b96c-3a3d0a50322a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GlazedHam/textures/glazed_ham_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

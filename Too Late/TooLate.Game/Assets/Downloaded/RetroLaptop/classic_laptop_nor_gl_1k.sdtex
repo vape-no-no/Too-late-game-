@@ -1,0 +1,7 @@
+!Texture
+Id: ea68d634-77ef-4564-ad4e-3ba6ca2e7ef6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RetroLaptop/textures/classic_laptop_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

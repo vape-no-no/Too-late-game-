@@ -1,0 +1,8 @@
+!Texture
+Id: 25666cb8-c70f-4a5f-8e48-512c9708ac83
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/tablecloth_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

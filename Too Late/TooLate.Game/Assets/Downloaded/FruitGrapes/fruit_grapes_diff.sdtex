@@ -1,0 +1,7 @@
+!Texture
+Id: e77228d7-514e-428e-b992-d750dbf7e19e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitGrapes/textures/fruit_grapes_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

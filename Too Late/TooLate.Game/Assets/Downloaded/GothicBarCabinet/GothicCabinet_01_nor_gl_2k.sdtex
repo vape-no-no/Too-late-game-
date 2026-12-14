@@ -1,0 +1,7 @@
+!Texture
+Id: 2184eb03-3eec-431b-9bc6-fc3d38845a7c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GothicBarCabinet/textures/GothicCabinet_01_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

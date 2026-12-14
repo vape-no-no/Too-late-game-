@@ -1,0 +1,8 @@
+!Texture
+Id: 437dd3f2-6cd1-44c2-8be4-5026a36d60dd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChickenPlatter/textures/roast_chicken_platter_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

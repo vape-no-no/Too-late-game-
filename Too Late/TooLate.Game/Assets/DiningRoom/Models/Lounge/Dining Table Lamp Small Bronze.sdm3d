@@ -1,0 +1,23 @@
+!Model
+Id: 002aab4c-21b1-4e8e-9e11-cc28eb59be9e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Small_Bronze.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    be0b316bf2da5831910e1d3ed2928a58:
+        Name: DiningLampBronzeBrushed
+        MaterialInstance:
+            Material: 00600027-1fb0-482c-ba6b-daca8b01179b:DiningRoom/Materials/Dining Lamp Bronze Brushed
+    a42fe41eed055fc499629066008fad47:
+        Name: DiningLampFittings
+        MaterialInstance:
+            Material: 91cacd15-6103-42d4-9295-083182845b20:DiningRoom/Materials/Dining Lamp Fittings
+    53157b158d685e88b7c65ca653abd183:
+        Name: DiningLampShadeOatmeal
+        MaterialInstance:
+            Material: e0cb16f2-9edb-46ac-89ca-b56ca75d14c8:DiningRoom/Materials/Dining Lamp Shade Oatmeal
+Modifiers: {}
+~SourceHashes:
+    365f0b881b9850f08962aabd8c41a7bb~../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Small_Bronze.obj: 991e47be8e3d71e6fbc57085262c4add

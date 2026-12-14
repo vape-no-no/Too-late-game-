@@ -1,0 +1,8 @@
+!Texture
+Id: 6fe58eb7-bc5e-5a89-8833-190ace849018
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/HallWallClockCherryMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

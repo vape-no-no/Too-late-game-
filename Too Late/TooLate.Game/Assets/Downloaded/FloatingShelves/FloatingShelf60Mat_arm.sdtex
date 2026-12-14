@@ -1,0 +1,8 @@
+!Texture
+Id: 758a88b7-d0d9-5d2c-a83e-8445a819917b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloatingShelves/textures/FloatingShelf60Mat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

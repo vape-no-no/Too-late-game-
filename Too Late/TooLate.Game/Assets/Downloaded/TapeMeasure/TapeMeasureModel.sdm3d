@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 92f2265f-bf62-4a59-8681-ef1c937a000e:Downloaded/TapeMeasure/measuring_tape_01
 Modifiers: {}
+~SourceHashes:
+    e6dfc03b820c4f0b187ae03ba786234f~../../../Resources/Downloaded/TapeMeasure/TapeMeasure.obj: fe2d7662c95af33fd024d8a565ebcf0f

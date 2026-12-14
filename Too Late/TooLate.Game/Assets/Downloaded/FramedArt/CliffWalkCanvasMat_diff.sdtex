@@ -1,0 +1,7 @@
+!Texture
+Id: e143572f-0d5b-553c-81f7-3a08039fa75c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CliffWalkCanvasMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

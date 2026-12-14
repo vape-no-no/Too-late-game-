@@ -1,0 +1,7 @@
+!Texture
+Id: b3bcf62e-1d15-4fef-ab2f-40f695352835
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_VCR_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

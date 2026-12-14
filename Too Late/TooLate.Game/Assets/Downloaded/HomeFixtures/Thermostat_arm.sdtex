@@ -1,0 +1,8 @@
+!Texture
+Id: 36e7d69a-cfa3-5999-ae85-071dcba036f1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/Thermostat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

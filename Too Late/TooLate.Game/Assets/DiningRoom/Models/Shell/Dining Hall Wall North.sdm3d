@@ -1,0 +1,15 @@
+!Model
+Id: 27dc1df9-a553-5aa9-b8d3-f5eb2ba2ffd5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Wall North.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    86d28f655c7d5e3ab5cbc084011c0fe3:
+        Name: HallWallpaper
+        MaterialInstance:
+            Material: 069685c3-c192-53ad-bc41-daf89c20bf25:DiningRoom/Materials/Dining Shell Claret Wallpaper
+Modifiers: {}
+~SourceHashes:
+    1f88b28daa05545db168ec19f3ff21c4~../../../../Resources/DiningRoom/Shell/Dining Hall Wall North.obj: ab976b8d83f5a693de9dcd6d2432e01b

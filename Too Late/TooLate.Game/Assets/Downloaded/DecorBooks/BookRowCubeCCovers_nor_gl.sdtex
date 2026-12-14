@@ -1,0 +1,7 @@
+!Texture
+Id: e2ec6e30-9561-5f5b-b3ff-b59210f12a86
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowCubeCCovers_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

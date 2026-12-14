@@ -1,0 +1,7 @@
+!Texture
+Id: 2fb0c0af-d407-4722-afab-8ef94cc926ee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarrotCake/textures/carrot_cake_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

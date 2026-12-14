@@ -1,0 +1,7 @@
+!Texture
+Id: da5bd9d1-9720-5327-8dee-2bd041bd415e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Wallpaper Diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

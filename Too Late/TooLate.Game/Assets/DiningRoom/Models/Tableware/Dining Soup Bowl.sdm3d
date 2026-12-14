@@ -1,0 +1,15 @@
+!Model
+Id: 6dd63132-9534-4120-9062-8a24d418c64d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Soup Bowl.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    838d893e87345a8ca2c4b45f748057c0:
+        Name: SoupBowl
+        MaterialInstance:
+            Material: c3f59ae9-4fba-4b29-8ef2-12e2d73ef396:DiningRoom/Materials/Dining Soup Bowl
+Modifiers: {}
+~SourceHashes:
+    95c4df5e793f58bba76910b4f1828ecb~../../../../Resources/DiningRoom/Tableware/Dining Soup Bowl.obj: 38010bafbf4fcbff24a234d2859b5819

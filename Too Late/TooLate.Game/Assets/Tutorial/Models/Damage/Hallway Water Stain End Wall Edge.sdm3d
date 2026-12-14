@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 1aa047f0-6538-5627-9cf1-6c0d1d87ad8d:Tutorial/Materials/Hallway Water Stain Edge
 Modifiers: {}
+~SourceHashes:
+    c91e1d27088af72a4902e60597ef1a9a~../../../../Resources/Tutorial/Damage/Hallway Water Stain End Wall Edge.obj: 4d705afa0cdbf8e53d42f6be49c95530

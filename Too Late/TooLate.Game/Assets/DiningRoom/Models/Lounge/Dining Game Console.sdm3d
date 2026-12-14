@@ -1,0 +1,19 @@
+!Model
+Id: 969dc514-ffc8-47d6-a4e4-ed1c16b1229f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Game_Console.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7b0663a079385394a7fdf6e8084dd03c:
+        Name: DiningGameConsoleBody
+        MaterialInstance:
+            Material: 0de944d6-8dba-441d-93a8-9f688f7c415f:DiningRoom/Materials/Dining Game Console Body
+    7e4cc0ae4f525cd9988d59951f384766:
+        Name: DiningGameConsoleFront
+        MaterialInstance:
+            Material: 5901ac40-5acd-4ddb-aeaa-717f97441d6a:DiningRoom/Materials/Dining Game Console Front
+Modifiers: {}
+~SourceHashes:
+    f3c79f10b7905e50b151254a00ae140f~../../../../Resources/DiningRoom/Lounge/Dining_Game_Console.obj: 3e9ca1679207a7cbd499c8817bfc7cfc

@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
 Modifiers: {}
+~SourceHashes:
+    9dfb4145f917105e81c8f2224819f2c4~../../../../Resources/Tutorial/Damage/Hallway Ceiling Hole.obj: 7a2f00935d980c8666bbab77c2544596

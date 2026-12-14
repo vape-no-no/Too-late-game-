@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: bc4824e0-49a2-46d6-95c1-f2958b9bd480:Downloaded/OldBooks/BooksRowCharcoal
 Modifiers: {}
+~SourceHashes:
+    79fec4aab8ba53241b3ae1d12aecb484~../../../Resources/Downloaded/OldBooks/BooksRowCharcoalModel.obj: 847c287a63ec30ad0172e909ca9ce939

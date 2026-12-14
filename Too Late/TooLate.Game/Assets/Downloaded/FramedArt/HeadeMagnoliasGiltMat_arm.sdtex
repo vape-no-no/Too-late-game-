@@ -1,0 +1,8 @@
+!Texture
+Id: b396df92-1cb3-5df3-bb7a-88d29ce374a0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/HeadeMagnoliasGiltMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

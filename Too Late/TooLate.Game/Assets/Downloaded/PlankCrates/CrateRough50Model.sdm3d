@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 0441d22a-e65b-4b3c-bf65-0c6681eec314:Downloaded/PlankCrates/Nails_CrateRough50
 Modifiers: {}
+~SourceHashes:
+    e96b303ef4f044fe936f30e342ddae59~../../../Resources/Downloaded/PlankCrates/CrateRough50.obj: c0a84e1a0e193203f303563ad832d6fa

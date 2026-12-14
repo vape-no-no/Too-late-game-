@@ -1,0 +1,7 @@
+!Texture
+Id: bfe2f384-bd73-58de-a696-3f53e562f9c1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateChineseExportMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

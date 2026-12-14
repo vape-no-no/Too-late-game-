@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c1972474-d2c6-5a41-a9f5-7bd1a20eda3d:Materials/Props/ShelfBoardWood
 Modifiers: {}
+~SourceHashes:
+    88484f8e094e3068f7ddf555149b6202~../../../../Resources/Tutorial/Table/Hallway Table.obj: c42cb99ed82639638374ac2482487d31

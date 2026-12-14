@@ -1,0 +1,15 @@
+!Model
+Id: 38b4ccfb-1c3f-557c-8904-07e7e6e1ba24
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/ClockRadio.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b59c03e0d8ce5a31821d0e5605281430:
+        Name: ClockRadioMat
+        MaterialInstance:
+            Material: 509499fb-5f9d-5d63-9b4e-2d27bec0312d:Downloaded/HomeMedia/ClockRadioMat
+Modifiers: {}
+~SourceHashes:
+    9b153384e19154918c8876fbf31fa6c7~../../../Resources/Downloaded/HomeMedia/ClockRadio.obj: 0a4ac9da6c409d7f30356594be21857d

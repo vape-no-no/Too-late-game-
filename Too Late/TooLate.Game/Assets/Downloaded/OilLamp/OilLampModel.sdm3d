@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: c0f84b5f-403e-4964-aece-e0189298adb8:Downloaded/OilLamp/vintage_oil_lamp
 Modifiers: {}
+~SourceHashes:
+    4908571b32bd13ab5c6480d15776da76~../../../Resources/Downloaded/OilLamp/OilLampModel.obj: 81aa0aa740f59dc9544bdbf8b58fe517

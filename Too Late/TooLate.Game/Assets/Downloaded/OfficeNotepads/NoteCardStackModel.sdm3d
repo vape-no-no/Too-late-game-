@@ -1,0 +1,15 @@
+!Model
+Id: 9b8af5d6-2deb-4ac8-95f4-8fb57b3f8355
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OfficeNotepads/NoteCardStack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a48e8e5b4d3d5f6a9db0808242371ceb:
+        Name: office_notepads
+        MaterialInstance:
+            Material: bf06943e-e873-45a1-adc4-074ecda23433:Downloaded/OfficeNotepads/office_notepads
+Modifiers: {}
+~SourceHashes:
+    b91c63ef941e55489ee8e09f7f5f460a~../../../Resources/Downloaded/OfficeNotepads/NoteCardStack.obj: 600455c928274296245e90a432af41ef

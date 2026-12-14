@@ -1,0 +1,7 @@
+!Texture
+Id: 63691e14-f13e-461e-bdf9-ce0bf1edd07c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BoosterCushions/textures/throw_pillows_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

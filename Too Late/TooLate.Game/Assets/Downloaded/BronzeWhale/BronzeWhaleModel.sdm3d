@@ -1,0 +1,15 @@
+!Model
+Id: 74cccdf3-507e-5e53-a503-46bc8baab471
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeWhale/BronzeWhale.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d2e7b943a73d50a8a0664227970b1561:
+        Name: BronzeWhalePatina
+        MaterialInstance:
+            Material: f20b1382-d6f8-5640-bba1-ce451dbc58af:Downloaded/BronzeWhale/BronzeWhalePatina
+Modifiers: {}
+~SourceHashes:
+    461473f758495eb59732f99b8dab105f~../../../Resources/Downloaded/BronzeWhale/BronzeWhale.obj: afa4a382a60575e1da69e6d25e73cbb1

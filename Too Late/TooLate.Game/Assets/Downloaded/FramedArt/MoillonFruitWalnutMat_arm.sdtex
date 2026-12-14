@@ -1,0 +1,8 @@
+!Texture
+Id: 88b84734-efe8-545b-bcb8-3259d466304c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/MoillonFruitWalnutMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -35,3 +35,5 @@ Materials:
         MaterialInstance:
             Material: 69cd41e3-8fb0-4ece-834c-1a0e0966a14e:Materials/Props/PaintedPlanks
 Modifiers: {}
+~SourceHashes:
+    2e84292b549309e4fadece0093ea16cb~../../../../Resources/Tutorial/Props/Hallway Metal Rack R1 Shelf 4.obj: 92ddbf54182f5933df835795c42dec61

@@ -1,0 +1,7 @@
+!Texture
+Id: 7a4f4bf3-39b1-4e47-8342-6e7ec09ca045
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/water_glass_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

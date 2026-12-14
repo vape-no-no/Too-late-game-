@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: d54158b1-f4de-4e28-aa71-3ca99cc24e03:Downloaded/AlarmClock/alarm_clock_01
 Modifiers: {}
+~SourceHashes:
+    42ce0cd4881de85c499940f3dbaa2bdf~../../../Resources/Downloaded/AlarmClock/AlarmClockModel.obj: db34bf6b3c17d0910f2e168a6d7ff1d9

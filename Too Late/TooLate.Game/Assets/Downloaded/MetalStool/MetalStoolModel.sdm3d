@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 2cbf1171-2082-4b51-b619-0fd5c8b2368a:Downloaded/MetalStool/metal_stool_02
 Modifiers: {}
+~SourceHashes:
+    b1a14b3c1bdab7ac067037ba46730e44~../../../Resources/Downloaded/MetalStool/MetalStool.obj: 3265c2acdf739ee103e672b67f4f7448

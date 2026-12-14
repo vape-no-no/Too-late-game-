@@ -1,0 +1,7 @@
+!Texture
+Id: 516a9403-0b18-4d3e-8298-1e94b19dd8c2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Metal011_Color.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

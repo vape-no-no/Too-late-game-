@@ -1,0 +1,19 @@
+!Model
+Id: 0f77aafd-cd7e-42d5-b7b2-26891d063a67
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/AroidPot.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3883a9dfd01355c1bdaddda8aba89789:
+        Name: AroidPotPot
+        MaterialInstance:
+            Material: a08f1d0d-1b04-4c26-a981-1b9816c2415c:Downloaded/HallPlants/AroidPotPot
+    c0f81cf23881545ea2adff6e070eeb1b:
+        Name: AroidPotLeaves
+        MaterialInstance:
+            Material: 5319ec37-f56d-4cd3-b235-cf843a380123:Downloaded/HallPlants/AroidPotLeaves
+Modifiers: {}
+~SourceHashes:
+    2cabeb1a702f5cf1b9d0fc1fb43e7fc0~../../../Resources/Downloaded/HallPlants/AroidPot.obj: c464a588e3d3510d1da28cfc713d8feb

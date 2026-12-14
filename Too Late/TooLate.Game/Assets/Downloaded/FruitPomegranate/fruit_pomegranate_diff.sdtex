@@ -1,0 +1,7 @@
+!Texture
+Id: 3bf29944-f655-4a95-aa41-8bd0d1ff5bf4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPomegranate/textures/fruit_pomegranate_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

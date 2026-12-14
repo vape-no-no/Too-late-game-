@@ -1,0 +1,7 @@
+!Texture
+Id: 963746da-00f9-4161-ba97-f7975eeede45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DeskStationery/textures/stationery_supplies_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

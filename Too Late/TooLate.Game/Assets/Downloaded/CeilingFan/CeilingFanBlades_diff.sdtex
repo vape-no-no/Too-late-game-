@@ -1,0 +1,7 @@
+!Texture
+Id: 34bf8ece-2ecd-5934-9c0e-55be21bd1f41
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeilingFan/textures/CeilingFanBlades_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

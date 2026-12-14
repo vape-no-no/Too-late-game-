@@ -1,0 +1,15 @@
+!Model
+Id: 3043a818-b475-406f-95fe-9bb9879986c6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseRoundLo/CeramicVaseRoundLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    be4c6c61f2e6543895a0ea5edac5cd07:
+        Name: ceramic_vase_02
+        MaterialInstance:
+            Material: 526d65a1-f1ca-43ca-80eb-8d125ca32e95:Downloaded/CeramicVaseRound/ceramic_vase_02
+Modifiers: {}
+~SourceHashes:
+    2bdf56845adb5408a2e6219f451365fc~../../../Resources/Downloaded/CeramicVaseRoundLo/CeramicVaseRoundLo.obj: 321ecaeb3b737686452c79682ca8b2af

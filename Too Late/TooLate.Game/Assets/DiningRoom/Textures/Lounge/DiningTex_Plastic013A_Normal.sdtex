@@ -1,0 +1,7 @@
+!Texture
+Id: 844e9a06-52f8-46fa-aa16-75d2076fda09
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Plastic013A_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

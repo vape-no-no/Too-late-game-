@@ -1,0 +1,23 @@
+!Model
+Id: 512cfb70-0b9b-4d0a-96a0-ab4da1a455b0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastVegDish/RoastVegDishModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a655a1cd7d3a59af935a5e9eb5d1ffbc:
+        Name: RoastVegDishMat1
+        MaterialInstance:
+            Material: d16dbaee-871a-4041-94a9-4881b717975e:Downloaded/RoastVegDish/RoastVegDishMat1
+    b136d35bed7057e68a534f61bc063b2c:
+        Name: RoastVegDishMat2
+        MaterialInstance:
+            Material: 32fdc3e8-cb69-4f88-9fa3-0dad5957d853:Downloaded/RoastVegDish/RoastVegDishMat2
+    52d6c40d0c765967abb1601c95dc5530:
+        Name: RoastVegDishMat3
+        MaterialInstance:
+            Material: 941db7a8-b6bd-411b-a018-95a2a0595f6d:Downloaded/RoastVegDish/RoastVegDishMat3
+Modifiers: {}
+~SourceHashes:
+    3fbed207e2425490aff067a6b606a3f7~../../../Resources/Downloaded/RoastVegDish/RoastVegDishModel.obj: 86a8c9e42ef6d9cb90dc671fb134fff8

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: ce86cd1e-20f2-4d86-bc9b-b42926e25606:Downloaded/LatchedCrate/wooden_crate_01
 Modifiers: {}
+~SourceHashes:
+    964803fc3abf42fcb66181374c06785f~../../../Resources/Downloaded/LatchedCrate/LatchedCrate.obj: 6d0cf841945f33074d83e1ff253cf38a

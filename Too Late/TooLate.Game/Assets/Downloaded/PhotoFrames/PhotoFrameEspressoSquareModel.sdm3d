@@ -1,0 +1,15 @@
+!Model
+Id: 9a862bae-0eed-5326-9895-fb48e40af289
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameEspressoSquare.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d7156a6313545364a5a154b348650249:
+        Name: PhotoFrameEspressoSquareMat
+        MaterialInstance:
+            Material: 0297085f-40d8-5f80-ba56-405b58168ce8:Downloaded/PhotoFrames/PhotoFrameEspressoSquareMat
+Modifiers: {}
+~SourceHashes:
+    13605ddc8c665a6c9d79a6d3ea1ca63f~../../../Resources/Downloaded/PhotoFrames/PhotoFrameEspressoSquare.obj: b1f4c03b3cf3013c4d606b29ea84fe18

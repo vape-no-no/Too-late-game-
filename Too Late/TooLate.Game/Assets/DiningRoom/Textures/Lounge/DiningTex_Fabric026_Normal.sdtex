@@ -1,0 +1,7 @@
+!Texture
+Id: e3626c55-b638-4692-86d3-23a100ed87b8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Fabric026_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

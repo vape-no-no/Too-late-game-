@@ -1,0 +1,15 @@
+!Model
+Id: d080c92b-cbe2-5420-8b37-74f195edca7d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/NickelShadeSconce.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a720861f38635e8387599b6dcd5c8dae:
+        Name: NickelShadeSconceMat
+        MaterialInstance:
+            Material: 287849f9-e56d-5a78-abd1-7f1918cec7ea:Downloaded/WallSconces/NickelShadeSconceMat
+Modifiers: {}
+~SourceHashes:
+    a6407445158a554b8a09d6b5fa0eef7e~../../../Resources/Downloaded/WallSconces/NickelShadeSconce.obj: 8fe5ab0251693d3ab740e001f23bbc5c

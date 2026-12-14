@@ -1,0 +1,15 @@
+!Model
+Id: b06d41aa-32db-4a51-96e1-464e1466a0e0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallBookcaseWalnut/TallBookcaseWalnut.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d3e19d2b63d9583dbe0a80c7514ab5dc:
+        Name: wooden_bookshelf_worn
+        MaterialInstance:
+            Material: 0e6143b6-00ea-4fd1-bd72-a3eabb4f5c7e:Downloaded/TallBookcaseWalnut/wooden_bookshelf_worn
+Modifiers: {}
+~SourceHashes:
+    85e1653b1eb250168f47bf81d26aa49f~../../../Resources/Downloaded/TallBookcaseWalnut/TallBookcaseWalnut.obj: cdd0ceeb934b6f05bf8d1ab1f533d5f5

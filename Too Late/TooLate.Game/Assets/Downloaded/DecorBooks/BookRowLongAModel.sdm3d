@@ -1,0 +1,15 @@
+!Model
+Id: f319e86d-0c9b-5604-a1fe-c87c476ed1ea
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/BookRowLongA.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8e825df973955e0fb51b700827439536:
+        Name: BookRowLongACovers
+        MaterialInstance:
+            Material: c6586542-6406-5e8a-a64f-54d7b3e69236:Downloaded/DecorBooks/BookRowLongACovers
+Modifiers: {}
+~SourceHashes:
+    004df26883c65c0b8e836b2afd31d58e~../../../Resources/Downloaded/DecorBooks/BookRowLongA.obj: 298d33ebd3fe59a68f28f6c3a66c3d32

@@ -1,0 +1,7 @@
+!Texture
+Id: 30821526-876f-49c6-9186-87967b2e126f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WhiskyBottle/textures/whisky_bottle_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

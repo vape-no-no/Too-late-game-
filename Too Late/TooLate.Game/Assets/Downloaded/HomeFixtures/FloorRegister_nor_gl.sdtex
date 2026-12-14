@@ -1,0 +1,7 @@
+!Texture
+Id: ac1bffe5-1368-56e0-a520-bc1ede8ab01c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/FloorRegister_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

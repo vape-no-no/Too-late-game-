@@ -1,0 +1,7 @@
+!Texture
+Id: 3face3f0-0b98-40a6-abf7-55adf1873366
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Music/textures/dining_piano_copper_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

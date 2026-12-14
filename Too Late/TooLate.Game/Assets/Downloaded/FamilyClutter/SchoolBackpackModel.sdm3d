@@ -1,0 +1,15 @@
+!Model
+Id: 6c1374dc-bfcc-5b17-b360-71d5c35b01d4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/SchoolBackpack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1a2c4beb2f1d545d85b9fc31266730a9:
+        Name: SchoolBackpackMat
+        MaterialInstance:
+            Material: 0c98bb48-6dc7-56bc-b680-bcf8b846a0cf:Downloaded/FamilyClutter/SchoolBackpackMat
+Modifiers: {}
+~SourceHashes:
+    3bc06a80f8095ce4a9a5480eb5acec8b~../../../Resources/Downloaded/FamilyClutter/SchoolBackpack.obj: c09c25c049d6de4260f5d8b91d442fc2

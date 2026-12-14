@@ -1,0 +1,31 @@
+!Model
+Id: bed94c8c-02cc-4a83-a867-fb7c589f77e7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CheeseBoard/CheeseBoardModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ff22ae0d5df75983acebe5cc5fc273a6:
+        Name: CheeseBoardMat1
+        MaterialInstance:
+            Material: ada0ef68-57b9-4e08-b44d-85905a66463b:Downloaded/CheeseBoard/CheeseBoardMat1
+    374c651b6b47594095392ebc8d92c15c:
+        Name: CheeseBoardMat2
+        MaterialInstance:
+            Material: ffa043b3-f342-4de7-8bfe-d7beadd96d16:Downloaded/CheeseBoard/CheeseBoardMat2
+    e77e7f6c187c587281ad7c6c50b41acf:
+        Name: CheeseBoardMat3
+        MaterialInstance:
+            Material: 096d6a27-12a7-4c78-b735-4477a40cca84:Downloaded/CheeseBoard/CheeseBoardMat3
+    6a67007757255f23a2270814252742aa:
+        Name: CheeseBoardMat4
+        MaterialInstance:
+            Material: 6b08c3f3-31be-438d-8499-65ac1346e358:Downloaded/CheeseBoard/CheeseBoardMat4
+    fc711eb01ccb58248904fb735be1ac72:
+        Name: CheeseBoardMat5
+        MaterialInstance:
+            Material: e12945a9-d7dc-40ba-8a52-5cb2cacc58cf:Downloaded/CheeseBoard/CheeseBoardMat5
+Modifiers: {}
+~SourceHashes:
+    6e468a19fdfc5c4c95830487732fe0b0~../../../Resources/Downloaded/CheeseBoard/CheeseBoardModel.obj: 0a6722b19751fb2daab0c20d7f255cbf

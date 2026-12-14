@@ -1,0 +1,23 @@
+!Model
+Id: 43f1ce13-e75a-4b0d-ae28-3d76ad8b96bc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Buffet_Lamp.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    830031caaddd5e7e81dd391d06f9ee8f:
+        Name: DiningLampBronze
+        MaterialInstance:
+            Material: 74484046-2756-4718-84b4-0969281a1d7a:DiningRoom/Materials/Dining Lamp Bronze
+    3e68d0e87c4d5c80bac4e17321345515:
+        Name: DiningLampFittings
+        MaterialInstance:
+            Material: 91cacd15-6103-42d4-9295-083182845b20:DiningRoom/Materials/Dining Lamp Fittings
+    0978a77ac32f593c8f0f3044df300453:
+        Name: DiningLampShadeIvory
+        MaterialInstance:
+            Material: dd0ef092-8ad4-45e8-9bd4-8fbebdd3fefb:DiningRoom/Materials/Dining Lamp Shade Ivory
+Modifiers: {}
+~SourceHashes:
+    8e491684e6d2587faa5445be76bbbe0f~../../../../Resources/DiningRoom/Lounge/Dining_Buffet_Lamp.obj: 87ae5253e52a0c1296f8f64caebdf122

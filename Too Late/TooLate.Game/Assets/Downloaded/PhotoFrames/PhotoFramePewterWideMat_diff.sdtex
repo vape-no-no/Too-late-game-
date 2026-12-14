@@ -1,0 +1,7 @@
+!Texture
+Id: 2937e8a5-5742-5bb6-9a9e-c2a100b1911e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFramePewterWideMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 8dabc339-057b-4cde-8fb2-5990de26f35c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/Cello_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

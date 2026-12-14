@@ -1,0 +1,7 @@
+!Texture
+Id: e45adc46-23cb-4772-bdb1-f4bddde04ecc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChicken/textures/roast_chicken_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

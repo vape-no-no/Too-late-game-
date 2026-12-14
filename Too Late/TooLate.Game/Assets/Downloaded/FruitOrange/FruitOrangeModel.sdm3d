@@ -1,0 +1,15 @@
+!Model
+Id: acf67a44-8587-44c7-adc7-457c8036c903
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitOrange/FruitOrangeModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    37bcf6adb12a59f1a0c0cc0c9b325e3a:
+        Name: FruitOrangeMat
+        MaterialInstance:
+            Material: a2913443-7196-4706-9441-12d2ff74cb44:Downloaded/FruitOrange/FruitOrangeMat
+Modifiers: {}
+~SourceHashes:
+    4f1a8458104a567d899876d0722b1928~../../../Resources/Downloaded/FruitOrange/FruitOrangeModel.obj: 64048d4a1118e8e483e1c0d76773d9d9

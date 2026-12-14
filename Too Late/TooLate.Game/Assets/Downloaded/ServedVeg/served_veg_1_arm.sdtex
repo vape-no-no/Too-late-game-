@@ -1,0 +1,8 @@
+!Texture
+Id: d27d1485-dad0-496b-8713-aaee5ef0619e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedVeg/textures/served_veg_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,15 @@
+!Model
+Id: 37611032-6b05-4d33-84d0-2fd4495535af
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/KentiaPalm.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    07ad1c70d72d51c495b4d06fd08132ab:
+        Name: KentiaPalm
+        MaterialInstance:
+            Material: c0dac6fc-5cf9-4d47-b632-c5e3b5a0a6ec:Downloaded/HallPlants/KentiaPalm
+Modifiers: {}
+~SourceHashes:
+    d6474b7f82fa5de7a9c78e1bfabc9a1c~../../../Resources/Downloaded/HallPlants/KentiaPalm.obj: 3cc2c276d659b86e6fa3053f5a172e8d

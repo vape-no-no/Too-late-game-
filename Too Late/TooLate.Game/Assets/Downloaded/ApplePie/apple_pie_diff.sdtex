@@ -1,0 +1,7 @@
+!Texture
+Id: 2ed5ddda-df05-4568-b92d-dcd8ff6da53a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ApplePie/textures/apple_pie_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

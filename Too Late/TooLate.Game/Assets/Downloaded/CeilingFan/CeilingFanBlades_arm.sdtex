@@ -1,0 +1,8 @@
+!Texture
+Id: 1f5f30bd-959f-5ab9-bf82-fc4aac75f3b6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeilingFan/textures/CeilingFanBlades_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

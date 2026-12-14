@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: f6be5639-9eb0-464e-afa6-0cbbaded36c9:Materials/Room/RoomWall
 Modifiers: {}
+~SourceHashes:
+    30df49f6f4ade19d0c83ca21de2617ca~../../../../Resources/Tutorial/Shell/Hallway Wall End.obj: ace36402754adb7b7441c3808e565299

@@ -1,0 +1,7 @@
+!Texture
+Id: 37cd7939-3fd6-53b2-99ee-5e2b462823eb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameBlack4x6Mat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

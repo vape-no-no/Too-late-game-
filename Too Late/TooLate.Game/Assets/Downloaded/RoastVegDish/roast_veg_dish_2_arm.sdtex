@@ -1,0 +1,8 @@
+!Texture
+Id: fde7a2c5-2928-4373-b76f-625c61551878
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastVegDish/textures/roast_veg_dish_2_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

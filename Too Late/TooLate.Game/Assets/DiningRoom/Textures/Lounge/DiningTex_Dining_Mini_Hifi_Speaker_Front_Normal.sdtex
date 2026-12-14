@@ -1,0 +1,7 @@
+!Texture
+Id: 2770b740-301a-4469-bcbf-95d362858d03
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Mini_Hifi_Speaker_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

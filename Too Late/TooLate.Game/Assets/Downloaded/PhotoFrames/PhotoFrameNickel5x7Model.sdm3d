@@ -1,0 +1,15 @@
+!Model
+Id: 0decd014-be09-5582-9237-1b93ad5c8519
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameNickel5x7.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0eb470239c44544aac560b6a2e2e1df9:
+        Name: PhotoFrameNickel5x7Mat
+        MaterialInstance:
+            Material: df65bb79-4ca5-5b24-a5c3-0dbfa520ac4b:Downloaded/PhotoFrames/PhotoFrameNickel5x7Mat
+Modifiers: {}
+~SourceHashes:
+    617ae1a9c78d5725a68cc2389cc04076~../../../Resources/Downloaded/PhotoFrames/PhotoFrameNickel5x7.obj: 6c1ae463698af4e08a406a712832eec5

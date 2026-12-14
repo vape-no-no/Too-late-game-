@@ -1,0 +1,15 @@
+!Model
+Id: a8566405-8d8e-4090-91d9-6403be4c8a16
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Round Platter.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    82ea7b7f1b3e5d7e927581e229e83da3:
+        Name: RoundPlatter
+        MaterialInstance:
+            Material: 5ae64c4e-d588-4a6a-9a22-74e221377f0a:DiningRoom/Materials/Dining Round Platter
+Modifiers: {}
+~SourceHashes:
+    315f314dbb315c3c8628abe668586d26~../../../../Resources/DiningRoom/Tableware/Dining Round Platter.obj: 2c07c593abc615fac1c7d1146b196910

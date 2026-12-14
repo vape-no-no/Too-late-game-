@@ -1,0 +1,8 @@
+!Texture
+Id: fc99efac-37f0-488a-92e4-6616ea1e2ecd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GothicBarCabinet/textures/GothicCabinet_01_arm_2k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 875257c8-aab6-467e-89ae-480648ca9561
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PumpkinPie/textures/pumpkin_pie_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

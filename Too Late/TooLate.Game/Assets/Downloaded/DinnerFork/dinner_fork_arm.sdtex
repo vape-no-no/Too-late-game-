@@ -1,0 +1,8 @@
+!Texture
+Id: 06d1aa03-aa94-4bc9-a41a-faf929215440
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerFork/textures/dinner_fork_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

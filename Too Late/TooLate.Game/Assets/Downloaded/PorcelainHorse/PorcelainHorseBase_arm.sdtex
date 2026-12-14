@@ -1,0 +1,8 @@
+!Texture
+Id: 44cdc4c3-1447-5460-867f-21b7ec60f655
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PorcelainHorse/textures/PorcelainHorseBase_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

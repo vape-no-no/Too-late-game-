@@ -1,0 +1,23 @@
+!Model
+Id: 245893cd-25d4-44d2-bfed-c0e36359af7e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Kids Cup.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ad0e554b010150968a0372b53cadc048:
+        Name: KidsCup1
+        MaterialInstance:
+            Material: 6e7eb8ca-d703-46eb-aac9-ec516204ee5d:DiningRoom/Materials/Dining Kids Cup1
+    6194645e5eb15a2c885fbbfffbf590b1:
+        Name: KidsCup2
+        MaterialInstance:
+            Material: 930cc567-5b59-456c-adb4-8de30bcbb20d:DiningRoom/Materials/Dining Kids Cup2
+    b636e8e5a456500987b0f40e17806c48:
+        Name: KidsCup3
+        MaterialInstance:
+            Material: 6cd34ac3-9ab9-471b-83d9-8c992c62e52f:DiningRoom/Materials/Dining Kids Cup3
+Modifiers: {}
+~SourceHashes:
+    369a18ef9e1d568393d922f710f39d18~../../../../Resources/DiningRoom/Tableware/Dining Kids Cup.obj: 9efad69c87ddc62a177dff6ff1ec792b

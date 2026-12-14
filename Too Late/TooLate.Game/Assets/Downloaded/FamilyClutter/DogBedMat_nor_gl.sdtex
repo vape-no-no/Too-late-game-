@@ -1,0 +1,7 @@
+!Texture
+Id: ae9c8b5f-2221-563b-8063-49bf79ff2b2b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/DogBedMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

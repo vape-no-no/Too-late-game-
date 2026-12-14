@@ -1,0 +1,8 @@
+!Texture
+Id: 91cfb04e-61df-4916-9ecf-21a8169bb20a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TallBookcaseWalnut/textures/wooden_bookshelf_worn_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

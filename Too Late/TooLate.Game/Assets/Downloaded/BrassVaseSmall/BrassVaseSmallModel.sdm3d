@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 83c5694a-866a-4bf4-b2bd-958b2d3605d7:Downloaded/BrassVaseSmall/brass_vase_04
 Modifiers: {}
+~SourceHashes:
+    a9e141fb7e08f6ccba176961d773f874~../../../Resources/Downloaded/BrassVaseSmall/BrassVaseSmallModel.obj: 440bd418eda99e904d1e48ea094345e9

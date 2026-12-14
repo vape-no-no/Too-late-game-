@@ -1,0 +1,8 @@
+!Texture
+Id: c29d6a9b-d578-5f9e-91bf-b11299c7ef2e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/RedFujiMatEspressoMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -17,7 +17,16 @@ namespace TooLate;
 /// Round flow. Put this on the Camera entity next to <see cref="PlayerController"/> and <see cref="Flashlight"/>.
 ///  - Start Game asks for a difficulty: how long the flashlight lasts (<see cref="EasyBatteryTime"/>,
 ///    <see cref="MediumBatteryTime"/>, <see cref="HardBatteryTime"/>). On Easy the battery glows softly near the end.
-///  - Each round hides the battery at a random scene entity named "Battery Spot ...".
+///  - Two levels: 01 is the first room (rounds start at the player's spawn), 02 the Dining Room (rounds start at the
+///    entity named <see cref="DiningRoomSpawnName"/>). Winning level 01 opens level 02; from then on Start Game (and
+///    Esc after a won round) shows the level path, a photo card per level.
+///  - Each round hides the battery at a random spot of its level: scene entities named "Battery Spot ..." in the first
+///    room, "Dining Room Battery Spot ..." in the Dining Room, exactly as that entity's battery preview shows it in
+///    Stride (see <see cref="BatterySpotPrefix"/>, <see cref="DiningRoomBatterySpotPrefix"/>).
+///  - In the Dining Room the battery never glints or glows on Medium and Hard; Easy keeps the glint and the glow.
+///  - Only the place the player is in is drawn: the scene's root entities <see cref="FirstRoomName"/> (also the menu
+///    backdrop), <see cref="DiningRoomName"/> and <see cref="TutorialHallwayName"/> hold everything of each place, and
+///    the models and lights of the other two are switched off (<see cref="ShowPlace"/>).
 ///  - When the flashlight dies the player has <see cref="DarkTimeLimit"/> seconds in the dark to find it (no timer is
 ///    shown), then dies (<see cref="PlayerController.Die"/>) and gets the "TOO LATE" screen.
 ///  - Look at the battery up close and press E to win; R restarts after a win or loss.
@@ -25,6 +34,8 @@ namespace TooLate;
 ///    <see cref="TutorialSpawnName"/> to a battery standing at <see cref="TutorialBatterySpotName"/>.
 ///  - The main menu waits for the startup <see cref="LoadingScreen"/>; rounds and How to Play start behind a short
 ///    one too (<see cref="MinLoadingTime"/>), so play begins with every texture loaded.
+///  - Once in a while (1 in <see cref="TvStaticOdds"/> rounds) the old TVs (<see cref="TvStatic"/>) switch themselves
+///    on to a dead channel for a while, at a random moment of the round.
 /// </summary>
 public class GameManager : SyncScript
 {
@@ -69,15 +80,30 @@ public class GameManager : SyncScript
     /// tiny, so this keeps it pickable when the player looks roughly at it without making it easier to spot.
     /// </summary>
     public float PickupBoxSize { get; set; } = 0.12f;
-    /// <summary>Scene entities whose name starts with this are possible battery positions.</summary>
+    /// <summary>
+    /// Scene entities whose name starts with this are possible battery positions. Each one shows the battery model in
+    /// Stride (a preview, removed when the game starts), and the round's battery appears exactly like it: the model's
+    /// origin at the entity, turned by its rotation. Scale is ignored, so keep it at 1 or the preview is the wrong size.
+    /// </summary>
     public string BatterySpotPrefix { get; set; } = "Battery Spot";
     /// <summary>Scene entity where "How to play" puts the player's feet (looking along -Z).</summary>
     public string TutorialSpawnName { get; set; } = "Tutorial Spawn";
     /// <summary>
-    /// Scene entity where the "How to play" battery stands: the battery's bottom center, turned by the entity's rotation
-    /// (a quarter turn about Z stands it upright). Its name must not start with <see cref="BatterySpotPrefix"/>.
+    /// Scene entity where the "How to play" battery stands, placed like the battery spots (it shows the same preview in
+    /// Stride; a quarter turn about Z stands the battery upright). Its name must not start with <see cref="BatterySpotPrefix"/>.
     /// </summary>
     public string TutorialBatterySpotName { get; set; } = "Tutorial Battery Spot";
+    /// <summary>
+    /// Root entities of the three places. Everything of a place (models, lights, TVs, markers) sits under its root; only
+    /// the place the player is in is drawn.
+    /// </summary>
+    public string FirstRoomName { get; set; } = "First Room";
+    public string DiningRoomName { get; set; } = "Dining Room";
+    public string TutorialHallwayName { get; set; } = "Tutorial Hallway";
+    /// <summary>Level 02: scene entities whose name starts with this are the Dining Room's battery spots.</summary>
+    public string DiningRoomBatterySpotPrefix { get; set; } = "Dining Room Battery Spot";
+    /// <summary>Level 02: scene entity where its rounds put the player's feet (looking along the entity's -Z).</summary>
+    public string DiningRoomSpawnName { get; set; } = "Dining Room Spawn";
     /// <summary>Seconds the intro text stays on screen at round start.</summary>
     public float IntroDuration { get; set; } = 6f;
     /// <summary>
@@ -91,6 +117,16 @@ public class GameManager : SyncScript
     public float GlintIntensity { get; set; } = 0.6f;
     /// <summary>Reach (meters) of the glint light; kept tiny so it shines on the battery, not a pool of floor around it.</summary>
     public float GlintRadius { get; set; } = 0.06f;
+    /// <summary>
+    /// The TVs (scene entities with a <see cref="TvStatic"/>) switch on by themselves in 1 of this many rounds: rolled
+    /// once when a round starts (both levels, never in How to Play). They come on at a random moment from 10 seconds
+    /// after the intro text until the dark runs out, all together. 0 = never.
+    /// </summary>
+    public int TvStaticOdds { get; set; } = 5000;
+    /// <summary>Shortest time (seconds) the TVs stay on.</summary>
+    public float TvStaticMinDuration { get; set; } = 8f;
+    /// <summary>Longest time (seconds) the TVs stay on.</summary>
+    public float TvStaticMaxDuration { get; set; } = 15f;
 
     /// <summary>Main menu backdrop: where the camera lies on the floor (the eyes, world position).</summary>
     public Vector3 MenuCameraPosition { get; set; } = new Vector3(100f, 0.13f, -1f);
@@ -103,12 +139,22 @@ public class GameManager : SyncScript
     public Vector3 MenuFlashlightPosition { get; set; } = new Vector3(100.28f, 0.02f, -1.55f);
     /// <summary>Main menu backdrop: turn of the flashlight on the floor in degrees (0 shines away from the camera, negative to the right).</summary>
     public float MenuFlashlightYaw { get; set; } = -45f;
+    /// <summary>Plain text next to the main menu title (e.g. "DEMO" for the build sent to investors); empty hides it.</summary>
+    public string TitleTag { get; set; } = "";
+    /// <summary>Small text always shown in the bottom right corner of the screen (menus and rounds); empty hides it.</summary>
+    public string VersionText { get; set; } = "Release Version 1.0";
     /// <summary>
     /// Dev-only mod menu (F1 during a round): battery spot, battery time left and battery ESP. Untick to turn it off.
-    /// To remove it for good: delete ModMenu.cs and EspMarker.cs, the "Mod menu" region at the end of this class, and
-    /// every line, block or member marked "Mod menu" (here and in Flashlight.cs).
+    /// Release builds (the ones handed out) never have it. To remove it for good: delete ModMenu.cs and EspMarker.cs,
+    /// the "Mod menu" region at the end of this class, and every line, block or member marked "Mod menu" (here and in
+    /// Flashlight.cs).
     /// </summary>
     public bool ModMenuEnabled { get; set; } = true; // Mod menu
+#if DEBUG
+    private const bool DevBuild = true; // Mod menu
+#else
+    private const bool DevBuild = false; // Mod menu
+#endif
 
     private enum RoundState
     {
@@ -119,6 +165,16 @@ public class GameManager : SyncScript
     }
 
     private const float EndFadeTime = 1.2f; // the end screens fade in over this many seconds
+    private const float TvStaticDelay = 10f; // the TVs never switch on earlier than this many seconds after the intro
+    private const int LevelCount = 2;
+
+    /// <summary>The places under the root entities <see cref="FirstRoomName"/>, <see cref="DiningRoomName"/>, <see cref="TutorialHallwayName"/>.</summary>
+    private enum Place { FirstRoom, DiningRoom, TutorialHallway }
+    private const int PlaceCount = 3;
+    private readonly List<ModelComponent>[] placeModels = { new(), new(), new() };
+    private readonly List<LightComponent>[] placeLights = { new(), new(), new() };
+    private readonly List<TvStatic>[] placeTvs = { new(), new(), new() };
+    private Place? shownPlace; // null until the first ShowPlace: everything is drawn
 
     private PlayerController player;
     private Flashlight flashlight;
@@ -130,7 +186,11 @@ public class GameManager : SyncScript
     private LoadingScreen loadingScreen;
     private TextureStreamer textures;
     private readonly Random random = new();
-    private readonly List<Entity> spots = new();
+    private readonly List<Entity> spots = new(); // level 01, the first room
+    private readonly List<Entity> diningSpots = new(); // level 02, the Dining Room
+    private Entity diningSpawn;
+    /// <summary>The level of the current (or last) round: 1 = the first room, 2 = the Dining Room.</summary>
+    private int level = 1;
     private readonly List<HitResult> hits = new();
 
     private RoundState state;
@@ -153,6 +213,9 @@ public class GameManager : SyncScript
     private Entity tutorialSpawn;
     private Entity tutorialBatterySpot;
     private readonly List<LedSign> signs = new();
+    private readonly List<TvStatic> tvs = new();
+    /// <summary>Round time (seconds) when this round's TVs switch on; negative when they don't.</summary>
+    private float tvStaticAt = -1f;
     private Vector3 roomSpawn;
     private float roomSpawnYaw;
     private bool inTutorial;
@@ -197,15 +260,19 @@ public class GameManager : SyncScript
         var titleMask = Content.Load<Texture>(MenuTitleUrl);
         var menuTitle = new MenuTitle(GraphicsDevice, Game.GraphicsContext, titleMask);
         Content.Unload(titleMask);
-        menu = new GameMenu(Font, TitleFont ?? Font, menuTitle, options,
-            onStart: BeginRound,
+        var levelCards = new Texture[LevelCount];
+        for (var i = 0; i < LevelCount; i++) levelCards[i] = Content.Load<Texture>($"{LevelCardUrl}{i + 1:00}");
+        menu = new GameMenu(Font, TitleFont ?? Font, menuTitle, Content.Load<Texture>(LevelPathUrl), levelCards, options,
+            onStart: StartRound,
             onHowToPlay: StartTutorial,
             onResume: Resume,
             onMainMenu: ShowMainMenu,
             onQuit: Quit,
-            optionsChanged: OptionsChanged);
+            optionsChanged: OptionsChanged,
+            titleTag: TitleTag,
+            version: VersionText);
         hud.AddOverlay(menu.Root);
-        if (ModMenuEnabled) // Mod menu
+        if (ModMenuEnabled && DevBuild) // Mod menu
         {
             modMenu = new ModMenu(Font, TitleFont ?? Font, this, flashlight);
             hud.AddOverlay(modMenu.Root);
@@ -220,8 +287,12 @@ public class GameManager : SyncScript
         var rootScene = SceneSystem.SceneInstance.RootScene;
         CollectSceneParts(rootScene);
         spots.Sort((a, b) => string.Compare(a.Name, b.Name, StringComparison.OrdinalIgnoreCase));
+        diningSpots.Sort((a, b) => string.Compare(a.Name, b.Name, StringComparison.OrdinalIgnoreCase));
         if (spots.Count == 0)
             Log.Error($"GameManager: no entities named \"{BatterySpotPrefix} ...\" in the scene, the battery spawns at the player.");
+        CollectPlaces(rootScene);
+        if (diningSpots.Count == 0 || diningSpawn == null)
+            Log.Error($"GameManager: no entities named \"{DiningRoomBatterySpotPrefix} ...\" and \"{DiningRoomSpawnName}\" in the scene, level 02 starts in the first room.");
         if (tutorialSpawn == null || tutorialBatterySpot == null)
             Log.Error($"GameManager: no entities named \"{TutorialSpawnName}\" and \"{TutorialBatterySpotName}\" in the scene, How to Play does nothing.");
         ShowControls();
@@ -268,6 +339,11 @@ public class GameManager : SyncScript
 
                 roundTime += dt;
                 hud.IntroOpacity = IntroOpacity(roundTime);
+                if (tvStaticAt >= 0f && roundTime >= tvStaticAt)
+                {
+                    tvStaticAt = -1f;
+                    TurnTvsOn();
+                }
 
                 // The player is never shown how long is left: the light just dies, then the dark runs out.
                 if (flashlight.IsDepleted)
@@ -314,7 +390,7 @@ public class GameManager : SyncScript
                 endTime += dt;
                 hud.UpdateEnd(MathUtil.Clamp(endTime / EndFadeTime, 0f, 1f), dt);
                 if (Input.IsKeyPressed(options.Key(GameAction.Restart))) BeginRound();
-                else if (escape) ShowMainMenu();
+                else if (escape) ShowMainMenu(levelPath: state == RoundState.Won && options.UnlockedLevel > 1);
                 break;
         }
 
@@ -330,9 +406,16 @@ public class GameManager : SyncScript
     }
 
     // =====================================================================
+    /// <summary>Starts a round of <paramref name="newLevel"/> (1 = the first room), picked in the menus.</summary>
+    private void StartRound(int newLevel)
+    {
+        level = Math.Clamp(newLevel, 1, LevelCount);
+        BeginRound();
+    }
+
     /// <summary>
-    /// A round in the room at the difficulty picked in the menu (also R after a round ends), after a short loading
-    /// screen: the battery time only starts once everything is loaded.
+    /// A round of the current level at the difficulty picked in the menu (also R after a round ends), after a short
+    /// loading screen: the battery time only starts once everything is loaded.
     /// </summary>
     private void BeginRound()
     {
@@ -340,12 +423,18 @@ public class GameManager : SyncScript
         BeginLoading(LoadingText, () =>
         {
             flashlight.BatteryDuration = BatteryTime(difficulty);
-            PlaceLevel(tutorial: false, roomSpawn, roomSpawnYaw);
+            if (DiningRoomPlayable)
+            {
+                var (spawnAt, yaw) = MarkerPose(diningSpawn);
+                PlaceLevel(tutorial: false, spawnAt, yaw);
+            }
+            else PlaceLevel(tutorial: false, roomSpawn, roomSpawnYaw);
             HideBattery();
         }, () =>
         {
             StartLevel(RoundState.Playing, RoundIntro);
             flashlight.Draining = true;
+            RollTvStatic();
         });
     }
 
@@ -358,17 +447,13 @@ public class GameManager : SyncScript
         if (tutorialSpawn == null || tutorialBatterySpot == null) return;
         BeginLoading(LoadingText, () =>
         {
-            // The marker's position and facing (its -Z axis), so turning the hallway's root in Stride turns the start too.
-            tutorialSpawn.Transform.UpdateWorldMatrix();
-            tutorialSpawn.Transform.WorldMatrix.Decompose(out _, out Quaternion spawnRotation, out var spawnAt);
-            var facing = Vector3.Transform(-Vector3.UnitZ, spawnRotation);
-            PlaceLevel(tutorial: true, spawnAt, MathUtil.RadiansToDegrees(MathF.Atan2(-facing.X, -facing.Z)));
+            // The marker's position and facing, so turning the hallway's root in Stride turns the start too.
+            var (spawnAt, yaw) = MarkerPose(tutorialSpawn);
+            PlaceLevel(tutorial: true, spawnAt, yaw);
 
-            // The spot is the battery's bottom center; the model's origin isn't there once it is turned.
             tutorialBatterySpot.Transform.UpdateWorldMatrix();
-            tutorialBatterySpot.Transform.WorldMatrix.Decompose(out _, out Quaternion rotation, out var foot);
-            var turned = BoundingBox.FromPoints(Array.ConvertAll(BatteryModel.BoundingBox.GetCorners(), c => Vector3.Transform(c, rotation)));
-            SpawnBattery(foot - new Vector3(turned.Center.X, turned.Minimum.Y, turned.Center.Z), rotation);
+            tutorialBatterySpot.Transform.WorldMatrix.Decompose(out _, out Quaternion rotation, out var position);
+            SpawnBattery(position, rotation);
         }, () =>
         {
             StartLevel(RoundState.Tutorial, TutorialIntro);
@@ -428,6 +513,15 @@ public class GameManager : SyncScript
         start();
     }
 
+    /// <summary>Where a marker entity puts the player: its world position, and the yaw facing along its -Z axis.</summary>
+    private static (Vector3 Position, float Yaw) MarkerPose(Entity marker)
+    {
+        marker.Transform.UpdateWorldMatrix();
+        marker.Transform.WorldMatrix.Decompose(out _, out Quaternion rotation, out var position);
+        var facing = Vector3.Transform(-Vector3.UnitZ, rotation);
+        return (position, MathUtil.RadiansToDegrees(MathF.Atan2(-facing.X, -facing.Z)));
+    }
+
     /// <summary>
     /// Puts the player at <paramref name="spawn"/> facing <paramref name="yaw"/> (degrees, see
     /// <see cref="PlayerController.SpawnYaw"/>) with a full flashlight in hand, still and without HUD until
@@ -437,12 +531,14 @@ public class GameManager : SyncScript
     {
         inTutorial = tutorial;
         menuBackdrop = false;
+        ShowPlace(tutorial ? Place.TutorialHallway : DiningRoomPlayable ? Place.DiningRoom : Place.FirstRoom);
         player.SpawnPosition = spawn;
         player.SpawnYaw = yaw;
         player.Respawn();
         flashlight.ExtraFlicker = 0f;
         flashlight.TakeFromFloor();
         flashlight.Recharge();
+        StopTvStatic();
 
         hud.HideEnd();
         hud.BatteryVisible = false;
@@ -503,17 +599,21 @@ public class GameManager : SyncScript
     /// <summary>
     /// Main menu: abandons any round; nothing drains or counts and the cursor is free. Behind it the camera lies on the
     /// floor in the middle of the room, looking at the flashlight flickering on the floor (<see cref="PlaceMenuView"/>).
+    /// <paramref name="levelPath"/> opens it on the level path (after a won round) instead of the main column.
     /// </summary>
-    private void ShowMainMenu()
+    private void ShowMainMenu() => ShowMainMenu(levelPath: false);
+
+    private void ShowMainMenu(bool levelPath)
     {
         ResetToMenuBackdrop();
         state = RoundState.MainMenu;
-        menu.Show(GameMenu.Screen.Main);
+        menu.Show(levelPath ? GameMenu.Screen.Levels : GameMenu.Screen.Main);
     }
 
     /// <summary>The world behind the main menu: no round, the camera on the floor next to the flashlight.</summary>
     private void ResetToMenuBackdrop()
     {
+        ShowPlace(Place.FirstRoom);
         menuBackdrop = true;
         inTutorial = false;
         flashlight.ExtraFlicker = 0f;
@@ -525,6 +625,7 @@ public class GameManager : SyncScript
         flashlight.Draining = false;
         flashlight.Recharge();
         RemoveBattery();
+        StopTvStatic();
 
         hud.HideEnd();
         hud.BatteryVisible = false;
@@ -534,6 +635,8 @@ public class GameManager : SyncScript
 
     private const string EndTitleUrl = "UI/EndTitle";
     private const string MenuTitleUrl = "UI/MenuTitle";
+    private const string LevelPathUrl = "UI/LevelPath";
+    private const string LevelCardUrl = "UI/LevelCard"; // + the level number, 01, 02, ...
     private const string RoundIntro = "Find a hidden battery around the room before your flashlight goes out";
     private const string TutorialIntro = "How to play: walk to the end of the hallway and grab the battery";
     private const string LoadingText = "Loading";
@@ -586,6 +689,7 @@ public class GameManager : SyncScript
     private void Win()
     {
         state = RoundState.Won;
+        StopTvStatic();
         flashlight.Draining = false;
         flashlight.Recharge();
         player.InputEnabled = false;
@@ -595,12 +699,20 @@ public class GameManager : SyncScript
         // The battery is in the player's pocket now.
         RemoveBattery();
         var time = GameHud.FormatTime(roundTime);
-        hud.ShowEnd(won: true, darkTime > 0f ? $"Found in the dark, after {time}." : $"Found in {time}.");
+        var subtitle = darkTime > 0f ? $"Found in the dark, after {time}." : $"Found in {time}.";
+        if (level < LevelCount && options.UnlockedLevel <= level)
+        {
+            options.UnlockedLevel = level + 1;
+            options.Save();
+            subtitle += " A new room has opened.";
+        }
+        hud.ShowEnd(won: true, subtitle);
     }
 
     private void Lose()
     {
         state = RoundState.Dying;
+        StopTvStatic();
         deathTime = 0f;
         flashlight.Draining = false;
         player.InputEnabled = false;
@@ -670,7 +782,52 @@ public class GameManager : SyncScript
     }
 
     // =====================================================================
-    /// <summary>Finds the battery spots, the tutorial's spawn and battery spot, and the LED signs (they show keys).</summary>
+    /// <summary>
+    /// The round's roll for the TVs (1 in <see cref="TvStaticOdds"/>): on a hit they switch on at a random moment from
+    /// <see cref="TvStaticDelay"/> seconds after the intro until shortly before the dark runs out.
+    /// </summary>
+    private void RollTvStatic()
+    {
+        tvStaticAt = -1f;
+        if (ShownTvs.Count == 0) return;
+        if (TvStaticOdds <= 0 || random.Next(TvStaticOdds) != 0)
+        {
+            Log.Info($"GameManager: TV static roll (1 in {TvStaticOdds}): no.");
+            return;
+        }
+        var earliest = IntroDuration + TvStaticDelay;
+        var latest = Math.Max(earliest, flashlight.BatteryDuration + DarkTimeLimit - 2f);
+        tvStaticAt = earliest + (latest - earliest) * (float)random.NextDouble();
+        Log.Info($"GameManager: TV static roll (1 in {TvStaticOdds}): hit, the TVs switch on at {tvStaticAt:0.0} s.");
+    }
+
+    /// <summary>The TVs of the place the player is in (the other places are not drawn, and their TVs stay off).</summary>
+    private List<TvStatic> ShownTvs => shownPlace is { } place ? placeTvs[(int)place] : tvs;
+
+    /// <summary>
+    /// Every TV of the player's place on together, for a random <see cref="TvStaticMinDuration"/>..<see cref="TvStaticMaxDuration"/> seconds.
+    /// </summary>
+    private void TurnTvsOn()
+    {
+        var min = Math.Min(TvStaticMinDuration, TvStaticMaxDuration);
+        var duration = min + (Math.Max(TvStaticMinDuration, TvStaticMaxDuration) - min) * (float)random.NextDouble();
+        var shown = ShownTvs;
+        foreach (var tv in shown) tv.TurnOn(duration);
+        Log.Info($"GameManager: {shown.Count} TVs on for {duration:0.0} s.");
+    }
+
+    /// <summary>The round is over (or never started): every TV dark now, and none due later.</summary>
+    private void StopTvStatic()
+    {
+        tvStaticAt = -1f;
+        foreach (var tv in tvs) tv.TurnOff(immediate: true);
+    }
+
+    // =====================================================================
+    /// <summary>
+    /// Finds the battery spots, the tutorial's spawn and battery spot, the LED signs (they show keys) and the TVs that
+    /// can show static.
+    /// </summary>
     private void CollectSceneParts(Scene scene)
     {
         foreach (var entity in scene.Entities) CollectSceneParts(entity);
@@ -680,29 +837,95 @@ public class GameManager : SyncScript
     private void CollectSceneParts(Entity entity)
     {
         if (entity.Name != null && entity.Name.StartsWith(BatterySpotPrefix, StringComparison.OrdinalIgnoreCase))
+        {
             spots.Add(entity);
+            entity.Remove<ModelComponent>(); // the battery preview for Stride; the real one is spawned when needed
+        }
         else if (entity.Name == TutorialSpawnName)
             tutorialSpawn = entity;
         else if (entity.Name == TutorialBatterySpotName)
+        {
             tutorialBatterySpot = entity;
+            entity.Remove<ModelComponent>();
+        }
+        else if (entity.Name != null && entity.Name.StartsWith(DiningRoomBatterySpotPrefix, StringComparison.OrdinalIgnoreCase))
+        {
+            diningSpots.Add(entity);
+            entity.Remove<ModelComponent>();
+        }
+        else if (entity.Name == DiningRoomSpawnName)
+            diningSpawn = entity;
         if (entity.Get<LedSign>() is { } sign) signs.Add(sign);
+        if (entity.Get<TvStatic>() is { } tv) tvs.Add(tv);
         foreach (var child in entity.Transform.Children) CollectSceneParts(child.Entity);
     }
 
-    /// <summary>Hides the round's battery at a random battery spot, never the same one twice in a row.</summary>
+    /// <summary>The current level is the Dining Room and its spawn and spots are in the scene.</summary>
+    private bool DiningRoomPlayable => level == 2 && diningSpawn != null && diningSpots.Count > 0;
+
+    /// <summary>The battery spots of the current level.</summary>
+    private List<Entity> LevelSpots => DiningRoomPlayable ? diningSpots : spots;
+
+    /// <summary>
+    /// Sorts the models, lights and TVs under the three place roots by place, for <see cref="ShowPlace"/>. The TV screens'
+    /// models are left to their <see cref="TvStatic"/> (hidden while the TV is off).
+    /// </summary>
+    private void CollectPlaces(Scene scene)
+    {
+        var found = 0;
+        foreach (var root in scene.Entities)
+        {
+            Place place;
+            if (root.Name == FirstRoomName) place = Place.FirstRoom;
+            else if (root.Name == DiningRoomName) place = Place.DiningRoom;
+            else if (root.Name == TutorialHallwayName) place = Place.TutorialHallway;
+            else continue;
+            CollectPlace(root, (int)place);
+            found++;
+        }
+        if (found < PlaceCount)
+            Log.Error($"GameManager: the root entities \"{FirstRoomName}\", \"{DiningRoomName}\" and \"{TutorialHallwayName}\" are not all in the scene, every other place stays drawn.");
+    }
+
+    private void CollectPlace(Entity entity, int place)
+    {
+        if (entity.Get<TvStatic>() is { } tv) placeTvs[place].Add(tv);
+        else placeModels[place].AddRange(entity.GetAll<ModelComponent>());
+        placeLights[place].AddRange(entity.GetAll<LightComponent>());
+        foreach (var child in entity.Transform.Children) CollectPlace(child.Entity, place);
+    }
+
+    /// <summary>
+    /// Draws only <paramref name="place"/>: the models and lights of the other places are switched off, so looking toward
+    /// them costs nothing (the engine has no occlusion culling, so walls don't hide them otherwise). Their colliders stay.
+    /// </summary>
+    private void ShowPlace(Place place)
+    {
+        if (shownPlace == place) return;
+        shownPlace = place;
+        for (var p = 0; p < PlaceCount; p++)
+        {
+            var shown = p == (int)place;
+            foreach (var model in placeModels[p]) model.Enabled = shown;
+            foreach (var light in placeLights[p]) light.Enabled = shown;
+        }
+    }
+
+    /// <summary>Hides the round's battery at a random spot of the current level, never the same one twice in a row.</summary>
     private void HideBattery()
     {
         Vector3 position;
         var rotation = Quaternion.Identity;
-        if (spots.Count > 0)
+        var levelSpots = LevelSpots;
+        if (levelSpots.Count > 0)
         {
             Entity spot = null;
-            spot = ForcedSpot; // Mod menu
+            if (ForcedSpot != null && levelSpots.Contains(ForcedSpot)) spot = ForcedSpot; // Mod menu
             if (spot == null)
             {
                 // Never the same spot twice in a row.
-                do spot = spots[random.Next(spots.Count)];
-                while (spots.Count > 1 && spot == lastSpot);
+                do spot = levelSpots[random.Next(levelSpots.Count)];
+                while (levelSpots.Count > 1 && spot == lastSpot);
             }
             lastSpot = spot;
 
@@ -714,7 +937,7 @@ public class GameManager : SyncScript
         {
             position = player.SpawnPosition;
         }
-        SpawnBattery(position, Quaternion.RotationY((float)random.NextDouble() * MathUtil.TwoPi) * rotation);
+        SpawnBattery(position, rotation);
     }
 
     /// <summary>Puts the battery at <paramref name="position"/> (its bottom center), replacing the current one.</summary>
@@ -737,11 +960,15 @@ public class GameManager : SyncScript
         batteryCollider.ColliderShapes.Add(new BoxColliderShapeDesc { Size = boxSize, LocalOffset = localCenter });
         battery.Add(batteryCollider);
 
-        // Faint glint: a tiny short-range light only switched on while the flashlight beam is on the battery.
-        var glintEntity = new Entity("Battery Glint") { Transform = { Position = localCenter + new Vector3(0f, size.Y * 0.5f + 0.02f, 0f) } };
-        glint = new LightComponent { Type = new LightPoint { Radius = GlintRadius }, Intensity = 0f, Enabled = false };
-        glintEntity.Add(glint);
-        battery.AddChild(glintEntity);
+        // Faint glint: a tiny short-range light only switched on while the flashlight beam is on the battery. The Dining
+        // Room gives nothing away on Medium and Hard: no glint there.
+        if (inTutorial || level == 1 || difficulty == Difficulty.Easy)
+        {
+            var glintEntity = new Entity("Battery Glint") { Transform = { Position = localCenter + new Vector3(0f, size.Y * 0.5f + 0.02f, 0f) } };
+            glint = new LightComponent { Type = new LightPoint { Radius = GlintRadius }, Intensity = 0f, Enabled = false };
+            glintEntity.Add(glint);
+            battery.AddChild(glintEntity);
+        }
 
         // Easy: a soft glow around the battery as the light runs out (UpdateEasyGlow), to help find it in time. Just
         // above it (world up, whichever way the battery lies), so the battery itself catches the light too.
@@ -775,8 +1002,8 @@ public class GameManager : SyncScript
     }
 
     #region Mod menu (dev only)
-    /// <summary>Every possible battery position in the scene, sorted by name.</summary>
-    internal IReadOnlyList<Entity> BatterySpots => spots;
+    /// <summary>Every possible battery position of the current level, sorted by name.</summary>
+    internal IReadOnlyList<Entity> BatterySpots => LevelSpots;
     /// <summary>When set, every battery spawns at this spot instead of a random one.</summary>
     internal Entity ForcedSpot { get; set; }
     /// <summary>The spot the current battery is at; null when there is no battery (or no spots, so it is at the player).</summary>
@@ -796,6 +1023,13 @@ public class GameManager : SyncScript
         flashlight.Recharge(); // restarts the eyes' adjustment to the dark too
         flashlight.BatteryRemaining = 0f;
         darkTime = 0f;
+        CloseModMenu();
+    }
+
+    /// <summary>The TVs switch on right now for one random duration (pressed again while on: that time starts over), and the round resumes.</summary>
+    internal void TvStaticNow()
+    {
+        TurnTvsOn();
         CloseModMenu();
     }
 

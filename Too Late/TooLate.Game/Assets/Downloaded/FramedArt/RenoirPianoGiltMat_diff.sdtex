@@ -1,0 +1,7 @@
+!Texture
+Id: c2666fc2-2800-56e8-a679-60eeb53b2320
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/RenoirPianoGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

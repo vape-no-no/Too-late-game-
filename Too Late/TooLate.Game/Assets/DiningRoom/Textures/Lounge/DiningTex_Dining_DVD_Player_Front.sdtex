@@ -1,0 +1,7 @@
+!Texture
+Id: 5b4f6939-e983-4165-9cda-5ab2545ef7c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_DVD_Player_Front.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

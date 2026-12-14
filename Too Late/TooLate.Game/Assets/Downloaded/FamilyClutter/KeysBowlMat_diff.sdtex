@@ -1,0 +1,7 @@
+!Texture
+Id: cd14182f-43ac-5f68-87dd-3b4d402e1fec
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/KeysBowlMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 02b4099d-c9ff-52e6-a030-0edbdae49346
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameBlack5x7BMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

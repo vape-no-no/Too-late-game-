@@ -1,0 +1,7 @@
+!Texture
+Id: dd47360e-522b-4de0-bc08-a41d10da206e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Keyboard_Top.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

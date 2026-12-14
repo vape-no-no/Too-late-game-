@@ -3,6 +3,7 @@ Id: 542c495f-9077-59ca-a2ff-bbe91e3ec0b4
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Source: !file ../../../Resources/Downloaded/RolledRugLying/RolledRugLying.obj
+Skeleton: null
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
 Materials:
     208ea9e0d0f45bcda1feae0387a8cd8b:
@@ -13,5 +14,6 @@ Materials:
         Name: JuteMat
         MaterialInstance:
             Material: ea9cbdc2-ead6-5534-821d-af9b7ccadf64:Materials/Props/JuteMat
-Skeleton: null
 Modifiers: {}
+~SourceHashes:
+    9e3ef8f13ab79cccdd3e4951aa9b8eae~../../../Resources/Downloaded/RolledRugLying/RolledRugLying.obj: bc214e76cf900943da8fe2c275bb0eda

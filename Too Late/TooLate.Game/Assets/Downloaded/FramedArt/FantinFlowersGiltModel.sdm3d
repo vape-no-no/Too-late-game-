@@ -1,0 +1,15 @@
+!Model
+Id: 209a7ab2-e19a-5278-993f-5f8a246d2e6c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/FantinFlowersGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fd235ab21dd750daaa7edb907bffd209:
+        Name: FantinFlowersGiltMat
+        MaterialInstance:
+            Material: fc8c2a5b-a59d-5b24-a959-98aab7e16996:Downloaded/FramedArt/FantinFlowersGiltMat
+Modifiers: {}
+~SourceHashes:
+    fd4b13145eac591fad10f5b4d7239382~../../../Resources/Downloaded/FramedArt/FantinFlowersGilt.obj: 8c349cf1d1398f51368a724c0ace1b60

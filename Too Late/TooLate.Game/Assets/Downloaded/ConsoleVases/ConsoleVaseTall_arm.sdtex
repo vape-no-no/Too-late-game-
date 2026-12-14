@@ -1,0 +1,8 @@
+!Texture
+Id: e9971687-9ad3-57f9-883b-e510342de1dd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/textures/ConsoleVaseTall_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

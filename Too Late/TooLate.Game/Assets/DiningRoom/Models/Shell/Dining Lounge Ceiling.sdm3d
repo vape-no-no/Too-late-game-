@@ -1,0 +1,15 @@
+!Model
+Id: 94034fff-562c-5736-b0d4-68049882c0f9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Lounge Ceiling.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    26d733d26418574584b98acce8e39a35:
+        Name: Ceiling
+        MaterialInstance:
+            Material: e81e4110-a4e5-5c1d-9cd4-b5a3bc83051b:DiningRoom/Materials/Dining Shell Ceiling Plaster
+Modifiers: {}
+~SourceHashes:
+    ec89383afd4a56b2ac285c4f5e8865fc~../../../../Resources/DiningRoom/Shell/Dining Lounge Ceiling.obj: 6b1cfe9eacebbbcd3fc2cbe441c62c44

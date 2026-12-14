@@ -1,0 +1,8 @@
+!Texture
+Id: 479fbce8-8839-54bc-a79e-12817973bcd9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/LoungeWallClockNickelMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,15 @@
+!Model
+Id: b3482e4b-2fc5-45f0-b2e0-58c26413f57e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitGrapes/FruitGrapesModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d81d1db1512b5bd68b9240c3a0fb1938:
+        Name: FruitGrapesMat
+        MaterialInstance:
+            Material: 3f10fb19-d117-4636-a8a2-d3048c6ff207:Downloaded/FruitGrapes/FruitGrapesMat
+Modifiers: {}
+~SourceHashes:
+    452807c58a37508d9259e00e7ddff858~../../../Resources/Downloaded/FruitGrapes/FruitGrapesModel.obj: 3d596aeb3227ec90385c291393f08ab8

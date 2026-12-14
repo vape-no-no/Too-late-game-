@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e799a6aa-4def-4164-b991-6fa9a6a51459:Downloaded/CleanerTin/cleaner_tin_01
 Modifiers: {}
+~SourceHashes:
+    be21b9373f49d34d98626f34672afb1f~../../../Resources/Downloaded/CleanerTin/CleanerTin.obj: 69553efa1adf2c64651ae787e8b4a62e

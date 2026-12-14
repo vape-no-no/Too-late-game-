@@ -1,0 +1,7 @@
+!Texture
+Id: d8100413-94a5-57cc-8bd3-ea6bdd6f31a4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloatingShelves/textures/FloatingShelf60Mat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

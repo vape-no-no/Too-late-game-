@@ -1,0 +1,7 @@
+!Texture
+Id: 19243fea-5313-40cd-9637-7461da5c198b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastTurkey/textures/roast_turkey_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

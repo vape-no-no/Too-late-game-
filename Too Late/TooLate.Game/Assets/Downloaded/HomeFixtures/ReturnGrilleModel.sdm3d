@@ -1,0 +1,15 @@
+!Model
+Id: 83bf6ad0-561f-5a1f-ae04-fcb2bd62cfae
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/ReturnGrille.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ea32d9e782045e73a1572941098de29c:
+        Name: ReturnGrille
+        MaterialInstance:
+            Material: 08b7774c-a58e-59a8-8cc3-16b9268f9131:Downloaded/HomeFixtures/ReturnGrille
+Modifiers: {}
+~SourceHashes:
+    00f4da0c709c575e9a0edc109e05bd9b~../../../Resources/Downloaded/HomeFixtures/ReturnGrille.obj: f89269b682e73d3059b12edfa0648fd3

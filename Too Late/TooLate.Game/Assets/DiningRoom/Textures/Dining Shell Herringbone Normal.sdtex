@@ -1,0 +1,7 @@
+!Texture
+Id: 091765a0-4220-5124-9920-77fb391569ae
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Herringbone Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

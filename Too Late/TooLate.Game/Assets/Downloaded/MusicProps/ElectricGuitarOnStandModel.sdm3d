@@ -1,0 +1,19 @@
+!Model
+Id: 5efef464-18c6-46a4-b28b-4a3dfb837e53
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/ElectricGuitarOnStand.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    95f3b907997c50dfbdd234b7b3276563:
+        Name: GuitarStand
+        MaterialInstance:
+            Material: c6b10c7c-8087-4016-9d88-e6a3bdd63085:Downloaded/MusicProps/GuitarStand
+    9e251a350c0656d99d8c2e43ad1719d7:
+        Name: ElectricGuitar
+        MaterialInstance:
+            Material: 987d4ecb-1ca0-46c4-96f0-d4156dc15efc:Downloaded/MusicProps/ElectricGuitar
+Modifiers: {}
+~SourceHashes:
+    bcfb5a54a0065900a829881d038d8f19~../../../Resources/Downloaded/MusicProps/ElectricGuitarOnStand.obj: f1fe276da844974761c666d364a2fa58

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e4a29eb2-4750-5cd5-ab5e-f2fbec5b737d:Downloaded/FuseBox/power_box_01
 Modifiers: {}
+~SourceHashes:
+    0bd3fe052404d611750d24c72ff7ed92~../../../Resources/Downloaded/FuseBox/FuseBox.obj: 51c92b38158c3b5de013f7b5f199a01f

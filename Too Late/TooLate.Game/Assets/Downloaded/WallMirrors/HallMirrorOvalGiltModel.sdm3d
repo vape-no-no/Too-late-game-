@@ -1,0 +1,15 @@
+!Model
+Id: 89d8fbeb-5763-52ea-a550-880f076b50d8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/HallMirrorOvalGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6e88a11dbcb859769f272c24fc8d2eb9:
+        Name: HallMirrorOvalGiltMat
+        MaterialInstance:
+            Material: a1e47011-df13-5fe3-9fa6-8f8bcf011634:Downloaded/WallMirrors/HallMirrorOvalGiltMat
+Modifiers: {}
+~SourceHashes:
+    435c71f9d869532d8e04c4ea0fbd1f26~../../../Resources/Downloaded/WallMirrors/HallMirrorOvalGilt.obj: 9c65e54fb15fc202f691648656bac11c

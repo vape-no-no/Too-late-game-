@@ -1,0 +1,15 @@
+!Model
+Id: ca1079ca-299a-48fc-9fa2-02c74fd27820
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Table Linen/Dining Napkin Folded.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f07c02800cc25aba955a275433051775:
+        Name: NapkinFolded
+        MaterialInstance:
+            Material: 167384d7-7ca1-4d95-b678-af807edd1b86:DiningRoom/Materials/Dining Napkin Folded
+Modifiers: {}
+~SourceHashes:
+    43b7e3c0606f52d79511cbb6c49786b4~../../../../Resources/DiningRoom/Table Linen/Dining Napkin Folded.obj: b1139848c99c3722f6077f14746105d1

@@ -1,0 +1,19 @@
+!Model
+Id: 72aadb1a-d18d-57b9-ab35-38c8a31c1180
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Wainscot West.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c115086751a55d8cbff392be4bf0047b:
+        Name: Wainscot
+        MaterialInstance:
+            Material: fa5a536d-1086-50a6-b68b-31ca61162a6b:DiningRoom/Materials/Dining Shell Wainscot Paint
+    9174f7c5e86258afb88d1f770a0c3350:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    2bce56e3265452a2a8a6dfa5a70d48d4~../../../../Resources/DiningRoom/Shell/Dining Hall Wainscot West.obj: 49024d13ea3bc8ac1ae64384a0b69106

@@ -1,0 +1,7 @@
+!Texture
+Id: 9cc8d31d-0559-4e49-b6d6-3e8d44ea4011
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Movie_Covers_Single.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

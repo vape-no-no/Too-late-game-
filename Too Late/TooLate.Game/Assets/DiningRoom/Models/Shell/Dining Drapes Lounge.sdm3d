@@ -1,0 +1,19 @@
+!Model
+Id: 0fd6f891-fa0c-5a0d-9ce1-1c994a3874d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Drapes Lounge.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e6e503ce416655ac9c07287fdb94018a:
+        Name: DrapeSage
+        MaterialInstance:
+            Material: f362986b-050b-59bd-9477-2a71af207ce2:DiningRoom/Materials/Dining Shell Sage Drape
+    066c6773489e5cfa81a69b069fd878fb:
+        Name: Nickel
+        MaterialInstance:
+            Material: 6a147045-20c1-518c-8581-554dc7a70edc:DiningRoom/Materials/Dining Shell Brushed Nickel
+Modifiers: {}
+~SourceHashes:
+    c236faa6cac1530ca140514e66f5cc2d~../../../../Resources/DiningRoom/Shell/Dining Drapes Lounge.obj: f49acc9797c2324535125234b7f1f017

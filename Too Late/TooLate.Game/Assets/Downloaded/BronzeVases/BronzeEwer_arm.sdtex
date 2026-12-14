@@ -1,0 +1,8 @@
+!Texture
+Id: 8ab3e70a-df32-56eb-9b24-39873653dcc1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/textures/BronzeEwer_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

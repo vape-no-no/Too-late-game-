@@ -1,0 +1,19 @@
+!Model
+Id: 34006b46-90bb-4532-9d8d-97a5cdd7b670
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_VHS_Stack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    10b8185d3d7852e6af4844723fd6a2ed:
+        Name: DiningVHSSleeve
+        MaterialInstance:
+            Material: f6be0ab6-b53f-4505-ac64-a2b8d21e028d:DiningRoom/Materials/Dining VHS Sleeve
+    191bdc0b4d7951cd950e76e30e0f8301:
+        Name: DiningVHSCovers
+        MaterialInstance:
+            Material: 4d4b6760-f22f-4be9-b820-cc6f3c88d52c:DiningRoom/Materials/Dining VHS Covers
+Modifiers: {}
+~SourceHashes:
+    6672022710d65ff2b82fd2f32ffa3aad~../../../../Resources/DiningRoom/Lounge/Dining_VHS_Stack.obj: 171441ae8c421042c94b859d3fb2ee6a

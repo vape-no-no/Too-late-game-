@@ -1,0 +1,15 @@
+!Model
+Id: 4ff5d8b2-08ad-5b0a-a15e-5d2f0b324157
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/CassattKissNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    60e72c8dc7af5355ba34af778807bd2f:
+        Name: CassattKissNickelMat
+        MaterialInstance:
+            Material: 5a1ddc20-ff93-5765-93f7-6d78a0ac4aea:Downloaded/FramedArt/CassattKissNickelMat
+Modifiers: {}
+~SourceHashes:
+    d8cd6c394e555f1eb2f86b46d5f2157a~../../../Resources/Downloaded/FramedArt/CassattKissNickel.obj: 76f26abe828a782bd0d72ead5486a180

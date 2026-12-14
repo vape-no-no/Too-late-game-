@@ -1,0 +1,7 @@
+!Texture
+Id: c379a570-b241-461a-a9d6-7a7dd36153df
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/DriedBranches_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

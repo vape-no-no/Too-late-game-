@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 0d5f83ff-4a94-408d-a634-f0f6c2ecb91d:Materials/Props/RustyMetal
 Modifiers: {}
+~SourceHashes:
+    5c138d4537bea2405956b68fa149339f~../../../../Resources/Tutorial/Sign/Hallway Sign Chains.obj: 401b2aa293f1dd931685053ff760a6a0

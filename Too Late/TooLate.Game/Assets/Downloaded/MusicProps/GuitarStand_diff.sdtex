@@ -1,0 +1,7 @@
+!Texture
+Id: f156ef48-755b-4b0f-93d2-ae59d80b3396
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/GuitarStand_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

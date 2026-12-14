@@ -1,0 +1,19 @@
+!Model
+Id: e4dc1089-d329-4f46-a839-3c590ab99112
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_VCR.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    72b2effb659e5019bc393e4eb6e321f9:
+        Name: DiningVCRBody
+        MaterialInstance:
+            Material: c8651420-f4d2-419a-b507-8f5065eec79a:DiningRoom/Materials/Dining VCR Body
+    a619208a216b57818a53e550015c4818:
+        Name: DiningVCRFront
+        MaterialInstance:
+            Material: d846a532-b389-4d39-9398-7af261624f0e:DiningRoom/Materials/Dining VCR Front
+Modifiers: {}
+~SourceHashes:
+    837d319c5e54570585803b221cdb4c96~../../../../Resources/DiningRoom/Lounge/Dining_VCR.obj: eecc91f8e86fef7a62cbbb68a17b2016

@@ -1,0 +1,8 @@
+!Texture
+Id: 2e016388-91fc-5acc-8068-8152215e5de7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GreatWaveMatBlackMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

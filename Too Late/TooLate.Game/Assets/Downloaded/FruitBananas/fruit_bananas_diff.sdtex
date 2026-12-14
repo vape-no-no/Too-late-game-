@@ -1,0 +1,7 @@
+!Texture
+Id: a8f235d2-75bd-41eb-a3f1-e831e0683e48
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBananas/textures/fruit_bananas_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: d46f698a-fb89-4d8a-b2d8-5043c084ca19
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/Orchid_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

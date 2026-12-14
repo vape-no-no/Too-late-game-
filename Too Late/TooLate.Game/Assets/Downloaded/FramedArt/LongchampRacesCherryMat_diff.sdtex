@@ -1,0 +1,7 @@
+!Texture
+Id: 593ca8e6-80e0-5a2f-9247-2772b71a46b3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/LongchampRacesCherryMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,19 @@
+!Model
+Id: 1389ed8e-cd89-4abe-ae73-9b75aa8b1186
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Cordless_Phone.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6eb42341148a5690a93abfa2e5612e48:
+        Name: DiningCordlessPhoneBody
+        MaterialInstance:
+            Material: 4c508341-014a-417d-9369-e325155a1b1c:DiningRoom/Materials/Dining Cordless Phone Body
+    af35967524e85438bd0c3011997b8390:
+        Name: DiningCordlessPhoneKeys
+        MaterialInstance:
+            Material: cd99e883-d57d-4299-9d40-b20bd6516601:DiningRoom/Materials/Dining Cordless Phone Keys
+Modifiers: {}
+~SourceHashes:
+    e969c7334dca5400b2e63138727bc9fd~../../../../Resources/DiningRoom/Lounge/Dining_Cordless_Phone.obj: 85dfd7fd0bb5b255f38be6e903ebc87c

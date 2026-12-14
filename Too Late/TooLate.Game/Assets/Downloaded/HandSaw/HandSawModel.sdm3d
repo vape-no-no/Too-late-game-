@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 5c48b062-92f2-47fb-aedd-837e3f41c0a8:Downloaded/HandSaw/handsaw_wood
 Modifiers: {}
+~SourceHashes:
+    91437ebc29fd906ad282defb1712e927~../../../Resources/Downloaded/HandSaw/HandSaw.obj: b66692a51653e3bba8f11a69e0989cdc

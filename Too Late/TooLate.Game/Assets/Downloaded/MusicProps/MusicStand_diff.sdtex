@@ -1,0 +1,7 @@
+!Texture
+Id: 81f2cc54-ffcc-4974-a62c-c2695217f0cd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/MusicStand_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

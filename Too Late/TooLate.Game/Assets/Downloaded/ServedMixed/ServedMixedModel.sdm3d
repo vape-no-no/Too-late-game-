@@ -1,0 +1,27 @@
+!Model
+Id: 604d255e-d756-49ba-b1a3-898a3e30ccaa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedMixed/ServedMixedModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4f651ddb79ab5336b5ea419591c2e53a:
+        Name: ServedMixedMat1
+        MaterialInstance:
+            Material: 28efb946-e4df-4f0a-8dff-6e432c6dbfa5:Downloaded/ServedMixed/ServedMixedMat1
+    afaac0e647bc5cff951d90c0e8cad34b:
+        Name: ServedMixedMat2
+        MaterialInstance:
+            Material: 4b787b49-c1f8-4ca0-91e1-47125e4888fa:Downloaded/ServedMixed/ServedMixedMat2
+    70569a2961965dd1917ebea4bd178a36:
+        Name: ServedMixedMat3
+        MaterialInstance:
+            Material: 00824a7c-fcdc-4afe-8d37-9fae6ef31afb:Downloaded/ServedMixed/ServedMixedMat3
+    0d5de8e7e67256378091b749d9dc6ada:
+        Name: ServedMixedMat4
+        MaterialInstance:
+            Material: 73cefd33-8238-4fd6-829c-3e493ac6360e:Downloaded/ServedMixed/ServedMixedMat4
+Modifiers: {}
+~SourceHashes:
+    cc8af37231aa55f6868404357a6ea8df~../../../Resources/Downloaded/ServedMixed/ServedMixedModel.obj: 6a10c4a12a1fc3b8a1e773f246eab814

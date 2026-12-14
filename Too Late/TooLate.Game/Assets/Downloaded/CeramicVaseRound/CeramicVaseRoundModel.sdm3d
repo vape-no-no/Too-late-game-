@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 526d65a1-f1ca-43ca-80eb-8d125ca32e95:Downloaded/CeramicVaseRound/ceramic_vase_02
 Modifiers: {}
+~SourceHashes:
+    0f81af422481539d17e5840dc442fdc6~../../../Resources/Downloaded/CeramicVaseRound/CeramicVaseRoundModel.obj: 698549cd78167d02b58d232572e72902

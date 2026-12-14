@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: b4f68b2f-f026-500c-95c7-e9d05d75fa98:Tutorial/Materials/Hallway Water Stain
 Modifiers: {}
+~SourceHashes:
+    d9ac25d1b2163d35b90d7c14455aae30~../../../../Resources/Tutorial/Damage/Hallway Water Stain Left Wall.obj: 7ab67df1cfc0bf0278d6517c9978676e

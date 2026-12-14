@@ -1,0 +1,7 @@
+!Texture
+Id: 82a912ea-8942-5b4e-b418-be5141336e47
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GalleryBalconyNickelMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

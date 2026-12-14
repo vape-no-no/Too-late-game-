@@ -1,0 +1,7 @@
+!Texture
+Id: 8a2c1731-f213-4e65-af53-cb64059263e9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Inkjet_Printer_Front.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

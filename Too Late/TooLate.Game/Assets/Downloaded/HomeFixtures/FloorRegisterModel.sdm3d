@@ -1,0 +1,15 @@
+!Model
+Id: 7e16d2e0-0df8-5b12-8603-accdf47bd1aa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/FloorRegister.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b09d135102955effa5b02b35fc17890d:
+        Name: FloorRegister
+        MaterialInstance:
+            Material: 6ec2ab06-c0f2-5f09-a033-4ec9c421fa82:Downloaded/HomeFixtures/FloorRegister
+Modifiers: {}
+~SourceHashes:
+    d47b1c2f5d0052b0a719a350084845dc~../../../Resources/Downloaded/HomeFixtures/FloorRegister.obj: 34e3945929ec11de9448238b73bd9fe9

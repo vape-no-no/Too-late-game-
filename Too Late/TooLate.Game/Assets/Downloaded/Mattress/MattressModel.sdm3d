@@ -3,11 +3,13 @@ Id: 4acb299c-917b-56c0-bd28-13b7cef6f177
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Source: !file ../../../Resources/Downloaded/Mattress/Mattress.obj
+Skeleton: null
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
 Materials:
     ac1bb19a1d3d538aa4252bf1b66f5274:
         Name: TickingStripes
         MaterialInstance:
             Material: e5d60727-77f9-5a8e-9e89-007e83fa34df:Materials/Props/TickingStripes
-Skeleton: null
 Modifiers: {}
+~SourceHashes:
+    ec53a27996dbfb360ced3651967b975f~../../../Resources/Downloaded/Mattress/Mattress.obj: de0f232ef52fbb1ebbe0f2ab2841d1d9

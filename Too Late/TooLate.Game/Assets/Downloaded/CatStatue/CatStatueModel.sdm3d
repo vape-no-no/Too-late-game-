@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: ef9949fb-a3db-48c4-8fad-be5cad3f1bdc:Downloaded/CatStatue/concrete_cat_statue
 Modifiers: {}
+~SourceHashes:
+    6826eba98813667611569a6e772ca1fa~../../../Resources/Downloaded/CatStatue/CatStatueModel.obj: ed400f387a89d4045086488878880c59

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 20ca1829-ee1d-43b8-ae57-06e6bd4fade0:Downloaded/TrashBag/trashbag
 Modifiers: {}
+~SourceHashes:
+    86a3018ffe5460c0a3c5431a0fb347aa~../../../Resources/Downloaded/TrashBag/TrashBag.obj: 8088f0224a79d1ffc9f4776a5fbcf429

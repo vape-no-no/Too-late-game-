@@ -1,0 +1,8 @@
+!Texture
+Id: 0ecd8063-e3cf-4efa-a006-81c22b82f0eb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/Metronome_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

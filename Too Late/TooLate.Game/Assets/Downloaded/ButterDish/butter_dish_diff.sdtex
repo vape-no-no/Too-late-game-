@@ -1,0 +1,7 @@
+!Texture
+Id: 4e528300-5eea-48e9-a3fe-ee2b5cb43d41
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ButterDish/textures/butter_dish_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: c180b4fa-1376-42bd-a88b-cb902c74a8f1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Porcelain002_Roughness.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

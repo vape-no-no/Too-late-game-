@@ -1,0 +1,7 @@
+!Texture
+Id: f1403869-131f-4d63-9474-6341f6b8de5f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/KeyboardOnStand_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

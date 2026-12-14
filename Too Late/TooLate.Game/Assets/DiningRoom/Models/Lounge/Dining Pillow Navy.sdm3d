@@ -1,0 +1,15 @@
+!Model
+Id: c0d80000-9e47-4bf0-896d-7ecbb8e470e4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Navy.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    38f2d510665f5da99c6a80d7b78420fc:
+        Name: DiningPillowNavyFabric
+        MaterialInstance:
+            Material: 310c1c23-0f8f-4627-bf42-8d370b5c3da6:DiningRoom/Materials/Dining Pillow Navy Fabric
+Modifiers: {}
+~SourceHashes:
+    59322521b80d50a6bc3baf7ef685a180~../../../../Resources/DiningRoom/Lounge/Dining_Pillow_Navy.obj: 246a755e0c155ad05fdd4ee1334f46d0

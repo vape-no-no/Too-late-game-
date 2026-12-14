@@ -1,0 +1,7 @@
+!Texture
+Id: 01cfcd1f-c5ff-4752-a773-98cdb85d81ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_DVD_Player_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

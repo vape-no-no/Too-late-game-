@@ -1,0 +1,7 @@
+!Texture
+Id: 7fddff26-23aa-5b29-92ec-78250f3bca67
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/textures/ChessPiecesIvory_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,19 @@
+!Model
+Id: 352cf18c-fb2a-53af-aa05-bcbce379d57a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Staircase.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    440d07d0900c592a8aa95408745d50e8:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+    88beb9a1ef945650b671c9cbd928cc10:
+        Name: StairWood
+        MaterialInstance:
+            Material: 00219d67-1856-56cf-b564-d768377f7178:DiningRoom/Materials/Dining Shell Stair Oak
+Modifiers: {}
+~SourceHashes:
+    21f4981aa7d058ac8a0ebd642819b574~../../../../Resources/DiningRoom/Shell/Dining Staircase.obj: a6f69e3e991e84ba7c5cb1e7c367c750

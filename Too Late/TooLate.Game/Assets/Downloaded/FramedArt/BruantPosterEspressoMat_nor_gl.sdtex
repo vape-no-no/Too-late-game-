@@ -1,0 +1,7 @@
+!Texture
+Id: 848d9ab1-cbf5-5e37-8947-6894478ac2ef
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/BruantPosterEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

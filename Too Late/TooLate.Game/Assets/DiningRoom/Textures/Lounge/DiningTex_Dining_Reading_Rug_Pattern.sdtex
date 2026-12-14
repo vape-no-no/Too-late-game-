@@ -1,0 +1,7 @@
+!Texture
+Id: d4342d70-e9ab-4bca-8483-6e0a76db65e4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Reading_Rug_Pattern.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: f7d5deb6-d14b-5075-be96-9d579d0b0e46
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SeaShell/textures/ConchShellNacre_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

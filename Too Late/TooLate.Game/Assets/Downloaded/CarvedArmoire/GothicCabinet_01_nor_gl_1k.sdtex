@@ -1,0 +1,7 @@
+!Texture
+Id: b1e1356c-6071-41fd-b366-437c217c6b79
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedArmoire/textures/GothicCabinet_01_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

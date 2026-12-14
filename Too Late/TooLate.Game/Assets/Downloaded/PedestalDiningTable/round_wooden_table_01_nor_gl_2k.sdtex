@@ -1,0 +1,7 @@
+!Texture
+Id: 378ecde2-102d-4441-a2d7-c725d11830d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PedestalDiningTable/textures/round_wooden_table_01_nor_gl_2k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

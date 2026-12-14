@@ -1,0 +1,15 @@
+!Model
+Id: f8a1c7ca-a1ee-56f9-902c-c3d7873e00e4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/CollageFrameCherryB.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    98382ca50a6e513c8005ac6f3b7f7613:
+        Name: CollageFrameCherryBMat
+        MaterialInstance:
+            Material: 661c68fe-738c-55ff-b2f6-33c8fb6d53b8:Downloaded/PhotoFrames/CollageFrameCherryBMat
+Modifiers: {}
+~SourceHashes:
+    569a9357978a5e15a3aab20e472b6fac~../../../Resources/Downloaded/PhotoFrames/CollageFrameCherryB.obj: a251f6bad7a8f28c7bd9db0b9f02efa4

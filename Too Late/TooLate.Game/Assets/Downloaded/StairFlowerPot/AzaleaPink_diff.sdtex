@@ -1,0 +1,7 @@
+!Texture
+Id: f5853913-a74b-4d7f-90e1-f75f83a9434c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairFlowerPot/textures/AzaleaPink_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

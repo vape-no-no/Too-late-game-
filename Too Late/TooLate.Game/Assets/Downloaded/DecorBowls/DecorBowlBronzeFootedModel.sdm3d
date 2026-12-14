@@ -1,0 +1,15 @@
+!Model
+Id: 02cc3ddc-e12d-5091-87e4-aeeb050ef151
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/DecorBowlBronzeFooted.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5eb0a7ed3cca572c8614b01c18279e66:
+        Name: DecorBowlBronzeFootedMat
+        MaterialInstance:
+            Material: b9808d46-541c-509c-b079-96c11a8fe5f1:Downloaded/DecorBowls/DecorBowlBronzeFootedMat
+Modifiers: {}
+~SourceHashes:
+    81129df3eee55bfb83c21254d198d72c~../../../Resources/Downloaded/DecorBowls/DecorBowlBronzeFooted.obj: e01cd25851bc66608c559eea1a4da0c1

@@ -1,0 +1,7 @@
+!Texture
+Id: 5b085d0c-3adf-468c-a70f-960475d4fe01
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Metal009_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

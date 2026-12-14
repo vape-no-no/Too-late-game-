@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 83c662f6-06eb-447c-be02-981727b3cf6e:Downloaded/MetalToolbox/metal_toolbox
 Modifiers: {}
+~SourceHashes:
+    ae0f6af594baf854d611d2b2ccf8efb8~../../../Resources/Downloaded/MetalToolbox/MetalToolbox.obj: c958e41794ae420ae01cc20087d3591c

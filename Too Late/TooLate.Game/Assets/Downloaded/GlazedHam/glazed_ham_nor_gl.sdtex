@@ -1,0 +1,7 @@
+!Texture
+Id: 244b16d2-cf35-4411-bc3c-da7648ec1493
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GlazedHam/textures/glazed_ham_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 697c12f7-6301-5ce6-ae59-2b86e2384415:Tutorial/Materials/Hallway Hollow
 Modifiers: {}
+~SourceHashes:
+    8cbf2042a11fce135b50fbfa6b19d7fa~../../../../Resources/Tutorial/Doors/Hallway Boarded Door Slab.obj: 70c81c8bd5d79e99ac1b9450f5889ec1

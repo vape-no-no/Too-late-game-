@@ -1,0 +1,7 @@
+!Texture
+Id: de45c8f1-c5dc-47ef-92e8-bba2d81b069b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassGoblet/textures/brass_goblet_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

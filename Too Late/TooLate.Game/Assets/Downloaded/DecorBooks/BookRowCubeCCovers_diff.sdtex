@@ -1,0 +1,7 @@
+!Texture
+Id: 6a7e433a-169b-506f-9fd7-ca27512662df
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowCubeCCovers_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

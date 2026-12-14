@@ -1,0 +1,7 @@
+!Texture
+Id: 967ff3b8-a5cf-55c1-8c6f-c23c9da6b6b7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ItalianLandscapeGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

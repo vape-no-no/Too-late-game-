@@ -1,0 +1,7 @@
+!Texture
+Id: be858610-1612-4774-bc36-7f2792b7c28b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/oval_platter_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 70a79866-163a-4976-b0d8-717df47b20ce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/PianoBench_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

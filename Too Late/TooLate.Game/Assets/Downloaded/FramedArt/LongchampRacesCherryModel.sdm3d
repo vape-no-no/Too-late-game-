@@ -1,0 +1,15 @@
+!Model
+Id: 2aecd2d8-2e52-52b3-94c4-d23628f2ec63
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/LongchampRacesCherry.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    abc37e49d2345f9d9a1d4e04368fbdb9:
+        Name: LongchampRacesCherryMat
+        MaterialInstance:
+            Material: eda802ba-6ec3-54ee-a564-ae892a805a01:Downloaded/FramedArt/LongchampRacesCherryMat
+Modifiers: {}
+~SourceHashes:
+    174bbec2efcd59bcb332effe9595489e~../../../Resources/Downloaded/FramedArt/LongchampRacesCherry.obj: 04a30867f577bfdb89b88ee554cc77f1

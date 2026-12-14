@@ -1,0 +1,8 @@
+!Texture
+Id: 3b4f264d-b136-5808-88b9-68bdd87a4ab3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/HallMirrorBronzeMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

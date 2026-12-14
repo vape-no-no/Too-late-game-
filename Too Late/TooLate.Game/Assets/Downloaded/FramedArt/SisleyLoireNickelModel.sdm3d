@@ -1,0 +1,15 @@
+!Model
+Id: 307b7bc8-f79b-5f15-9918-0e50476dedc9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/SisleyLoireNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e3e155386c0b526bb4a152c59dd5151b:
+        Name: SisleyLoireNickelMat
+        MaterialInstance:
+            Material: 64964e86-1140-5748-a8b6-9776cab69978:Downloaded/FramedArt/SisleyLoireNickelMat
+Modifiers: {}
+~SourceHashes:
+    f4ab7c01005f5532976582100714c894~../../../Resources/Downloaded/FramedArt/SisleyLoireNickel.obj: 6391e9f60eca164865c0bf247139fd1a

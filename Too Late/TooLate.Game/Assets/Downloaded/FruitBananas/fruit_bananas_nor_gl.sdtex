@@ -1,0 +1,7 @@
+!Texture
+Id: d46565dc-3833-436d-acba-c5020577731b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBananas/textures/fruit_bananas_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

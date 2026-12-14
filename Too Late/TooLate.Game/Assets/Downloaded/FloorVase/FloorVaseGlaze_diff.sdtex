@@ -1,0 +1,7 @@
+!Texture
+Id: d6659247-0385-59db-a8df-488bebf01e5a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloorVase/textures/FloorVaseGlaze_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

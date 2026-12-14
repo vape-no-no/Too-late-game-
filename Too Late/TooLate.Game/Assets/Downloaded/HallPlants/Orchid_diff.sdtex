@@ -1,0 +1,7 @@
+!Texture
+Id: 2238c67b-dfee-4a4c-b10f-6c3803597512
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/Orchid_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

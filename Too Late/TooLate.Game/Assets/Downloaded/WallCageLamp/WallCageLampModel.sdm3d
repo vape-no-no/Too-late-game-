@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 786cd391-997b-57d3-8326-1b79a7c60cb2:Downloaded/WallCageLamp/industrial_wall_lamp_glass
 Modifiers: {}
+~SourceHashes:
+    c413385b1df1b99ced8ad50b1ea51194~../../../Resources/Downloaded/WallCageLamp/WallCageLamp.obj: 5f855d06a2d7a0284059721fb20a5817

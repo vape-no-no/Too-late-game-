@@ -1,0 +1,7 @@
+!Texture
+Id: 653231e0-1a04-42e2-ae74-bb4b7eb57876
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/TuftedDiningChair/textures/dining_chair_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

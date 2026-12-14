@@ -1,0 +1,15 @@
+!Model
+Id: a698c06e-8b4a-5a55-b1e1-95229c590570
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HorseHeadBookend/HorseHeadBookend.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1efc79fd2d5b51f183e6042f421a9999:
+        Name: HorseHeadBronze
+        MaterialInstance:
+            Material: a9b10982-bb4d-5a3c-99af-147ce22e451f:Downloaded/HorseHeadBookend/HorseHeadBronze
+Modifiers: {}
+~SourceHashes:
+    1134e585ae1f5d548e85b182eaba2790~../../../Resources/Downloaded/HorseHeadBookend/HorseHeadBookend.obj: 8f3c86c636468b51c600220a64f2f0a9

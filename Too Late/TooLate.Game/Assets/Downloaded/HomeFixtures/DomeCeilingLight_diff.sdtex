@@ -1,0 +1,7 @@
+!Texture
+Id: 09e10dab-ecda-5537-97fd-d2b3ee2de08d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/DomeCeilingLight_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,8 @@
+!Texture
+Id: 3b755782-3c08-4e7b-86d2-0cbeba187671
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitPear/textures/fruit_pear_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

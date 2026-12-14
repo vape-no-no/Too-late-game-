@@ -1,0 +1,7 @@
+!Texture
+Id: 9e9a562a-a24b-5bec-8147-e1e64711b0e6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameNickelEMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

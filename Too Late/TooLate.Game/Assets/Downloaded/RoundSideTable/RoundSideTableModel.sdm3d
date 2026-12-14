@@ -1,0 +1,15 @@
+!Model
+Id: 61ef4006-67fd-495c-bd36-b5b3223e4f86
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundSideTable/RoundSideTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e96ea1f38a835ebb80db679af4018d08:
+        Name: round_wooden_table_02
+        MaterialInstance:
+            Material: 49e548aa-08d7-4e93-97d7-694850595b86:Downloaded/RoundSideTable/round_wooden_table_02
+Modifiers: {}
+~SourceHashes:
+    6ca3962de0b156feb7adfb10bebdcaaa~../../../Resources/Downloaded/RoundSideTable/RoundSideTable.obj: 98ae2202c177f138005daaa4d936d566

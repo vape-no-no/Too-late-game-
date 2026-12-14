@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: deb040f7-c337-599f-9892-9828be171798:Materials/Props/SkirtingDarkPaint
 Modifiers: {}
+~SourceHashes:
+    71ebfa80ed36b78eef60747cfef1e416~../../../Resources/Downloaded/Baseboards/Baseboard0_5m.obj: 1a0bf5f31d0ca0397d7f7549158d4ef4

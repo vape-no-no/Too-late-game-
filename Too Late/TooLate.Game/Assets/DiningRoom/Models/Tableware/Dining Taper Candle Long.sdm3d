@@ -1,0 +1,15 @@
+!Model
+Id: 9e3849cb-4916-4a9e-b073-6a2332f611b0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Taper Candle Long.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e9f454a9eeeb5c80a9847d9bc6ba3ea4:
+        Name: TaperCandleLong
+        MaterialInstance:
+            Material: 62c7134a-84c2-44a0-9d9a-9cee0867854a:DiningRoom/Materials/Dining Taper Candle Long
+Modifiers: {}
+~SourceHashes:
+    60040b8dff4650f7aa4bf481cbf8914c~../../../../Resources/DiningRoom/Tableware/Dining Taper Candle Long.obj: 0e61d9ffaa4713fbdd9396bf171aeb33

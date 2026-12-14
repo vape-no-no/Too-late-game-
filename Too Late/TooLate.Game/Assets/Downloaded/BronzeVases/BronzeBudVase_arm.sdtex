@@ -1,0 +1,8 @@
+!Texture
+Id: 2039359f-98f3-53bc-9194-c44a7cbe765c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/textures/BronzeBudVase_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

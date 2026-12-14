@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
 Modifiers: {}
+~SourceHashes:
+    4e00c2207c23b7a4e94971afebe167fe~../../../../Resources/Tutorial/Damage/Hallway Entrance Hole.obj: b3700db8b690fd6a451f58b397047be6

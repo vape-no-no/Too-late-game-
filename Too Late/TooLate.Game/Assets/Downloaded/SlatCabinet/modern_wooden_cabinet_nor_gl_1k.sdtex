@@ -1,0 +1,7 @@
+!Texture
+Id: 8f534531-b760-4b2d-82e0-02684c09991b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SlatCabinet/textures/modern_wooden_cabinet_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

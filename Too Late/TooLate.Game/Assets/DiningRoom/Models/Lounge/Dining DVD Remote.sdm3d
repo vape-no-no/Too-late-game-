@@ -1,0 +1,19 @@
+!Model
+Id: 253edfa6-7801-4689-a892-6e6b92fb4391
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_DVD_Remote.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9dc3192561de5b84afabc88c6b7de043:
+        Name: DiningDVDRemoteBody
+        MaterialInstance:
+            Material: 60dca529-4f8e-401c-9a26-255045ec0374:DiningRoom/Materials/Dining DVD Remote Body
+    6cce4b88811a592c936a2e63403b979f:
+        Name: DiningDVDRemoteTop
+        MaterialInstance:
+            Material: 4006fb51-0a08-4fa0-90e7-37853e0e536a:DiningRoom/Materials/Dining DVD Remote Top
+Modifiers: {}
+~SourceHashes:
+    5b49c391906b592cb6a3ce90f834ac45~../../../../Resources/DiningRoom/Lounge/Dining_DVD_Remote.obj: 15ab7ec5b5ebb8ab5262afe29c1cd9d2

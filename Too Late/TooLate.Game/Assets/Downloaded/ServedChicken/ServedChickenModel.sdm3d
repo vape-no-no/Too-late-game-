@@ -1,0 +1,27 @@
+!Model
+Id: 193a4727-789b-4f65-b499-519e92eecb30
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedChicken/ServedChickenModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5f98d8a88136516ab88beace23212c99:
+        Name: ServedChickenMat1
+        MaterialInstance:
+            Material: 39efc287-229b-4059-9c63-0c63bab51e6b:Downloaded/ServedChicken/ServedChickenMat1
+    640c2dbd01ff59a7bc00dad01a20183d:
+        Name: ServedChickenMat2
+        MaterialInstance:
+            Material: cd1fbdd3-36c6-4dda-a99f-3b2b20d8304d:Downloaded/ServedChicken/ServedChickenMat2
+    015665f1f8f65498b6350634f6409cff:
+        Name: ServedChickenMat3
+        MaterialInstance:
+            Material: 0587568d-5a28-47be-b51d-c8c657053acc:Downloaded/ServedChicken/ServedChickenMat3
+    900530fbc6a95626887a516900b9e968:
+        Name: ServedChickenMat4
+        MaterialInstance:
+            Material: 5ffd8996-c607-414f-869e-a7d0bc514334:Downloaded/ServedChicken/ServedChickenMat4
+Modifiers: {}
+~SourceHashes:
+    e3254ba9cf645536895d0dbbb747e5c3~../../../Resources/Downloaded/ServedChicken/ServedChickenModel.obj: 460f180df524d1374129e6d0869fbd84

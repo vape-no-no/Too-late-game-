@@ -1,0 +1,8 @@
+!Texture
+Id: d3fe4a88-2eae-5ead-806f-2a7ab4022575
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlRustMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

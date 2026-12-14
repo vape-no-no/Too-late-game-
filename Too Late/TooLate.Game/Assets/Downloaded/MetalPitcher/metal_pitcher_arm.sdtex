@@ -1,0 +1,8 @@
+!Texture
+Id: a3ad6a90-9fff-46ff-84b1-f96eed11328d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalPitcher/textures/metal_pitcher_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

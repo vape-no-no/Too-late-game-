@@ -1,0 +1,7 @@
+!Texture
+Id: 5b37da63-e280-55ef-be64-65ed65c588b8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CaillebotteRainyDayGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

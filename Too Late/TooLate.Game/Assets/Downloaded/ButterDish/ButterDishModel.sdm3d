@@ -1,0 +1,15 @@
+!Model
+Id: a5b02539-ea76-4137-8516-20dfe8336e93
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ButterDish/ButterDishModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    76ccd5cb74f05b62882c6ad229afbda9:
+        Name: ButterDishMat
+        MaterialInstance:
+            Material: 4744aaa6-5808-444e-945c-ae7640a523a6:Downloaded/ButterDish/ButterDishMat
+Modifiers: {}
+~SourceHashes:
+    644c860e6d9c5bb4929d540c6cec6732~../../../Resources/Downloaded/ButterDish/ButterDishModel.obj: 57842d7344c9c9806533159c0267d4b0

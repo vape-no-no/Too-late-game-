@@ -1,0 +1,19 @@
+!Model
+Id: 39f1f1d9-4451-4023-ab8f-3dbed115dceb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Magazine_GameZone.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    431ab74157d4502c89a9976ed93e0946:
+        Name: DiningMagazinePages
+        MaterialInstance:
+            Material: b701857c-6d43-463b-8ed6-dd34c5f7dc1c:DiningRoom/Materials/Dining Magazine Pages
+    56d2504a7a675de39509b5cfd0f7b926:
+        Name: DiningMagazineGameZoneCover
+        MaterialInstance:
+            Material: b0c7043c-29c7-4407-bfeb-4ff331e29c24:DiningRoom/Materials/Dining Magazine Game Zone Cover
+Modifiers: {}
+~SourceHashes:
+    fe1b465848525fea9c5b2eb36d36b042~../../../../Resources/DiningRoom/Lounge/Dining_Magazine_GameZone.obj: 3eef507ed9b3e4b3ae0bd1a4557a2db0

@@ -1,0 +1,7 @@
+!Texture
+Id: ad651e10-f7a7-4ad3-b922-913162301134
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Cordless_Phone_Keys_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

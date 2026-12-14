@@ -1,0 +1,15 @@
+!Model
+Id: c05da741-7eb0-55cc-9b11-21c7cda0670b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameNickel4x6B.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7f5c04132ec959b1b6c0aaf392ae5b9f:
+        Name: PhotoFrameNickel4x6BMat
+        MaterialInstance:
+            Material: 257a1315-dcf8-54b6-8d6b-026910076113:Downloaded/PhotoFrames/PhotoFrameNickel4x6BMat
+Modifiers: {}
+~SourceHashes:
+    70ef38c0b88a563996e0d2024bd1c8d7~../../../Resources/Downloaded/PhotoFrames/PhotoFrameNickel4x6B.obj: f26809eeddb7f48ebca900aa7c52df2d

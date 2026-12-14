@@ -1,0 +1,15 @@
+!Model
+Id: 5dbf0618-cf3a-56e1-8ba9-c273e3977f24
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/GalleryPhotoGardenEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    7dbc675a178e5552b01ec8567a197041:
+        Name: GalleryPhotoGardenEspressoMat
+        MaterialInstance:
+            Material: 75fd358d-0a62-55e6-b4b1-7b3283a7f84e:Downloaded/PhotoFrames/GalleryPhotoGardenEspressoMat
+Modifiers: {}
+~SourceHashes:
+    f375d3aabdc65caa9ffede66da3fa639~../../../Resources/Downloaded/PhotoFrames/GalleryPhotoGardenEspresso.obj: 452c125b7527421c0b05c2ab0b95b120

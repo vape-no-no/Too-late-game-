@@ -1,0 +1,7 @@
+!Texture
+Id: a5fdc5a8-48b3-4073-99d1-9d3664db79ec
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Fabric045_Color.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

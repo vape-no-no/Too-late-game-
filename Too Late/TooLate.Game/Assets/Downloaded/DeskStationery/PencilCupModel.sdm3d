@@ -1,0 +1,15 @@
+!Model
+Id: cf0c0f52-c797-47e9-9a33-cc3d2d9668c4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DeskStationery/PencilCup.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c19b58d374585a1f8f645b5b4eefc13c:
+        Name: stationery_supplies
+        MaterialInstance:
+            Material: b902b1be-74b2-4ccf-8c15-ca8f5e801740:Downloaded/DeskStationery/stationery_supplies
+Modifiers: {}
+~SourceHashes:
+    ad1a1157fb9056cda251b32273913938~../../../Resources/Downloaded/DeskStationery/PencilCup.obj: c9a00df66013fcca058e7a9dd373cbc1

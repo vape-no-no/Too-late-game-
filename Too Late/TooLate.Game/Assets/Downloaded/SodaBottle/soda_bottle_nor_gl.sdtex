@@ -1,0 +1,7 @@
+!Texture
+Id: ca1c76d8-f359-43eb-a5af-d396e97e216d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SodaBottle/textures/soda_bottle_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

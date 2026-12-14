@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 714454ee-43b8-43b2-aba7-0e5fa0522691:Downloaded/Spade/rusted_spade_01
 Modifiers: {}
+~SourceHashes:
+    f7f0ef4c5f32e0ce8f05a7f5469cc9d3~../../../Resources/Downloaded/Spade/Spade.obj: f8a4542b4651180f8b6a9a3dfafcc5b0

@@ -1,0 +1,15 @@
+!Model
+Id: d33460f8-cd78-45d4-9db2-7bb0826d98ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedConsole/CarvedConsole.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8445bdb3702c56f1a772caf2f815fcb2:
+        Name: ClassicConsole_01
+        MaterialInstance:
+            Material: 10683508-82e0-4fa9-a190-90bf5363373c:Downloaded/CarvedConsole/ClassicConsole_01
+Modifiers: {}
+~SourceHashes:
+    dd2a64bf666d5414b6b16bd0af0b9d2e~../../../Resources/Downloaded/CarvedConsole/CarvedConsole.obj: 976db041a4d703b4997dc7e4582ee61f

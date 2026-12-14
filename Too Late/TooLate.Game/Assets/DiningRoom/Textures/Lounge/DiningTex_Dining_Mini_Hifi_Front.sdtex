@@ -1,0 +1,7 @@
+!Texture
+Id: 9135382f-25b1-49e8-b99b-25c935d1ffaa
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Mini_Hifi_Front.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

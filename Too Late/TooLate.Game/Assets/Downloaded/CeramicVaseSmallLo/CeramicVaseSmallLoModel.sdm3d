@@ -1,0 +1,15 @@
+!Model
+Id: b1bd23b7-b1ec-4de7-bb4f-d7902a8da40d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeramicVaseSmallLo/CeramicVaseSmallLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ff915ad30fdb5ad79cebb08044694d1b:
+        Name: ceramic_vase_04
+        MaterialInstance:
+            Material: a16bcbcf-1b5f-435f-910b-009eb34f29c0:Downloaded/CeramicVaseSmall/ceramic_vase_04
+Modifiers: {}
+~SourceHashes:
+    926e44c533ae58d28f206540ef6b8158~../../../Resources/Downloaded/CeramicVaseSmallLo/CeramicVaseSmallLo.obj: 8d47092a4a4e6f666b0cae8d2a0f14c5

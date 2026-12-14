@@ -1,0 +1,7 @@
+!Texture
+Id: b0f8ad5d-4a1e-5ae7-a1b7-b323fc130324
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/MailStackMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

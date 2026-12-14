@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: d7741b18-14f1-4217-89f5-a3bc07e57ec2:Downloaded/SchoolChair/SchoolChair_01
 Modifiers: {}
+~SourceHashes:
+    9760c0766e35ce178ce1f82a10c9907a~../../../Resources/Downloaded/SchoolChair/SchoolChair.obj: 3244c3d7ff0e001470db9ad1fcae6110

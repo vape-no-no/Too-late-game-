@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 930c1bdf-db63-45bc-93c3-87e7b6086f93:Downloaded/AmmoCrate/military_crate_m_01
 Modifiers: {}
+~SourceHashes:
+    eaa92f22e310bb655e536ba1ce4e0a24~../../../Resources/Downloaded/AmmoCrate/AmmoCrate.obj: 5b7e55c001bad56018bca7e9a312c033

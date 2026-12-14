@@ -1,0 +1,8 @@
+!Texture
+Id: 71cd37c4-9daa-47c2-bb90-f0cdb4fad6ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedMixed/textures/served_mixed_3_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

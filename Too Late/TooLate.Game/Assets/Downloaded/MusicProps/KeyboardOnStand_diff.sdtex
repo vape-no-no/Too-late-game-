@@ -1,0 +1,7 @@
+!Texture
+Id: 07fda4b6-2c9a-485f-90e6-f1b520359326
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/KeyboardOnStand_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

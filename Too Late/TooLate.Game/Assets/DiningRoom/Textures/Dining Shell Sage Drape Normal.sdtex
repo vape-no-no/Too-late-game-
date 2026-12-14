@@ -1,0 +1,7 @@
+!Texture
+Id: 4a92eb16-1b11-5b9d-9ffd-db2bdcc6ca06
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Sage Drape Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

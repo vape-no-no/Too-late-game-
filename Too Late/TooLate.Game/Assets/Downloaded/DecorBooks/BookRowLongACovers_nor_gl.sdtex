@@ -1,0 +1,7 @@
+!Texture
+Id: aa9cc3fe-7fa7-521c-9238-0ee3a68216b9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookRowLongACovers_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

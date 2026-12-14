@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 1468091e-42bc-5048-96fb-5fbce0080985:Materials/Props/RustySheetMetal
 Modifiers: {}
+~SourceHashes:
+    dd5402a0fc19155ede77e4a1aa731e63~../../../../Resources/Tutorial/Pipes/Hallway Valve.obj: 6ca4c06d417e63274d03b02998064009

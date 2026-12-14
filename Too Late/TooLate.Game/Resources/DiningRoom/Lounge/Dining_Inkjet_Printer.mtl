@@ -1,0 +1,9 @@
+newmtl DiningInkjetPrinterBody
+Kd 0.8 0.8 0.8
+
+newmtl DiningInkjetPrinterFront
+Kd 0.8 0.8 0.8
+
+newmtl DiningPrinterPaper
+Kd 0.8 0.8 0.8
+

@@ -1,0 +1,15 @@
+!Model
+Id: cb6d9fb8-2ff3-4ed2-9b2a-020400d1045d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DeskStationery/Eraser.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cfb1799988ba5f7c8f68c0f367152731:
+        Name: stationery_supplies
+        MaterialInstance:
+            Material: b902b1be-74b2-4ccf-8c15-ca8f5e801740:Downloaded/DeskStationery/stationery_supplies
+Modifiers: {}
+~SourceHashes:
+    23624b89579154259280868327d24fe4~../../../Resources/Downloaded/DeskStationery/Eraser.obj: 9cf80280a7fd24cfbc9005cd14a3e324

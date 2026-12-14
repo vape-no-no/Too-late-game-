@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 003cfd16-74e0-5762-8710-189397babaac:Downloaded/WallElectrics/modular_electric_cables
 Modifiers: {}
+~SourceHashes:
+    72396f3835e72d24fb5ad291caba4bf0~../../../Resources/Downloaded/WallElectrics/WallSwitchConduit.obj: 89839f0064cd28dedffac17758bbf166

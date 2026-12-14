@@ -1,0 +1,7 @@
+!Texture
+Id: f23035f4-53fd-5b5a-a45e-e82bf1dbe2ab
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameEspresso8x10Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

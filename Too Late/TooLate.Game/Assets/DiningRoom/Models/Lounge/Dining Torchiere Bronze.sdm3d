@@ -1,0 +1,19 @@
+!Model
+Id: 304cd3a8-c64b-48c9-9180-fb69b85475e9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Torchiere_Bronze.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e0f6fc813efe597c9620bb118bdb677e:
+        Name: DiningTorchiereBronzeMetal
+        MaterialInstance:
+            Material: e3f40d8d-2339-4607-a1fb-b0ce89b9d986:DiningRoom/Materials/Dining Torchiere Bronze Metal
+    95c4ea8b8a49583b94e35524bc245769:
+        Name: DiningTorchiereAlabaster
+        MaterialInstance:
+            Material: 6421c988-75cc-4143-b2cb-c39a94caa22b:DiningRoom/Materials/Dining Torchiere Alabaster
+Modifiers: {}
+~SourceHashes:
+    e536474483215c3d9479ff7101eb3443~../../../../Resources/DiningRoom/Lounge/Dining_Torchiere_Bronze.obj: 277686678dde101013a63142ba3f7cb2

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: adc0f25a-aebc-428f-8b0b-14d9f7e72973:Downloaded/TeaSet/tea_set_01
 Modifiers: {}
+~SourceHashes:
+    778f36258b84dd06906192a7fbb574f0~../../../Resources/Downloaded/TeaSet/PlateRoundModel.obj: 5e9f0c6d3b8470dca9cc36ca1a45ca89

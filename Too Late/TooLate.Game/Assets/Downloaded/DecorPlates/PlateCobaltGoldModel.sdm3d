@@ -1,0 +1,15 @@
+!Model
+Id: e448a16f-0a0b-52ef-93e2-c25ac19a27b4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateCobaltGold.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ce64aece28db508a8305b57dbb20c757:
+        Name: PlateCobaltGoldMat
+        MaterialInstance:
+            Material: 71219ae0-7340-5585-ada9-cde3c66b24bd:Downloaded/DecorPlates/PlateCobaltGoldMat
+Modifiers: {}
+~SourceHashes:
+    1d05a3100da256c9b09174d635da1043~../../../Resources/Downloaded/DecorPlates/PlateCobaltGold.obj: df2c5737671b1e43acc1ba61a9cb81da

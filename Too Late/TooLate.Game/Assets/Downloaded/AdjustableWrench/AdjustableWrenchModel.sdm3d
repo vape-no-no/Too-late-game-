@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: cba72651-74be-40ab-bf71-73c61b9d30ce:Downloaded/AdjustableWrench/adjustable_wrench
 Modifiers: {}
+~SourceHashes:
+    8730a0639415b029a015a9576758af62~../../../Resources/Downloaded/AdjustableWrench/AdjustableWrench.obj: 97e4bc8129965ee9ef54d7e1a6f5aae1

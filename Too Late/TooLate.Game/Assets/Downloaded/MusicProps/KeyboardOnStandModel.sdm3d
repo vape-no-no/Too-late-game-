@@ -1,0 +1,15 @@
+!Model
+Id: bd80b96e-46ed-48ec-9b84-51f830ae31cd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/KeyboardOnStand.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3baef5c3a6ac5fcc9a851376ddc122d6:
+        Name: KeyboardOnStand
+        MaterialInstance:
+            Material: 99f886c0-c1fd-424d-b742-86b17c15a658:Downloaded/MusicProps/KeyboardOnStand
+Modifiers: {}
+~SourceHashes:
+    c57447aa11ac522a8ffe9ec9e301518e~../../../Resources/Downloaded/MusicProps/KeyboardOnStand.obj: a8abc132b10644a551b058cd742a6900

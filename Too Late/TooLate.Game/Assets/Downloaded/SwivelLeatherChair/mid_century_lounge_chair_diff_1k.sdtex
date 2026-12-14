@@ -1,0 +1,7 @@
+!Texture
+Id: e6990932-f340-4705-9231-0de7881e5a2f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SwivelLeatherChair/textures/mid_century_lounge_chair_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

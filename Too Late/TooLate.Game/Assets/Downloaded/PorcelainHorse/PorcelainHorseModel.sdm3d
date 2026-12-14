@@ -1,0 +1,19 @@
+!Model
+Id: b48a1599-64ba-5840-8898-b0fcf41b9f2b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PorcelainHorse/PorcelainHorse.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f2105bb685ef507eabde94b9e80e5f81:
+        Name: PorcelainHorseGlaze
+        MaterialInstance:
+            Material: 98e9927d-f783-5084-bb34-5ddf541f4690:Downloaded/PorcelainHorse/PorcelainHorseGlaze
+    72a1c91913e45ac59ba761a9521a9092:
+        Name: PorcelainHorseBase
+        MaterialInstance:
+            Material: 6d8386a8-4c0a-5956-b3ec-355040ead3ae:Downloaded/PorcelainHorse/PorcelainHorseBase
+Modifiers: {}
+~SourceHashes:
+    9a709b31f061564086c9bfbdd24ea73c~../../../Resources/Downloaded/PorcelainHorse/PorcelainHorse.obj: ef8ce376cc879f778c934b3a4d85776d

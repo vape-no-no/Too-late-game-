@@ -1,0 +1,8 @@
+!Texture
+Id: 8057686e-2e96-5a2a-8a7c-e1d4b45ef996
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ColeNewEnglandCherryMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 6fbedfa0-f546-4b0f-b213-30baf59f63ad:Downloaded/MantelClock/mantel_clock_01
 Modifiers: {}
+~SourceHashes:
+    ae42218f18efde98b2199bff40dd6028~../../../Resources/Downloaded/MantelClock/MantelClockModel.obj: 50a1f8e2f8707a4c21d0e2bce79dd25a

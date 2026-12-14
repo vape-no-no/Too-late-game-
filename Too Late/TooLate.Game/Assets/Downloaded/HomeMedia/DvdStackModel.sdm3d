@@ -1,0 +1,15 @@
+!Model
+Id: f926cd52-3ac1-5efc-89b6-4cb93b234b97
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/DvdStack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    703e0941f1c355748f0c266f290aa7ad:
+        Name: DvdStackMat
+        MaterialInstance:
+            Material: e3daa6b2-2840-5078-bd55-37cda62b4bb1:Downloaded/HomeMedia/DvdStackMat
+Modifiers: {}
+~SourceHashes:
+    d337f44322b455e78613c3aeec4337e6~../../../Resources/Downloaded/HomeMedia/DvdStack.obj: 9b81151633bd2025e22958b21ab6ec5f

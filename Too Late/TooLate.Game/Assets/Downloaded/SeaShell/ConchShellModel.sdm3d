@@ -1,0 +1,15 @@
+!Model
+Id: c157c252-e4f3-55b6-abb9-45548f290bbc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SeaShell/ConchShell.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bfe74d358ab35a91ac7a337c8db1c3c7:
+        Name: ConchShellNacre
+        MaterialInstance:
+            Material: e93e53a1-91de-5558-a5cf-efc8c45371fa:Downloaded/SeaShell/ConchShellNacre
+Modifiers: {}
+~SourceHashes:
+    6c7f88e848ee505182d9a8219d23d96d~../../../Resources/Downloaded/SeaShell/ConchShell.obj: ec4fe31bcaf05cf0e45a2cae57c8d006

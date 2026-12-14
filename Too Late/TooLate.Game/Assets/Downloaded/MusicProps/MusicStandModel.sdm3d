@@ -1,0 +1,15 @@
+!Model
+Id: 8288c63d-227b-42e4-bfed-d3c92d7c7ef2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/MusicStand.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    92ca3d1f17a058f89c2cacfd9cf7f58a:
+        Name: MusicStand
+        MaterialInstance:
+            Material: c0916839-2b0f-454c-8dfa-a0e0ce1a3173:Downloaded/MusicProps/MusicStand
+Modifiers: {}
+~SourceHashes:
+    3e60957f1cb45b739c7729435dc6df41~../../../Resources/Downloaded/MusicProps/MusicStand.obj: 149feab184c8cca3e5b1cc27b0e10245

@@ -1,0 +1,15 @@
+!Model
+Id: 5b58df5a-ab6f-5463-b311-8e59ca6319ba
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameGilt4x6.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    12e7c9f54fc85041ad97bae27f7ab04d:
+        Name: PhotoFrameGilt4x6Mat
+        MaterialInstance:
+            Material: aa9a51b1-a697-518e-bd89-3b50fc02b475:Downloaded/PhotoFrames/PhotoFrameGilt4x6Mat
+Modifiers: {}
+~SourceHashes:
+    a7c29a53be5a5218b4af98ebcec9f222~../../../Resources/Downloaded/PhotoFrames/PhotoFrameGilt4x6.obj: 851635690b4608ba627a2cc4537410bb

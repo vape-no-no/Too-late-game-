@@ -31,3 +31,5 @@ Materials:
         MaterialInstance:
             Material: e0bc833c-d369-50bc-b855-fa4df7362655:Materials/Props/RadiatorCreamPaint
 Modifiers: {}
+~SourceHashes:
+    e6cf3d2631534039741c2a4ca0011151~../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 6.obj: a5e8552f137314a1253202b54b8ad9f5

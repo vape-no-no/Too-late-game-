@@ -1,0 +1,19 @@
+!Model
+Id: bf402b3f-0d67-4a62-b8f1-06a153307704
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RetroLaptop/RetroLaptop.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    223c6851d2975268958c2563299fa1ef:
+        Name: classic_laptop
+        MaterialInstance:
+            Material: 3b7f9e38-c5e9-4f48-951d-b0da38a62ff1:Downloaded/RetroLaptop/classic_laptop
+    7963560a0aac5cdf917c67a623556904:
+        Name: classic_laptop_screen
+        MaterialInstance:
+            Material: 2161a61f-ccc1-4d2e-b9a9-e20852632811:Downloaded/RetroLaptop/classic_laptop_screen
+Modifiers: {}
+~SourceHashes:
+    d88ee6452e8353649bbb2c63d0aabe3b~../../../Resources/Downloaded/RetroLaptop/RetroLaptop.obj: 3f7ae7223624eae41593a3078e018a52

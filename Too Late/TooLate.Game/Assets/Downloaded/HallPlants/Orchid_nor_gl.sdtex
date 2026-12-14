@@ -1,0 +1,7 @@
+!Texture
+Id: f4b9985d-3253-4717-9144-fc9b25f45294
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/Orchid_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

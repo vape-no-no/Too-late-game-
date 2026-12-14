@@ -1,0 +1,7 @@
+!Texture
+Id: 32c4e975-0dc0-448b-8e80-21e1925ced45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GameConsole/textures/gaming_console_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

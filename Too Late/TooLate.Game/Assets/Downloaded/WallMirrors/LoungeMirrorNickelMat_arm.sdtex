@@ -1,0 +1,8 @@
+!Texture
+Id: e3a3653d-853b-5999-91db-36f88ed831f9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/LoungeMirrorNickelMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

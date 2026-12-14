@@ -1,0 +1,7 @@
+!Texture
+Id: 63698c63-ef18-597f-9a20-474183cea8d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Carpet Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

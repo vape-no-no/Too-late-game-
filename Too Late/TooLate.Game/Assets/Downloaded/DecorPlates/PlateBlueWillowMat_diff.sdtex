@@ -1,0 +1,7 @@
+!Texture
+Id: 76452f86-557e-565b-938e-650f7c3e26ed
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateBlueWillowMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

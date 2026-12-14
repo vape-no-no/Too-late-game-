@@ -1,0 +1,15 @@
+!Model
+Id: aa8ab94b-ef42-5c75-8525-d4b7a46505db
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/OvalPortraitGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    19f70faf56665813bb1ada7b8c2351bb:
+        Name: OvalPortraitGiltMat
+        MaterialInstance:
+            Material: 7233494a-abe6-50f8-85ef-efbef96b9c2f:Downloaded/FramedArt/OvalPortraitGiltMat
+Modifiers: {}
+~SourceHashes:
+    a5eaffc5e66a5d5ebc671ef5a2f31f30~../../../Resources/Downloaded/FramedArt/OvalPortraitGilt.obj: 5a38e06f5f0da501a8a88ae721657408

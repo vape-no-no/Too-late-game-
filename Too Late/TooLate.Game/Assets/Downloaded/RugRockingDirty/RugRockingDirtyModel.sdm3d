@@ -3,6 +3,7 @@ Id: dbd22d0e-e5b4-5abd-9e27-d294aefdde71
 SerializedVersion: {Stride: 2.0.0.0}
 Tags: []
 Source: !file ../../../Resources/Downloaded/RugRockingDirty/RugRockingDirty.obj
+Skeleton: null
 PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
 Materials:
     1e07b46f049c5005b83bc50db7757719:
@@ -13,5 +14,6 @@ Materials:
         Name: RugMustardWool
         MaterialInstance:
             Material: 78d98482-6111-5277-b87f-ce9d936ed980:Materials/Props/RugMustardWool
-Skeleton: null
 Modifiers: {}
+~SourceHashes:
+    d29365c2efd3284e54f7c228c12b3a5e~../../../Resources/Downloaded/RugRockingDirty/RugRockingDirty.obj: 160bc69c20dcc08ef8ea1f98f2d5e9b4

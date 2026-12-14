@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 319da830-aa0f-4b1d-904c-c56a958e3e26:Downloaded/AntiqueVase/antique_ceramic_vase_01
 Modifiers: {}
+~SourceHashes:
+    420c0cd07ce7f21ccae92be319326db4~../../../Resources/Downloaded/AntiqueVase/AntiqueVaseModel.obj: 5bfe5e133b9ac032bf317a1444ab0676

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c2a8a9e5-0afb-4835-abe4-99d678878016:Downloaded/CardboardBoxes/CardboardBrown
 Modifiers: {}
+~SourceHashes:
+    cbd61fdb32a481c9561e3ec986c32dcc~../../../Resources/Downloaded/CardboardBoxes/ShoeBox.obj: 513b2b97ccaa2bab06fd3ba94695ad66

@@ -1,0 +1,7 @@
+!Texture
+Id: 9cf55687-5c64-4986-b962-88e3b441bd63
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SwivelLeatherChair/textures/mid_century_lounge_chair_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

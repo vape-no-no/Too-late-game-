@@ -1,0 +1,7 @@
+!Texture
+Id: fb362a07-3157-46f4-9e12-1ed0a4099954
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedChicken/textures/served_chicken_4_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

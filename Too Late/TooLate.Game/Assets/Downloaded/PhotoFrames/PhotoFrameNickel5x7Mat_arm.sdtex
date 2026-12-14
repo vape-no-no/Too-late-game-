@@ -1,0 +1,8 @@
+!Texture
+Id: 59a79cee-6da2-5c30-9a53-4ae9cb10dcd0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameNickel5x7Mat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: f1126c92-3f96-51f4-ada3-148aea754df0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CassattKissNickelMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

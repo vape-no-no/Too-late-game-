@@ -1,0 +1,15 @@
+!Model
+Id: 8234e8f8-adf3-4035-ba57-ccb4edc7e246
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CrtTelevision/CrtMonitor.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    004d5f7d2d7f56f49a4c423ac10bd3e4:
+        Name: television_02
+        MaterialInstance:
+            Material: 6f4b7897-83d6-481a-bdd6-45d64be897db:Downloaded/CrtTelevision/television_02
+Modifiers: {}
+~SourceHashes:
+    c6f52ab6648156bab8be40938b335e00~../../../Resources/Downloaded/CrtTelevision/CrtMonitor.obj: f4950a6e42382972a36acf703bd2378a

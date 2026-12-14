@@ -1,0 +1,15 @@
+!Model
+Id: 7c7faa76-a7ee-53d8-8fab-bf09c71fab02
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Lounge Wall East.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    89c2ae3d2e485570856955d98d959b24:
+        Name: LoungePaint
+        MaterialInstance:
+            Material: a46a5fcf-7891-5f53-9dda-1c33870364a4:DiningRoom/Materials/Dining Shell Tuscan Wall Paint
+Modifiers: {}
+~SourceHashes:
+    453f057f72815cc2870cfce3d11e7108~../../../../Resources/DiningRoom/Shell/Dining Lounge Wall East.obj: 8a14f4dba8a2caad9d0af3d535e05967

@@ -1,0 +1,15 @@
+!Model
+Id: 52515fc0-7ad8-432b-a06f-bb703ac7e583
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/StairCubeShelf/StairCubeShelf.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9646f1f1ee655726ba3725d449d1a84c:
+        Name: wooden_display_shelves_01
+        MaterialInstance:
+            Material: bd262f2d-4e33-48e9-b19d-5316d19ea619:Downloaded/StairCubeShelf/wooden_display_shelves_01
+Modifiers: {}
+~SourceHashes:
+    d500bfdc93115002b524f2eb6c368526~../../../Resources/Downloaded/StairCubeShelf/StairCubeShelf.obj: 9f10c691d16459663dddad533533554a

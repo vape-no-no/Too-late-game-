@@ -1,0 +1,15 @@
+!Model
+Id: 478b3b6e-0ed5-4791-8712-45515e13d067
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DeskStationery/PencilYellow.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e8d70cc2cf5b597fa2422c2689438886:
+        Name: stationery_supplies
+        MaterialInstance:
+            Material: b902b1be-74b2-4ccf-8c15-ca8f5e801740:Downloaded/DeskStationery/stationery_supplies
+Modifiers: {}
+~SourceHashes:
+    57afecb9784e591baa08afc86e9b7b07~../../../Resources/Downloaded/DeskStationery/PencilYellow.obj: 6efcc93e4ff694e4017208207830b9cf

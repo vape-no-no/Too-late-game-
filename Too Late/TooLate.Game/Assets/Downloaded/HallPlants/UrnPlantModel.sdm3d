@@ -1,0 +1,19 @@
+!Model
+Id: 3cfddabe-a6b8-4f1d-8ac1-79b0ea461814
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/UrnPlant.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    bc40b583f61f55a2959481883c5626f1:
+        Name: UrnPlantPot
+        MaterialInstance:
+            Material: 28d22e94-ab85-41c4-810c-d582b96418ab:Downloaded/HallPlants/UrnPlantPot
+    612327591a815fedafad379c45d9b4eb:
+        Name: UrnPlantLeaves
+        MaterialInstance:
+            Material: 0bed2154-d843-43dc-8eb9-6a9f57b2e32c:Downloaded/HallPlants/UrnPlantLeaves
+Modifiers: {}
+~SourceHashes:
+    b345db2520fe509189c3bde1e1d482f6~../../../Resources/Downloaded/HallPlants/UrnPlant.obj: 0049ecc984a02b00bd42689163c83df6

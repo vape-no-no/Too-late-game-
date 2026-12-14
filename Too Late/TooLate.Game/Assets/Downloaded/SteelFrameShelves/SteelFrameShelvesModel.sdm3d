@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 83c61f37-0f34-477f-95c0-3fcd4ed10021:Downloaded/SteelFrameShelves/steel_frame_shelves_01
 Modifiers: {}
+~SourceHashes:
+    939f22e38697a6ecd7f5cbbdc0825083~../../../Resources/Downloaded/SteelFrameShelves/SteelFrameShelves.obj: 0d5c53198c9079eddc0bf72984108b59

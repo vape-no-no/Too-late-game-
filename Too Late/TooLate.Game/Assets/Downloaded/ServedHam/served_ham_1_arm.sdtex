@@ -1,0 +1,8 @@
+!Texture
+Id: 1f3025ec-7134-4c40-aeb4-f39d6022d205
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedHam/textures/served_ham_1_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

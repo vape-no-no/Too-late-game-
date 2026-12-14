@@ -1,0 +1,7 @@
+!Texture
+Id: 5425915f-4287-45f6-a5c0-427d13f33c8c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CheeseBoard/textures/cheese_board_3_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: 6b6e14a5-c8b2-4c85-b21e-fc18ab629bb8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CornerPlant/textures/FiddleLeafFig_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

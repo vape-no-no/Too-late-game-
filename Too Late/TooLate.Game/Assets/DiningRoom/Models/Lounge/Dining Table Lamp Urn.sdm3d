@@ -1,0 +1,23 @@
+!Model
+Id: ca276a98-96f0-4f0a-a029-1e1e8272ee54
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Urn.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4ae36a910bfa5efdbf7605ece1848dbc:
+        Name: DiningLampCeramicTerracotta
+        MaterialInstance:
+            Material: 2e03c32e-5d32-4894-8fcb-b1dd7389c6af:DiningRoom/Materials/Dining Lamp Ceramic Terracotta
+    8388a118338b506d9237fd9cc07f9b00:
+        Name: DiningLampFittings
+        MaterialInstance:
+            Material: 91cacd15-6103-42d4-9295-083182845b20:DiningRoom/Materials/Dining Lamp Fittings
+    d259f74433b65b0691ec8515fd43c0b2:
+        Name: DiningLampShadeOatmeal
+        MaterialInstance:
+            Material: e0cb16f2-9edb-46ac-89ca-b56ca75d14c8:DiningRoom/Materials/Dining Lamp Shade Oatmeal
+Modifiers: {}
+~SourceHashes:
+    4d5c37019e9c5ceab1c38113503dc39d~../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Urn.obj: 98c2608e4ec3d976811ebc145fc4ee06

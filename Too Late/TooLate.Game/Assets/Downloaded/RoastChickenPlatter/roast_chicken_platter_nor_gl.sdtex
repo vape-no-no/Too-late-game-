@@ -1,0 +1,7 @@
+!Texture
+Id: 9ac6e9e3-21ab-4955-a56c-790592bb4493
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChickenPlatter/textures/roast_chicken_platter_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

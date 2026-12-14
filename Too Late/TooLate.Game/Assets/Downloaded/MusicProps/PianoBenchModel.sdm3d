@@ -1,0 +1,15 @@
+!Model
+Id: e111624c-620f-4a81-bf93-7b9add1c06cc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/PianoBench.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8db4adec5d195d5fa8c9bd6294b24539:
+        Name: PianoBench
+        MaterialInstance:
+            Material: b617d603-ad37-4633-8f48-7189a277e948:Downloaded/MusicProps/PianoBench
+Modifiers: {}
+~SourceHashes:
+    ecb2098222005cd0a0d721d1b37f2fb6~../../../Resources/Downloaded/MusicProps/PianoBench.obj: 9914eacebfdd00765cee3c724cda17b6

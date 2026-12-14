@@ -1,0 +1,15 @@
+!Model
+Id: 6f752518-8b01-494a-9100-2b202d34a35c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Reading_Rug.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    70c676280ede58a09c6a936ea34cf36c:
+        Name: DiningReadingRugPile
+        MaterialInstance:
+            Material: 25407b13-e5e7-43df-94ce-3d56ac5e87db:DiningRoom/Materials/Dining Reading Rug Pile
+Modifiers: {}
+~SourceHashes:
+    a376eb8d095a540188f1bed83f93114a~../../../../Resources/DiningRoom/Lounge/Dining_Reading_Rug.obj: be5c88bf722849478fa84dae4c232685

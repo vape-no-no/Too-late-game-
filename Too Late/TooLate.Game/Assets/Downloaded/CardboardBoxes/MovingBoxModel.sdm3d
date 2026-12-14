@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: b7d3df84-7f1c-4545-9e1f-845aae379e9c:Downloaded/CardboardBoxes/Tape_MovingBox
 Modifiers: {}
+~SourceHashes:
+    f1494974b43cac9119dd2e8805c93802~../../../Resources/Downloaded/CardboardBoxes/MovingBox.obj: 3e98cabf79152ac852d2f5c618ef31ea

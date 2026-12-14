@@ -1,0 +1,8 @@
+!Texture
+Id: 61f99cbe-67c4-5a44-8b4a-76861b9a35d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/OldViolinEspressoMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

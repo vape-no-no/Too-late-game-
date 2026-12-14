@@ -1,0 +1,15 @@
+!Model
+Id: 096e2969-a68d-4f7f-994c-6b977f8950ec
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitApple/FruitAppleModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ca1ac6d8d33056bc95fb01ffbf399f0e:
+        Name: FruitAppleMat
+        MaterialInstance:
+            Material: b7821172-381d-4d5f-9353-e2c6eea9cba8:Downloaded/FruitApple/FruitAppleMat
+Modifiers: {}
+~SourceHashes:
+    e223dc0256705ac3a4680f278e8a2a95~../../../Resources/Downloaded/FruitApple/FruitAppleModel.obj: 10697c420bc4dd109432e5cf026fd806

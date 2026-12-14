@@ -1,0 +1,8 @@
+!Texture
+Id: 3550e92d-fdb0-4bf1-ab9f-dc6980865fb4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PumpkinPie/textures/pumpkin_pie_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

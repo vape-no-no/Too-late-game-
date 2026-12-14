@@ -1,0 +1,7 @@
+!Texture
+Id: 0b565a7f-a19f-55f5-b92e-033faac09065
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedElephant/textures/CarvedElephantWood_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

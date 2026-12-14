@@ -1,0 +1,8 @@
+!Texture
+Id: c8070e88-047b-56af-852d-12140f6f8dce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CoastSceneWalnutMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

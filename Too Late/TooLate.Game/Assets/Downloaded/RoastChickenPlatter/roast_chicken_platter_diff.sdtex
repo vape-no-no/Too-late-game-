@@ -1,0 +1,7 @@
+!Texture
+Id: 0a689f09-bff6-4926-bbd4-1b6f7a71241e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChickenPlatter/textures/roast_chicken_platter_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

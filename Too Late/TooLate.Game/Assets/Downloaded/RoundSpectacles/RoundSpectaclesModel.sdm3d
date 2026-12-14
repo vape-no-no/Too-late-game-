@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 2b0a2a3a-ce5e-44bb-8752-d11d63d595ed:Downloaded/RoundSpectacles/round_spectacles
 Modifiers: {}
+~SourceHashes:
+    bf3a140e80d2d08b33b642656ca78bd1~../../../Resources/Downloaded/RoundSpectacles/RoundSpectaclesModel.obj: c8e360e8b1ab9b630bdfce2f9f73cfd3

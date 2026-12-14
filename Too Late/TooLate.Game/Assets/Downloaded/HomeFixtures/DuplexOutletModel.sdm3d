@@ -1,0 +1,15 @@
+!Model
+Id: d9e16f4a-7b47-592c-85fa-947f58899874
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/DuplexOutlet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6ebf72ce1f315390bee3d5d89054db0c:
+        Name: DuplexOutlet
+        MaterialInstance:
+            Material: 8a2e4740-141e-56b5-9f82-e15dfa33d029:Downloaded/HomeFixtures/DuplexOutlet
+Modifiers: {}
+~SourceHashes:
+    808d9f5c8b4b5b018478a3b1d6b5f588~../../../Resources/Downloaded/HomeFixtures/DuplexOutlet.obj: 180742b953a05a71fc6bbe1c2a48b5bf

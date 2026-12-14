@@ -1,0 +1,15 @@
+!Model
+Id: 4111717f-8365-538f-8090-edfc76ce0dc0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/RedFujiMatEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4fd83a9e29c856d387300dc4623d5f0b:
+        Name: RedFujiMatEspressoMat
+        MaterialInstance:
+            Material: 2e1afc03-2aea-58fb-ad2b-b3d78f06e926:Downloaded/FramedArt/RedFujiMatEspressoMat
+Modifiers: {}
+~SourceHashes:
+    4baa681b463e5b068d5fd586c96b21d3~../../../Resources/Downloaded/FramedArt/RedFujiMatEspresso.obj: 7bdc6c66042ab24a5c25c381fce396fe

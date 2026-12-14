@@ -1,0 +1,7 @@
+!Texture
+Id: 8bc203d4-e48c-5bf9-ae71-5b5773ef44a4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/HallMirrorOvalGiltMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: 7a32964b-3ac6-5613-88db-9f01bffcd456
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/GalleryPhotoLakeNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

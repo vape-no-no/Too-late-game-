@@ -1,0 +1,7 @@
+!Texture
+Id: dc31e52f-2010-4d84-8aaa-9cc223723648
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedVeg/textures/served_veg_1_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,15 @@
+!Model
+Id: 759ded4d-2717-5878-89a4-1a41747c6c3e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/BronzeCandleSconceDouble.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    81153b7112155421b33fb3c5b8be4eb0:
+        Name: BronzeCandleSconceDoubleMat
+        MaterialInstance:
+            Material: 7e14e6a6-1787-5cf8-a57e-596549b5dab6:Downloaded/WallSconces/BronzeCandleSconceDoubleMat
+Modifiers: {}
+~SourceHashes:
+    943f1d0152145142a0ac6e160e5eec00~../../../Resources/Downloaded/WallSconces/BronzeCandleSconceDouble.obj: ddcfb20ef5954b6548d61f6bded39359

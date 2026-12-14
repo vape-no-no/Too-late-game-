@@ -1,0 +1,15 @@
+!Model
+Id: 7134afac-71a4-5e82-b771-46822fc1563a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FloorVase/FloorVase.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c917e40de68f54cab573f031e718b220:
+        Name: FloorVaseGlaze
+        MaterialInstance:
+            Material: f473989b-3362-52a8-aaaf-7da2f3770fe9:Downloaded/FloorVase/FloorVaseGlaze
+Modifiers: {}
+~SourceHashes:
+    07d5faf80d1a556fad9f9368ac806a19~../../../Resources/Downloaded/FloorVase/FloorVase.obj: d479036ceb4cf05a37674068a12d624a

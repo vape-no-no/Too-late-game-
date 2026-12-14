@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: ecb9c0be-1e11-491a-896d-4f34b95544da:Downloaded/Pliers/pliers
 Modifiers: {}
+~SourceHashes:
+    2c32ab52a1149f9b6ec7ac100ed3407a~../../../Resources/Downloaded/Pliers/Pliers.obj: a9c4807663abc015699e9072506479db

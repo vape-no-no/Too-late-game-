@@ -1,0 +1,23 @@
+!Model
+Id: 065181a0-1e0b-42f3-8e4e-3f04254d5c5a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottlesLo/WineBottleBordeauxLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e28685a7ae9b5215b400c8bafce88424:
+        Name: GlassBordeaux
+        MaterialInstance:
+            Material: fb041b08-5b07-4ed4-9968-4a8e4e794303:Downloaded/WineBottles/GlassBordeaux
+    9a53691e189c5d61b5b7b0240181c2a4:
+        Name: CorkBordeaux
+        MaterialInstance:
+            Material: 7a925557-9ded-405c-98ff-87681783b50c:Downloaded/WineBottles/CorkBordeaux
+    5dc1c322c464514ca1398597b0a318ae:
+        Name: wine_bottles_01_ftero_vinea_02
+        MaterialInstance:
+            Material: 6e33e446-940f-4a17-86fb-343b68143c6a:Downloaded/WineBottlesLo/wine_bottles_01_ftero_vinea_02Dim
+Modifiers: {}
+~SourceHashes:
+    f8ed78d14b505df892fbd3ed3c3afa82~../../../Resources/Downloaded/WineBottlesLo/WineBottleBordeauxLo.obj: a0639c02390edfc18264b8f8f6f1bb87

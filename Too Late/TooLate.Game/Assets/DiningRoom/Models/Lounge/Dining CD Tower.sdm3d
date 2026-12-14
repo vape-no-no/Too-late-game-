@@ -1,0 +1,23 @@
+!Model
+Id: cd43c702-8794-42af-aad2-eab72d486bbf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_CD_Tower.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    50feb26a6dcb51a7941924d3b2180b39:
+        Name: DiningCDTowerWood
+        MaterialInstance:
+            Material: dea67941-8285-4974-b3bf-68186cc92723:DiningRoom/Materials/Dining CD Tower Wood
+    48b4f3a2eada5b56b8d6d964c67ef94a:
+        Name: DiningCDJewelCase
+        MaterialInstance:
+            Material: ab7f6a31-5e38-42fa-a734-fc46de4e2407:DiningRoom/Materials/Dining CD Jewel Case
+    0bd220a5534d5271bbebb566eabb7b02:
+        Name: DiningCDSpines
+        MaterialInstance:
+            Material: 08af731f-d21a-4f55-a950-1a1b124f72db:DiningRoom/Materials/Dining CD Spines
+Modifiers: {}
+~SourceHashes:
+    49d59caff3dc549fb152ce8cc0ea7496~../../../../Resources/DiningRoom/Lounge/Dining_CD_Tower.obj: 3c484813c556ef8ab90919abcd489764

@@ -1,0 +1,19 @@
+!Model
+Id: 401a6304-59b8-5299-a2dc-927bceeb8f8e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Balustrade/Dining Landing Railing Middle.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d400c7e950225f2e81b447d9ed91b287:
+        Name: DiningRailPaint
+        MaterialInstance:
+            Material: 971dbd4b-c830-5982-8bbf-e4c8307a55d0:DiningRoom/Materials/Dining Rail Paint
+    3c1fef7f96645c1ead4ab691ac3b325b:
+        Name: DiningRailCherry
+        MaterialInstance:
+            Material: 64ccf117-11c5-5e9d-bc63-11a7ac44564c:DiningRoom/Materials/Dining Rail Cherry
+Modifiers: {}
+~SourceHashes:
+    b7cbd3f933d75020a260ebded868110d~../../../../Resources/DiningRoom/Balustrade/Dining Landing Railing Middle.obj: ca02170955c9653e962a6443e81b89d8

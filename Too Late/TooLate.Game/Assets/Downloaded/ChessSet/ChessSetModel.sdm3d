@@ -1,0 +1,23 @@
+!Model
+Id: 9b96c315-90e0-5a75-95b4-21c61a7a483f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/ChessSet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    258676fb45205d68865e5799986c8214:
+        Name: ChessBoardInlay
+        MaterialInstance:
+            Material: 43a500bf-5f9c-510f-87bf-53c7bc969807:Downloaded/ChessSet/ChessBoardInlay
+    18eb618354455734a18991452a37cd7b:
+        Name: ChessPiecesIvory
+        MaterialInstance:
+            Material: 79843886-65a1-5127-80e6-f9ca6ac467aa:Downloaded/ChessSet/ChessPiecesIvory
+    6df4924ff599596abdf71a2c19d6b72b:
+        Name: ChessPiecesEbony
+        MaterialInstance:
+            Material: 4ce6c181-7d84-5a98-ad16-3b454cb8ef95:Downloaded/ChessSet/ChessPiecesEbony
+Modifiers: {}
+~SourceHashes:
+    60ed9954fb1f54808047bdbaccaa3632~../../../Resources/Downloaded/ChessSet/ChessSet.obj: 830b63ee076a322205154e1bd79012f9

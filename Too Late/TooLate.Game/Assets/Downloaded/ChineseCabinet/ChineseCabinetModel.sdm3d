@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 32fb3cdc-991b-4b3d-8370-e302c172ac3f:Downloaded/ChineseCabinet/chinese_cabinet
 Modifiers: {}
+~SourceHashes:
+    3b5aa323650c76cf5da2895273d9b8dd~../../../Resources/Downloaded/ChineseCabinet/ChineseCabinet.obj: ca7a4bdad82a2b3a5442662f487dfc6a

@@ -1,0 +1,15 @@
+!Model
+Id: 7a3edf7a-c9e6-46e6-9f42-afd451d50db2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OakSideTable/OakSideTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fce62e29b8865a21b769c7df626fba3e:
+        Name: side_table_01
+        MaterialInstance:
+            Material: d4361b32-f66b-475a-a49f-6aacb50313e9:Downloaded/OakSideTable/side_table_01
+Modifiers: {}
+~SourceHashes:
+    6ae1dabc36805b499dfe6fadeba67dff~../../../Resources/Downloaded/OakSideTable/OakSideTable.obj: 88f7d8d4fc21589a9233e71075e0dc45

@@ -1,0 +1,19 @@
+!Model
+Id: cdb6180d-228c-407a-8b90-951be1309005
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastPotatoDish/RoastPotatoDishModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8924d409952c52fab7db60527215841e:
+        Name: RoastPotatoDishMat1
+        MaterialInstance:
+            Material: 9f40ca86-55a9-4694-b5bd-a33979a4910d:Downloaded/RoastPotatoDish/RoastPotatoDishMat1
+    4986796e6be35e6aa5fe31a710afc4a4:
+        Name: RoastPotatoDishMat2
+        MaterialInstance:
+            Material: 39ccaaa6-bdc3-4a35-9222-79aa025c8d01:Downloaded/RoastPotatoDish/RoastPotatoDishMat2
+Modifiers: {}
+~SourceHashes:
+    f8fdcfbb39625e73ab48684ce701f5b9~../../../Resources/Downloaded/RoastPotatoDish/RoastPotatoDishModel.obj: 8e54ad8c6b4e23e1cc8796369e619c22

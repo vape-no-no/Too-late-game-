@@ -1,0 +1,15 @@
+!Model
+Id: e29ee334-9695-4454-a5b1-24c0aaa60b70
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GameConsole/GameConsole.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a9e285a9bb115e0ab51cded9aa1c6ce7:
+        Name: gaming_console
+        MaterialInstance:
+            Material: 93829579-017d-4850-ac22-ee3f5513f606:Downloaded/GameConsole/gaming_console
+Modifiers: {}
+~SourceHashes:
+    15805cfbcc0c57b1a8ed8617e8a8afed~../../../Resources/Downloaded/GameConsole/GameConsole.obj: 9002b3622911240d04afcb7366d6bb05

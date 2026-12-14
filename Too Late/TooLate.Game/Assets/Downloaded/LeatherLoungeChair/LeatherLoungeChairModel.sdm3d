@@ -1,0 +1,19 @@
+!Model
+Id: a11449d4-958b-4c3e-9acf-badd675ae217
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherLoungeChair/LeatherLoungeChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5cb23ef57ec25fc7ac244e32024f0080:
+        Name: modern_arm_chair_01_legs
+        MaterialInstance:
+            Material: d8195e2b-acff-4182-bd26-05a036686980:Downloaded/LeatherLoungeChair/modern_arm_chair_01_legs
+    6dcb44cc8d495fb5b3899637e0a93244:
+        Name: modern_arm_chair_01_pillow
+        MaterialInstance:
+            Material: 2a6f77c0-8b1b-423b-aa9a-ec547c9b6ee9:Downloaded/LeatherLoungeChair/modern_arm_chair_01_pillow
+Modifiers: {}
+~SourceHashes:
+    6ec5140eadc3520da16e28b641ec2fe9~../../../Resources/Downloaded/LeatherLoungeChair/LeatherLoungeChair.obj: 66f5f917e4749e74f01191c46c71dcd1

@@ -1,0 +1,7 @@
+!Texture
+Id: 6a9a2287-f434-5ec6-8714-3fab4fb7455f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GalleryBalconyNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

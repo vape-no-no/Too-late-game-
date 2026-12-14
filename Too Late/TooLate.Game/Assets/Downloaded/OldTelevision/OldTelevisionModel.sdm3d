@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: efa80042-e5cb-4f94-a1bc-f549ce75f9a4:Downloaded/OldTelevision/Television_01
 Modifiers: {}
+~SourceHashes:
+    dfb885c4bb01024d38812a591709332e~../../../Resources/Downloaded/OldTelevision/OldTelevisionModel.obj: 9aeb59d831031b0d7accc21944d9566a

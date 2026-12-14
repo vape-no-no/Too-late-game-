@@ -1,0 +1,7 @@
+!Texture
+Id: a7a52457-00c3-5ad7-81dd-ab7e84e560cf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameCherry5x7Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

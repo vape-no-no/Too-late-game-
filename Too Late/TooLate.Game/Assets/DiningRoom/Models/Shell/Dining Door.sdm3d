@@ -1,0 +1,35 @@
+!Model
+Id: ba98c656-5aaf-5326-b192-a80da95a514f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Door.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f3a6c1db10d65daa8318f95a395d1b5b:
+        Name: ShadowGap
+        MaterialInstance:
+            Material: 9202826e-784e-5e1b-a9ab-6883c85c05c9:DiningRoom/Materials/Dining Shell Shadow Gap
+    19bd7d3c32eb53f7b4ff0c9eb6bba9e6:
+        Name: DoorPaint
+        MaterialInstance:
+            Material: 9bd0f077-5458-5416-a7ed-ed8c6e061f02:DiningRoom/Materials/Dining Shell Door Paint
+    c6893f6406e756359327f3721b805d85:
+        Name: TrimShade
+        MaterialInstance:
+            Material: ae976dc4-452c-5ae6-85a8-bbac7b0e8b30:DiningRoom/Materials/Dining Shell Cream Trim Recess
+    79cd6ff4bffe5362bd178c206bdc7f56:
+        Name: TrimBevel
+        MaterialInstance:
+            Material: b09f6c1c-498b-568f-8f35-14918d17654d:DiningRoom/Materials/Dining Shell Cream Trim Bevel
+    2808069f4fdd584a8cb6925b6958d9c8:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+    181d48163d525d36b14618311179c0df:
+        Name: Bronze
+        MaterialInstance:
+            Material: 25bfeebf-060c-57d1-b451-13a7e7ca543b:DiningRoom/Materials/Dining Shell Oil Rubbed Bronze
+Modifiers: {}
+~SourceHashes:
+    d63ae2c1cc525f7997d132e91b44b481~../../../../Resources/DiningRoom/Shell/Dining Door.obj: 29bb1a3373f089de02ff77982569e916

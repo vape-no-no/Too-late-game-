@@ -1,0 +1,7 @@
+!Texture
+Id: 155a71d9-0fd9-5738-859b-a016f833b8db
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CeilingFan/textures/CeilingFanBlades_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

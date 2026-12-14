@@ -1,0 +1,7 @@
+!Texture
+Id: 6db2c7f0-76cf-4a96-ada5-1373259a1aef
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/napkin_crumpled_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

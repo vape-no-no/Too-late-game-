@@ -1,0 +1,7 @@
+!Texture
+Id: bbda8e7c-9e98-5451-8a11-d8771569c61e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Gold Drape Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

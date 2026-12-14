@@ -1,0 +1,7 @@
+!Texture
+Id: 97c7f073-34bb-470d-9d15-8a5f22242c50
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLemon/textures/fruit_lemon_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

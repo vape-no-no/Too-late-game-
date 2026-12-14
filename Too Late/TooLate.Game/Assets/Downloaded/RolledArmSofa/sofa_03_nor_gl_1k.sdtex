@@ -1,0 +1,7 @@
+!Texture
+Id: 68f295bf-9230-4302-b6e7-4db6452432f4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RolledArmSofa/textures/sofa_03_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

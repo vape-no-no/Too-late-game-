@@ -1,0 +1,7 @@
+!Texture
+Id: 909d6aa0-5caa-502f-984a-3ec025db6cc5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Stair Oak Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

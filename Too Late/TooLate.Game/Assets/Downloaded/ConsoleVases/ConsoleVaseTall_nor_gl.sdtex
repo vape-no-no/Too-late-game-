@@ -1,0 +1,7 @@
+!Texture
+Id: 43c57672-8f65-50aa-bbea-10d7087e73de
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/textures/ConsoleVaseTall_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

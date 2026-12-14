@@ -1,0 +1,7 @@
+!Texture
+Id: 80cbf820-8642-5f53-b063-743b3b82b206
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MarbleBust/textures/MarbleBustStone_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

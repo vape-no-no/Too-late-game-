@@ -1,0 +1,15 @@
+!Model
+Id: 70263b5d-62cb-417c-8269-3d12d01f27ed
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Lounge_Rug.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8863dfd314865e4696fc94669e85d736:
+        Name: DiningLoungeRugPile
+        MaterialInstance:
+            Material: c8a8f975-5ba6-40c1-a105-675d2817c78d:DiningRoom/Materials/Dining Lounge Rug Pile
+Modifiers: {}
+~SourceHashes:
+    6f27f67b321151da8e9f932f91400e94~../../../../Resources/DiningRoom/Lounge/Dining_Lounge_Rug.obj: 25dd8c9065b4fcf360a29fabe82cb975

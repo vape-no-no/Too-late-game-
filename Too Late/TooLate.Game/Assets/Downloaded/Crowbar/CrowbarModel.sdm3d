@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: df6401ba-fa44-4afc-b4bc-1902a7b8e3d5:Downloaded/Crowbar/crowbar_01
 Modifiers: {}
+~SourceHashes:
+    b13cdbd011c983959682a12000a9a65a~../../../Resources/Downloaded/Crowbar/Crowbar.obj: 2ce0ddcd726c2a8d6a177e2ec755004f

@@ -1,0 +1,7 @@
+!Texture
+Id: c23071c3-61fc-5f2a-8c78-cbdb9842bd9c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameWalnutDMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

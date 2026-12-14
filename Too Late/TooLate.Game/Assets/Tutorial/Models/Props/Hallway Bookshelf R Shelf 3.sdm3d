@@ -35,3 +35,5 @@ Materials:
         MaterialInstance:
             Material: b262e1fe-05ab-489a-a06c-539005e9fa3a:Materials/Props/WornTableWood
 Modifiers: {}
+~SourceHashes:
+    effe622c2ad2d31398f81f0b3a11ac81~../../../../Resources/Tutorial/Props/Hallway Bookshelf R Shelf 3.obj: 1fa3ebbe7c2d26251acf0aa4927c2be0

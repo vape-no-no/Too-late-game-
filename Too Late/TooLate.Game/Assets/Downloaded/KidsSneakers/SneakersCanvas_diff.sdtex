@@ -1,0 +1,7 @@
+!Texture
+Id: 2c39966f-d443-5f4a-9711-99b72c3bee2e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/KidsSneakers/textures/SneakersCanvas_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

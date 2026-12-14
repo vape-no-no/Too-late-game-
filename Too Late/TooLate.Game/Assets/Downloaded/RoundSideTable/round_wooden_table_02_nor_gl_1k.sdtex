@@ -1,0 +1,7 @@
+!Texture
+Id: 353f2320-a1ba-4ca8-80e4-12103ef605ed
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoundSideTable/textures/round_wooden_table_02_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

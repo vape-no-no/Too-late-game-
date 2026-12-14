@@ -1,0 +1,7 @@
+!Texture
+Id: 2cd8d00c-2470-5008-a8c2-4590b57f8e12
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/LoungeMirrorNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

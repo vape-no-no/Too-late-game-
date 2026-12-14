@@ -1,0 +1,7 @@
+!Texture
+Id: 26e85881-60b2-5fc3-b9dc-7292d7a67c49
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFramePewterWideMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

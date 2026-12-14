@@ -1,0 +1,8 @@
+!Texture
+Id: ded8760f-417d-4ff3-9627-36f8fe466d7e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/soup_bowl_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

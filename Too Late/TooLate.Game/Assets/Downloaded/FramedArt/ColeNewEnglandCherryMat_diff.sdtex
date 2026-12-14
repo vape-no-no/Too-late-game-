@@ -1,0 +1,7 @@
+!Texture
+Id: ef2bea15-eb2d-500f-82eb-879c541176cb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ColeNewEnglandCherryMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

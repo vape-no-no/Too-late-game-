@@ -1,0 +1,7 @@
+!Texture
+Id: baf3268b-9b28-5f07-a3cf-d46b4dc403f9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/textures/HallMirrorBronzeMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

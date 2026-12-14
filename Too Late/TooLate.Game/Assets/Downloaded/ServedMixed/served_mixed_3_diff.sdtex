@@ -1,0 +1,7 @@
+!Texture
+Id: be88e592-7794-4020-a2c3-8866b280735c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ServedMixed/textures/served_mixed_3_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

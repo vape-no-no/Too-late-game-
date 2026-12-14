@@ -1,0 +1,15 @@
+!Model
+Id: b20acb1f-d6f8-5b3f-b46a-1517bf442104
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/GalleryPhotoLakeNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fe81513d548954c3bed8b4958cf55926:
+        Name: GalleryPhotoLakeNickelMat
+        MaterialInstance:
+            Material: fa85fc10-318f-51a4-a014-1469f0b12e5b:Downloaded/PhotoFrames/GalleryPhotoLakeNickelMat
+Modifiers: {}
+~SourceHashes:
+    d643b55cad3b5e71865c1b1b55f03303~../../../Resources/Downloaded/PhotoFrames/GalleryPhotoLakeNickel.obj: a1f57d71ac492b39a273db66ef4041ab

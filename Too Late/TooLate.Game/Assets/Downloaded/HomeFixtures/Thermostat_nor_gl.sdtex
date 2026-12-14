@@ -1,0 +1,7 @@
+!Texture
+Id: c151840d-d4ff-571c-a407-56b752493345
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/Thermostat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

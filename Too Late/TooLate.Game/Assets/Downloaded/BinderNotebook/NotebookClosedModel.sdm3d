@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: adbdf1fc-8628-4ca7-9b1c-4091f6d174e9:Downloaded/BinderNotebook/binder_notebook
 Modifiers: {}
+~SourceHashes:
+    388a98fb3713f3010b0f36e0123b351f~../../../Resources/Downloaded/BinderNotebook/NotebookClosedModel.obj: c44874d7ed148efe6e9299ebdc855580

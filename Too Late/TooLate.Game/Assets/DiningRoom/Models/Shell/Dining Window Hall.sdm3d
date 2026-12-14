@@ -1,0 +1,23 @@
+!Model
+Id: 662411ef-1c7b-5c9a-af97-8c63dbbd13f6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Window Hall.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e4497443c9be5d4e88959ba9f817d70e:
+        Name: NightGlass
+        MaterialInstance:
+            Material: ee1dedea-a0d5-551c-94fd-8d5e6a136e5f:DiningRoom/Materials/Dining Shell Night Glass
+    a7754bb01bc15a23adf916332ae880d3:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+    1b1ad5935eae56d8880766c0c570e0c3:
+        Name: Bronze
+        MaterialInstance:
+            Material: 25bfeebf-060c-57d1-b451-13a7e7ca543b:DiningRoom/Materials/Dining Shell Oil Rubbed Bronze
+Modifiers: {}
+~SourceHashes:
+    0a6bb15521ef577ca7c8ce11bc754bbe~../../../../Resources/DiningRoom/Shell/Dining Window Hall.obj: 1b7dfb5ebd3e00ec21a8ea98cdaad3a0

@@ -1,0 +1,8 @@
+!Texture
+Id: 0fe23872-2629-481f-8c51-0217cf6f5509
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RolledArmSofa/textures/sofa_03_rough_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

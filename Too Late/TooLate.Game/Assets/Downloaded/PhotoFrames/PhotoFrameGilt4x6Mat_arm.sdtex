@@ -1,0 +1,8 @@
+!Texture
+Id: 1d0faaad-972a-5322-9c52-9f8d2b8da3a8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameGilt4x6Mat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

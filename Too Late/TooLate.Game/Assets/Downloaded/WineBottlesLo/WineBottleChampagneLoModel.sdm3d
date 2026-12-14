@@ -1,0 +1,23 @@
+!Model
+Id: 80da1b88-b5b2-4e19-9cae-ddcd3ffd5d69
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WineBottlesLo/WineBottleChampagneLo.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    cb6c0bd9d46c52f599b26e817d871daa:
+        Name: GlassChampagne
+        MaterialInstance:
+            Material: b3cbb62f-7120-42b1-a2d7-7e23cb498f82:Downloaded/WineBottles/GlassChampagne
+    0be9dda51bae51e8862ef632220be8a1:
+        Name: CorkChampagne
+        MaterialInstance:
+            Material: 3b73b6f6-1c10-4210-a401-c94982e47c26:Downloaded/WineBottlesLo/CorkChampagneDim
+    3e95ae7b86895cc683557dafc0294c3f:
+        Name: wine_bottles_01_ftero_vinea_01
+        MaterialInstance:
+            Material: 3788b7fa-c9d0-421b-a48b-193edd2056a2:Downloaded/WineBottlesLo/wine_bottles_01_ftero_vinea_01Dim
+Modifiers: {}
+~SourceHashes:
+    387739b5892f5d3a87f6cb5d94236fdc~../../../Resources/Downloaded/WineBottlesLo/WineBottleChampagneLo.obj: b14fe344250a4e0d0c88e04dc0106868

@@ -1,0 +1,15 @@
+!Model
+Id: 32a0f230-2b71-42cb-9928-7361c36918fc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LowHifiCabinet/LowHifiCabinet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    9a41f4434aa1522093e3a545b0ffb01c:
+        Name: GothicCommode_01
+        MaterialInstance:
+            Material: d1ea0a4f-44e8-4252-aca4-41b0f446ce9b:Downloaded/LowHifiCabinet/GothicCommode_01
+Modifiers: {}
+~SourceHashes:
+    b810ff9aeff152ffbf0fd66f2d96e6d6~../../../Resources/Downloaded/LowHifiCabinet/LowHifiCabinet.obj: 6369dd9349660e01b1d4f13d619aefa4

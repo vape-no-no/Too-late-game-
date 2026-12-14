@@ -1,0 +1,7 @@
+!Texture
+Id: 5e97552d-1e68-40b8-8352-af917ee78318
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChampagneBucket/textures/champagne_bucket_2_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

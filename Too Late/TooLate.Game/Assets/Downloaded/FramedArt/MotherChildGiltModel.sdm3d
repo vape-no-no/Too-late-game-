@@ -1,0 +1,15 @@
+!Model
+Id: 21c5146b-3b9f-5f41-ab04-680b07c3044e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/MotherChildGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    2ba12a2428c45d97ad459d987b1f50e3:
+        Name: MotherChildGiltMat
+        MaterialInstance:
+            Material: 8d9c4a36-d194-5d09-903b-89fb001936d3:Downloaded/FramedArt/MotherChildGiltMat
+Modifiers: {}
+~SourceHashes:
+    6a7dd30e81055bccb610312cd3b897c7~../../../Resources/Downloaded/FramedArt/MotherChildGilt.obj: 00e320d0a016e51a28c47bea6abcc2c9

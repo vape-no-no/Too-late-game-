@@ -1,0 +1,7 @@
+!Texture
+Id: da996a24-3b24-5936-a15f-adc5cff0cecb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/InnessCatskillGiltMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

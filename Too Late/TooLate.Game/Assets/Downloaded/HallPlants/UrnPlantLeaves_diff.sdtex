@@ -1,0 +1,7 @@
+!Texture
+Id: 15c48c29-b13e-4464-b2fd-2322a23c5996
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/UrnPlantLeaves_diff.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

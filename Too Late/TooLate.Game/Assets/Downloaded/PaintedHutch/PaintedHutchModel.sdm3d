@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: bcf67044-7bdc-4188-8760-423c99dedea7:Downloaded/PaintedHutch/painted_wooden_cabinet_02
 Modifiers: {}
+~SourceHashes:
+    6cfb9884bb0829957e0a72973e766576~../../../Resources/Downloaded/PaintedHutch/PaintedHutch.obj: 65c296cdae20d0b37dc39cd5204e04d4

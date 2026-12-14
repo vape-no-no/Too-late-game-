@@ -1,0 +1,8 @@
+!Texture
+Id: 9f8d1284-877b-509b-9d20-32d561ec5355
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Carpet AO.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

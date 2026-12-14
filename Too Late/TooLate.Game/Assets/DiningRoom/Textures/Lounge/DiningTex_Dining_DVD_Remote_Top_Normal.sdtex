@@ -1,0 +1,7 @@
+!Texture
+Id: 318c5172-f444-496e-be20-95e60331da8e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_DVD_Remote_Top_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,8 @@
+!Texture
+Id: f34eb6af-fd48-4bbf-8490-6d18f8e499df
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Paper003_Roughness.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 2a578edd-7d54-5b6d-b8b0-d29a010ad19f:Materials/Props/DarkRustyIron
 Modifiers: {}
+~SourceHashes:
+    68288a82163778190ba9e28ce094d0fd~../../../../Resources/Tutorial/Doors/Hallway Boarded Door Planks.obj: 6db1fcfb776401a821bb46555bd3795c

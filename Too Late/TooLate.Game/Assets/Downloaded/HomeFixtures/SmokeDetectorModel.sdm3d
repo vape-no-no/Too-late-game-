@@ -1,0 +1,15 @@
+!Model
+Id: 099754f5-eaa4-569d-af0c-a06fdf1a1979
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/SmokeDetector.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    6293c2906138533dadc22e18740d0c65:
+        Name: SmokeDetector
+        MaterialInstance:
+            Material: ddccd897-c824-5d11-96ee-e98f41e53de3:Downloaded/HomeFixtures/SmokeDetector
+Modifiers: {}
+~SourceHashes:
+    430df2cfb5905125981c3374154ff2e8~../../../Resources/Downloaded/HomeFixtures/SmokeDetector.obj: bc3ab2f5b5f0dcd73ba79b1e7e3492ac

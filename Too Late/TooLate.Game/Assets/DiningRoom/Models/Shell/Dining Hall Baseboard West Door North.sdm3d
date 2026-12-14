@@ -1,0 +1,15 @@
+!Model
+Id: edf4166f-a527-5dae-9d23-3ade7a15486e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Baseboard West Door North.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4ffea1cc4e7555048426dcd52e876e2a:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    2d7102a89bcc5f23b0efff7e51d2be27~../../../../Resources/DiningRoom/Shell/Dining Hall Baseboard West Door North.obj: 4c44ce2047d77f83b945947b3eaa6cc2

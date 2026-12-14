@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 309da425-612a-456f-991f-782fb6fcbcf2:Downloaded/PipeWrench/pipe_wrench
 Modifiers: {}
+~SourceHashes:
+    dc54a943023233dd6f1621b0382806fb~../../../Resources/Downloaded/PipeWrench/PipeWrench.obj: 68b78f63cf3420b189b7a651d457a4a5

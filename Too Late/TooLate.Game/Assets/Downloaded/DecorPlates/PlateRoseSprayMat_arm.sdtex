@@ -1,0 +1,8 @@
+!Texture
+Id: b53c2313-bd4d-51d1-860a-2debdd8bf2fc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateRoseSprayMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

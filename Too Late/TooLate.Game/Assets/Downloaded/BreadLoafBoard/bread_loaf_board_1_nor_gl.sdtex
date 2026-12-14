@@ -1,0 +1,7 @@
+!Texture
+Id: 7591d194-126e-44d4-a748-a8ca5c6fddae
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadLoafBoard/textures/bread_loaf_board_1_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

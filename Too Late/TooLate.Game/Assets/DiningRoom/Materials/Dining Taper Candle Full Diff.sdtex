@@ -1,0 +1,7 @@
+!Texture
+Id: a4eaae59-522c-465f-a060-397a0997d6da
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/taper_candle_full_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

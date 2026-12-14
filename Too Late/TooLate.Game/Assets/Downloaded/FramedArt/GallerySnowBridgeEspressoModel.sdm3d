@@ -1,0 +1,15 @@
+!Model
+Id: 706dd7ad-1bbe-5dcb-88dc-29da24d3bbea
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/GallerySnowBridgeEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1761a94f4f5d51beb11508a420a534fe:
+        Name: GallerySnowBridgeEspressoMat
+        MaterialInstance:
+            Material: 4af0aeb1-5825-5edd-be24-29b057969e9c:Downloaded/FramedArt/GallerySnowBridgeEspressoMat
+Modifiers: {}
+~SourceHashes:
+    30ed4649005f52c3a91184fb9f400f58~../../../Resources/Downloaded/FramedArt/GallerySnowBridgeEspresso.obj: 0f5f36a743cd7d4329b083829718d3d0

@@ -1,0 +1,7 @@
+!Texture
+Id: 078a40fb-f6e0-43ec-ac5d-f868b92ae4f7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/soup_bowl_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

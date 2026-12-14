@@ -1,0 +1,8 @@
+!Texture
+Id: e2ca718f-0536-44e8-a436-35d2bf04bbd4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/salad_plate_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 7ba1135c-c433-4d66-9514-82efdc468e3b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Paper003_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

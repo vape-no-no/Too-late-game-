@@ -1,0 +1,7 @@
+!Texture
+Id: 3d46a8b2-23fe-438e-9190-94e48067d663
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MetalPitcher/textures/metal_pitcher_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,15 @@
+!Model
+Id: cfd3003c-24c3-52b4-a7b0-2c0cafd74d05
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameBlack4x6.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    32e2b1cfc04951d9bfd5154dc1c740c0:
+        Name: PhotoFrameBlack4x6Mat
+        MaterialInstance:
+            Material: 2ffa2188-7638-5e51-8285-54e404fed72f:Downloaded/PhotoFrames/PhotoFrameBlack4x6Mat
+Modifiers: {}
+~SourceHashes:
+    fae5d18d7e845bffb214c94aac756444~../../../Resources/Downloaded/PhotoFrames/PhotoFrameBlack4x6.obj: 3f4a924d9120e6857ba003a114af7ce2

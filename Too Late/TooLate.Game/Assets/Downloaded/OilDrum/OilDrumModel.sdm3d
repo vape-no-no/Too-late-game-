@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 840c7162-a2d3-4417-a6f3-f0f5c74aa1e7:Downloaded/OilDrum/barrel_03
 Modifiers: {}
+~SourceHashes:
+    9da76e81592e668a8fe77b0edb8d685d~../../../Resources/Downloaded/OilDrum/OilDrum.obj: be9e373e1339bd5b2ee04ede7e5d4c05

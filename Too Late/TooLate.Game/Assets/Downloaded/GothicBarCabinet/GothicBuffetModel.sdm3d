@@ -1,0 +1,15 @@
+!Model
+Id: 1437acf7-6403-4026-8e60-5ddd2514b100
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GothicBarCabinet/GothicBuffet.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    411c8ccea0525d029e7a00e903f7c4f0:
+        Name: GothicCabinet_01_cherry
+        MaterialInstance:
+            Material: 17045ee5-6178-418d-a2e2-7be202ec2a9e:Downloaded/GothicBarCabinet/GothicCabinet_01_cherry
+Modifiers: {}
+~SourceHashes:
+    9ae8eac58bbf5425ac69a6d74c73f5e8~../../../Resources/Downloaded/GothicBarCabinet/GothicBuffet.obj: b42663099eee581440132aab4386a655

@@ -1,0 +1,7 @@
+!Texture
+Id: d44010fa-04ae-56cc-9f2f-d965334dd55a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ShelfBasket/textures/WickerBasketSmallWeave_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

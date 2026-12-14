@@ -1,0 +1,8 @@
+!Texture
+Id: ca037d86-195a-41e9-ada0-f8b244edff50
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChicken/textures/roast_chicken_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

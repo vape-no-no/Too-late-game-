@@ -1,0 +1,15 @@
+!Model
+Id: c031b738-7238-5b10-ba42-6da8904834d0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Chair Rail West Door North.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    3c7b48d5636657ba8346cff982a36398:
+        Name: TrimPaint
+        MaterialInstance:
+            Material: f34cedfa-4cf9-58fd-a7fc-651c2ad06930:DiningRoom/Materials/Dining Shell Cream Trim Paint
+Modifiers: {}
+~SourceHashes:
+    0e4c0526d8375b30a27dbd2fd0c533d2~../../../../Resources/DiningRoom/Shell/Dining Hall Chair Rail West Door North.obj: 1c0b097f758efd41f413373816f7025f

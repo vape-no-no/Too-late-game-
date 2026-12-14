@@ -1,0 +1,7 @@
+!Texture
+Id: 9fb798e9-4b73-5bc4-86f9-3ced3b3c535d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/SquareWallClockEspressoMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

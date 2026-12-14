@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 911b0688-eafc-4d76-88b2-a519b0bc12fc:Downloaded/WoodenBucket/wooden_bucket_01
 Modifiers: {}
+~SourceHashes:
+    b252f6869deb2fcd79a651a44e8c77ac~../../../Resources/Downloaded/WoodenBucket/WoodenBucket.obj: ebbca0ac4c0da10c5fffb92882d5dc60

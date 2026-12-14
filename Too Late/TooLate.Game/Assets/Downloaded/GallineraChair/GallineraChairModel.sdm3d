@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 575e1a2f-afb7-4b42-90a2-9bbfee3f5153:Downloaded/GallineraChair/gallinera_chair
 Modifiers: {}
+~SourceHashes:
+    c1a85ea6f5556cd5999180ec9b375ef2~../../../Resources/Downloaded/GallineraChair/GallineraChair.obj: f5fdcf15681183bce531a560a84a227d

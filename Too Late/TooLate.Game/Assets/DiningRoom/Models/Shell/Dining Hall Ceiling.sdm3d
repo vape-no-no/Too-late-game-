@@ -1,0 +1,15 @@
+!Model
+Id: 43ca1417-718f-502a-87dc-9b87483396e8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Shell/Dining Hall Ceiling.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    5c5ad99b13225048992b1e576e3a9e40:
+        Name: Ceiling
+        MaterialInstance:
+            Material: e81e4110-a4e5-5c1d-9cd4-b5a3bc83051b:DiningRoom/Materials/Dining Shell Ceiling Plaster
+Modifiers: {}
+~SourceHashes:
+    3173aa38828c572790de8049c1925f32~../../../../Resources/DiningRoom/Shell/Dining Hall Ceiling.obj: 07f5ff521ba9c81eca303219bf65291f

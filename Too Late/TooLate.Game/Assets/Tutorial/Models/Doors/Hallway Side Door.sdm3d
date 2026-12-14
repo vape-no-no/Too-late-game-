@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
 Modifiers: {}
+~SourceHashes:
+    ab1adf14cd51a8773ee69883e8eda988~../../../../Resources/Tutorial/Doors/Hallway Side Door.obj: e3806843f5f76150fa90d208268ff41e

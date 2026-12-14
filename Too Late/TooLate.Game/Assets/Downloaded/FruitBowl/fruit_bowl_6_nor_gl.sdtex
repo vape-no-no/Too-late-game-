@@ -1,0 +1,7 @@
+!Texture
+Id: fd0fa969-3922-4db7-ba8f-35d865b50ab5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitBowl/textures/fruit_bowl_6_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

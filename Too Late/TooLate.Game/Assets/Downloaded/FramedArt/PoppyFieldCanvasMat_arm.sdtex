@@ -1,0 +1,8 @@
+!Texture
+Id: d5467754-0ad5-5687-a307-97774cec3f53
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/PoppyFieldCanvasMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

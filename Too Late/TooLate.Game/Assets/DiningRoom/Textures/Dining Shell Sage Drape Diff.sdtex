@@ -1,0 +1,7 @@
+!Texture
+Id: 01b796a3-1e0c-5448-ab5f-06d675121f5a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Sage Drape Diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

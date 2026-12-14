@@ -1,0 +1,15 @@
+!Model
+Id: 0cd2d288-5b1e-502b-b626-de4b59e69b7b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/PlateChineseExport.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    77a35d8fb82d50f49260d1b0ca5638c1:
+        Name: PlateChineseExportMat
+        MaterialInstance:
+            Material: 31a2a5cc-f1e4-5406-9818-53e3297ecf07:Downloaded/DecorPlates/PlateChineseExportMat
+Modifiers: {}
+~SourceHashes:
+    b915710f33e15447a0e13feecb2c85c2~../../../Resources/Downloaded/DecorPlates/PlateChineseExport.obj: b34d02e195243d8c9f8b76ee38afd87b

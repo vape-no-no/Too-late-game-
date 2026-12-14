@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e5e94f3b-d4c4-4de7-a26b-4ef6aaefb437:Downloaded/WoodenBowlSmall/wooden_bowl_02
 Modifiers: {}
+~SourceHashes:
+    0ca5167258a0724ca1cd05e220a4b0b7~../../../Resources/Downloaded/WoodenBowlSmall/WoodenBowlSmallModel.obj: 16437b58c85ec37c542119f7daa30a08

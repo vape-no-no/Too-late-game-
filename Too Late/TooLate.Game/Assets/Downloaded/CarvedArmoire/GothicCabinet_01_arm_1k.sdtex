@@ -1,0 +1,8 @@
+!Texture
+Id: 68158100-d684-438b-b5ca-9688211748f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedArmoire/textures/GothicCabinet_01_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: fc58505f-5cb0-526f-8df7-ddb9616f557d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PocketWatch/textures/PocketWatchBrass_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

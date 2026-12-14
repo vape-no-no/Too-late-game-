@@ -1,0 +1,15 @@
+!Model
+Id: 895a27a5-d107-5912-b4a4-40a152a82a92
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/CollageFrameGiltC.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e8f3153ed2255fdcbc692a699a0b43d4:
+        Name: CollageFrameGiltCMat
+        MaterialInstance:
+            Material: 7a3e4deb-6c69-5d4d-b734-f043b96cb528:Downloaded/PhotoFrames/CollageFrameGiltCMat
+Modifiers: {}
+~SourceHashes:
+    8023d462320250e8aee984fd4876de2d~../../../Resources/Downloaded/PhotoFrames/CollageFrameGiltC.obj: 9d8509bd26ccf55c8a9d3dc35a794aa5

@@ -1,0 +1,7 @@
+!Texture
+Id: ff368614-f23d-406f-8fae-810cdc46dd62
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_PC_Tower_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

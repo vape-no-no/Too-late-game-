@@ -1,0 +1,15 @@
+!Model
+Id: afff0d6b-0d42-43ce-b7de-71f07be27498
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/ViolinCase.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    8474d1c5cefb5f4c9f2056ed4b30e3fa:
+        Name: ViolinCase
+        MaterialInstance:
+            Material: e74f67a0-cc3a-4e33-8fd0-5743de13f63e:Downloaded/MusicProps/ViolinCase
+Modifiers: {}
+~SourceHashes:
+    f4e96d1214b25844929f4563d757b960~../../../Resources/Downloaded/MusicProps/ViolinCase.obj: 6e771249e4a566e2c4b18de8f2142b5a

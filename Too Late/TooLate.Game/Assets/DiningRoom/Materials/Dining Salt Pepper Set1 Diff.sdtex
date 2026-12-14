@@ -1,0 +1,7 @@
+!Texture
+Id: f0fd8c6f-9af1-4389-bedd-2a719fa84574
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/salt_pepper_set_1_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

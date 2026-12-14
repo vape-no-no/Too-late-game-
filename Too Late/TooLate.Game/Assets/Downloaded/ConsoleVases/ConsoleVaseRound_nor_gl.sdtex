@@ -1,0 +1,7 @@
+!Texture
+Id: 4b76c539-355f-5e6c-b4c3-9c4772dbff05
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ConsoleVases/textures/ConsoleVaseRound_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

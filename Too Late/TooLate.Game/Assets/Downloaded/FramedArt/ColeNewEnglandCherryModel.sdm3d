@@ -1,0 +1,15 @@
+!Model
+Id: eced9aea-80e3-5689-b162-4d3a6fe0b91e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/ColeNewEnglandCherry.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ffd6fdeb5365580196cf5f0f48abdd9c:
+        Name: ColeNewEnglandCherryMat
+        MaterialInstance:
+            Material: 4e6a3838-296a-54e5-81bb-ee0636647f0c:Downloaded/FramedArt/ColeNewEnglandCherryMat
+Modifiers: {}
+~SourceHashes:
+    8948934935bd5bb39420474b0be7b5f6~../../../Resources/Downloaded/FramedArt/ColeNewEnglandCherry.obj: b0d909d1d01a031e323abdf7c22604e2

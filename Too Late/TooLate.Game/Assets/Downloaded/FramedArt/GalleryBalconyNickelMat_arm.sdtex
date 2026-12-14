@@ -1,0 +1,8 @@
+!Texture
+Id: 8ad96c50-4d45-5cf3-975e-108cd9e9b665
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GalleryBalconyNickelMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

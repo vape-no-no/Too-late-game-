@@ -1,0 +1,7 @@
+!Texture
+Id: 87b31fc5-446f-47d5-be7f-8c9d165b2223
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/round_platter_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

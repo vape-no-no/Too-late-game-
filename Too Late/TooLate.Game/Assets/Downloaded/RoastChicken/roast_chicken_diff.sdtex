@@ -1,0 +1,7 @@
+!Texture
+Id: 54c05d21-3968-481e-a637-a9083e12b35e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChicken/textures/roast_chicken_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

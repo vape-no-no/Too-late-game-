@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 6faf72bf-76f3-4c6a-af58-1cf0d07e7d4d:Downloaded/GrandfatherClock/vintage_grandfather_clock_01
 Modifiers: {}
+~SourceHashes:
+    843046c667b6210eaf760a9a0afda4e1~../../../Resources/Downloaded/GrandfatherClock/GrandfatherClockModel.obj: 41b5c1aca0e0e10c7841ee6a2d6ff907

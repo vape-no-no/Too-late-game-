@@ -1,0 +1,15 @@
+!Model
+Id: d861d990-65c6-5e4c-b6bb-ec0e5181dec7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/GreatWaveMatBlack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    06fae13215b550a3bb7384865d0e0d02:
+        Name: GreatWaveMatBlackMat
+        MaterialInstance:
+            Material: cd13c81e-abbc-55dc-93ed-1dac054925c1:Downloaded/FramedArt/GreatWaveMatBlackMat
+Modifiers: {}
+~SourceHashes:
+    6fe1ec9353b65f40a7e419b304959dbc~../../../Resources/Downloaded/FramedArt/GreatWaveMatBlack.obj: 008fa4b3f63da41206b727d8f613aaca

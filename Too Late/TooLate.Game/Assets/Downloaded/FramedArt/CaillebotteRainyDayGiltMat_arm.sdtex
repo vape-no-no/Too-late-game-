@@ -1,0 +1,8 @@
+!Texture
+Id: 1cf3e2f0-0579-59c1-8dce-f049abc9d934
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CaillebotteRainyDayGiltMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

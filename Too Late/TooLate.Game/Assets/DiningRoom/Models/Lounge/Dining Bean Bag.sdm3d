@@ -1,0 +1,15 @@
+!Model
+Id: bbeb0431-3b66-439f-a4fb-ec5fa500e94f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Bean_Bag.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c05ad8a8c2435e90a37117347eebaa6c:
+        Name: DiningBeanBagFabric
+        MaterialInstance:
+            Material: e8e5eaf1-55a1-4260-aafc-070feb93358e:DiningRoom/Materials/Dining Bean Bag Fabric
+Modifiers: {}
+~SourceHashes:
+    4232e1c210e058aab4520ad304b5ff51~../../../../Resources/DiningRoom/Lounge/Dining_Bean_Bag.obj: 390c610a17a469641fa8873c296037d0

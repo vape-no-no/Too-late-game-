@@ -1,0 +1,7 @@
+!Texture
+Id: 059a783c-2b1e-5a67-b3cd-89d2d5f441bf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateCobaltGoldMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

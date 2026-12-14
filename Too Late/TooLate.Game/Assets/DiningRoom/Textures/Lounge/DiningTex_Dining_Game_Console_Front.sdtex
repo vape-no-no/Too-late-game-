@@ -1,0 +1,7 @@
+!Texture
+Id: fee6adae-588c-4957-a5e6-3e4737009b98
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Game_Console_Front.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

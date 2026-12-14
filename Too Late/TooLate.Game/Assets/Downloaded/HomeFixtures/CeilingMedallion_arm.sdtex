@@ -1,0 +1,8 @@
+!Texture
+Id: c8ed90fd-60d7-57c0-9e6a-682b76e58d64
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeFixtures/textures/CeilingMedallion_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 34712743-09a1-4461-bc8c-6be349984d63:Downloaded/WineBottles/wine_bottles_01_ftero_vinea_02
 Modifiers: {}
+~SourceHashes:
+    4f5378e1fe3e27b3674df5d8e8e0bc27~../../../Resources/Downloaded/WineBottles/WineBottleBordeauxModel.obj: 08928b341a4c88ef3247a1b697b157e7

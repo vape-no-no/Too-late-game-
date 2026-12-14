@@ -1,0 +1,8 @@
+!Texture
+Id: 9ae4a51a-a0c0-45c3-9a1b-cf4b8d1dde77
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitApple/textures/fruit_apple_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

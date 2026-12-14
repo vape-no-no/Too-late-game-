@@ -1,0 +1,7 @@
+!Texture
+Id: 14a420e9-283f-51de-8505-2070da083727
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChessSet/textures/ChessBoardInlay_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

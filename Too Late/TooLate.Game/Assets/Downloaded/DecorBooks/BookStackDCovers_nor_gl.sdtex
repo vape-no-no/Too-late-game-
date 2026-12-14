@@ -1,0 +1,7 @@
+!Texture
+Id: 0bf8488b-4a58-530d-8f37-0a127b52a665
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/textures/BookStackDCovers_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

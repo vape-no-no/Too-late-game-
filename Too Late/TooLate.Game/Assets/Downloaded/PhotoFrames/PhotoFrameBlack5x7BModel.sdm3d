@@ -1,0 +1,15 @@
+!Model
+Id: 720deeda-72e6-5b20-873a-97a84776bb90
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/PhotoFrameBlack5x7B.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1038d2293bba5e1fa40dd34daee6c747:
+        Name: PhotoFrameBlack5x7BMat
+        MaterialInstance:
+            Material: 24ffdaf9-32fd-5ec0-bc4a-46d94765ecd1:Downloaded/PhotoFrames/PhotoFrameBlack5x7BMat
+Modifiers: {}
+~SourceHashes:
+    7ce0bd3839ed5589bc12c66cc2ba7639~../../../Resources/Downloaded/PhotoFrames/PhotoFrameBlack5x7B.obj: 381c889e7c2b83dd3ea59d7ab0ac6c39

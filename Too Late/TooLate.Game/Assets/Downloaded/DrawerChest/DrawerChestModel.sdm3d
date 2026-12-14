@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: d3a84127-a5d5-4094-b34d-52a7500a6c86:Downloaded/DrawerChest/vintage_wooden_drawer_01
 Modifiers: {}
+~SourceHashes:
+    b0f7765793be27d2528747547651927f~../../../Resources/Downloaded/DrawerChest/DrawerChest.obj: 68010620186feb218c8c028f4c95e5ac

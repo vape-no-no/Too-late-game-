@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 6cd4b1de-ac5a-4701-96a2-52085d6ca8fc:Downloaded/CardboardBoxes/Tape_SmallTapedBox
 Modifiers: {}
+~SourceHashes:
+    df316699026ce0c7b2f4bdf46a2167d9~../../../Resources/Downloaded/CardboardBoxes/SmallTapedBox.obj: 2501e423a96f5e8a01fb44bbdc6ff278

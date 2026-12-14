@@ -1,0 +1,7 @@
+!Texture
+Id: 04747bff-f24f-5b76-85e2-df9004225f4f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateRoseSprayMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

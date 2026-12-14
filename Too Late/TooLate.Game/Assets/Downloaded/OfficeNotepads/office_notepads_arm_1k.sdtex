@@ -1,0 +1,8 @@
+!Texture
+Id: c8a97cbe-c269-47d4-aae3-d1a3f015f229
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OfficeNotepads/textures/office_notepads_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

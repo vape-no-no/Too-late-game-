@@ -1,0 +1,15 @@
+!Model
+Id: 91e20e65-18a6-42d7-8113-898426631c2b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Oval Platter.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    306fa4f6b70c54cb8e96022b8cc8b799:
+        Name: OvalPlatter
+        MaterialInstance:
+            Material: 64234e41-4094-40f3-8e72-fc2030a27457:DiningRoom/Materials/Dining Oval Platter
+Modifiers: {}
+~SourceHashes:
+    bbdbd2e99dc4553aa9805c633d486a9b~../../../../Resources/DiningRoom/Tableware/Dining Oval Platter.obj: 11ca6cc3e4fee9846e026d006e59a988

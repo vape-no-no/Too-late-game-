@@ -1,0 +1,7 @@
+!Texture
+Id: 7ee8c0e8-2362-4f70-9eb6-6d3055ad0da3
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/dinner_plate_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

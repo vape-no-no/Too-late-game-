@@ -1,0 +1,7 @@
+!Texture
+Id: 4c9b5f3b-810e-4d23-b9ab-06d2ea41a135
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_VHS_Covers.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

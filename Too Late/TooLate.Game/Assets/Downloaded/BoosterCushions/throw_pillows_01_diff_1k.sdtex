@@ -1,0 +1,7 @@
+!Texture
+Id: eaf1cde5-f53d-4e79-bbe2-e94d305c523d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BoosterCushions/textures/throw_pillows_01_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

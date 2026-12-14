@@ -1,0 +1,15 @@
+!Model
+Id: d793089d-9d5d-50b0-986c-39554a24a3de
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/GalleryPhotoMeadowNickel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    e4f866762e5a5c95beb2bc5a264594a3:
+        Name: GalleryPhotoMeadowNickelMat
+        MaterialInstance:
+            Material: 5495527c-ff89-57cf-ad2d-bd31b171b15a:Downloaded/PhotoFrames/GalleryPhotoMeadowNickelMat
+Modifiers: {}
+~SourceHashes:
+    809ada24980159c6a457b729422544b6~../../../Resources/Downloaded/PhotoFrames/GalleryPhotoMeadowNickel.obj: c7e2ba7665bcb2095ee65354649f6484

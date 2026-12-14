@@ -1,0 +1,15 @@
+!Model
+Id: b041158e-99b6-49d0-a11c-b2e24b834b6f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitLemon/FruitLemonModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    dd0da65646885d449943abc06b7174f8:
+        Name: FruitLemonMat
+        MaterialInstance:
+            Material: ee422bd0-d849-4c37-939d-86cbb43c309b:Downloaded/FruitLemon/FruitLemonMat
+Modifiers: {}
+~SourceHashes:
+    ecc03c2bad5c55c1b755d069d1d7c7b2~../../../Resources/Downloaded/FruitLemon/FruitLemonModel.obj: f77198c0a365cc6e4a5048403655f369

@@ -1,0 +1,7 @@
+!Texture
+Id: 68770b33-5787-52d3-aac0-b81e76c3c382
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlRustMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

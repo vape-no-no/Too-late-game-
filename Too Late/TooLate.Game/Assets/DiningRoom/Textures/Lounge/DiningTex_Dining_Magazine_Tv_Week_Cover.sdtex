@@ -1,0 +1,7 @@
+!Texture
+Id: de7a3104-249e-42a1-b759-dfea2e172834
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Magazine_Tv_Week_Cover.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

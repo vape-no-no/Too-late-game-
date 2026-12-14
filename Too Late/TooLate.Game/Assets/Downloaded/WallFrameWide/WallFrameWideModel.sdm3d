@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 03538518-34a7-444e-a46d-a2d8f5ed6a0f:Downloaded/WallFrameWide/hanging_picture_frame_02
 Modifiers: {}
+~SourceHashes:
+    4699758ab7060253f9aafd20f7c44fba~../../../Resources/Downloaded/WallFrameWide/WallFrameWideModel.obj: ab45aea9af7425ea8c74b3099692e448

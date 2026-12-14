@@ -1,0 +1,15 @@
+!Model
+Id: 939a3db5-235b-4132-a149-7a073bca6167
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Plate Stack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f59d1574f15c51ab85ed36b4faad5fe7:
+        Name: PlateStackMat1
+        MaterialInstance:
+            Material: 6c810961-84f0-49f3-8cba-3a3b88436366:DiningRoom/Materials/Dining Plate Stack Mat1
+Modifiers: {}
+~SourceHashes:
+    702d7bad080c565993a6ea019de1afea~../../../../Resources/DiningRoom/Tableware/Dining Plate Stack.obj: 38e96ce1b9f8b1ca19e647a0c2a7bf15

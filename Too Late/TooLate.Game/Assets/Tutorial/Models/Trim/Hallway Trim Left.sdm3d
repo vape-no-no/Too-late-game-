@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 859cc3a5-6b11-4b66-b2c8-d6e3b2210546:Materials/Props/DarkWood
 Modifiers: {}
+~SourceHashes:
+    9b5d560cc645e4b4e92cfe0d910b1ae0~../../../../Resources/Tutorial/Trim/Hallway Trim Left.obj: 9339024f3c302691f4cbc4f6bf7952c2

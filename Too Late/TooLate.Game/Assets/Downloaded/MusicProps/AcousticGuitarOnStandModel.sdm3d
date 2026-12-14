@@ -1,0 +1,19 @@
+!Model
+Id: 4e6dd750-a992-4ba4-bff7-1dfe576ffa96
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/AcousticGuitarOnStand.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0abdf0df6aec55318e6360c1930523a2:
+        Name: GuitarStand
+        MaterialInstance:
+            Material: c6b10c7c-8087-4016-9d88-e6a3bdd63085:Downloaded/MusicProps/GuitarStand
+    1c5e31a68cc6598bacaee9543787ad77:
+        Name: AcousticGuitar
+        MaterialInstance:
+            Material: 2d6e8775-bee1-4d90-8c8f-b077f42cacc0:Downloaded/MusicProps/AcousticGuitar
+Modifiers: {}
+~SourceHashes:
+    6847eead984e5c91b9a3a357106c26ea~../../../Resources/Downloaded/MusicProps/AcousticGuitarOnStand.obj: 4da98baaa8908ce394ecae61f4bf523b

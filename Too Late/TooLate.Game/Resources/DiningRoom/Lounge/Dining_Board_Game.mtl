@@ -1,0 +1,6 @@
+newmtl DiningBoardGameSide
+Kd 0.8 0.8 0.8
+
+newmtl DiningBoardGameLid
+Kd 0.8 0.8 0.8
+

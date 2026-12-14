@@ -1,0 +1,15 @@
+!Model
+Id: 53ebb1e5-6814-469b-811b-e37b11fd4f28
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Music/Dining Sheet Music Loose A.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    47f762fe445957c7890afabf912c7593:
+        Name: Dining Sheet Music
+        MaterialInstance:
+            Material: 116ebe29-1682-4388-be7c-c660f4b621dd:DiningRoom/Materials/Dining Sheet Music
+Modifiers: {}
+~SourceHashes:
+    4dd35dd69d9e56e1ba4848571873a13b~../../../../Resources/DiningRoom/Music/Dining Sheet Music Loose A.obj: 214dc33e9de4ce7b5e4d4b349c5e89e4

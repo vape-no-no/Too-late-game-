@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using Stride.Core.Mathematics;
 using Stride.Graphics;
 using Stride.Input;
+using Stride.Rendering.Sprites;
 using Stride.UI;
 using Stride.UI.Controls;
 using Stride.UI.Events;
@@ -16,7 +17,7 @@ namespace TooLate;
 /// </summary>
 internal sealed class GameMenu
 {
-    public enum Screen { None, Main, Difficulty, Pause, Settings, Keybinds, TutorialDone }
+    public enum Screen { None, Main, Levels, Difficulty, Pause, Settings, Keybinds, TutorialDone }
 
     private const float SliderWidth = 620f;
     private const float ThumbWidth = 10f;
@@ -30,6 +31,24 @@ internal sealed class GameMenu
     private static readonly Color Faint = new Color(90, 86, 78);
     private static readonly Color Blood = new Color(196, 28, 22);
     private static readonly Color HoverBack = new Color(18, 18, 18, 18); // UI colors are premultiplied alpha
+    private static readonly Color CardIdle = new Color(196, 192, 184);
+
+    // Level path: a 1200x640 box centered on screen; the path image fills it and each level's photo card is centered on
+    // its point (box coordinates, the same numbers the images in Resources/Textures/LevelSelect/ are drawn for).
+    private const float LevelBoxWidth = 1200f;
+    private const float LevelBoxHeight = 640f;
+    private const float CardWidth = 260f;
+    private const float CardHeight = 310f;
+    private const float CardLift = 6f; // a hovered card rises this much
+    private static readonly Vector2[] CardCenters = { new(330f, 360f), new(830f, 300f) };
+
+    /// <summary>A level's photo card on the level path.</summary>
+    private sealed class LevelCard
+    {
+        public int Level;
+        public Button Button;
+        public ImageElement Image;
+    }
 
     private sealed class MenuButton
     {
@@ -73,6 +92,13 @@ internal sealed class GameMenu
     private readonly Border keybindsPanel;
     private readonly Border difficultyPanel;
     private readonly Border tutorialDonePanel;
+    private readonly Grid levelsPanel;
+    private readonly List<LevelCard> levelCards = new();
+
+    /// <summary>The level the difficulty panel starts (1 = the first room).</summary>
+    private int chosenLevel = 1;
+    /// <summary>The difficulty panel was opened from the level path (Back returns there).</summary>
+    private bool difficultyFromLevels;
 
     private readonly Grid fovSlider;
     private readonly Border fovFill;
@@ -94,11 +120,18 @@ internal sealed class GameMenu
     public bool SettingsFromPause { get; private set; }
 
     /// <param name="title">The main menu title; updated here while the main menu is shown.</param>
-    /// <param name="onStart">Starts a round at the difficulty just picked (<see cref="GameOptions.Difficulty"/>).</param>
+    /// <param name="levelPath">The level path drawn behind the photo cards (fills the 1200x640 level box).</param>
+    /// <param name="levelCardImages">One photo card per level, level 1 first.</param>
+    /// <param name="onStart">
+    /// Starts a round of the given level (1 = the first room) at the difficulty just picked (<see cref="GameOptions.Difficulty"/>).
+    /// </param>
     /// <param name="onHowToPlay">Starts the "How to play" hallway.</param>
     /// <param name="optionsChanged">Called after the player changed a setting in <paramref name="options"/>.</param>
-    public GameMenu(SpriteFont font, SpriteFont titleFont, MenuTitle title, GameOptions options, Action onStart,
-        Action onHowToPlay, Action onResume, Action onMainMenu, Action onQuit, Action optionsChanged)
+    /// <param name="titleTag">Plain text shown right of the title (e.g. "DEMO"); null or empty shows none.</param>
+    /// <param name="version">Small text always shown in the bottom right corner (menus and rounds); null or empty shows none.</param>
+    public GameMenu(SpriteFont font, SpriteFont titleFont, MenuTitle title, Texture levelPath,
+        IReadOnlyList<Texture> levelCardImages, GameOptions options, Action<int> onStart, Action onHowToPlay,
+        Action onResume, Action onMainMenu, Action onQuit, Action optionsChanged, string titleTag, string version)
     {
         this.font = font;
         this.options = options;
@@ -108,6 +141,15 @@ internal sealed class GameMenu
         this.title = title;
         var tagline = Text(font, "Find a hidden battery around the room before your flashlight goes out", 20, Dim);
         tagline.Margin = new Thickness(8, 6, 0, 48);
+        UIElement titleRow = title.Element;
+        if (!string.IsNullOrEmpty(titleTag))
+        {
+            // Always readable, unlike the beam-lit title next to it.
+            var tag = Text(font, titleTag, 30, Bone);
+            tag.VerticalAlignment = VerticalAlignment.Center;
+            tag.Margin = new Thickness(20, 0, 0, 0);
+            titleRow = new StackPanel { Orientation = Orientation.Horizontal, Children = { title.Element, tag } };
+        }
         mainContent = new StackPanel
         {
             Orientation = Orientation.Vertical,
@@ -116,8 +158,8 @@ internal sealed class GameMenu
             Margin = new Thickness(80, 0, 0, 0),
             Children =
             {
-                title.Element, tagline,
-                SideButton("Start Game", () => Show(Screen.Difficulty)),
+                titleRow, tagline,
+                SideButton("Start Game", StartGame),
                 SideButton("How to Play", onHowToPlay),
                 SideButton("Settings Menu", () => ShowSettings(fromPause: false)),
                 SideButton("Quit", onQuit),
@@ -141,13 +183,68 @@ internal sealed class GameMenu
             {
                 options.Difficulty = choice;
                 options.Save();
-                onStart();
+                onStart(chosenLevel);
             }, () => options.Difficulty == choice));
         }
-        var difficultyBack = MainButton("Back", 26, () => Show(Screen.Main));
+        var difficultyBack = MainButton("Back", 26, () => Back());
         difficultyBack.Margin = new Thickness(0, 12, 0, 0);
         difficultyContent.Children.Add(difficultyBack);
         difficultyPanel = Panel(560, difficultyContent);
+
+        // ---- Level path: an instant photo of each level's room along a path; click one to pick its difficulty ----
+        var levelBox = new Grid
+        {
+            Width = LevelBoxWidth,
+            Height = LevelBoxHeight,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Center,
+            Children =
+            {
+                new ImageElement
+                {
+                    Source = new SpriteFromTexture { Texture = levelPath, IsTransparent = true },
+                    StretchType = StretchType.Fill,
+                },
+            },
+        };
+        for (var i = 0; i < levelCardImages.Count && i < CardCenters.Length; i++)
+        {
+            var level = i + 1;
+            var image = new ImageElement
+            {
+                Source = new SpriteFromTexture { Texture = levelCardImages[i], IsTransparent = true },
+                StretchType = StretchType.Fill,
+                Width = CardWidth,
+                Height = CardHeight,
+                VerticalAlignment = VerticalAlignment.Bottom,
+                Color = CardIdle,
+            };
+            // The button covers the card plus the strip it lifts into, so hovering never flickers at its bottom edge.
+            var button = new Button
+            {
+                Width = CardWidth,
+                Height = CardHeight + CardLift,
+                HorizontalAlignment = HorizontalAlignment.Left,
+                VerticalAlignment = VerticalAlignment.Top,
+                Margin = new Thickness(CardCenters[i].X - CardWidth * 0.5f, CardCenters[i].Y - CardHeight * 0.5f - CardLift, 0, 0),
+                Padding = new Thickness(0, 0, 0, 0),
+                BackgroundColor = Color.Transparent,
+                Content = image,
+            };
+            button.Click += (_, _) =>
+            {
+                chosenLevel = level;
+                difficultyFromLevels = true;
+                Show(Screen.Difficulty);
+            };
+            GameAudio.AddUiSounds(button);
+            levelCards.Add(new LevelCard { Level = level, Button = button, Image = image });
+            levelBox.Children.Add(button);
+        }
+        var levelsBack = MainButton("Back", 26, () => Show(Screen.Main));
+        levelsBack.VerticalAlignment = VerticalAlignment.Bottom;
+        levelsBack.Margin = new Thickness(0, 0, 0, 24);
+        levelsPanel = new Grid { Visibility = Visibility.Collapsed, Children = { levelBox, levelsBack } };
 
         // ---- After the "How to play" hallway ----
         var doneTitle = Text(titleFont, "Nice job!", 44, Bone);
@@ -286,24 +383,33 @@ internal sealed class GameMenu
         keybindsContent.Children.Add(MainButton("Back", 24, () => ShowSettings(SettingsFromPause)));
         keybindsPanel = Panel(SliderWidth + 2f * SliderPad + 80f, keybindsContent);
 
+        var versionLabel = Text(font, version ?? "", 13, Dim);
+        versionLabel.HorizontalAlignment = HorizontalAlignment.Right;
+        versionLabel.VerticalAlignment = VerticalAlignment.Bottom;
+        versionLabel.Margin = new Thickness(0, 0, 12, 8);
+        versionLabel.Visibility = string.IsNullOrEmpty(version) ? Visibility.Collapsed : Visibility.Visible;
+
         Root = new Grid
         {
-            Children = { mainContent, pauseDim, pausePanel, settingsPanel, keybindsPanel, difficultyPanel, tutorialDonePanel },
+            Children = { mainContent, pauseDim, levelsPanel, pausePanel, settingsPanel, keybindsPanel, difficultyPanel, tutorialDonePanel, versionLabel },
         };
         Show(Screen.None);
     }
 
     /// <summary>
-    /// Shows the main menu, the difficulty choice, the pause overlay, the end of the "How to play" hallway or nothing
-    /// (settings: <see cref="ShowSettings"/>).
+    /// Shows the main menu, the level path, the difficulty choice, the pause overlay, the end of the "How to play"
+    /// hallway or nothing (settings: <see cref="ShowSettings"/>).
     /// </summary>
     public void Show(Screen screen)
     {
         Current = screen;
         draggingFov = false;
         capturing = null;
+        if (screen == Screen.Main) difficultyFromLevels = false;
         SetVisible(mainContent, screen == Screen.Main);
-        SetVisible(pauseDim, screen is Screen.Pause or Screen.Difficulty or Screen.TutorialDone);
+        SetVisible(pauseDim, screen is Screen.Pause or Screen.Levels or Screen.Difficulty or Screen.TutorialDone);
+        SetVisible(levelsPanel, screen == Screen.Levels);
+        foreach (var card in levelCards) SetVisible(card.Button, card.Level <= options.UnlockedLevel);
         SetVisible(pausePanel, screen == Screen.Pause);
         SetVisible(settingsPanel, false);
         SetVisible(keybindsPanel, false);
@@ -343,8 +449,23 @@ internal sealed class GameMenu
     }
 
     /// <summary>
+    /// Start Game: the level path once a second level is open, otherwise straight to the first room's difficulty.
+    /// </summary>
+    private void StartGame()
+    {
+        if (options.UnlockedLevel > 1)
+        {
+            Show(Screen.Levels);
+            return;
+        }
+        chosenLevel = 1;
+        Show(Screen.Difficulty);
+    }
+
+    /// <summary>
     /// Esc in the menus: cancels a key capture, or goes back one screen (keybinds → settings → main menu / pause,
-    /// difficulty → main menu). False when there is nothing to go back from (the main menu or the pause overlay itself).
+    /// difficulty → level path or main menu, level path → main menu). False when there is nothing to go back from (the
+    /// main menu or the pause overlay itself).
     /// </summary>
     public bool Back()
     {
@@ -360,6 +481,9 @@ internal sealed class GameMenu
                 ShowSettings(SettingsFromPause);
                 return true;
             case Screen.Difficulty:
+                Show(difficultyFromLevels ? Screen.Levels : Screen.Main);
+                return true;
+            case Screen.Levels:
                 Show(Screen.Main);
                 return true;
             case Screen.Settings:
@@ -391,6 +515,19 @@ internal sealed class GameMenu
             if (b.Button.BackgroundColor != back) b.Button.BackgroundColor = back;
             var underline = selected ? Visibility.Visible : Visibility.Hidden;
             if (b.Underline.Visibility != underline) b.Underline.Visibility = underline;
+        }
+
+        if (Current == Screen.Levels)
+        {
+            // The hovered photo brightens and lifts a little.
+            foreach (var card in levelCards)
+            {
+                var hovered = card.Button.MouseOverState == MouseOverState.MouseOverElement;
+                var color = hovered ? Color.White : CardIdle;
+                if (card.Image.Color != color) card.Image.Color = color;
+                var align = hovered ? VerticalAlignment.Top : VerticalAlignment.Bottom;
+                if (card.Image.VerticalAlignment != align) card.Image.VerticalAlignment = align;
+            }
         }
 
         foreach (var c in checkBoxes)

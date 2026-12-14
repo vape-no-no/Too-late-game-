@@ -1,0 +1,7 @@
+!Texture
+Id: e6b95369-422a-5d6d-818f-42e398963ba6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/SisleyLoireNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

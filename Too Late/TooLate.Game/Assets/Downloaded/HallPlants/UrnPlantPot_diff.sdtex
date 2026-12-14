@@ -1,0 +1,7 @@
+!Texture
+Id: d40d919e-2023-417f-ad78-bef9abe3f282
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/UrnPlantPot_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

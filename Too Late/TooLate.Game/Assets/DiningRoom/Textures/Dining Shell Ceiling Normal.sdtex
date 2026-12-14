@@ -1,0 +1,7 @@
+!Texture
+Id: e7622bf5-cee2-5f51-b5db-92756af8dc59
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Shell/Textures/Ceiling Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

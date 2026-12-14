@@ -1,0 +1,15 @@
+!Model
+Id: c3ad5b43-361c-5db7-8cb9-d6237377b153
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeMedia/CdStack.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d05110183b2054ea93b3a3d35248a36b:
+        Name: CdStackMat
+        MaterialInstance:
+            Material: b7a4c683-bee7-530d-a87f-903528af7bce:Downloaded/HomeMedia/CdStackMat
+Modifiers: {}
+~SourceHashes:
+    6d6faaf5c3995a2caa25d8fd213af281~../../../Resources/Downloaded/HomeMedia/CdStack.obj: 2efb1fdf84cc3624094f86e601e8c21e

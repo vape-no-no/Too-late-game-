@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 5164b80d-40cf-4e54-91c3-6c254403ec2c:Downloaded/OldBooks/BooksRowOxblood
 Modifiers: {}
+~SourceHashes:
+    270f0658c6ab2c5c939b0c466a04ae0a~../../../Resources/Downloaded/OldBooks/BooksRowOxbloodModel.obj: b2f6aee15c04668be8b21f70ba1184cb

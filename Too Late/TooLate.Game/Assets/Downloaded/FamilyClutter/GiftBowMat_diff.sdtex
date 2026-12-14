@@ -1,0 +1,7 @@
+!Texture
+Id: 144cb2e4-b97a-5f38-9a3d-1d75912648f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/textures/GiftBowMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

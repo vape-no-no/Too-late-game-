@@ -1,0 +1,7 @@
+!Texture
+Id: cf57fbff-fb45-473e-91d5-667d6beaf293
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Tableware/textures/serving_bowl_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

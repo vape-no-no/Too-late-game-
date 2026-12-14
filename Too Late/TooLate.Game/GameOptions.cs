@@ -46,6 +46,11 @@ public sealed class GameOptions
     public bool ToggleCrouch { get; set; }
     /// <summary>The difficulty last picked when starting a round; preselected the next time.</summary>
     public Difficulty Difficulty { get; set; } = Difficulty.Medium;
+    /// <summary>
+    /// Highest level the player can start: 1 until the first room has been won once, then 2. From 2 on, Start Game
+    /// shows the level path (<see cref="GameMenu.Screen.Levels"/>) instead of going straight to the first room.
+    /// </summary>
+    public int UnlockedLevel { get; set; } = 1;
 
     /// <summary>Key of every <see cref="GameAction"/>, indexed by the action's value.</summary>
     private readonly Keys[] keys = Controls.DefaultKeys();

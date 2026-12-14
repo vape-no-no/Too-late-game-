@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 8d32ed01-4a74-554e-9510-89cd573259fc:Downloaded/HangingShadeLamp/hanging_industrial_lamp_glass
 Modifiers: {}
+~SourceHashes:
+    ddc349b51a1bfdef288dd56f4e5597e3~../../../Resources/Downloaded/HangingShadeLamp/HangingShadeLamp.obj: 3888d6a385a73084a12027ff8b04decb

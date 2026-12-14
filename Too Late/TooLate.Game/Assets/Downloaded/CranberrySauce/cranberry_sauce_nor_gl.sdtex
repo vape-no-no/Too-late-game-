@@ -1,0 +1,7 @@
+!Texture
+Id: 4e646d16-f1ba-4069-a07b-9b9adeb2db0b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CranberrySauce/textures/cranberry_sauce_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

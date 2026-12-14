@@ -1,0 +1,8 @@
+!Texture
+Id: 13e9cc19-3f6a-5da3-b8c1-8da0708a6d78
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/CollageFrameNickelEMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,8 @@
+!Texture
+Id: f2f9146f-cc28-40b8-a436-29f8dc9d3be1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FruitOrange/textures/fruit_orange_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

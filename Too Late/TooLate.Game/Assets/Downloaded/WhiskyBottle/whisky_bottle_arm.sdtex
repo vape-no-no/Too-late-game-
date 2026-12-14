@@ -1,0 +1,8 @@
+!Texture
+Id: 9acd99e5-a544-4aeb-ae5c-33929af12566
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WhiskyBottle/textures/whisky_bottle_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: 4bee9860-92f0-4a34-8454-d26ed50f5069
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CornerPlant/textures/FiddleLeafFig_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

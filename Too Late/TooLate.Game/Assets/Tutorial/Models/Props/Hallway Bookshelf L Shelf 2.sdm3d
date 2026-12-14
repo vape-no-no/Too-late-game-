@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: c0d74c2b-aa45-4885-97e0-9c056d028cc9:Materials/Props/WornPlaster
 Modifiers: {}
+~SourceHashes:
+    d237b08fbde702f315b5b34b40291072~../../../../Resources/Tutorial/Props/Hallway Bookshelf L Shelf 2.obj: a52f07103876e630f6bcfb85a9eaaed5

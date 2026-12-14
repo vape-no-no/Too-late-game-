@@ -1,0 +1,7 @@
+!Texture
+Id: 15186ee9-1b80-50d4-8556-b894051bb5ac
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorPlates/textures/PlateRoseSprayMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

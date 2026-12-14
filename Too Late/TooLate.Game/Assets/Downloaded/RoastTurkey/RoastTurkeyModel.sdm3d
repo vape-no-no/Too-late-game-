@@ -1,0 +1,15 @@
+!Model
+Id: 25e9a883-a33c-437b-b7c7-6540e1d3792b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastTurkey/RoastTurkeyModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a85445e48b9b5337a576930a222db101:
+        Name: RoastTurkeyMat
+        MaterialInstance:
+            Material: 4629f5e2-3088-49df-a577-a5a91f59e91f:Downloaded/RoastTurkey/RoastTurkeyMat
+Modifiers: {}
+~SourceHashes:
+    1972f980a1a65f41819c2542692ce0e4~../../../Resources/Downloaded/RoastTurkey/RoastTurkeyModel.obj: 5db84d0546c0fcd83d687ac2a75d1255

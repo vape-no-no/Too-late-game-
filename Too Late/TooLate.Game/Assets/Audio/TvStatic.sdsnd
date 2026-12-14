@@ -1,0 +1,7 @@
+!Sound
+Id: 7bd83b40-b43a-50e9-a32b-08ab79e6cdf2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/TvStatic.ogg
+StreamFromDisk: false
+Spatialized: true

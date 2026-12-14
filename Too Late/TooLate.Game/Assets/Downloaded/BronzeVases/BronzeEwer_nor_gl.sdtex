@@ -1,0 +1,7 @@
+!Texture
+Id: ad4906ab-4231-5e87-8c3c-77a782af9e6d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/textures/BronzeEwer_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

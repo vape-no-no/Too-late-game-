@@ -1,0 +1,15 @@
+!Model
+Id: e53b1137-26f5-56fb-83bc-78230fa423ad
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/KeysBowl.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b66ed869a3af5174995671ebebbdb86e:
+        Name: KeysBowlMat
+        MaterialInstance:
+            Material: f44b5465-1157-5d5d-a038-593f2692f5f6:Downloaded/FamilyClutter/KeysBowlMat
+Modifiers: {}
+~SourceHashes:
+    6433f0b2fa0551e09bd7268eddd15a82~../../../Resources/Downloaded/FamilyClutter/KeysBowl.obj: 43ac1146b8d5653a54a8f50bc3573cdf

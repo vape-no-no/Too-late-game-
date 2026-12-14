@@ -1,0 +1,8 @@
+!Texture
+Id: 594e9112-11ea-4a62-a357-bd466f10ca43
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/UrnPlantLeaves_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -1,0 +1,7 @@
+!Texture
+Id: a6f7f181-0f70-4d44-8134-abc0e97dbe38
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/Gamepad/textures/gamepad_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

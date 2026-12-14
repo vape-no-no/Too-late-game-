@@ -1,0 +1,7 @@
+!Texture
+Id: 5a47267b-13a4-56b9-b8ad-11fe21665668
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/CoastSceneWalnutMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,7 @@
+!Texture
+Id: 4565af32-b1c0-44f2-a20d-617208b7a6ce
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/Metronome_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

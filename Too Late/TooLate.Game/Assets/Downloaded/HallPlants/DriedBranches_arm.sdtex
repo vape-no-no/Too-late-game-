@@ -1,0 +1,8 @@
+!Texture
+Id: 78fb7e18-9b4a-4abd-ac06-1fd38d0dd68d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/DriedBranches_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

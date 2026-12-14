@@ -1,0 +1,7 @@
+!Texture
+Id: 88f4aac9-c7b4-567a-95ac-02383f32c811
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ShelfBasket/textures/WickerBasketSmallWeave_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

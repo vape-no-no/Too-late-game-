@@ -1,0 +1,7 @@
+!Texture
+Id: daf0d667-6a19-5517-8acd-81ad5e463852
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/RedFujiMatEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

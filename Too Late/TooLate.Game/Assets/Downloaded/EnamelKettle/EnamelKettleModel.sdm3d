@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: cb59030e-338b-4c6d-9fea-cb9b461ea17a:Downloaded/EnamelKettle/vintage_electric_kettle
 Modifiers: {}
+~SourceHashes:
+    53602065f9432025035e8f1f14cf5210~../../../Resources/Downloaded/EnamelKettle/EnamelKettleModel.obj: 1305b36eef23ad9c917d3d1bbfe5abf5

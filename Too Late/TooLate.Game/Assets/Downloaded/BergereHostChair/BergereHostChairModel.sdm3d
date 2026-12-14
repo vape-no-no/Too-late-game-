@@ -1,0 +1,15 @@
+!Model
+Id: 14566942-2450-4af2-b579-092ecdae7603
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BergereHostChair/BergereHostChair.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    74195a122a3c53ffabaddcf91465b444:
+        Name: Armchair_01
+        MaterialInstance:
+            Material: 09a4f74c-ee1d-481c-a5c9-4e2d4d0b0c38:Downloaded/BergereHostChair/Armchair_01
+Modifiers: {}
+~SourceHashes:
+    40d4f07dec775d289f57f01e72be9707~../../../Resources/Downloaded/BergereHostChair/BergereHostChair.obj: a030f4d34e34c446f59ac551dcbea8ca

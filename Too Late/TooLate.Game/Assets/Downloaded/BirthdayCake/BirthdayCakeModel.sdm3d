@@ -1,0 +1,27 @@
+!Model
+Id: f4bfd027-359e-4390-9484-4ed22403006a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BirthdayCake/BirthdayCakeModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ca2cc849faa851d38a9def54848f60db:
+        Name: BirthdayCakeMat1
+        MaterialInstance:
+            Material: 4ffa0e79-0eda-419e-be9e-a5a6cb9e404b:Downloaded/BirthdayCake/BirthdayCakeMat1
+    973063f7c8d25581b321a387cd906e63:
+        Name: BirthdayCakeMat2
+        MaterialInstance:
+            Material: b29ff0da-6bda-4be1-b5e6-2b38f07c378e:Downloaded/BirthdayCake/BirthdayCakeMat2
+    4d1d8b56102a53cf957fa1daca851789:
+        Name: BirthdayCakeMat3
+        MaterialInstance:
+            Material: 77459b67-72ad-479f-bcc5-4a67254cff85:Downloaded/BirthdayCake/BirthdayCakeMat3
+    f047dc1d1eec5ad5b91e7b3058d8cc00:
+        Name: BirthdayCakeMat4
+        MaterialInstance:
+            Material: d4f8ea8f-fe3a-41e9-99b0-c151fd88f1b0:Downloaded/BirthdayCake/BirthdayCakeMat4
+Modifiers: {}
+~SourceHashes:
+    d04edc642c665777bfdace903ff816c7~../../../Resources/Downloaded/BirthdayCake/BirthdayCakeModel.obj: 2684bdacf2df7973c85f965ee9b2739e

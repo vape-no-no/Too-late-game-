@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 62bf99f9-ede5-42df-9ec3-accc5dc4b5b0:Downloaded/OldBooks/BooksRowOlive
 Modifiers: {}
+~SourceHashes:
+    6015ea21e649da0928803c8c6c88adb1~../../../Resources/Downloaded/OldBooks/BooksRowOliveModel.obj: 4900f5a9bb9ccc16bb719954e65a26c6

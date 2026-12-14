@@ -15,3 +15,5 @@ Materials:
         MaterialInstance:
             Material: 0a378c16-e35a-40f1-a9b9-0e4135d62393:Downloaded/PlankCrates/Nails_PalletPine
 Modifiers: {}
+~SourceHashes:
+    820578f9b8c7586dbb241b0ab2d2cad6~../../../Resources/Downloaded/PlankCrates/PalletPine.obj: 3af1e7b4f10a4ac89727cdf79a0acbc4

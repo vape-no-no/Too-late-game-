@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: edd07b65-88aa-4bbf-a89d-817eca2da660:Downloaded/CompostSack/compost_bag_02
 Modifiers: {}
+~SourceHashes:
+    1fe02ee945fc017addb64d3597f20645~../../../Resources/Downloaded/CompostSack/CompostSack.obj: e0b6906b244b94ee55568df1081923bc

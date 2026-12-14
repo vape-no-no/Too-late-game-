@@ -1,0 +1,15 @@
+!Model
+Id: c72c34a5-eb6a-54e2-b543-fdd117547612
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallMirrors/LoungeMirrorEspresso.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b27e61229c6657b683e559921d1619a8:
+        Name: LoungeMirrorEspressoMat
+        MaterialInstance:
+            Material: 19913014-2046-5f65-8364-4e108c38a158:Downloaded/WallMirrors/LoungeMirrorEspressoMat
+Modifiers: {}
+~SourceHashes:
+    9381a7eaacae50c3919242a892779ed7~../../../Resources/Downloaded/WallMirrors/LoungeMirrorEspresso.obj: e4139421a140e3ca6785dafa5ea1621f

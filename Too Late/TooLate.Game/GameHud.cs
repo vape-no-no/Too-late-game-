@@ -273,7 +273,7 @@ internal sealed class GameHud
     public void SetControls(string introLine, string restartKey)
     {
         introControls.Text = introLine;
-        endHint.Text = $"Press {restartKey} to start another round";
+        endHint.Text = $"Press {restartKey} to start another round, Esc for the main menu";
     }
 
     public static string FormatTime(float seconds)

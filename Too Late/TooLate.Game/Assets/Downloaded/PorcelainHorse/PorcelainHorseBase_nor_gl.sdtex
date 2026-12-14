@@ -1,0 +1,7 @@
+!Texture
+Id: 2c959348-f22d-569a-94f7-5e104574c746
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PorcelainHorse/textures/PorcelainHorseBase_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

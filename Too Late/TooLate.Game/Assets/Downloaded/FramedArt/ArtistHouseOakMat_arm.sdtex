@@ -1,0 +1,8 @@
+!Texture
+Id: 04ab4b5b-a0fd-5900-a7c2-f2a0fd523034
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/ArtistHouseOakMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

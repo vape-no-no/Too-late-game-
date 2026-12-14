@@ -1,0 +1,7 @@
+!Texture
+Id: 1be4364f-b23d-5a1c-9827-1f857c48f454
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlSageMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

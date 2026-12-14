@@ -1,0 +1,8 @@
+!Texture
+Id: 308440b0-3593-4a0d-aa15-5a177ea32b74
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/napkin_crumpled_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: cf6f0dfb-a667-4d92-8a9f-2e47abb0deee:Downloaded/GreenChair/GreenChair_01
 Modifiers: {}
+~SourceHashes:
+    921aabe3830b0a89e53321c589c15347~../../../Resources/Downloaded/GreenChair/GreenChair.obj: b836bf16969b17963ccde8754bfcd2fb

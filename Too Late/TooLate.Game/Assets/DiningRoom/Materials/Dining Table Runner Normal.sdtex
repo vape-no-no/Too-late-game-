@@ -1,0 +1,7 @@
+!Texture
+Id: de48585f-7de8-44ca-80ff-6493928e70d7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/DiningRoom/Table Linen/textures/table_runner_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

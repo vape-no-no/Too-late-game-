@@ -1,0 +1,7 @@
+!Texture
+Id: c01bf6bd-0bb9-49ce-bde3-1f3523a0ff7a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BreadBasket/textures/bread_basket_1_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

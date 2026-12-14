@@ -1,0 +1,7 @@
+!Texture
+Id: 2ba05ab8-9474-5965-a8dd-70244a070fd1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/textures/DecorBowlBronzeFootedMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

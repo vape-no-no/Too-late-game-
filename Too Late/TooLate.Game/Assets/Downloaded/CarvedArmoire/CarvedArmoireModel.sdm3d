@@ -1,0 +1,15 @@
+!Model
+Id: b666c38a-33e7-471f-a95b-2bb779ba9792
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/CarvedArmoire/CarvedArmoire.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    1d39f480cdb45ed7aa0f89bbcf970873:
+        Name: GothicCabinet_01
+        MaterialInstance:
+            Material: 4ce7275c-0a9c-4366-91b4-133b89291a61:Downloaded/CarvedArmoire/GothicCabinet_01
+Modifiers: {}
+~SourceHashes:
+    19940f4b239253838b233ce1868f045f~../../../Resources/Downloaded/CarvedArmoire/CarvedArmoire.obj: 0e7bdfcf61f064b753dfb09b7ca0197b

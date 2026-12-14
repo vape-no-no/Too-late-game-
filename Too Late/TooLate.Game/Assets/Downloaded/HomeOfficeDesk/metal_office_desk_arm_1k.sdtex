@@ -1,0 +1,8 @@
+!Texture
+Id: 0a43223c-806a-4d8f-af2f-75e84b88873d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HomeOfficeDesk/textures/metal_office_desk_arm_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

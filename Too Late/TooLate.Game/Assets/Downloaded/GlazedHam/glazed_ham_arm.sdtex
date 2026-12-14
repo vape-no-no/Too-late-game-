@@ -1,0 +1,8 @@
+!Texture
+Id: a4ded134-1918-4627-838d-d0f31dc6f584
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/GlazedHam/textures/glazed_ham_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

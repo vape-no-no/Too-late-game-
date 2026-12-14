@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 4d99e773-1d0f-431b-8bd0-2e1fb41992be:Downloaded/VictorianArmchair/Armchair_01
 Modifiers: {}
+~SourceHashes:
+    c058a4341b782236f5865348fec89c7b~../../../Resources/Downloaded/VictorianArmchair/VictorianArmchair.obj: c72fa2562e6908909dc52b30223475e2

@@ -1,0 +1,8 @@
+!Texture
+Id: 065c7fb5-59bd-5e6c-adb4-3e1c1fee888c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/GallerySnowBridgeEspressoMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

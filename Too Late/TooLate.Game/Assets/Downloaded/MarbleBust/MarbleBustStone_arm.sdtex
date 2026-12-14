@@ -1,0 +1,8 @@
+!Texture
+Id: 86558c19-70eb-5f0e-8011-9c253a95f9f4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MarbleBust/textures/MarbleBustStone_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

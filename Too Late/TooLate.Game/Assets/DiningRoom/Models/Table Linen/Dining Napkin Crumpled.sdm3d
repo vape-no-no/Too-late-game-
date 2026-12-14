@@ -1,0 +1,15 @@
+!Model
+Id: a20464d0-4ccf-4fac-a95a-fb36438a5e79
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Table Linen/Dining Napkin Crumpled.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0f91cd1cfa0352c8b2528e37ffdad659:
+        Name: NapkinCrumpled
+        MaterialInstance:
+            Material: 68b54b94-240b-4f77-bdf2-bf3b733e87e6:DiningRoom/Materials/Dining Napkin Crumpled
+Modifiers: {}
+~SourceHashes:
+    b5ef62de1df25c99b663e68dda045556~../../../../Resources/DiningRoom/Table Linen/Dining Napkin Crumpled.obj: 630c2377b89956c04156b3f7512a7ab2

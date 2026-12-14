@@ -1,0 +1,7 @@
+!Texture
+Id: a5ef9cce-e5ff-5d90-a875-b90424f3fe45
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/GalleryPhotoMeadowNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

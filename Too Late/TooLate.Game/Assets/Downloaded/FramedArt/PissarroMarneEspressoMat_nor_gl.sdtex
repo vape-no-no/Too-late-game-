@@ -1,0 +1,7 @@
+!Texture
+Id: 4c27b379-5498-5f0a-8f05-3115341f02a2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/PissarroMarneEspressoMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

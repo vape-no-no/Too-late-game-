@@ -1,0 +1,7 @@
+!Texture
+Id: c8f513e9-3f78-479b-adb4-f8b95b6617a1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/LeatherLoungeChair/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg
+Type: !NormalMapTextureType
+    InvertY: true

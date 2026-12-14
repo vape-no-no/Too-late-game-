@@ -1,0 +1,7 @@
+!Texture
+Id: f18522a9-23fe-5891-8712-b5991b925cc8
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/DivanJaponaisNickelMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

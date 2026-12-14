@@ -1,0 +1,7 @@
+!Texture
+Id: e3f8af39-f85e-4010-8927-0b798d6bcbaf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerKnife/textures/dinner_knife_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

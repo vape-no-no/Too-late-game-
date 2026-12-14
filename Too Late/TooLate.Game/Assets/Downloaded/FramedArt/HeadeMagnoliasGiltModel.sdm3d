@@ -1,0 +1,15 @@
+!Model
+Id: 63f8fe6c-4141-53d8-b5dc-0426512cfedc
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/HeadeMagnoliasGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    c4d8578da04e5aabbbcb4229afd083c5:
+        Name: HeadeMagnoliasGiltMat
+        MaterialInstance:
+            Material: a7715e15-1309-5e0a-9798-977683cf86bc:Downloaded/FramedArt/HeadeMagnoliasGiltMat
+Modifiers: {}
+~SourceHashes:
+    e32535db7cce5492bb3a083b52d7093d~../../../Resources/Downloaded/FramedArt/HeadeMagnoliasGilt.obj: b050c7c7e20d850c4d6b02af30cd1112

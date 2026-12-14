@@ -1,0 +1,7 @@
+!Texture
+Id: 7b6620d4-815a-5778-8393-f5d1493443a2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/textures/OldViolinEspressoMat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

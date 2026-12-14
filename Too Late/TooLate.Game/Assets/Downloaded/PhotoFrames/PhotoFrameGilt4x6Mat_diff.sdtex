@@ -1,0 +1,7 @@
+!Texture
+Id: 65aef412-3bd1-58ed-aed0-7881ab1978ee
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameGilt4x6Mat_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

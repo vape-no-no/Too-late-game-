@@ -1,0 +1,7 @@
+!Texture
+Id: da05a985-d38a-49f0-9073-2bc07e45db01
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DinnerSpoon/textures/dinner_spoon_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

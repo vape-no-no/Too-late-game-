@@ -1,0 +1,7 @@
+!Texture
+Id: d78b751e-2deb-4725-96aa-b5100c4e4ccf
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_PC_Tower_Front.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

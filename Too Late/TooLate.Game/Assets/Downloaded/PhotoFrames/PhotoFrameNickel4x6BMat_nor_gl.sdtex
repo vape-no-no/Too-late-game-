@@ -1,0 +1,7 @@
+!Texture
+Id: 26925a0b-90bc-5863-9ae0-337f6d63da52
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/PhotoFrames/textures/PhotoFrameNickel4x6BMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

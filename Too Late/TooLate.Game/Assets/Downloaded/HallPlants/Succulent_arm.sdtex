@@ -1,0 +1,8 @@
+!Texture
+Id: 4fcddfdb-aca7-45c0-aee1-ffaa61d3edf0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/textures/Succulent_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

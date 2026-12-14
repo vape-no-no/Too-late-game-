@@ -1,0 +1,15 @@
+!Model
+Id: b2389518-7053-5a42-8131-1214d4d1b04f
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BronzeVases/BronzeEwer.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    fd26d0062ba454d7a760084ee173c4e4:
+        Name: BronzeEwer
+        MaterialInstance:
+            Material: 3c3a5715-5865-56fb-8ca2-d0efb4b7cbf6:Downloaded/BronzeVases/BronzeEwer
+Modifiers: {}
+~SourceHashes:
+    9d0e6c661a475797aa308ef1c729bac4~../../../Resources/Downloaded/BronzeVases/BronzeEwer.obj: fa931ccf378d3da30eb22157f22a89e5

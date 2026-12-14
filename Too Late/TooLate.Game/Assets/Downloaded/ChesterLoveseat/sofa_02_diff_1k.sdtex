@@ -1,0 +1,7 @@
+!Texture
+Id: 0a38b67c-e64e-4fb7-bf46-38b9c26a4bbe
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChesterLoveseat/textures/sofa_02_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -1,0 +1,7 @@
+!Texture
+Id: f08f7334-0838-4960-b63a-f6ab5184351c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ApplePie/textures/apple_pie_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

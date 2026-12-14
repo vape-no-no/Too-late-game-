@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: a4bd02dc-4215-46f1-93e1-41e80ea995a9:Downloaded/GothicCommode/GothicCommode_01
 Modifiers: {}
+~SourceHashes:
+    8afd02e161d29e7e2eeca574317dd1b0~../../../Resources/Downloaded/GothicCommode/GothicCommodeLow.obj: 1cc01568a5c8ce6e5205a689e167eb8d

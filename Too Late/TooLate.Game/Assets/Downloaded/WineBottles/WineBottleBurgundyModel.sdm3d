@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: d5dc34c3-56fb-43c6-8a7d-5815b358e4bf:Downloaded/WineBottles/wine_bottles_01_intertwine
 Modifiers: {}
+~SourceHashes:
+    672a0d8eff899abc77e9b6fc8d248ce3~../../../Resources/Downloaded/WineBottles/WineBottleBurgundyModel.obj: 1fe3c62586fb493604afdaf4244267da

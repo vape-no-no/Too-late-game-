@@ -1,0 +1,8 @@
+!Texture
+Id: 170b9a33-a58f-42fc-85b8-176e8d572a24
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/BrassGoblet/textures/brass_goblet_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

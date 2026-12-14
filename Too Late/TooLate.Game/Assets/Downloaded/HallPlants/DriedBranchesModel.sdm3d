@@ -1,0 +1,15 @@
+!Model
+Id: 83db49b1-9f2f-464f-a51b-3d6d96e90740
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/HallPlants/DriedBranches.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    f0afbff2cc95581b9dc91719a0139a19:
+        Name: DriedBranches
+        MaterialInstance:
+            Material: 393e0102-ebe0-4359-bbc7-c5ae710ccc09:Downloaded/HallPlants/DriedBranches
+Modifiers: {}
+~SourceHashes:
+    c69a575a5d93517bb33bec08f209563e~../../../Resources/Downloaded/HallPlants/DriedBranches.obj: 12f121fab7e8fd3c21f430fa9f488f52

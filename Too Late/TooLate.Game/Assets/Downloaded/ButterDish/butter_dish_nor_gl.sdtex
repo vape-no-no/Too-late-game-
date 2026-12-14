@@ -1,0 +1,7 @@
+!Texture
+Id: 2dad9639-9e42-4cfb-b9ee-2607ae27f77d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ButterDish/textures/butter_dish_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

@@ -1,0 +1,23 @@
+!Model
+Id: 88af3740-d86c-4e2f-a72d-d737f2ce3182
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Tableware/Dining Salt Pepper Set.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d013ca1bba43557b8f5314a95271d8f5:
+        Name: SaltPepperSet1
+        MaterialInstance:
+            Material: 37d27d45-ffdd-4419-938e-90708908433c:DiningRoom/Materials/Dining Salt Pepper Set1
+    6aa57a9d8dbd5e8391c39e902a8cf702:
+        Name: SaltPepperSet2
+        MaterialInstance:
+            Material: 1092242f-17ee-459e-ac7b-2254900e5c09:DiningRoom/Materials/Dining Salt Pepper Set2
+    741069d288ae5d33880bd97651b19a7d:
+        Name: SaltPepperSet3
+        MaterialInstance:
+            Material: ba718bd9-46e7-4ca1-9173-1dff545ef80c:DiningRoom/Materials/Dining Salt Pepper Set3
+Modifiers: {}
+~SourceHashes:
+    059f438a384a54b195abede3fdb07bd0~../../../../Resources/DiningRoom/Tableware/Dining Salt Pepper Set.obj: 842d6f3b0fd4b3eb6a55e6e3c19dc5ae

@@ -1,0 +1,7 @@
+!Texture
+Id: 726dcfdc-e9c1-4afb-a83e-56e9ff62a408
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Game_Console_Front_Normal.jpg
+Type: !NormalMapTextureType
+    InvertY: true

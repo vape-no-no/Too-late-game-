@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: f75985dd-8f38-46ce-a50d-d5a9f48bfbae:Downloaded/PlasticCrate/plastic_crate_02
 Modifiers: {}
+~SourceHashes:
+    e677fd3508e0003aff50c994899c2e25~../../../Resources/Downloaded/PlasticCrate/PlasticCrate.obj: deea1299645154da0219c7e27620165a

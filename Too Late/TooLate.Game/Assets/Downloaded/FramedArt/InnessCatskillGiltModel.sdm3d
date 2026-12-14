@@ -1,0 +1,15 @@
+!Model
+Id: 40b86c19-c259-5244-b15d-33d7f406d9b0
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FramedArt/InnessCatskillGilt.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    b06cf70a85dc56b283924632d45966d0:
+        Name: InnessCatskillGiltMat
+        MaterialInstance:
+            Material: d1bc93c1-eba5-5a27-91e1-f6912691233d:Downloaded/FramedArt/InnessCatskillGiltMat
+Modifiers: {}
+~SourceHashes:
+    6d1af2ce7b775392bb7b88fe06a701b3~../../../Resources/Downloaded/FramedArt/InnessCatskillGilt.obj: ee96545696443340c540703d37d25eb6

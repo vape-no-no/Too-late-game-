@@ -1,0 +1,15 @@
+!Model
+Id: 80b53d87-3125-4d86-a9a2-86fb76c5ae88
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/EspressoCoffeeTable/EspressoCoffeeTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    93e46a1e12875f08be54d8f33780b02d:
+        Name: chinese_tea_table
+        MaterialInstance:
+            Material: feb22c8c-c6a4-4c4b-8c89-3c62ce438965:Downloaded/EspressoCoffeeTable/chinese_tea_table
+Modifiers: {}
+~SourceHashes:
+    9f6adb8da5895df0898bb61c3486c796~../../../Resources/Downloaded/EspressoCoffeeTable/EspressoCoffeeTable.obj: e90c322e5fcda0186f47b318057e8ff2

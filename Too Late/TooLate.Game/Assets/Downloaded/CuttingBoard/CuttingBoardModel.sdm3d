@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 03776f96-74c9-459f-9063-d8d4949bb6f7:Downloaded/CuttingBoard/wooden_cutting_board
 Modifiers: {}
+~SourceHashes:
+    ca7c526291481cdab551bf24c48ea4d6~../../../Resources/Downloaded/CuttingBoard/CuttingBoardModel.obj: ce95e4a373308e4254d6262326a85c57

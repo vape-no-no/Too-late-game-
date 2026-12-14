@@ -1,0 +1,8 @@
+!Texture
+Id: 45d9dc3f-0e8e-5b57-98e7-8a61d354b481
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallClocks/textures/SquareWallClockEspressoMat_arm.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}
+    UseSRgbSampling: false

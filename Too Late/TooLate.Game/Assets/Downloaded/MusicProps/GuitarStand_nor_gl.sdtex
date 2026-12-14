@@ -1,0 +1,7 @@
+!Texture
+Id: ad52c66c-0d1f-4316-89ef-9db0ce84538a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/GuitarStand_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

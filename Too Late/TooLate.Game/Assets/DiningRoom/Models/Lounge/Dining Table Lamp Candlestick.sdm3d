@@ -1,0 +1,23 @@
+!Model
+Id: e1031894-7fc2-4575-9eac-8611d9ce97d1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Candlestick.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    904c9a43272a54d6a826f57e95c25302:
+        Name: DiningLampNickel
+        MaterialInstance:
+            Material: 040a5e62-49b6-4a46-900e-30c1bd3a48bd:DiningRoom/Materials/Dining Lamp Nickel
+    97f2bb4c8ffa534fb10532a62b1319ec:
+        Name: DiningLampFittings
+        MaterialInstance:
+            Material: 91cacd15-6103-42d4-9295-083182845b20:DiningRoom/Materials/Dining Lamp Fittings
+    cbff05627f3c5fd6a26105f00ad7ff13:
+        Name: DiningLampShadeLinen
+        MaterialInstance:
+            Material: e9396b15-4a0d-4ac4-9afd-385f74043de2:DiningRoom/Materials/Dining Lamp Shade Linen
+Modifiers: {}
+~SourceHashes:
+    87472946948652f2b46efa2f4616372b~../../../../Resources/DiningRoom/Lounge/Dining_Table_Lamp_Candlestick.obj: f447dd5999983ab29143132e35ab4130

@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: adc0f25a-aebc-428f-8b0b-14d9f7e72973:Downloaded/TeaSet/tea_set_01
 Modifiers: {}
+~SourceHashes:
+    c7c8626aba429e442981917b6580cb03~../../../Resources/Downloaded/TeaSet/SugarBowlModel.obj: 5de5231189f4c377516a1f2c1bdf8d99

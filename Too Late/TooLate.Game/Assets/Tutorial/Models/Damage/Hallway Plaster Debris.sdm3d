@@ -19,3 +19,5 @@ Materials:
         MaterialInstance:
             Material: 064064d2-b321-4502-b673-636c56ca2666:Materials/Props/WeatheredPlanks
 Modifiers: {}
+~SourceHashes:
+    e437b79f8369bd11b4202ff8154ad3d7~../../../../Resources/Tutorial/Damage/Hallway Plaster Debris.obj: 69a9304bebf918df9ef9a2a700c5bb4d

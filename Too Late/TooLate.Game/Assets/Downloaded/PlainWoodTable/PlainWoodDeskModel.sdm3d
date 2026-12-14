@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: e11ed9b7-95ae-4d20-96b2-d9e14eb4e1a4:Downloaded/PlainWoodTable/wooden_table_02
 Modifiers: {}
+~SourceHashes:
+    8832dc4add4f2d16a1b48d5181b0ca68~../../../Resources/Downloaded/PlainWoodTable/PlainWoodDesk.obj: 5fff6fb0ce82cbf875fbf384d991b8cd

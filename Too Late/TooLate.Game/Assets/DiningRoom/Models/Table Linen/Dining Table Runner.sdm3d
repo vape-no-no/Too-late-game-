@@ -1,0 +1,15 @@
+!Model
+Id: 3df75263-7df5-466c-926e-1b35381f7ed7
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../../Resources/DiningRoom/Table Linen/Dining Table Runner.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    659036fa0c10517ca42d521ce3d57416:
+        Name: TableRunner
+        MaterialInstance:
+            Material: e2f89d60-cf72-42e7-950f-0b8836ba649a:DiningRoom/Materials/Dining Table Runner
+Modifiers: {}
+~SourceHashes:
+    bcc9eeceb07852a19833a33ea5dbdb8d~../../../../Resources/DiningRoom/Table Linen/Dining Table Runner.obj: 45c561b67b7c912d5e184ca030d7359e

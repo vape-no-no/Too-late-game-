@@ -1,0 +1,15 @@
+!Model
+Id: 35381556-0fa1-5dc4-b011-c2ca73518c36
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBowls/DecorBowlRust.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    0913a0e26cc5519d8f7cd4076aeda720:
+        Name: DecorBowlRustMat
+        MaterialInstance:
+            Material: 011997a7-8a70-59d2-b2a7-ff9820ff7870:Downloaded/DecorBowls/DecorBowlRustMat
+Modifiers: {}
+~SourceHashes:
+    2b1d29600b705abcbe7e213e5c550f47~../../../Resources/Downloaded/DecorBowls/DecorBowlRust.obj: f324c3e3426425483b06d1cf9bb8bdcc

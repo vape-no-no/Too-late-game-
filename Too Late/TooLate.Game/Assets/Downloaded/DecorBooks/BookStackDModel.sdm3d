@@ -1,0 +1,15 @@
+!Model
+Id: 6000e93d-6797-54b3-807d-8143bc83c93a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/DecorBooks/BookStackD.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    4eebe9af2c8f5212a55c2684cc774a12:
+        Name: BookStackDCovers
+        MaterialInstance:
+            Material: 8e49face-ad9a-5090-bb3a-e318d8c46119:Downloaded/DecorBooks/BookStackDCovers
+Modifiers: {}
+~SourceHashes:
+    11af4920e25d578aa1b39400bff7fead~../../../Resources/Downloaded/DecorBooks/BookStackD.obj: 5aa186edd808210ef623ca7bcb9f03f9

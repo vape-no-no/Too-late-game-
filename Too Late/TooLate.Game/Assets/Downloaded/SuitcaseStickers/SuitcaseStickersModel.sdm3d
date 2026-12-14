@@ -11,3 +11,5 @@ Materials:
         MaterialInstance:
             Material: 446460c1-059c-480b-afb3-ca57acd0d90d:Downloaded/SuitcaseStickers/vintage_suitcase_01
 Modifiers: {}
+~SourceHashes:
+    79680af69935e48e0fdaa24406a27a41~../../../Resources/Downloaded/SuitcaseStickers/SuitcaseStickers.obj: e4fe091c4c873137b358a0e9567af62f

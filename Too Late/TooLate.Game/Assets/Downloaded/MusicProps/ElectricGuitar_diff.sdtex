@@ -1,0 +1,7 @@
+!Texture
+Id: cc790df4-4061-4ba3-9672-e18acb2197b9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/MusicProps/textures/ElectricGuitar_diff.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

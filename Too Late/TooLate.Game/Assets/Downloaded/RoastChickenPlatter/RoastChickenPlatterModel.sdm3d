@@ -1,0 +1,15 @@
+!Model
+Id: b129e9a1-8fea-4394-b0e6-9b6d5f6b8c81
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/RoastChickenPlatter/RoastChickenPlatterModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    a7ee58605fc25a7292e13bba71106d0f:
+        Name: RoastChickenPlatterMat
+        MaterialInstance:
+            Material: 9900d63b-3c07-4514-88bd-72580ac34ef4:Downloaded/RoastChickenPlatter/RoastChickenPlatterMat
+Modifiers: {}
+~SourceHashes:
+    d830f1ea580d5a218d53d8b5d4b77ae5~../../../Resources/Downloaded/RoastChickenPlatter/RoastChickenPlatterModel.obj: 515d8f98d26311fc76957f147aaf3e9d

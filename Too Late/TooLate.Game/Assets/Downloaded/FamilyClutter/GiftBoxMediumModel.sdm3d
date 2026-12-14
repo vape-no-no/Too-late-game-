@@ -1,0 +1,15 @@
+!Model
+Id: 9b30a061-e359-57c1-8349-2873fe0b2084
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/FamilyClutter/GiftBoxMedium.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    ed0876b7e9d75b8cabe5f4f5380eeb54:
+        Name: GiftBoxMediumMat
+        MaterialInstance:
+            Material: 618eaff1-b887-5da8-901e-9e1a8391f914:Downloaded/FamilyClutter/GiftBoxMediumMat
+Modifiers: {}
+~SourceHashes:
+    55841124e8735b4f9b786cd46e72ea2b~../../../Resources/Downloaded/FamilyClutter/GiftBoxMedium.obj: 2739aef433b8973a22037b9cc6b25ce8

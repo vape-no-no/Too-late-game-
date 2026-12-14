@@ -1,0 +1,19 @@
+!Model
+Id: 812c270c-4406-478c-a0b0-3be2fb8ae454
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/ChampagneBucket/ChampagneBucketModel.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    46078734c0d75434b8bd1c7220383f87:
+        Name: ChampagneBucketMat1
+        MaterialInstance:
+            Material: f207d7a2-0d28-4652-9107-11921ea26f69:Downloaded/ChampagneBucket/ChampagneBucketMat1
+    94471b4784e2574da465b561de27f8d2:
+        Name: ChampagneBucketMat2
+        MaterialInstance:
+            Material: a7845c87-35c2-4f30-bdb7-cf21251f8079:Downloaded/ChampagneBucket/ChampagneBucketMat2
+Modifiers: {}
+~SourceHashes:
+    a82c74ddf6c75139b027ba389619d3dd~../../../Resources/Downloaded/ChampagneBucket/ChampagneBucketModel.obj: 32589c2a68f146e41acdcdc4c384db4f

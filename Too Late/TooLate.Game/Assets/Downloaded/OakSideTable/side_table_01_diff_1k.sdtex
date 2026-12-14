@@ -1,0 +1,7 @@
+!Texture
+Id: 0c522d71-9186-4e13-bd80-419c831f5d10
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/OakSideTable/textures/side_table_01_diff_1k.jpg
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

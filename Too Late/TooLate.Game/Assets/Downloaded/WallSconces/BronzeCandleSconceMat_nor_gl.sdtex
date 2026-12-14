@@ -1,0 +1,7 @@
+!Texture
+Id: 65d73926-6e03-5b06-89ec-b8acea5c1be1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/WallSconces/textures/BronzeCandleSconceMat_nor_gl.jpg
+Type: !NormalMapTextureType
+    InvertY: true

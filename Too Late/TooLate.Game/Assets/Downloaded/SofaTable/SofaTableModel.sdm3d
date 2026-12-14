@@ -1,0 +1,15 @@
+!Model
+Id: 6e91d0c0-eb7e-4539-a1fa-86cb8284e5bd
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../../Resources/Downloaded/SofaTable/SofaTable.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    613facb3688852cd8da4da5034f0b0e3:
+        Name: chinese_console_table
+        MaterialInstance:
+            Material: e9f3a45c-0b25-412e-8911-f2ad3477346b:Downloaded/SofaTable/chinese_console_table
+Modifiers: {}
+~SourceHashes:
+    498ee49947f55c9c9a02d5ef8d9b6dbc~../../../Resources/Downloaded/SofaTable/SofaTable.obj: af4e956f240d53c4248fe0394582623e
