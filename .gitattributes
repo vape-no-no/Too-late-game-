@@ -1,0 +1,9 @@
+# 3D model sources: Stride stores a hash of each source file's exact bytes in its .sdm3d (~SourceHashes). If git
+# changed their line endings on checkout, the hashes would no longer match and Game Studio would re-import the models
+# (that once dropped material slots). Keep these files byte-for-byte as committed.
+*.obj -text
+*.OBJ -text
+*.mtl -text
+*.MTL -text
+*.fbx -text
+*.FBX -text
