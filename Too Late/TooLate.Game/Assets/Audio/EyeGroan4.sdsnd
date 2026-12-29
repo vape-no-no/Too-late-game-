@@ -1,0 +1,7 @@
+!Sound
+Id: e96bba00-7c74-4422-b920-647f473ee18b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/EyeGroan4.ogg
+StreamFromDisk: false
+Spatialized: true

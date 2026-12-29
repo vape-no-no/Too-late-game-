@@ -1,0 +1,7 @@
+!Sound
+Id: 09efff67-deb9-44ca-bdfe-cc635627c2e9
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/EyeDeath2.ogg
+StreamFromDisk: false
+Spatialized: true

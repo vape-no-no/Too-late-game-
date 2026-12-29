@@ -1,0 +1,7 @@
+!Sound
+Id: c51d22ea-6865-5ff8-a268-240cb7fda054
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepHallway6.ogg
+StreamFromDisk: false
+Spatialized: false

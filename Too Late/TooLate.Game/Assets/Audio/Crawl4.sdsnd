@@ -1,0 +1,7 @@
+!Sound
+Id: a79a3074-8dfc-55ac-b330-d0f56f420a0c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Crawl4.ogg
+StreamFromDisk: false
+Spatialized: true

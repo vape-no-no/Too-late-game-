@@ -1,0 +1,7 @@
+!Sound
+Id: 08354d8d-1186-5b5e-ad73-ea89f1ed8e7e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/RoundAmbience.ogg
+StreamFromDisk: false
+Spatialized: false

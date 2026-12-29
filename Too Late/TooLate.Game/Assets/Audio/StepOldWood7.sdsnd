@@ -1,0 +1,7 @@
+!Sound
+Id: 0bd27c91-a3a4-5caf-84ba-f3d219fa847e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepOldWood7.ogg
+StreamFromDisk: false
+Spatialized: false

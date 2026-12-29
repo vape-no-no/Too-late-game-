@@ -1,0 +1,99 @@
+using Stride.Rendering.Materials;
+
+/// <summary>
+/// Vertex layer of the dust. Every grain is one triangle around a disc; nothing is simulated on the CPU: where a grain
+/// is now follows from the pose of the figure at the moment the grain came off and the time since.
+/// </summary>
+shader DustGrainVertex : IMaterialSurfaceVertex, DustErosion, Transformation, Camera
+{
+    // Corner of the triangle around the disc.
+    stage stream float2 DustCorner : DUSTCORNER;
+    // Random values 0..1, the same for the three corners.
+    stage stream float4 DustRandom : DUSTRANDOM;
+
+    static const int FlightSteps = 7;
+
+    // Turbulence without sources or sinks (two turned ABC flows), so the dust gathers into wisps instead of spreading evenly.
+    float3 Turbulence(float3 p, float time)
+    {
+        float3 a = p * 4.3 + float3(time * 0.9, time * 0.4, -time * 0.7);
+        float3 v = float3(sin(a.z) + cos(a.y), sin(a.x) + cos(a.z), sin(a.y) + cos(a.x));
+        float3 q = float3(dot(p, float3(0.36, 0.48, -0.8)), dot(p, float3(-0.8, 0.6, 0.0)), dot(p, float3(0.48, 0.64, 0.6)));
+        float3 b = q * 11.7 + float3(-time * 1.7, time * 1.3, time * 1.1) + v * 0.6;
+        v += 0.55 * float3(sin(b.z) + cos(b.y), sin(b.x) + cos(b.z), sin(b.y) + cos(b.x));
+        return v * 0.5;
+    }
+
+    override void Compute()
+    {
+        float4 position = float4(streams.Position.xyz, 1.0);
+        float4 random = streams.DustRandom;
+        float3 begin = mul(DustPose(0, streams.DustBones, streams.DustWeights), position);
+        float born = DustErodeTime(begin, mul(position, DustPattern).xyz) + random.x * CrumbleShare * DustDuration;
+        float age = DustTime - born;
+        float life = 1.3 + 1.2 * random.y * random.y + 0.3 * random.z;
+
+        streams.DustSprite = 0;
+        if (DustTime < 0.0 || age <= 0.0 || age >= life)
+        {
+            streams.Position = float4(0, 0, 0, 1); // all corners in one point: nothing to draw
+            return;
+        }
+
+        // The pose when this grain came off, between two stored ones (the last one stored is the current pose).
+        uint pose = uint(born / DustPoseStep);
+        float poseTime = pose * DustPoseStep;
+        float between = saturate((born - poseTime) / max(min(DustPoseStep, DustTime - poseTime), 0.0001));
+        float3x4 world = DustPose(pose, streams.DustBones, streams.DustWeights) * (1.0 - between)
+                       + DustPose(pose + 1, streams.DustBones, streams.DustWeights) * between;
+        float3 p = mul(world, position);
+        float3 normal = normalize(mul((float3x3)world, streams.meshNormal));
+
+        // The flight: off the surface, taken along by the wind (slower near the floor), stirred, slowly sinking.
+        float lightness = 0.55 + 0.75 * random.y;
+        float speed = DustWind.w;
+        float floorHeight = DustFront.z + 0.012;
+        float previous = 0.0;
+        for (int i = 1; i <= FlightSteps; i++)
+        {
+            float part = float(i) / FlightSteps;
+            float t = age * part * part;
+            float dt = t - previous;
+            float middle = previous + dt * 0.5;
+            previous = t;
+
+            float carried = 1.0 - exp(-middle * 3.2);
+            float height = p.y - floorHeight;
+            float3 velocity = DustWind.xyz * (speed * lightness * carried * (0.45 + 0.55 * saturate(height * 1.6)));
+            velocity += Turbulence(p - DustWind.xyz * (speed * 0.6 * (born + middle)), born + middle) * (speed * (0.12 + 0.38 * carried));
+            velocity += normal * (0.45 * exp(-middle * 7.0));
+            velocity.y += speed * (0.55 * random.z * exp(-middle * 1.8)) - 0.16 * carried * (1.3 - lightness * 0.6);
+            p += velocity * dt;
+            // Grains that come down skip along the floor.
+            if (p.y < floorHeight)
+                p.y = floorHeight + (floorHeight - p.y) * 0.6;
+        }
+
+        float left = 1.0 - age / life;
+        float opacity = smoothstep(0.0, 0.55, left);
+        float radius = (0.0009 + 0.0011 * random.z + 0.0018 * pow(random.w, 12.0)) * (0.55 + 0.45 * left);
+
+        // A grain never gets thinner than a pixel, only fainter, or it would sparkle.
+        float depth = mul(float4(p, 1.0), ViewProjection).w;
+        float pixel = 2.0 * depth / max(abs(Projection[1][1]) * ViewSize.y, 1.0);
+        float drawn = max(radius, 0.62 * pixel);
+        opacity *= (radius * radius) / (drawn * drawn);
+        // What drifts into the player's face fades before it is a blob in the view.
+        opacity *= smoothstep(0.2, 0.9, depth);
+
+        // Grains are flakes, not balls: turned and squeezed, each its own way (not where they are down to a pixel).
+        float turn = random.x * 6.2832 + age * (random.y - 0.5) * 5.0;
+        float squeezed = lerp(1.0, 0.45 + 0.55 * random.z, saturate(radius / pixel - 0.7));
+        float2 corner = streams.DustCorner * float2(1.0, squeezed);
+        corner = float2(corner.x * cos(turn) - corner.y * sin(turn), corner.x * sin(turn) + corner.y * cos(turn));
+        float3 offset = (ViewInverse[0].xyz * corner.x + ViewInverse[1].xyz * corner.y) * drawn;
+        // As dark as the dried surface it came off (DustBodySurface), each grain a little different.
+        streams.DustSprite = float4(streams.DustCorner, opacity, 0.45 + 0.3 * random.x);
+        streams.Position = mul(float4(p + offset, 1.0), WorldInverse);
+    }
+};

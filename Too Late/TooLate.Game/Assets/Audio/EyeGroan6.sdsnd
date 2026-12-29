@@ -1,0 +1,7 @@
+!Sound
+Id: 57815d63-8305-4777-bb1a-edd08b849e59
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/EyeGroan6.ogg
+StreamFromDisk: false
+Spatialized: true

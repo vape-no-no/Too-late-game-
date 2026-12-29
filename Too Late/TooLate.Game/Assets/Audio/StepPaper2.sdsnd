@@ -1,0 +1,7 @@
+!Sound
+Id: 0587fda3-e0f2-5ef2-9822-3076f41a66c6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepPaper2.ogg
+StreamFromDisk: false
+Spatialized: false

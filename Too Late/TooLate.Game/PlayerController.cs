@@ -27,7 +27,7 @@ namespace TooLate;
 ///  - <see cref="Die"/>: procedural collapse to the floor, planned into free space; the eyes, the hands and the dropped
 ///    flashlight never go into walls, furniture or props.
 /// Controls: the keys bound in <see cref="Options"/> (default WASD move, Left Shift run, Space jump, Left Ctrl crouch,
-/// held or toggled), mouse look, Esc release mouse, click to recapture.
+/// held or toggled), mouse look while <see cref="MouseCaptured"/>.
 /// </summary>
 /// <remarks>
 /// Both mannequin FBX files face +Z, Stride's forward is -Z, so the models are always turned 180 degrees around Y
@@ -119,6 +119,15 @@ public class PlayerController : SyncScript
         set => SetMouseCapture(value);
     }
 
+    /// <summary>The arms are not drawn (<see cref="BatteryReveal"/> looks at the room from outside; the legs are gone since the death fall).</summary>
+    internal bool ArmsHidden
+    {
+        set
+        {
+            if (armsModelComponent != null) armsModelComponent.Enabled = !value;
+        }
+    }
+
     /// <summary>True after <see cref="Die"/> until <see cref="Respawn"/>.</summary>
     [DataMemberIgnore]
     public bool IsDead { get; private set; }
@@ -157,6 +166,7 @@ public class PlayerController : SyncScript
     private float measuredSpeed;
     private float speedWindowTime;
     private float lastDt = 1f / 60f;
+    private Vector3 stepDirection;             // world direction the feet step towards, zero without move input
 
     // Body (legs)
     private Entity bodyModelEntity;
@@ -514,7 +524,8 @@ public class PlayerController : SyncScript
         // The run key runs only standing; crouching blends towards CrouchSpeed with the eye height.
         var running = canMove && Input.IsKeyDown(Key(GameAction.Run));
         var speed = MathUtil.Lerp(running ? RunSpeed : WalkSpeed, CrouchSpeed, crouchAmount);
-        character.SetVelocity(Vector3.Transform(move, yawRotation) * speed);
+        stepDirection = Vector3.Transform(move, yawRotation);
+        character.SetVelocity(stepDirection * speed);
         character.Orientation = yawRotation;
 
         // No jumping from a crouch: the jump key stands up instead (UpdateCrouch), and only a fully upright body jumps.
@@ -523,7 +534,7 @@ public class PlayerController : SyncScript
         if (canMove && grounded && !crouched && crouchAmount <= 0f && Input.IsKeyPressed(Key(GameAction.Jump)))
         {
             character.Jump();
-            GameAudio.Jump();
+            GameAudio.Jump(SurfaceUnderFeet());
             jumped = true;
         }
 
@@ -739,7 +750,7 @@ public class PlayerController : SyncScript
         crouchDuration = (down ? CrouchDownTime : CrouchUpTime) * MathUtil.Lerp(0.4f, 1f, crouchFraction);
         crouchNudgeSide = -crouchNudgeSide;
         ResizeCapsule(down ? CrouchHeight : StandingHeight);
-        GameAudio.Crouch(down, crouchFraction);
+        GameAudio.Crouch(down, crouchFraction, SurfaceUnderFeet());
     }
 
     /// <summary>
@@ -1034,7 +1045,7 @@ public class PlayerController : SyncScript
     /// of the player without solid colliders of its own gets a static box collider around its model bounds, turned with
     /// it ("death proxies", in <see cref="ProxyGroup"/>: the fall's sweeps and the dropped flashlight hit them, the player's
     /// capsule never does). Models the player stands in (a coat he brushes against) get none, so the eyes never start
-    /// inside one. Removed by <see cref="Respawn"/>.
+    /// inside one, and neither does the <see cref="FloatingEye"/>. Removed by <see cref="Respawn"/>.
     /// </summary>
     private void AddDeathProxies()
     {
@@ -1052,7 +1063,7 @@ public class PlayerController : SyncScript
 
     private void AddDeathProxies(Entity entity)
     {
-        if (entity == bodyModelEntity || entity == armsEntity || entity == flashlightScript?.ModelRoot) return;
+        if (entity == bodyModelEntity || entity == armsEntity || entity == flashlightScript?.ModelRoot || entity.Get<FloatingEye>() != null) return;
         if (entity.Get<ModelComponent>() is { Enabled: true, Model: { } model } && !HasSolidCollider(entity))
             AddDeathProxy(entity, model.BoundingBox);
         foreach (var child in entity.Transform.Children) AddDeathProxies(child.Entity);
@@ -1423,7 +1434,9 @@ public class PlayerController : SyncScript
         crouchWalk = MathUtil.Lerp(crouchWalk, crouchMoving ? 1f : 0f, MathUtil.Clamp(dt * 8f, 0f, 1f));
         var crouchStep = Math.Floor(crouchWalkPhase * 2f); // a foot comes down at 0 and 0.5
         if (crouchMoving) crouchWalkPhase += direction * dt * horizontalSpeed / CrouchStride;
-        if (crouchMoving && crouchAmount >= 0.5f && Math.Floor(crouchWalkPhase * 2f) != crouchStep) GameAudio.Footstep(horizontalSpeed, crouchAmount);
+        var crouchStepNow = Math.Floor(crouchWalkPhase * 2f);
+        if (crouchMoving && crouchAmount >= 0.5f && crouchStepNow != crouchStep)
+            Step(horizontalSpeed, crouchStepNow % 2 != 0 ? 1f : -1f, CrouchFootSpread);
         crouchWalkPhase -= (float)Math.Floor(crouchWalkPhase);
     }
 
@@ -1431,7 +1444,7 @@ public class PlayerController : SyncScript
     {
         jumpPhase = phase;
         jumpPhaseTime = 0f;
-        if (phase == JumpPhase.Land) GameAudio.Land();
+        if (phase == JumpPhase.Land) GameAudio.Land(SurfaceUnderFeet());
         var layer = phase switch
         {
             JumpPhase.Start => BJumpStart,
@@ -1441,6 +1454,42 @@ public class PlayerController : SyncScript
         };
         if (layer >= 0 && bodyLayers[layer].Playing != null)
             bodyLayers[layer].Playing.CurrentTime = TimeSpan.Zero;
+    }
+
+    // Where a foot comes down, from the middle of the body (meters). Kept inside the capsule, so it is never in a wall.
+    private const float StepAhead = 0.2f;
+    private const float StepSpread = 0.1f;
+    /// <summary>The ground is looked for this far (meters) above and below the feet: enough for a foot further up or down the stairs, less than the height of a seat.</summary>
+    private const float StepReach = 0.2f;
+
+    /// <summary>The right (<paramref name="side"/> 1) or left (-1) foot comes down, <paramref name="spread"/> meters beside the middle.</summary>
+    private void Step(float speed, float side, float spread)
+    {
+        var foot = stepDirection * StepAhead + Vector3.Transform(new Vector3(side * spread, 0f, 0f), character.Orientation);
+        GameAudio.Footstep(speed, crouchAmount, SurfaceAt(foot), side);
+    }
+
+    /// <summary>What the player stands on with both feet.</summary>
+    private FloorSurface SurfaceUnderFeet() => SurfaceAt(Vector3.Zero);
+
+    /// <summary>
+    /// The surface under a foot <paramref name="offset"/> from the middle of the body. A foot over an edge is in the air:
+    /// then it is the surface the body rests on.
+    /// </summary>
+    private FloorSurface SurfaceAt(Vector3 offset)
+    {
+        var simulation = this.GetSimulation();
+        var feet = body.Transform.Position;
+        var foot = feet + offset;
+        var reach = new Vector3(0f, StepReach, 0f);
+        var hit = simulation.Raycast(foot + reach, foot - reach, CollisionFilterGroups.DefaultFilter, ContactFilter);
+        if (!hit.Succeeded)
+        {
+            var middle = feet + new Vector3(0f, CapsuleRadius, 0f); // of the capsule's round lower end
+            hit = simulation.ShapeSweep(headroomProbe, Matrix.Translation(middle + reach), Matrix.Translation(middle - reach),
+                CollisionFilterGroups.DefaultFilter, ContactFilter);
+        }
+        return hit.Succeeded ? StepSurface.At(hit.Collider.Entity, hit.Point) : StepSurface.Default;
     }
 
     /// <summary>
@@ -1639,7 +1688,9 @@ public class PlayerController : SyncScript
         var stepRate = MathUtil.Lerp(MathUtil.Clamp(horizontalSpeed / 2.4f, 0.6f, 1.6f), horizontalSpeed / CrouchStride, crouch);
         var step = Math.Floor(bobPhase / MathUtil.Pi); // the bob is lowest, a foot comes down, at every multiple of pi
         bobPhase += dt * MathUtil.TwoPi * (moving ? stepRate : 1f);
-        if (moving && crouch < 0.5f && Math.Floor(bobPhase / MathUtil.Pi) != step) GameAudio.Footstep(horizontalSpeed, crouch);
+        var stepNow = Math.Floor(bobPhase / MathUtil.Pi);
+        if (moving && crouch < 0.5f && stepNow != step) // the body then swings over that foot: right after even multiples
+            Step(horizontalSpeed, stepNow % 2 == 0 ? 1f : -1f, StepSpread);
         if (bobPhase > MathUtil.TwoPi * 100f) bobPhase -= MathUtil.TwoPi * 100f;
         breathTime += dt;
 

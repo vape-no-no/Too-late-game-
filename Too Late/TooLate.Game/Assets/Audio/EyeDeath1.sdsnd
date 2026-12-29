@@ -1,0 +1,7 @@
+!Sound
+Id: b5d5c291-bb63-4d1d-83c8-0a87e4b640f4
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/EyeDeath1.ogg
+StreamFromDisk: false
+Spatialized: true

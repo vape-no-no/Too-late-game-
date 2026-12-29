@@ -1,0 +1,7 @@
+!Sound
+Id: 75123de7-415a-5c81-9b21-e1a8cc56630e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepRug8.ogg
+StreamFromDisk: false
+Spatialized: false

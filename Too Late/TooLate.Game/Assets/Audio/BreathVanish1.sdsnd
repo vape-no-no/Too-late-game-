@@ -1,0 +1,7 @@
+!Sound
+Id: b8afa396-c58b-5d89-b4b0-1634487ba097
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/BreathVanish1.ogg
+StreamFromDisk: false
+Spatialized: true

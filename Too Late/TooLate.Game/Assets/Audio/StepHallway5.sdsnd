@@ -1,0 +1,7 @@
+!Sound
+Id: 9423cfa9-fc41-5615-9a0c-806238078b20
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepHallway5.ogg
+StreamFromDisk: false
+Spatialized: false

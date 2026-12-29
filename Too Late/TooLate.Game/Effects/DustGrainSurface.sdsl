@@ -1,0 +1,31 @@
+using Stride.Rendering.Materials;
+
+/// <summary>
+/// Pixel layer of the dust, after the layers of the figure's own material (which give each grain the color of the spot
+/// it came from): a small soft fleck, completely matte.
+/// </summary>
+shader DustGrainSurface : IMaterialSurfacePixel, DustErosion
+{
+    cbuffer PerMaterial
+    {
+        // 1 when the figure's material cuts out or blends by its alpha (hair, torn cloth): no dust from the holes.
+        stage float DustCutout;
+    }
+
+    override void Compute()
+    {
+        float opacity = streams.DustSprite.z * saturate((1.0 - dot(streams.DustSprite.xy, streams.DustSprite.xy)) * 1.8);
+        if (DustCutout > 0.5 && streams.matDiffuse.a < max(streams.matAlphaDiscard, 0.3))
+            opacity = 0.0;
+        if (opacity < 0.001)
+            discard;
+
+        streams.matDiffuse = float4(DustAsh(streams.matDiffuse.rgb, 0.35) * streams.DustSprite.w, opacity);
+        streams.matSpecular = 0.0;
+        streams.matGlossiness = 0.0;
+        streams.matAmbientOcclusion = 1.0;
+        streams.matCavity = 1.0;
+        streams.matDiffuseSpecularAlphaBlend = 1.0;
+        streams.matAlphaBlendColor = 1.0;
+    }
+};

@@ -1,0 +1,7 @@
+!Sound
+Id: 207cdc3e-49a8-5d7f-a38a-a8ffe8d4df16
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepPaper8.ogg
+StreamFromDisk: false
+Spatialized: false

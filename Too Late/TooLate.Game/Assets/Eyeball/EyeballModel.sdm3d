@@ -1,0 +1,15 @@
+!Model
+Id: c8800e14-1eb9-4e6f-b33f-9848ce0b0e89
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Eyeball/Eyeball.obj
+Skeleton: null
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d922ba659f65473b90d35a9745685dcc:
+        Name: EyeballFlesh
+        MaterialInstance:
+            Material: b6605678-e668-44f4-a20f-9cb1c6aef0a0:Eyeball/EyeballFlesh
+Modifiers: {}
+~SourceHashes:
+    018df50e816a5295b2d2f0342f5f619d~../../Resources/Eyeball/Eyeball.obj: 7bda2316393332f356ce3d5b6275fad0

@@ -1,0 +1,185 @@
+/// <summary>
+/// One exhaled breath as a small volume of fog (see ColdBreath.cs): a soft tube through a chain of points, thin at the
+/// mouth and wide at the front, eaten away by a 3D noise that travels and grows with it, marched along the view ray inside the box around the breath and lit by the lights
+/// near it. All positions are relative to the camera. It is drawn at half the size of the picture (ColdBreathComposite lays
+/// it over). The output is premultiplied: light scattered to the eye, and how much of what is behind the breath it hides.
+/// </summary>
+shader ColdBreathVolume : ShaderBase
+{
+    static const int MaxSteps = 20;
+
+    stage stream float4 Position : POSITION;
+    stage stream float3 BoxPoint : TEXCOORD0;
+
+    cbuffer PerDraw
+    {
+        stage float4x4 ViewProjection;
+        stage float3 BoxCenter;
+        stage float3 BoxExtent;
+        stage float3 ViewForward;
+        // Distance along the view axis = y / (depth + x).
+        stage float2 DepthToDistance;
+        // The last pixel of the full-size depth.
+        stage float2 LastFull;
+        // The noise travels with the breath (origin) and grows with it (scale, repeats per meter); the slow noise that
+        // bends the wisps slides through it (drift), so they curl.
+        stage float3 NoiseOrigin;
+        stage float NoiseScale;
+        stage float3 NoiseDrift;
+
+        // The chain, from the front of the breath to the mouth: xyz position, w radius.
+        stage float4 Points[15];
+        // x how thick the fog is there, y how deep the noise eats into it.
+        stage float4 PointFog[15];
+        // The piece from each point to the next: xyz the way there, w 1 / length squared.
+        stage float4 Pieces[15];
+        stage int PointCount;
+        // Meters from one sample along the view ray to the next; closer than FineDistance they move together.
+        stage float StepLength;
+        stage float FineDistance;
+
+        // How fast light is scattered and lost inside the breath (per meter), and how much of the loss hides the background.
+        stage float Density;
+        stage float Occlusion;
+        // Light that reaches the breath from all around.
+        stage float3 AmbientLight;
+
+        // xyz position, w 1 / range squared.
+        stage float4 LightPosition[4];
+        // xyz direction it shines in, w unused.
+        stage float4 LightDirection[4];
+        stage float4 LightColor[4];
+        // Cone falloff: scale and offset of the cosine (0, 1 for a light that shines all around).
+        stage float4 LightCone[4];
+        stage int LightCount;
+    }
+
+    // Turns the wisps out of the axes of the noise, whose grid would show otherwise.
+    static const float3x3 Turn = float3x3(0.36, 0.48, -0.80, -0.80, 0.60, 0.00, 0.48, 0.64, 0.60);
+
+    stage Texture3D<float4> Noise;
+    stage Texture2D<float4> SceneDepth;
+
+    stage SamplerState NoiseSampler
+    {
+        Filter = MIN_MAG_LINEAR_MIP_POINT;
+        AddressU = Wrap;
+        AddressV = Wrap;
+        AddressW = Wrap;
+    };
+
+    stage override void VSMain()
+    {
+        float3 position = BoxCenter + streams.Position.xyz * BoxExtent;
+        streams.BoxPoint = position;
+        streams.ShadingPosition = mul(float4(position, 1.0), ViewProjection);
+    }
+
+    /// Light at a point of the breath that lies toward "outward" from its middle (length 0 in the middle to 1 at the rim).
+    float3 LightAt(float3 position, float3 outward)
+    {
+        float3 sum = AmbientLight;
+        for (int i = 0; i < LightCount; i++)
+        {
+            float3 toLight = LightPosition[i].xyz - position;
+            float squared = dot(toLight, toLight);
+            toLight *= rsqrt(max(squared, 1e-6));
+            float reach = squared * LightPosition[i].w;
+            reach = saturate(1.0 - reach * reach);
+            float cone = saturate(-dot(toLight, LightDirection[i].xyz) * LightCone[i].x + LightCone[i].y);
+            // Softer than the inverse square of a surface: right in front of the lens the fog would burn out otherwise.
+            float strength = reach * reach * cone * cone / (squared + 1.0);
+            float side = saturate(0.6 + 0.8 * dot(outward, toLight));
+            sum += LightColor[i].rgb * (strength * side);
+        }
+        return sum;
+    }
+
+    /// Where a distance lies on the scale the samples are spread evenly on: meters, stretched close to the eyes.
+    float Mark(float away)
+    {
+        return away < FineDistance ? FineDistance * (1.0 + log(away / FineDistance)) : away;
+    }
+
+    stage override void PSMain()
+    {
+        float3 ray = normalize(streams.BoxPoint);
+        float depth = SceneDepth.Load(int3((int2)min(streams.ShadingPosition.xy * 2.0, LastFull), 0)).x;
+        float scene = DepthToDistance.y / (depth + DepthToDistance.x) / max(dot(ray, ViewForward), 0.05);
+
+        // Only the stretch of the ray inside the tube is marched, more or less: a ball around every piece of it that the
+        // ray comes close enough to.
+        float start = 1e4;
+        float end = 0.0;
+        for (int b = 0; b < PointCount - 1; b++)
+        {
+            float3 piece = Pieces[b].xyz;
+            float slope = dot(ray, piece);
+            float3 across = piece - ray * slope;
+            float share = saturate(-dot(Points[b].xyz, across) / max(dot(across, across), 1e-8));
+            float3 nearest = Points[b].xyz + piece * share;
+            nearest -= ray * dot(nearest, ray);
+            float width = max(Points[b].w, Points[b + 1].w);
+            if (dot(nearest, nearest) < width * width)
+            {
+                float3 middle = Points[b].xyz + piece * 0.5;
+                float radius = length(piece) * 0.5 + width;
+                float along = dot(middle, ray);
+                float3 miss = middle - ray * along;
+                float chord = sqrt(max(radius * radius - dot(miss, miss), 0.0));
+                start = min(start, along - chord);
+                end = max(end, along + chord);
+            }
+        }
+        start = max(start, 0.07);
+        end = min(end, scene);
+        if (end <= start)
+            discard;
+
+        // The samples sit at fixed distances from the eye, whatever the ray enters first: otherwise the outlines of the
+        // tube would show. In every 2 x 2 pixels they are shifted by four different parts of a step, and the composite
+        // averages those, which hides the steps.
+        int2 odd = (int2)streams.ShadingPosition.xy % 2;
+        float jitter = (odd.x == odd.y ? 0.125 : 0.625) + 0.25 * odd.y;
+        float mark = (ceil(Mark(start) / StepLength - jitter) + jitter) * StepLength;
+        float3 light = 0.0;
+        float clear = 1.0;
+        for (int s = 0; s < MaxSteps; s++)
+        {
+            float away = mark < FineDistance ? FineDistance * exp(mark / FineDistance - 1.0) : mark;
+            if (away >= end)
+                break;
+            float stepHere = StepLength * min(away / FineDistance, 1.0);
+            float3 position = ray * away;
+            float gaps = 1.0;
+            float body = 0.0;
+            float2 traits = 0.0;
+            for (int j = 0; j < PointCount - 1; j++)
+            {
+                float3 offset = position - Points[j].xyz;
+                float share = saturate(dot(offset, Pieces[j].xyz) * Pieces[j].w);
+                offset -= Pieces[j].xyz * share;
+                float radius = lerp(Points[j].w, Points[j + 1].w, share);
+                float weight = saturate(1.0 - dot(offset, offset) / (radius * radius));
+                weight *= weight;
+                gaps *= 1.0 - weight;
+                body += weight;
+                traits += weight * lerp(PointFog[j].xy, PointFog[j + 1].xy, share);
+            }
+            if (body > 0.004)
+            {
+                float3 place = (position - NoiseOrigin) * NoiseScale;
+                float3 bend = Noise.SampleLevel(NoiseSampler, mul(place, Turn) * 0.5 + NoiseDrift, 0).xyz - 0.5;
+                float wisps = Noise.SampleLevel(NoiseSampler, mul(Turn, place).zxy + bend * 0.5 + NoiseDrift.yzx, 0).w;
+                traits /= body;
+                float fog = saturate(1.0 - gaps - traits.y * (1.0 - wisps)) * traits.x;
+                fog *= saturate((scene - away) * 25.0);
+                float kept = exp(-fog * Density * stepHere);
+                light += LightAt(position, (position - BoxCenter) / BoxExtent) * (clear * (1.0 - kept));
+                clear *= kept;
+            }
+            mark += StepLength;
+        }
+        streams.ColorTarget = float4(light, (1.0 - clear) * Occlusion);
+    }
+};

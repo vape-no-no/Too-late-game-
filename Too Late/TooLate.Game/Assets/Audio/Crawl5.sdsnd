@@ -1,0 +1,7 @@
+!Sound
+Id: 0a4691bd-60de-5a5e-b55c-ab3612778f95
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Crawl5.ogg
+StreamFromDisk: false
+Spatialized: true

@@ -1,0 +1,7 @@
+!Sound
+Id: bd168a73-698a-56b7-a6ba-d06bcf124f1c
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepStairs7.ogg
+StreamFromDisk: false
+Spatialized: false

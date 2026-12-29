@@ -1,0 +1,29 @@
+using Stride.Rendering.Materials;
+
+/// <summary>
+/// Shading of the dust: every light that reaches a grain (with its shadows and the flashlight's cookie) lights it the
+/// same from all sides. Nothing glows: without light it is black. Its color comes out premultiplied by its opacity.
+/// </summary>
+shader DustGrainShading : IMaterialSurfaceShading, Math, MaterialPixelShadingStream
+{
+    override void PrepareForLightingAndShading()
+    {
+        streams.normalWS = streams.viewWS;
+    }
+
+    override float3 ComputeDirectLightContribution()
+    {
+        // The light comes in weighted with the normal; a grain is round, so take that out again.
+        return streams.matDiffuseVisible / PI * streams.lightColorNdotL / streams.NdotL * 0.8;
+    }
+
+    override float3 ComputeEnvironmentLightContribution()
+    {
+        return streams.matDiffuseVisible * streams.envLightDiffuseColor;
+    }
+
+    override void AfterLightingAndShading()
+    {
+        streams.shadingColor *= streams.matDiffuse.a;
+    }
+};

@@ -1,0 +1,15 @@
+using Stride.Rendering.Materials;
+
+/// <summary>
+/// Vertex layer of a figure that can turn to dust: hands the pixels where they were when it started to dissolve, so the
+/// pattern stays put on the body while it moves.
+/// </summary>
+shader DustBodyVertex : IMaterialSurfaceVertex, DustErosion
+{
+    override void Compute()
+    {
+        float4 position = float4(streams.Position.xyz, 1.0);
+        streams.DustBegin = mul(DustPose(0, streams.DustBones, streams.DustWeights), position);
+        streams.DustPatternPosition = mul(position, DustPattern).xyz;
+    }
+};

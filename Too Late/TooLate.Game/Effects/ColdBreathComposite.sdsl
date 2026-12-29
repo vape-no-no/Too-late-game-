@@ -1,0 +1,62 @@
+/// <summary>
+/// Lays the breath, drawn at half the size by ColdBreathVolume, over the picture. It averages the nine
+/// nearest small pixels so that the sample pattern of ColdBreathVolume cancels out; the ones that look at the same surface
+/// as the full-size pixel count most, so the breath doesn't bleed over the edges of the hands and the furniture.
+/// </summary>
+shader ColdBreathComposite : ShaderBase
+{
+    stage stream float4 Position : POSITION;
+
+    cbuffer PerDraw
+    {
+        stage float4x4 ViewProjection;
+        stage float3 BoxCenter;
+        stage float3 BoxExtent;
+        // Distance along the view axis = y / (depth + x).
+        stage float2 DepthToDistance;
+        // The breath ends at this distance.
+        stage float Farthest;
+        // The last pixel of the small picture and of the full one.
+        stage float2 LastSmall;
+        stage float2 LastFull;
+    }
+
+    stage Texture2D<float4> Breath;
+    stage Texture2D<float4> SceneDepth;
+
+    stage override void VSMain()
+    {
+        streams.ShadingPosition = mul(float4(BoxCenter + streams.Position.xyz * BoxExtent, 1.0), ViewProjection);
+    }
+
+    /// How far the breath can be seen there: whatever stands behind all of it makes no difference.
+    float DistanceAt(float2 pixel)
+    {
+        return min(DepthToDistance.y / (SceneDepth.Load(int3((int2)min(pixel, LastFull), 0)).x + DepthToDistance.x), Farthest);
+    }
+
+    stage override void PSMain()
+    {
+        float here = DistanceAt(streams.ShadingPosition.xy);
+        // Two small pixels wide in both directions, so every one of the 2 x 2 sample shifts has the same share.
+        float2 place = streams.ShadingPosition.xy * 0.5 - 1.0;
+        float2 corner = floor(place);
+        float2 share = place - corner;
+        float4 sum = 0.0;
+        float total = 0.0;
+        for (int y = 0; y < 3; y++)
+        {
+            float across = y == 0 ? 1.0 - share.y : (y == 1 ? 1.0 : share.y);
+            for (int x = 0; x < 3; x++)
+            {
+                float along = x == 0 ? 1.0 - share.x : (x == 1 ? 1.0 : share.x);
+                float2 pixel = clamp(corner + float2(x, y), 0.0, LastSmall);
+                float apart = abs(DistanceAt(pixel * 2.0 + 1.0) - here) / here;
+                float weight = (along * across + 0.001) / (0.02 + apart);
+                sum += Breath.Load(int3((int2)pixel, 0)) * weight;
+                total += weight;
+            }
+        }
+        streams.ColorTarget = sum / total;
+    }
+};

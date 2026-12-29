@@ -1,0 +1,7 @@
+!Texture
+Id: 892d9833-dd15-5442-93ce-2d0525caf6f2
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Creature/textures/Creature_diff_2k.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

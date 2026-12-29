@@ -1,6 +1,6 @@
 # Credits
 
-Third-party assets used in **Too Late**. All downloaded assets are licensed **CC0 1.0 (public domain)**; attribution is given as a courtesy.
+Third-party assets used in **Too Late**. Unless a row says otherwise, downloaded assets are licensed **CC0 1.0 (public domain)** and attribution is given as a courtesy. Three are not CC0: the round music "The Dread" and the volume icon (both CC BY 4.0, these credits are **required**), and the motion capture clip behind the creature's crawl.
 
 ## 3D models — [Poly Haven](https://polyhaven.com) (CC0)
 
@@ -605,6 +605,16 @@ The second room (`Dining Room` in `MainScene`, not part of the game yet). Room g
 | WineBottlesLo (low-poly copy of WineBottles) | [wine_bottles_01](https://polyhaven.com/a/wine_bottles_01) | Rico Cilliers, Jurita Burger | CC0 |
 | WoodenBowlLargeLo (low-poly copy of WoodenBowlLarge) | [wooden_bowl_01](https://polyhaven.com/a/wooden_bowl_01) | Oliver Harries | CC0 |
 
+## Creatures (added 2026-12-28 and 2026-12-29)
+
+| In game | File(s) | Source | Author | License |
+|---|---|---|---|---|
+| Creature (own rig, added back detail, repainted textures) | `Creature/Creature.fbx`, `Creature/textures/Creature_*_2k.png` | [Scary Monster Creature](https://mint.gg/free-3d-models/scary-monster-creature) | Mint (mint.gg), AI-generated model | CC0 |
+| Creature's crawl (body, spine and head motion; limbs, timing and twitches own work) | `Creature/CreatureCrawl.fbx` | [CMU Graphics Lab Motion Capture Database](http://mocap.cs.cmu.edu/), trial 108_25 | CMU Graphics Lab (NSF EIA-0196217), BVH conversion by Bruce Hahne | Free for research and commercial use |
+| Eyeball monster (scaled, reduced to 24,000 triangles, new UVs, textures re-baked) | `Eyeball/Eyeball.obj`, `Eyeball/textures/Eyeball_*_2k.png` | [Human Eye](https://grab3d.com/models/anatomy/human-eye/) | Grab3D, AI-assisted model | CC0 |
+
+The motion data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
+
 ## Fonts
 
 | In game | Font | Author | License |
@@ -613,14 +623,29 @@ The second room (`Dining Room` in `MainScene`, not part of the game yet). Room g
 | Game over title (pre-rendered by `TooLate.Game/Resources/Textures/Titles/gen_end_title.py`) | [Raleway](https://fonts.google.com/specimen/Raleway) (`TooLate.Game/Resources/Fonts/`) | The Raleway Project Authors | [SIL Open Font License 1.1](TooLate.Game/Resources/Fonts/Raleway-OFL.txt) |
 | Level numbers on the level path's photo cards (pre-rendered by `TooLate.Game/Resources/Textures/LevelSelect/gen_level_cards.py`) | [Permanent Marker](https://fonts.google.com/specimen/Permanent+Marker) (`TooLate.Game/Resources/Fonts/`) | Font Diner, Inc. | [Apache License 2.0](TooLate.Game/Resources/Fonts/PermanentMarker-Apache.txt) |
 
+## Icons
+
+| In game | Icon | Author | License |
+|---|---|---|---|
+| "Turn your volume up" screen icon (`TooLate.Game/Resources/Textures/VolumeUp.png`, changed: rendered to PNG in white) | [volume-high](https://fontawesome.com/icons/volume-high) (Font Awesome Free 6.7.2) | Fonticons, Inc. (fontawesome.com) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+
 ## Sounds
 
-Trimmed, converted to mono OGG and level-normalized (the flashlight impacts and the flicker crackle are also gently compressed). Files: `TooLate.Game/Resources/Audio/`, sound assets: `TooLate.Game/Assets/Audio/`.
+Trimmed, converted to OGG (mono, the music stereo) and level-normalized (the flashlight impacts and the flicker crackle are also gently compressed). Files: `TooLate.Game/Resources/Audio/`, sound assets: `TooLate.Game/Assets/Audio/`.
 
 | In game | File(s) | Source | Author | License |
 |---|---|---|---|---|
 | Menu hover, menu click | `UiHover` (rollover2), `UiClick` (click2) | [UI Audio](https://kenney.nl/assets/ui-audio) | Kenney | CC0 |
-| Footsteps on the wooden floor (walk, run, crouch-walk, jump, landing) | `Footstep1-5` (footstep_wood_000-004) | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 |
+| Footsteps on the old floorboards (first room) and in the tutorial hallway; also the shoe under the newspaper steps | `StepOldWood1-12`, `StepHallway1-10`, `StepPaper1-8` | [Boot Footsteps on wooden surface](https://freesound.org/people/jb_stems/sounds/614291/) | jb_stems | CC0 |
+| Floorboard creaks under some of those steps | `StepOldWood2`, `5`, `8`, `10`, `12` | [Foley_Creak_Wood_Floor_Sequence_Stereo](https://freesound.org/people/Nox_Sound/sounds/822745/) | Nox_Sound | CC0 |
+| Footsteps on the parquet | `StepParquet1-10` | [Footsteps_Wood_Indoor_ Harder](https://freesound.org/people/Svyato/sounds/404800/) | Svyato | CC0 |
+| Footsteps on the wooden stairs | `StepStairs1-10` | [STAIRS (SLOWLY)](https://freesound.org/people/SamuelGremaud/sounds/524807/) | SamuelGremaud | CC0 |
+| Footsteps on the carpet | `StepCarpet1-10` | [Footsteps Carpet](https://freesound.org/people/LewisEmmott5/sounds/732573/) | LewisEmmott5 | CC0 |
+| Footsteps on rugs | `StepRug1-10` | [Footsteps, Solid Wood Rug, Male Boots, Medium Pace and Scuffs.wav](https://freesound.org/people/SpliceSound/sounds/150444/) | SpliceSound | CC0 |
+| Footsteps on newspaper (the rustle) | `StepPaper1-8` | [footsteps on paper](https://freesound.org/people/Spaghetto87/sounds/731480/) | Spaghetto87 | CC0 |
+| Footsteps on grit and plaster crumbs | `StepDebris1-10` | [Footsteps_Boots_Gritty_Ground_(Gravel).wav](https://freesound.org/people/Nox_Sound/sounds/530589/) | Nox_Sound | CC0 |
+| Footsteps on mattresses and sofas | `StepSoft1-6` | [Sitting on a couch](https://freesound.org/people/mk-la/sounds/746443/) | mk-la | CC0 |
+| Footsteps on metal | `StepMetal1-8` | [Metal Footsteps](https://freesound.org/people/SoftDistortionFX/sounds/398937/) | SoftDistortionFX | CC0 |
 | Landing thud | `Land1-3` (impactSoft_medium_000, 002, 003) | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 |
 | Death fall: knees and body on the floor | `BodyHit1-3` (impactSoft_heavy_000, 002, 004), `FloorThud1-2` (impactWood_heavy_001, 003) | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 |
 | Dropped flashlight: impacts, bounces, rolling | `FlashlightHit1-5` (impactMetal_light_000-004), `FlashlightTap1-3` (impactGeneric_light_000, 002, 004) | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 |
@@ -630,10 +655,31 @@ Trimmed, converted to mono OGG and level-normalized (the flashlight impacts and 
 | Heartbeat in the dark, death hit | `HeartBeat` (one beat of heartbeat_slow_0.wav) | [Heartbeat sounds](https://opengameart.org/content/heartbeat-sounds) | bart | CC0 |
 | Flickering flashlight: crackle and buzz | `FlickerCrackle` (snaploop.wav), `FlickerBuzz` (crackleelectricityloop.wav) | [Electricity Game Sound Pack](https://opengameart.org/content/electricity-game-sound-pack) | faxcorp | CC0 |
 | TV static hiss (the old TVs switching on by themselves) | `TvStatic` (one 9 s loop of the recording) | [TV static](https://freesound.org/people/MieckevanHoek/sounds/765159/) | MieckevanHoek | CC0 |
+| Crawling creature: breathing | `Breathing` (22.6 s loop, slowed to 94 %) | [Zombie breathing](https://freesound.org/people/giddster/sounds/394941/) | giddster | CC0 |
+| Creature turns to dust: last gasp and exhale | `BreathVanish1` | [Dying breath](https://freesound.org/people/randbsoundbites/sounds/843573/) | randbsoundbites | CC0 |
+| Creature turns to dust: long exhale | `BreathVanish2` | [Sigh1.wav](https://freesound.org/people/elle-trudgett/sounds/146769/) | elle-trudgett | CC0 |
+| Creature turns to dust: last strangled breath | `BreathVanish3` | [Zombie breathing](https://freesound.org/people/giddster/sounds/394941/) | giddster | CC0 |
+| Creature turns to dust: dying rasp | `BreathVanish4` | [Dying Rasp](https://freesound.org/people/metrostock99/sounds/147078/) | metrostock99 | CC0 |
+| Creature turns to dust: falling sand | `BreathVanish1-3` | [SAND POUR.wav](https://freesound.org/people/nicoproson/sounds/627070/) | nicoproson | CC0 |
+| Creature turns to dust: blowing sand | `BreathVanish4` | [Desert sand - Dune atmosphere](https://freesound.org/people/Vrymaa/sounds/825860/) | Vrymaa | CC0 |
+| Creature turns to dust: wind gust | `BreathVanish1-4` | [wind_gust.aif](https://freesound.org/people/joseph.larralde/sounds/352421/) | joseph.larralde | CC0 |
+| Crawling creature: hands and knees on floorboards | `Crawl1-10` | [Crawling on a Wooden Floor.wav](https://freesound.org/people/krnash/sounds/389794/) | krnash | CC0 |
+| Crawling creature: hand slaps; slam at the start of the attack | `Crawl1-3`, `Crawl5-6`, `Crawl8`, `Crawl10`, `CreatureAttack1-3` | [hands hitting table.mp3](https://freesound.org/people/shadownote0828/sounds/440172/) | shadownote0828 | CC0 |
+| Crawling creature: body dragged over wood | `Crawl1-2`, `Crawl4-5`, `Crawl7-9`, `CreatureAttack1-3` | [R18-34-Drag Body Across Floor.wav](https://freesound.org/people/craigsmith/sounds/481862/) | craigsmith | CC0 |
+| Crawling creature: fingernails | `Crawl3`, `Crawl6`, `Crawl9-10` | [WoodenScratches.wav](https://freesound.org/people/morgan_meryl/sounds/676421/) | morgan_meryl | CC0 |
+| Creature gets the player | `CreatureAttack1` | [Zombie Attack](https://freesound.org/people/soykevin/sounds/213509/) | soykevin | CC0 |
+| Creature gets the player | `CreatureAttack2` | [attack cannibal beast](https://freesound.org/people/jvmyka@gmail.com/sounds/556273/) | jvmyka@gmail.com | CC0 |
+| Creature gets the player | `CreatureAttack3` | [Zombie Demon Scream](https://freesound.org/people/Wakerone/sounds/435651/) | Wakerone | CC0 |
+| Eyeball monster: short grunts | `EyeGroan1-4` | [Groans from a Man](https://freesound.org/people/FuzzyTuesday/sounds/730386/) | FuzzyTuesday | CC0 |
+| Eyeball monster: long low groans | `EyeGroan5-6` | [vocal_groaning_male.wav](https://freesound.org/people/agaudiodesigns/sounds/500555/) | agaudiodesigns | CC0 |
+| Eyeball monster dies: voice | `EyeDeath1-3` | [vocal_groaning_male.wav](https://freesound.org/people/agaudiodesigns/sounds/500555/) | agaudiodesigns | CC0 |
+| Eyeball monster dies: wet squash | `EyeDeath1-3` | [Squishy guts 01.wav](https://freesound.org/people/thepodcastdoctor/sounds/487546/) | thepodcastdoctor | CC0 |
+| Music during a round | `RoundAmbience` ("The Dread", changed: cut and cross-faded into a loop, less bass, quieter) | [The Dread](https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100048) | Kevin MacLeod (incompetech.com) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 
 ## Original assets
 
 - AA battery model and label texture (`TooLate.Game/Resources/Models/Props/Battery/`): made for this project (procedurally generated), CC0.
 - Level path and photo cards (`TooLate.Game/Resources/Textures/LevelSelect/`): in-game screenshots of the two rooms, aged into instant-camera prints by `gen_level_cards.py` (paper, path and film effects generated); made for this project, CC0.
+- Dust effect of the creatures (`TooLate.Game/DustDissolve.cs`, `TooLate.Game/Effects/`) and the visible breath (`TooLate.Game/ColdBreath.cs`, `TooLate.Game/Effects/`): made for this project, no third-party files, CC0.
 - TV static screens (`TooLate.Game/Resources/TvStatic/`, the snow is drawn at runtime by `TvStatic.cs`): made for this project, CC0.
 - Stride engine sample assets (models, materials, mannequin, animations) come with the [Stride](https://www.stride3d.net) templates (MIT).

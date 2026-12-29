@@ -1,0 +1,7 @@
+!Texture
+Id: c4d19a25-cc3a-598e-a0c5-ceedece4fc1b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Creature/textures/Creature_nor_gl_2k.png
+Type: !NormalMapTextureType
+    InvertY: true

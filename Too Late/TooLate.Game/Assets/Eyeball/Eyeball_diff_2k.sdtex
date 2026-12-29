@@ -1,0 +1,7 @@
+!Texture
+Id: 87c0b67f-6956-42e0-bc4b-4fe19785b4f5
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Eyeball/textures/Eyeball_diff_2k.png
+Type: !ColorTextureType
+    ColorKeyColor: {R: 255, G: 0, B: 255, A: 255}

@@ -16,16 +16,44 @@ RootAssets:
     - 782a86b5-3cc8-411e-9ecd-b6bfde96de1b:UI/LevelCard01
     - afbea5e4-27f0-43cd-9e63-4f3a902bf3d9:UI/LevelCard02
     - 8a52d0a3-6459-4a1d-a091-916502ac2cfa:UI/LevelPath
+    - 6145f04e-c018-4ee0-b36f-ef088a699318:UI/VolumeUp
     - e2d5fe04-c51b-4ed2-97fe-d8de9fdd8f6b:Audio/BodyHit1
     - 2fc82bfa-33c6-49b5-95df-b365db3b5431:Audio/BodyHit2
     - 4c367300-f717-4938-a361-4c92973fd825:Audio/BodyHit3
+    - 91f4e6df-623e-55eb-b5a8-8d8b5f18866d:Audio/Breathing
+    - b8afa396-c58b-5d89-b4b0-1634487ba097:Audio/BreathVanish1
+    - 74a4e79f-9611-578f-b547-5681e9d81b15:Audio/BreathVanish2
+    - af282404-ec4c-5769-bf6b-aea95f88f1e9:Audio/BreathVanish3
+    - f711fa01-31e4-59bd-9f3b-a9a5aa0f4981:Audio/BreathVanish4
     - 2e424f99-4fac-4f10-9539-0cf66f6e8910:Audio/Cloth1
     - e51f871e-09cd-4f0e-9f0f-b2f65058c41a:Audio/Cloth2
     - 8cbe5728-5400-4265-aa59-3cafe669ec08:Audio/Cloth3
     - 71968d49-372d-40cb-bcee-9e4d8b1e5d15:Audio/Cloth4
+    - 1523aaba-d7ba-50c9-9995-78057cb0ca79:Audio/Crawl1
+    - 7a405a30-6635-55cb-adfd-00663b0fa37d:Audio/Crawl2
+    - b132f7c4-f72f-5b52-8e5e-93b3f78b8599:Audio/Crawl3
+    - a79a3074-8dfc-55ac-b330-d0f56f420a0c:Audio/Crawl4
+    - 0a4691bd-60de-5a5e-b55c-ab3612778f95:Audio/Crawl5
+    - 02e0dfa5-b48b-59de-877b-202e6e0682db:Audio/Crawl6
+    - 6d0445b3-238a-50dd-b708-a39804481f8f:Audio/Crawl7
+    - 529bc1b2-5489-54e1-b23e-aaa703115aa1:Audio/Crawl8
+    - c396263d-d3b7-55c8-9125-e2d0c9ac0684:Audio/Crawl9
+    - 3bd1d2b9-5b40-5a50-8efa-10d4d1f139d1:Audio/Crawl10
     - d03984e6-e129-46db-9bb9-ea17a3b2368d:Audio/Creak1
     - 2c3f13e8-7bd0-4d11-8a52-6ac632aa83bb:Audio/Creak2
     - eec40e76-cdfd-45be-9093-98eaebf3b9e4:Audio/Creak3
+    - 8dc0b27f-8652-5889-a0ff-1543936d9fcb:Audio/CreatureAttack1
+    - 959dbf67-4207-5939-9cbd-65b8682c4735:Audio/CreatureAttack2
+    - bc464080-864b-5050-bd1a-70e285e05eec:Audio/CreatureAttack3
+    - b5d5c291-bb63-4d1d-83c8-0a87e4b640f4:Audio/EyeDeath1
+    - 09efff67-deb9-44ca-bdfe-cc635627c2e9:Audio/EyeDeath2
+    - f4cf8c3a-52d7-46cf-a609-1e18d388b9c7:Audio/EyeDeath3
+    - 417405ee-ac4d-459b-95ec-d4c7ed60e232:Audio/EyeGroan1
+    - b538313c-0dda-4d5b-83ec-42aaa331e1c9:Audio/EyeGroan2
+    - 2b428557-9078-42f3-b3e8-f0fca573b3b9:Audio/EyeGroan3
+    - e96bba00-7c74-4422-b920-647f473ee18b:Audio/EyeGroan4
+    - 46a04da0-19fd-471a-bd87-b2da19981086:Audio/EyeGroan5
+    - 57815d63-8305-4777-bb1a-edd08b849e59:Audio/EyeGroan6
     - a9964b97-f378-4793-a68b-d14d7166bffa:Audio/FlashlightHit1
     - 2b950cfa-9a07-4e27-a4ed-771e988892e4:Audio/FlashlightHit2
     - 70f2819a-d805-4bc2-976b-db51ce6e5cb8:Audio/FlashlightHit3
@@ -39,15 +67,105 @@ RootAssets:
     - f4ea227b-0395-409e-8700-d8a09afad75b:Audio/FlickerCrackle
     - 56f21b27-b09b-4f54-afda-2341592908d3:Audio/FloorThud1
     - f8ebae74-4abe-47d9-a4c3-e3532973e8da:Audio/FloorThud2
-    - d7dcaa01-304f-4017-b833-e6affb738183:Audio/Footstep1
-    - ef90e8c7-c78b-497c-adb1-4e3b5ac23b1e:Audio/Footstep2
-    - ed21972b-8316-4f0a-9811-9611870f8e5c:Audio/Footstep3
-    - e9b4e312-9ec4-4195-8540-f14954abe488:Audio/Footstep4
-    - 3b48385b-b8e4-4988-a00d-e0ee4a03f990:Audio/Footstep5
     - f222356a-5151-4b0e-b699-5a73f6934832:Audio/HeartBeat
     - 1916282a-be07-4390-9dec-259df769cb81:Audio/HeartBoom
     - 80e69629-b128-4f7e-b5f6-5b40d6772fee:Audio/Land1
     - bad28dce-9dcf-4571-abd3-69d6f49539fc:Audio/Land2
     - 96c4e8be-ff24-4ef3-b63c-46456c0a3532:Audio/Land3
+    - 08354d8d-1186-5b5e-ad73-ea89f1ed8e7e:Audio/RoundAmbience
+    - 7614cc45-93a1-516e-918e-1493ed3118e7:Audio/StepCarpet1
+    - 8f50ae4a-99d8-57d2-86c8-27bbdf4978cb:Audio/StepCarpet2
+    - 657e9223-ac44-5822-aa4c-75dcc4a1e4b4:Audio/StepCarpet3
+    - c134a43c-3732-5ae5-a408-99238341e638:Audio/StepCarpet4
+    - 120a53a4-30f5-5383-a46d-c056e2c53e3e:Audio/StepCarpet5
+    - 02fb3a42-74f2-57ea-808b-00c042957b4d:Audio/StepCarpet6
+    - 20ab13ed-bd7c-50a6-81dc-5888c33272d2:Audio/StepCarpet7
+    - ab5a9f14-6b7f-5215-b786-28d5ff265d74:Audio/StepCarpet8
+    - a0f3e2cf-3fe4-5382-ae60-2187b41cd92d:Audio/StepCarpet9
+    - d693bad4-f5e9-530b-9464-d36a20d882a6:Audio/StepCarpet10
+    - e6ee1596-ea34-5f0b-b681-23198c627262:Audio/StepDebris1
+    - d9a491cd-1660-530f-bcaf-ac97fa6b6e67:Audio/StepDebris2
+    - 79e47da9-bbc7-58f5-8625-1099f2cbf28f:Audio/StepDebris3
+    - d23728a3-3b3c-5ebf-ad90-5fd341c90cb7:Audio/StepDebris4
+    - 22ef2634-2b6c-5d22-a92f-49dc82b5b099:Audio/StepDebris5
+    - ac0be594-b92c-51f6-8f9c-8c8b2144cba8:Audio/StepDebris6
+    - c14d2621-74b8-5507-8f75-f65e4d2ff930:Audio/StepDebris7
+    - 172fee4e-fad6-5dbc-a093-8b5024c3217f:Audio/StepDebris8
+    - e15860c8-06d6-5c97-a519-49b26312634c:Audio/StepDebris9
+    - decc7a9e-fd83-57df-940c-9a2a0727fa13:Audio/StepDebris10
+    - 4900a569-ca5a-5758-aa28-b932b21d218f:Audio/StepHallway1
+    - 13e3bffc-6d0d-5656-aa58-e4f5f7935dff:Audio/StepHallway2
+    - 34427d8f-4acc-557f-8f03-63f4c4be63ed:Audio/StepHallway3
+    - c3a59ea3-52bb-504e-b0c5-969f00ba3bdf:Audio/StepHallway4
+    - 9423cfa9-fc41-5615-9a0c-806238078b20:Audio/StepHallway5
+    - c51d22ea-6865-5ff8-a268-240cb7fda054:Audio/StepHallway6
+    - adf24204-4b55-512b-8504-1067d2876039:Audio/StepHallway7
+    - 19bd5159-aa11-5878-a3ea-3f61a086132f:Audio/StepHallway8
+    - 3d0cd3ba-bf63-5cbd-b550-e0e474494aea:Audio/StepHallway9
+    - 689e593f-91f9-5216-9749-29d35790ec32:Audio/StepHallway10
+    - e8dd3285-e801-5fe0-9915-50931b3d4a41:Audio/StepMetal1
+    - a6d04135-d860-5ca7-a32f-0a58dbb302f1:Audio/StepMetal2
+    - 2b6b154e-b518-561e-80b7-e4e7f250ea42:Audio/StepMetal3
+    - 32140a1b-a4ea-5826-aeca-3f3d09bd901f:Audio/StepMetal4
+    - 629c7976-06d8-5dea-ac22-222b6bf893a9:Audio/StepMetal5
+    - c80535e4-9c3f-578c-bc00-608269d15ac1:Audio/StepMetal6
+    - 76d4c560-2238-54a4-adf9-b93845ec3a1b:Audio/StepMetal7
+    - 97429aef-3733-5836-8556-87b9e87aa7a2:Audio/StepMetal8
+    - 9f538bf7-137b-59a9-a7dc-1da497686220:Audio/StepOldWood1
+    - eb840a98-b54e-53e1-b036-95f7a6ff3484:Audio/StepOldWood2
+    - 3931b82c-8021-583c-905b-d65b3a63e055:Audio/StepOldWood3
+    - 241ae035-370f-55ec-aa28-3044fc93b4fe:Audio/StepOldWood4
+    - 8de43926-ac33-5a2f-a2f8-7768800fa76d:Audio/StepOldWood5
+    - 3f3f4d99-4ec6-5b3b-accf-adc0c9edae5e:Audio/StepOldWood6
+    - 0bd27c91-a3a4-5caf-84ba-f3d219fa847e:Audio/StepOldWood7
+    - 53a4d9ef-d160-58a3-a506-3f48856006cf:Audio/StepOldWood8
+    - d12a4f73-dfe3-552b-a6a9-62d942b6b69d:Audio/StepOldWood9
+    - 99bed515-d34b-558b-b9bd-a1ca3a5196cd:Audio/StepOldWood10
+    - 6d116cdd-0907-5fe3-ac3c-97673f574331:Audio/StepOldWood11
+    - e2d67f81-2c8e-5583-bf94-7edee330eca8:Audio/StepOldWood12
+    - a9f91928-541c-5b7a-ae34-6ecae8236337:Audio/StepPaper1
+    - 0587fda3-e0f2-5ef2-9822-3076f41a66c6:Audio/StepPaper2
+    - 45b8c63a-deea-5c2a-b69c-b76f0c13e6c7:Audio/StepPaper3
+    - e6c2e27a-2c60-51da-a763-3f0e9810d250:Audio/StepPaper4
+    - d05d2236-9b27-5db4-b98f-fbee7d3054e7:Audio/StepPaper5
+    - 64f3a7fb-252e-5b58-8301-76643c20a7d5:Audio/StepPaper6
+    - ff4c6fe9-7dc9-5ed1-9388-cb5f0b021006:Audio/StepPaper7
+    - 207cdc3e-49a8-5d7f-a38a-a8ffe8d4df16:Audio/StepPaper8
+    - a91fb2b8-2678-550f-96e8-77ee7a6712e3:Audio/StepParquet1
+    - 65b4f17e-ed52-5f25-b90e-2e2ec77e2ee1:Audio/StepParquet2
+    - 60f17070-92e7-549b-b405-5b410f3b6f64:Audio/StepParquet3
+    - 0399ab8f-ed34-519c-9907-9e9402ae8b11:Audio/StepParquet4
+    - f25d2181-9287-5d9a-8513-87b472951df9:Audio/StepParquet5
+    - b5a753c4-311c-587d-b7a7-aed5a052a3fa:Audio/StepParquet6
+    - 2ec361a4-3735-58e3-9371-18d2a8c81207:Audio/StepParquet7
+    - a6fbb0d7-7ace-50b7-83cf-eec2e0a62228:Audio/StepParquet8
+    - 4a09f6a5-4895-5597-a38c-49da9a08bb15:Audio/StepParquet9
+    - 746936fe-0f74-5adb-bdda-b7f9fefac51c:Audio/StepParquet10
+    - ab086e11-8781-57b9-99d1-21f59c4419d0:Audio/StepRug1
+    - a22468df-be48-5e14-9f93-b9ae45945ad6:Audio/StepRug2
+    - c44fac2b-2595-526f-96db-e89cc9a74511:Audio/StepRug3
+    - 027d167f-2a17-564b-a8ee-7aa232880628:Audio/StepRug4
+    - fca51dda-a91d-5a2e-8567-e9504e936ad0:Audio/StepRug5
+    - f0de8267-e733-5a77-b6ae-4950c21387a6:Audio/StepRug6
+    - 78d9cb44-d939-5983-a8b3-349c389f5135:Audio/StepRug7
+    - 75123de7-415a-5c81-9b21-e1a8cc56630e:Audio/StepRug8
+    - 6a0eb274-aac7-5a64-899b-55a53b9d51d6:Audio/StepRug9
+    - 226646e6-bea1-5f33-9d4c-3560a9ff9b61:Audio/StepRug10
+    - 01951e39-c30b-502d-9518-30d82d7afc05:Audio/StepSoft1
+    - 8a9952c9-ba45-515d-874f-ae4735725285:Audio/StepSoft2
+    - de65e9f5-481b-56c7-8e23-e2cc0de25927:Audio/StepSoft3
+    - 8ff14067-3b33-544c-8f88-bd0c0908491b:Audio/StepSoft4
+    - d070bf0c-1c5e-5445-8f31-961705f50b9c:Audio/StepSoft5
+    - 84ea4f34-1402-5de9-bc9e-fbe124af926e:Audio/StepSoft6
+    - af3e6098-9dbd-566b-a1de-e422fdf46aef:Audio/StepStairs1
+    - 45023101-e19f-5be9-bf91-0396589ccd78:Audio/StepStairs2
+    - cb6bfbc5-c3da-5f0f-9029-785b7d95bd84:Audio/StepStairs3
+    - f9cd27c5-c9b3-5560-acf6-719ade13e088:Audio/StepStairs4
+    - 0b6c9961-afdb-5ce9-8c0a-71f08764c2a0:Audio/StepStairs5
+    - 28deb090-4932-5361-81d8-f94a6ed18dd0:Audio/StepStairs6
+    - bd168a73-698a-56b7-a6ba-d06bcf124f1c:Audio/StepStairs7
+    - b0f5d2e7-f446-510b-bd6f-fa6572569d0a:Audio/StepStairs8
+    - 72f29a0e-fe3e-51b2-b7bd-e40dd69a306e:Audio/StepStairs9
+    - 8728bb3b-a652-5639-ae08-75686de70af7:Audio/StepStairs10
     - a93474af-0a45-4719-bfbe-c8483db93334:Audio/UiClick
     - bd856544-42f0-4c9e-8766-2c527a07bcc6:Audio/UiHover

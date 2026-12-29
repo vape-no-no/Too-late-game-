@@ -35,7 +35,7 @@ public sealed class GameOptions
     };
 
     /// <summary>Vertical field of view in degrees, <see cref="MinFieldOfView"/> to <see cref="MaxFieldOfView"/>.</summary>
-    public float FieldOfView { get; set; } = 70f;
+    public float FieldOfView { get; set; } = 80f;
     public QualityLevel Quality { get; set; } = QualityLevel.Max;
     public WindowMode WindowMode { get; set; } = WindowMode.Windowed;
     /// <summary>Frame rate cap (one of <see cref="FpsLimits"/>); 0 = unlimited.</summary>

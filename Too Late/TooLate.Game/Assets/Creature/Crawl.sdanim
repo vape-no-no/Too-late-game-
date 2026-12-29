@@ -1,0 +1,20 @@
+!Animation
+Id: 6d9ebddb-9c0f-5492-a7e0-d6c435394700
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Creature/CreatureCrawl.fbx
+AnimationStack: 0
+ClipDuration:
+    Enabled: false
+    StartAnimationTime: 0:00:00:00.0000000
+    EndAnimationTime: 0:00:30:00.0000000
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+RepeatMode: LoopInfinite
+Type: !StandardAnimationAssetType {}
+Skeleton: bd0b158c-ac4e-5bd3-a029-c1f4f1a7dd4d:Creature/CreatureSkeleton
+RootMotion: false
+PreviewModel: 484e2153-5a42-52ed-9333-151484fbca8a:Creature/CreatureModel
+AnimationTimeMinimum: 0:00:00:00.0000000
+AnimationTimeMaximum: 0:00:00:04.8000000
+~SourceHashes:
+    7d5e81fcb1285de5b9bf5c2de7d1c64b~../../Resources/Creature/CreatureCrawl.fbx: a8cb1d88282244b49b4de5e102dfb701

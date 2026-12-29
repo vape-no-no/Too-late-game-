@@ -13,8 +13,8 @@ namespace TooLate;
 
 /// <summary>
 /// Dev-only mod menu, opened with the <see cref="GameAction.ModMenu"/> key (F1 by default) during a round (the round pauses while it is open):
-/// where the battery spawns, how much battery time is left, a battery ESP marker, and buttons to start dying or to switch
-/// the TVs' static on.
+/// where the battery spawns, how much battery time is left, a battery ESP marker, and buttons to start dying, to switch
+/// the TVs' static on or to send one of the two creatures.
 /// Owned by <see cref="GameManager"/> (see <see cref="GameManager.ModMenuEnabled"/>).
 /// The panel sits on the right side without dimming the screen, so the room and the ESP marker stay visible.
 /// </summary>
@@ -80,7 +80,7 @@ internal sealed class ModMenu
         hint.Margin = new Thickness(0, 2, 0, 20);
 
         // ---- Battery spot: < choice > ----
-        var spotLabel = Text(font, "Battery spot", 22, Dim);
+        var spotLabel = new Grid { Width = RowWidth, Children = { Text(font, "Battery spot", 22, Dim) } };
         spotValue = Text(font, "Random", 22, Bone);
         spotValue.HorizontalAlignment = HorizontalAlignment.Center;
         spotValue.VerticalAlignment = VerticalAlignment.Center;
@@ -175,6 +175,20 @@ internal sealed class ModMenu
         tvStatic.HorizontalAlignment = HorizontalAlignment.Center;
         tvStatic.Margin = new Thickness(0, 4, 0, 0);
 
+        // ---- Creature: it starts crawling toward the player right now and the menu closes ----
+        var creature = MakeButton(font, "Creature", game.ApparitionNow);
+        creature.HorizontalAlignment = HorizontalAlignment.Center;
+        creature.Margin = new Thickness(0, 4, 0, 0);
+
+        // ---- Eyeball: the same for the one that hangs above or behind him ----
+        var eyeball = MakeButton(font, "Eyeball", game.FloatingEyeNow);
+        eyeball.HorizontalAlignment = HorizontalAlignment.Center;
+        eyeball.Margin = new Thickness(0, 4, 0, 0);
+
+        var close = MakeButton(font, "Close", game.CloseModMenu);
+        close.HorizontalAlignment = HorizontalAlignment.Center;
+        close.Margin = new Thickness(0, 14, 0, 0);
+
         panel = new Border
         {
             HorizontalAlignment = HorizontalAlignment.Right,
@@ -191,7 +205,7 @@ internal sealed class ModMenu
                 {
                     Orientation = Orientation.Vertical,
                     HorizontalAlignment = HorizontalAlignment.Center,
-                    Children = { title, hint, spotLabel, spotRow, spotNow, batteryHeader, batterySlider, espRow, startDying, tvStatic },
+                    Children = { title, hint, spotLabel, spotRow, spotNow, batteryHeader, batterySlider, espRow, startDying, tvStatic, creature, eyeball, close },
                 },
             },
         };
@@ -201,7 +215,7 @@ internal sealed class ModMenu
     /// <summary>Shows the panel with the current values; <paramref name="toggleKey"/> is the key that opens and closes it.</summary>
     public void Open(Keys toggleKey)
     {
-        hint.Text = Controls.KeyName(toggleKey) + " or Esc to close";
+        hint.Text = Controls.KeyName(toggleKey) + " to close";
         IsOpen = true;
         draggingBattery = false;
         panel.Visibility = Visibility.Visible;

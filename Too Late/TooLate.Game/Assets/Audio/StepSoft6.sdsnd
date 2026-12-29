@@ -1,0 +1,7 @@
+!Sound
+Id: 84ea4f34-1402-5de9-bc9e-fbe124af926e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepSoft6.ogg
+StreamFromDisk: false
+Spatialized: false

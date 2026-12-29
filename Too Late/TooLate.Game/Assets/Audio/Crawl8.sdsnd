@@ -1,0 +1,7 @@
+!Sound
+Id: 529bc1b2-5489-54e1-b23e-aaa703115aa1
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Crawl8.ogg
+StreamFromDisk: false
+Spatialized: true

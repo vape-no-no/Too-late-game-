@@ -1,0 +1,7 @@
+!Sound
+Id: 91f4e6df-623e-55eb-b5a8-8d8b5f18866d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/Breathing.ogg
+StreamFromDisk: false
+Spatialized: true

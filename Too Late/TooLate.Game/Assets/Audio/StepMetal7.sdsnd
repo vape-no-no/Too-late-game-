@@ -1,0 +1,7 @@
+!Sound
+Id: 76d4c560-2238-54a4-adf9-b93845ec3a1b
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepMetal7.ogg
+StreamFromDisk: false
+Spatialized: false

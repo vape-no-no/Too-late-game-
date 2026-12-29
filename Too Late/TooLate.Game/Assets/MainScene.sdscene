@@ -11,6 +11,8 @@ Hierarchy:
         - ref!! 6bc875d0-d79a-5d34-8d7d-8ab0ab25d006
         - ref!! 0a42cb1a-c114-5a43-bd4c-628c2407c6a9
         - ref!! fbd84723-26ae-50c7-8fa2-43f88bfd68d4
+        - ref!! a915e270-c912-5fed-8440-2632295e8860
+        - ref!! e222acba-259a-4e77-8211-d9d744c701f4
     Parts:
         -   Entity:
                 Id: 001dc74b-10c2-5d88-a329-f9b7854af06e
@@ -314,6 +316,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    496c5db4256b522891b76dce11291d29: !TooLate.StepSurface,TooLate.Game
+                        Id: 4cee709b-8697-51ac-aa0a-95e17abbfda6
+                        Surface: Soft
         -   Entity:
                 Id: 02a9b7f9-d382-5cb7-9669-0b2d0ce08f8d
                 Name: Wardrobe Mousetrap
@@ -377,6 +382,9 @@ Hierarchy:
                                 Size: {X: 0.44, Y: 0.55, Z: 0.1}
                                 LocalOffset: {X: 0.0, Y: 0.745, Z: -0.235}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    d4073438c94f565a8f5acb7b99be575a: !TooLate.StepSurface,TooLate.Game
+                        Id: 32543487-d760-54e7-9570-e6b85a6a6464
+                        Surface: Soft
         -   Entity:
                 Id: 02d8fb41-ff2a-55d9-8b9d-ba832efead6e
                 Name: Window Drawer Chest
@@ -496,6 +504,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    cc872c3fa1ee5fdba679612492da1fab: !TooLate.StepSurface,TooLate.Game
+                        Id: fa52974e-6dcc-5d4a-b4b6-b6d0652aaceb
+                        Surface: Paper
         -   Entity:
                 Id: 054dfca4-4821-5b8a-9635-bc06f0699d75
                 Name: LED 05
@@ -722,8 +733,8 @@ Hierarchy:
                         DarkTimeLimit: 15.0
                         VisionFadeStart: 5.0
                         EasyBatteryTime: 180.0
-                        MediumBatteryTime: 75.0
-                        HardBatteryTime: 60.0
+                        MediumBatteryTime: 85.0
+                        HardBatteryTime: 70.0
                         EasyGlowTime: 25.0
                         EasyGlowIntensity: 2.0
                         EasyGlowRadius: 1.0
@@ -735,6 +746,9 @@ Hierarchy:
                         BatterySpotPrefix: Battery Spot
                         TutorialSpawnName: Tutorial Spawn
                         TutorialBatterySpotName: Tutorial Battery Spot
+                        FirstRoomName: First Room
+                        DiningRoomName: Dining Room
+                        TutorialHallwayName: Tutorial Hallway
                         DiningRoomBatterySpotPrefix: Dining Room Battery Spot
                         DiningRoomSpawnName: Dining Room Spawn
                         IntroDuration: 6.0
@@ -742,7 +756,7 @@ Hierarchy:
                         LoadingTimeout: 15.0
                         GlintIntensity: 0.6
                         GlintRadius: 0.06
-                        TvStaticOdds: 5000
+                        TvStaticOdds: 25
                         TvStaticMinDuration: 8.0
                         TvStaticMaxDuration: 15.0
                         MenuCameraPosition: {X: 100.0, Y: 0.13, Z: -1.0}
@@ -750,6 +764,7 @@ Hierarchy:
                         MenuFlashlightPosition: {X: 100.28, Y: 0.02, Z: -1.55}
                         MenuFlashlightYaw: -45.0
                         TitleTag: 
+                        VersionText: Release Version 1.1
                         ModMenuEnabled: true
         -   Entity:
                 Id: 06cb7c07-f7b4-5873-9546-3da4b6b26bba
@@ -987,8 +1002,8 @@ Hierarchy:
                 Components:
                     4d0e4889c3fb5a50bef6770a36eac6a2: !TransformComponent
                         Id: 8c52aac2-6102-5dcd-9784-fe8c76014bab
-                        Position: {X: -10.994, Y: 2.11, Z: 5.33}
-                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Position: {X: -8.93, Y: 2.11, Z: 6.994}
+                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     42eeaa1dfd1b53afb936be1a5205483c: !ModelComponent
@@ -1067,6 +1082,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    a11d24cd081252c0bb6bfc7f34ddbb4f: !TooLate.StepSurface,TooLate.Game
+                        Id: 53e9ac49-e050-59aa-906d-95f565ff934d
+                        Surface: Paper
         -   Entity:
                 Id: 09e12fd9-ff13-5b21-bd12-7069912347fd
                 Name: LED 10
@@ -1199,6 +1217,9 @@ Hierarchy:
                                 Size: {X: 1.55, Y: 0.03, Z: 1.0871}
                                 LocalOffset: {X: 0.0, Y: 0.2418, Z: -0.473}
                                 LocalRotation: {X: -0.241744, Y: 0.0, Z: 0.0, W: 0.97034}
+                    d45f569e9a175c4a8b205acdcc19cc48: !TooLate.StepSurface,TooLate.Game
+                        Id: 82bd4355-a972-547e-8844-ad968485e34b
+                        Surface: Stairs
         -   Entity:
                 Id: 0ad2b2e3-7772-5ce4-94c1-369335cf61b2
                 Name: Pipe Run
@@ -1314,6 +1335,9 @@ Hierarchy:
                                 Size: {X: 0.238, Y: 0.225, Z: 0.518}
                                 LocalOffset: {X: 0.739, Y: 0.4875, Z: 0.129}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    35f4f3b6bdb05090b0d4d7257f98e4fd: !TooLate.StepSurface,TooLate.Game
+                        Id: add63ab6-7273-5a28-a415-21b2d13f79d8
+                        Surface: Soft
         -   Entity:
                 Id: 0c6e584d-9c26-535b-9fbf-0411da573a55
                 Name: Hall Hutch Tea Plate Round
@@ -2075,8 +2099,8 @@ Hierarchy:
                 Components:
                     b5533d6a14ed51aaa79b91178f086ee3: !TransformComponent
                         Id: c4fb9eff-1305-5a23-9c32-88e67a933249
-                        Position: {X: -8.4907, Y: 1.0, Z: 5.7048}
-                        Rotation: {X: 0.0, Y: 0.66262, Z: 0.0, W: 0.748956}
+                        Position: {X: -0.013713, Y: 1.0, Z: 2.589698}
+                        Rotation: {X: 0.0, Y: 0.833886, Z: 0.0, W: 0.551937}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     bb9fb9b857e25184ba65e387ce9d511d: !ModelComponent
@@ -2169,6 +2193,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    8469a6e14c6b5ff68978599207431135: !TooLate.StepSurface,TooLate.Game
+                        Id: 531577e6-f162-5599-a56a-07f64f60e517
+                        Surface: Paper
         -   Entity:
                 Id: 16c5709c-8bb2-534f-9256-9145ff8c07ff
                 Name: Room Ceiling
@@ -2352,15 +2379,30 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            f1c32970fd075d54aacde8d33f603bda: !BoxColliderShapeDesc
+                            abe77aa331395db093fac5f8c638590f: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 1.72, Y: 0.87, Z: 0.47}
                                 LocalOffset: {X: 0.0, Y: 0.435, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            1525636730c25e31ab2686da3bf418df: !BoxColliderShapeDesc
+                            eafec0183c065863bbe0562eab421ff2: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.62, Y: 1.26, Z: 0.27}
-                                LocalOffset: {X: 0.0, Y: 1.5, Z: -0.1}
+                                Size: {X: 1.62, Y: 0.41, Z: 0.025}
+                                LocalOffset: {X: 0.0, Y: 1.075, Z: -0.2225}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            3ba1298a0a3156818be5087f7e351f49: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 0.41, Z: 0.245}
+                                LocalOffset: {X: -0.7975, Y: 1.075, Z: -0.0875}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            86ad647c707c59a793498acbda2ca5ce: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 0.41, Z: 0.245}
+                                LocalOffset: {X: 0.7975, Y: 1.075, Z: -0.0875}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            16c5aff8cb255b32af4080ad6bdd59cb: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.62, Y: 0.85, Z: 0.27}
+                                LocalOffset: {X: 0.0, Y: 1.705, Z: -0.1}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: 183a3cfc-eac8-5566-84af-f80badcf8e65
@@ -2439,6 +2481,9 @@ Hierarchy:
                                 Size: {X: 0.44, Y: 0.55, Z: 0.1}
                                 LocalOffset: {X: 0.0, Y: 0.745, Z: -0.235}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    8004716f30e554b9849aa8b5df9655bb: !TooLate.StepSurface,TooLate.Game
+                        Id: 4fdf8a65-043e-58e1-9f89-15c84eaac94c
+                        Surface: Soft
         -   Entity:
                 Id: 18ddf0c6-2fc2-52c3-a5ab-3b3e31f0e1b3
                 Name: Stair Wall Picture West
@@ -2603,6 +2648,9 @@ Hierarchy:
                                 Size: {X: 0.387, Y: 0.342, Z: 0.516}
                                 LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    cae8c533284f5c4a88eaa8bccbed1ca4: !TooLate.StepSurface,TooLate.Game
+                        Id: 3f01d01d-2981-5f53-84e4-402324a0793b
+                        Surface: Paper
         -   Entity:
                 Id: 1abb89ec-394c-59da-be22-2acee1f40dcd
                 Name: Shell Hall Wall East
@@ -2654,7 +2702,7 @@ Hierarchy:
                 Components:
                     05b1274277f45146911c8892569ac94c: !TransformComponent
                         Id: 30b12062-419d-5b66-b946-761977559780
-                        Position: {X: -10.7741, Y: 2.055, Z: 2.237}
+                        Position: {X: -10.7745, Y: 2.055, Z: 3.487}
                         Rotation: {X: 0.0, Y: 0.75623, Z: 0.0, W: 0.654305}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -2710,8 +2758,8 @@ Hierarchy:
                 Components:
                     b751767eb94f5092948a734c74fc1b55: !TransformComponent
                         Id: 2e69c1dc-c701-5762-91d2-69745e473628
-                        Position: {X: -7.8374, Y: 1.41, Z: 4.485}
-                        Rotation: {X: -0.150353, Y: 0.825943, Z: 0.260419, W: 0.476858}
+                        Position: {X: -2.491585, Y: 1.41, Z: 6.510923}
+                        Rotation: {X: -0.026171824, Y: 0.962844, Z: 0.2490084, W: 0.10119894}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     1717e542acfd5eacb36c4ed801e008ec: !ModelComponent
@@ -2776,6 +2824,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    614c8fdf7fff5b7899deb9f60bcdf8bf: !TooLate.StepSurface,TooLate.Game
+                        Id: 8c23bd72-8854-5193-a32e-21dfa1e9f9fc
+                        Surface: Paper
         -   Entity:
                 Id: 1da4bf68-7baa-5e98-bdc9-a3feee85d0e2
                 Name: Hall East Palm
@@ -2836,6 +2887,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    6dcb7971ecd251a6b0f0f4a429b8f4ce: !TooLate.StepSurface,TooLate.Game
+                        Id: 336ba5d7-6e02-5ee9-9213-e72879e45585
+                        Surface: Paper
         -   Entity:
                 Id: 1e0cf4bf-67c7-5f92-a98e-c84bc6976001
                 Name: Hall Drinks Soda
@@ -2884,8 +2938,8 @@ Hierarchy:
                 Components:
                     6b969b9d78be5e17b89f3f5b441d24fc: !TransformComponent
                         Id: 514ecce4-ec9c-515d-81e5-27c98241cd87
-                        Position: {X: 0.1918, Y: 1.1136, Z: 4.5456}
-                        Rotation: {X: 0.0, Y: 0.296041, Z: 0.0, W: 0.955175}
+                        Position: {X: -8.172931, Y: 1.1136, Z: 3.509324}
+                        Rotation: {X: 0.0, Y: 0.882947, Z: 0.0, W: 0.469472}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     d1fba6fa6a13525aacdd69a4de1883cf: !ModelComponent
@@ -3275,8 +3329,8 @@ Hierarchy:
                 Components:
                     789638383f6d5b2dadf394e93d1f8528: !TransformComponent
                         Id: 2cef7bd8-a90d-5fd6-942d-b86bfb4b3962
-                        Position: {X: 0.0, Y: 0.5168, Z: 4.4}
-                        Rotation: {X: 0.0, Y: 0.038737, Z: 0.0, W: 0.999249}
+                        Position: {X: -8.32, Y: 0.5168, Z: 3.7}
+                        Rotation: {X: 0.0, Y: 0.731353, Z: 0.0, W: 0.681998}
                         Scale: {X: 0.8, Y: 0.8, Z: 0.8}
                         Children: {}
                     592204ca8e9a5186b24bf98b73eaa4c2: !ModelComponent
@@ -3449,14 +3503,17 @@ Hierarchy:
                 Components:
                     1a030395e25c529794c3e36d47aa8712: !TransformComponent
                         Id: 3d85f4e1-bcf3-5045-854a-06c84fce285e
-                        Position: {X: -7.9727, Y: 0.522, Z: 6.4625}
-                        Rotation: {X: 0.0, Y: 0.891007, Z: 0.0, W: 0.45399}
+                        Position: {X: 0.813738, Y: 0.522, Z: 2.986885}
+                        Rotation: {X: 0.0, Y: 0.978148, Z: 0.0, W: 0.207911}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     c19ee8aa12ff514091f10a55095892a4: !ModelComponent
                         Id: e7a0d2c6-bcbd-59f7-871c-0bb4bc03f3c1
                         Model: 53ebb1e5-6814-469b-811b-e37b11fd4f28:DiningRoom/Models/Music/Dining Sheet Music Loose A
                         Materials: {}
+                    9bebce71c1d2569ea4b9bcbc570c64a5: !TooLate.StepSurface,TooLate.Game
+                        Id: a04e6b2a-0492-57ab-bb00-de20b87ef693
+                        Surface: Paper
         -   Entity:
                 Id: 260f5bf5-cdfe-5278-89c0-ec010f0e7350
                 Name: Entrance Door Slab
@@ -3545,6 +3602,9 @@ Hierarchy:
                                 Size: {X: 0.8203, Y: 1.0229, Z: 0.9866}
                                 LocalOffset: {X: 0.0, Y: 0.5114, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    6d394dacbbc353468a402d422416175e: !TooLate.StepSurface,TooLate.Game
+                        Id: 55b1c37e-645c-5cbc-bd30-6f1f605eec60
+                        Surface: Soft
         -   Entity:
                 Id: 268181b7-69d0-523c-a42e-15d16e3e197d
                 Name: Wall Entrance
@@ -3665,6 +3725,9 @@ Hierarchy:
                                 Size: {X: 14.6, Y: 0.3, Z: 3.6}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                    ee02e4f1d7ea5ab0a061922ce38ecddf: !TooLate.StepSurface,TooLate.Game
+                        Id: 0ef01eec-f3ce-5295-9336-5fea4474ed41
+                        Surface: Hallway
         -   Entity:
                 Id: 271b8df5-02a2-5f17-aa31-3ead286999b1
                 Name: Cardboard Box L2
@@ -3696,6 +3759,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    24b7cd2f3b5c55c0be83034d9e97b36d: !TooLate.StepSurface,TooLate.Game
+                        Id: 10f22eb6-df37-5f5b-b1c7-dac67671b6ae
+                        Surface: Paper
         -   Entity:
                 Id: 273ac4e7-86c3-5d71-a0d1-3b0d8deaf5ea
                 Name: Board Crowbar
@@ -3716,8 +3782,8 @@ Hierarchy:
                 Components:
                     1468dc61cced53f6969f6f07af0cc50c: !TransformComponent
                         Id: 84d7e4bb-2e3e-5377-b04d-8f4aed3c8d4e
-                        Position: {X: -8.315552, Y: 1.1052958, Z: 6.7841196}
-                        Rotation: {X: 0.0, Y: -0.300706, Z: 0.0, W: 0.953717}
+                        Position: {X: 0.735055, Y: 1.105296, Z: 3.417543}
+                        Rotation: {X: 0.0, Y: -0.043619, Z: 0.0, W: 0.999048}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     432d38f4c3b850beae008698432c69d8: !ModelComponent
@@ -3858,8 +3924,8 @@ Hierarchy:
                 Components:
                     3d303cb1d94b56899ee1cdbae41163f9: !TransformComponent
                         Id: c2ecd270-06b1-5f30-bf17-888bd8526b00
-                        Position: {X: -6.75, Y: 0.9752, Z: 3.95}
-                        Rotation: {X: 0.0, Y: -0.34202, Z: 0.0, W: 0.939693}
+                        Position: {X: -9.86, Y: 0.9872, Z: 5.47}
+                        Rotation: {X: 0.0, Y: 0.976296, Z: -0.0, W: 0.21644}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     b5205cce6a1b5d57ae1a61c8ca850fe0: !ModelComponent
@@ -3915,6 +3981,9 @@ Hierarchy:
                                 Size: {X: 0.82, Y: 0.565, Z: 0.2}
                                 LocalOffset: {X: 0.0, Y: 0.7825, Z: -0.27}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    515cd86f20195390a8b2370e88bd8615: !TooLate.StepSurface,TooLate.Game
+                        Id: 3094c02e-e6f6-5ae3-b071-6c969265cf88
+                        Surface: Soft
         -   Entity:
                 Id: 2999c484-1ff8-5262-b76b-1fed13794b67
                 Name: Bookshelf R Box 1
@@ -3936,7 +4005,7 @@ Hierarchy:
                 Components:
                     e5103fc70a235d9cb4def9ed008116c2: !TransformComponent
                         Id: 6926b58c-1a6b-5dc3-b9ae-2f1a131a44e8
-                        Position: {X: -10.7314, Y: 0.875, Z: 2.5977}
+                        Position: {X: -10.7318, Y: 0.875, Z: 3.8477}
                         Rotation: {X: 0.0, Y: 0.700822, Z: 0.0, W: 0.713336}
                         Scale: {X: 0.895583, Y: 0.895583, Z: 0.895583}
                         Children: {}
@@ -3964,7 +4033,7 @@ Hierarchy:
                 Components:
                     693badd87ba9562992062fe1a158663e: !TransformComponent
                         Id: 431cf340-cbff-5869-963e-19ffc2176f5d
-                        Position: {X: -10.7741, Y: 0.875, Z: 2.2084}
+                        Position: {X: -10.7745, Y: 0.875, Z: 3.4584}
                         Rotation: {X: 0.0, Y: 0.674592, Z: 0.0, W: 0.73819}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -4146,8 +4215,8 @@ Hierarchy:
                 Components:
                     c1e75db7cb555164bf960c229247680e: !TransformComponent
                         Id: 313efd7b-fa18-56e5-b7d1-998678f1eb94
-                        Position: {X: -5.25, Y: 0.51, Z: 3.92}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Position: {X: -9.79, Y: 0.522, Z: 6.65}
+                        Rotation: {X: 0.0, Y: -0.069756, Z: 0.0, W: 0.997564}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     347870dfe6535965a9d318d7a3ba1ec2: !ModelComponent
@@ -4521,8 +4590,8 @@ Hierarchy:
                 Components:
                     16e154ea52ff5df3a2f5b04bdc1fe668: !TransformComponent
                         Id: bfafaec1-6f7a-5f67-a34e-e63eff5de711
-                        Position: {X: 0.95, Y: 0.5168, Z: 3.82}
-                        Rotation: {X: 0.0, Y: 0.199368, Z: 0.0, W: 0.979925}
+                        Position: {X: -7.02, Y: 0.888, Z: 4.03}
+                        Rotation: {X: 0.010173, Y: -0.629266, Z: -0.008238, W: 0.777079}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     cc133326645b50e0af7c881d9fbd34f4: !ModelComponent
@@ -4573,6 +4642,9 @@ Hierarchy:
                                 Size: {X: 0.462, Y: 0.361, Z: 0.34}
                                 LocalOffset: {X: 0.0, Y: 0.1805, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    4ca78f7b5f145178a4c0e5cee98561fc: !TooLate.StepSurface,TooLate.Game
+                        Id: c9ae4a3b-d1df-5ccb-9d17-1bdb43ee125c
+                        Surface: Paper
         -   Entity:
                 Id: 30cd07b4-a857-563d-9550-a81ffa3a5979
                 Name: Stair Shelf Book Stack
@@ -4601,6 +4673,9 @@ Hierarchy:
                         Id: e1eb4da4-7901-586c-8d2a-6aa4b87386ee
                         Model: e1878f70-fa3e-5007-b4ff-e32ff46e4b93:Downloaded/RugJuteSmall/RugJuteSmallModel
                         Materials: {}
+                    a90e1bfd0e2851d897649fa0e1a7695d: !TooLate.StepSurface,TooLate.Game
+                        Id: e3363da3-9b0e-5357-a16b-128aa967688e
+                        Surface: Rug
         -   Entity:
                 Id: 31241904-68c0-5730-b5d0-03141aadc9c1
                 Name: Feast Napkin 1 East
@@ -4752,8 +4827,8 @@ Hierarchy:
                 Components:
                     c5bb2e95bbe65fc3ad17e32a7425ca58: !TransformComponent
                         Id: 7b2d640f-2083-5396-8157-a5fd11d5fd82
-                        Position: {X: -9.1944, Y: 1.426, Z: 6.4389}
-                        Rotation: {X: 0.0, Y: 0.760406, Z: 0.0, W: 0.649448}
+                        Position: {X: -0.256085, Y: 1.426, Z: 3.577298}
+                        Rotation: {X: 0.0, Y: 0.902586, Z: 0.0, W: 0.430511}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     46f08335d63c522dba21b88139675d04: !ModelComponent
@@ -4914,6 +4989,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    442bd471aac450ab8d8def878c4912b9: !TooLate.StepSurface,TooLate.Game
+                        Id: d4c095e7-e2ce-5d97-b7e7-6b2a54bc991e
+                        Surface: Soft
         -   Entity:
                 Id: 32af92c0-cd18-5505-8f3d-dc3c6c5b9508
                 Name: Tea Plate
@@ -5009,10 +5087,30 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            ec519f05975152aca863f73f9525d173: !BoxColliderShapeDesc
+                            5a4a44205dc159448baeb2d9e33b25db: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.815, Y: 0.26, Z: 0.45}
-                                LocalOffset: {X: 0.0, Y: 0.13, Z: -0.045}
+                                Size: {X: 0.816, Y: 0.05, Z: 0.45}
+                                LocalOffset: {X: 0.0, Y: 0.025, Z: -0.045}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            6ebc59c71b9f5a7b962f2ed12f85a52b: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.043, Y: 0.21, Z: 0.45}
+                                LocalOffset: {X: -0.3865, Y: 0.155, Z: -0.045}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f7766f03729b5595a1217ce94e2a4a0f: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.043, Y: 0.21, Z: 0.45}
+                                LocalOffset: {X: 0.3865, Y: 0.155, Z: -0.045}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            03208bfe09d05fb1b8db4f010a1a53b5: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.73, Y: 0.21, Z: 0.04}
+                                LocalOffset: {X: 0.0, Y: 0.155, Z: -0.25}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            7b9da78b874851e1a8da42d181d7548c: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.73, Y: 0.21, Z: 0.033}
+                                LocalOffset: {X: 0.0, Y: 0.155, Z: 0.1635}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: 33d3f6e4-c8ee-5eed-ac86-04e9054a7c66
@@ -5184,8 +5282,8 @@ Hierarchy:
                 Components:
                     33a00d1a210a5995ae19744262fe963c: !TransformComponent
                         Id: 5c2e4ade-6320-5908-9446-467aca90f72f
-                        Position: {X: -0.0155, Y: 1.1136, Z: 4.2004}
-                        Rotation: {X: 0.0, Y: 0.021291, Z: 0.0, W: 0.999773}
+                        Position: {X: -8.519713, Y: 1.1136, Z: 3.713967}
+                        Rotation: {X: 0.0, Y: 0.719339, Z: 0.0, W: 0.694659}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     ea419ada414e59b488601be068948391: !ModelComponent
@@ -5227,7 +5325,7 @@ Hierarchy:
                 Components:
                     3e5fccbeabea556a8c61e8bb91b6d2ae: !TransformComponent
                         Id: 6eaf1055-5722-5c2d-8d62-d7a8f594711f
-                        Position: {X: -10.66, Y: 0.51, Z: 0.42}
+                        Position: {X: -10.2, Y: 0.51, Z: 0.48}
                         Rotation: {X: 0.0, Y: 0.173648, Z: 0.0, W: 0.984808}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -5501,6 +5599,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.428, Z: 0.045}
                                 LocalOffset: {X: 0.374, Y: 0.214, Z: 0.333}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    90aec6d86d1b52a983335135c258b2b5: !TooLate.StepSurface,TooLate.Game
+                        Id: 6564d272-5628-5d53-b4fd-727c600a8a89
+                        Surface: Soft
         -   Entity:
                 Id: 3858c390-4f83-526d-89e6-d0cb9891b22b
                 Name: Feast Cranberry Sauce
@@ -5742,6 +5843,9 @@ Hierarchy:
                         Id: cfb12904-9c8d-58b2-9013-e21d23eed803
                         Model: 7e16d2e0-0df8-5b12-8603-accdf47bd1aa:Downloaded/HomeFixtures/FloorRegisterModel
                         Materials: {}
+                    4f73a6d07ff651bc9052e3c58b0ec844: !TooLate.StepSurface,TooLate.Game
+                        Id: 0bc398ae-fa77-537c-a180-3d24859c97c3
+                        Surface: Metal
         -   Entity:
                 Id: 3b435bb2-7f7b-52a5-a4de-80523a0837f2
                 Name: Chest Painting
@@ -6220,10 +6324,50 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            496cc5a348985184b77d5b97089a1a05: !BoxColliderShapeDesc
+                            68ef28781a1d5e49a9bcf2772e72a816: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.297, Y: 1.1, Z: 0.1}
-                                LocalOffset: {X: 0.0, Y: 0.55, Z: 0.0}
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: -0.575, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            d975151e5b7b5fd0895029c89b600c41: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: -0.425, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            e53da16ce77c5c0383dd0d87a2a9d215: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: -0.275, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            2db5a17e9ed758a59ad2a4a3b895a690: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: -0.125, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            e4ba3ac9159f5485bc0a5b1f6cc79782: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: 0.025, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            45a1e53478085cb3a1c9bfb8a4002d42: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: 0.175, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            98a41ebe8fe7595494d401d602daf633: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: 0.32, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            c7f1f4e5e4095d6fa71b4902a156f55a: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.025, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: 0.47, Y: 0.55, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            6c7031b280a55eb99663f5427f548565: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1085, Y: 1.1, Z: 0.1}
+                                LocalOffset: {X: 0.5942, Y: 0.55, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: 4149bb02-651d-50d6-811f-7fb3771abdd5
@@ -6363,8 +6507,8 @@ Hierarchy:
                 Components:
                     759f641b0d225c54a6fdbc020a684c64: !TransformComponent
                         Id: 845c91c6-ff95-5f3b-9b7e-4e2b2af2e638
-                        Position: {X: -10.5216, Y: 1.113, Z: 0.508}
-                        Rotation: {X: 0.0, Y: -0.087156, Z: 0.0, W: 0.996195}
+                        Position: {X: -10.071542, Y: 1.113, Z: 0.450466}
+                        Rotation: {X: 0.0, Y: 0.406737, Z: 0.0, W: 0.913545}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     c47567a3220552318abeeb839d62306a: !ModelComponent
@@ -6429,6 +6573,9 @@ Hierarchy:
                                 Size: {X: 0.86, Y: 0.66, Z: 0.12}
                                 LocalOffset: {X: 0.0, Y: 0.33, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    5290fc94c1f85ffba3c61a9a688fba18: !TooLate.StepSurface,TooLate.Game
+                        Id: c9a77d7b-54f6-5780-b4e3-3ee21e8a9b2a
+                        Surface: Metal
         -   Entity:
                 Id: 43a20a41-bfea-50dd-bfa9-3348c84b46d0
                 Name: Bookshelf Books A 02
@@ -6512,10 +6659,10 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            1424cdb884e65c09a8dab841bd98d1d6: !BoxColliderShapeDesc
+                            551b02ca12e65e30a36c4dbb4aeaaac4: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.4, Y: 0.45, Z: 0.4}
-                                LocalOffset: {X: 0.0, Y: 0.225, Z: 0.0}
+                                Size: {X: 0.4, Y: 0.39, Z: 0.4}
+                                LocalOffset: {X: 0.0, Y: 0.195, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: 44951a35-ccda-514a-adff-1d4743e61489
@@ -6551,7 +6698,7 @@ Hierarchy:
                 Components:
                     e8800fd967f551bd91b576a5225c4a97: !TransformComponent
                         Id: ea5205ec-ce0a-5fed-8efd-dc2a184472a9
-                        Position: {X: -10.7367, Y: 0.61, Z: 2.45}
+                        Position: {X: -10.7371, Y: 0.61, Z: 3.7}
                         Rotation: {X: 0.0, Y: 0.699844, Z: 0.0, W: 0.714296}
                         Scale: {X: 0.875177, Y: 0.875177, Z: 0.875177}
                         Children: {}
@@ -6637,7 +6784,7 @@ Hierarchy:
                 Components:
                     e3258f6ae2a7553c80ef99e1e7b7c737: !TransformComponent
                         Id: 15761cb3-483a-5f30-acad-2b57bc7382de
-                        Position: {X: -10.33, Y: 2.06, Z: 0.006}
+                        Position: {X: -10.15, Y: 2.06, Z: 0.006}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -6703,6 +6850,9 @@ Hierarchy:
                         Id: 02ba17af-c212-5683-894c-52774086cd59
                         Model: 469ea804-34ec-5821-9c01-64122296cdc8:DiningRoom/Models/Shell/Dining Platform Nosing
                         Materials: {}
+                    db9a75eac2fc5703adfbd5b863ca0b94: !TooLate.StepSurface,TooLate.Game
+                        Id: 1534f356-2fe5-5f27-9cec-6deed7c9d1f8
+                        Surface: Stairs
         -   Entity:
                 Id: 46386fcf-c7b9-5725-a67e-247d34a3696c
                 Name: Feast Rug
@@ -6717,6 +6867,9 @@ Hierarchy:
                         Id: 3f24f431-c267-57d2-a284-6b00e7e74c03
                         Model: 8d8cbb6d-c0c8-476f-bf8a-9bc47cb7febf:DiningRoom/Models/Hall Decor/Dining Rug
                         Materials: {}
+                    9cdf45f3f14b502e94f63077f9019fd8: !TooLate.StepSurface,TooLate.Game
+                        Id: 85761367-df0f-50a1-8b9b-effc6ccea06d
+                        Surface: Rug
         -   Entity:
                 Id: 46812b62-d7ef-52dd-a647-4bdd2d9b2fb3
                 Name: Hall West Wall
@@ -7245,8 +7398,8 @@ Hierarchy:
                 Components:
                     8b54671a29685c13aadd5a415f8f077d: !TransformComponent
                         Id: 552bcade-79d8-5ce4-a8fd-876f7846b769
-                        Position: {X: -10.73, Y: 0.5194, Z: 1.02}
-                        Rotation: {X: 0.0, Y: 0.999848, Z: -0.0, W: -0.017452}
+                        Position: {X: -9.62, Y: 0.5194, Z: 0.26}
+                        Rotation: {X: 0.0, Y: 0.731353, Z: 0.0, W: 0.681999}
                         Scale: {X: 0.85, Y: 0.85, Z: 0.85}
                         Children: {}
                     85055f450efc5e7691def1cea6d48c3c: !ModelComponent
@@ -7523,7 +7676,7 @@ Hierarchy:
                 Components:
                     40aec3fdea875ba8b92ca3dd1dfec3c5: !TransformComponent
                         Id: 78447e81-4b2c-5e88-b02b-522ed3b238da
-                        Position: {X: -3.9240868, Y: 0.004, Z: -10.799436}
+                        Position: {X: -3.9156559, Y: 0.004, Z: -10.809005}
                         Rotation: {X: 0.0, Y: 0.241922, Z: 0.0, W: 0.970296}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -7619,7 +7772,7 @@ Hierarchy:
                 Components:
                     b65e431a5035591ea94f96cd7e0e28c3: !TransformComponent
                         Id: 57f5883d-8a55-575b-9dd1-16146469637f
-                        Position: {X: -10.7333, Y: 1.695, Z: 2.1828}
+                        Position: {X: -10.7337, Y: 1.695, Z: 3.4328}
                         Rotation: {X: 0.0, Y: 0.710763, Z: 0.0, W: 0.703432}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -7633,8 +7786,8 @@ Hierarchy:
                 Components:
                     7f5f3ed3ad4650d3bd3f0d5e855bd34f: !TransformComponent
                         Id: 1584fa0d-9114-58b4-a998-97bb25b51dcc
-                        Position: {X: -5.25, Y: 1.0501, Z: 3.92}
-                        Rotation: {X: 0.0, Y: 0.104528, Z: 0.0, W: 0.994522}
+                        Position: {X: -9.79, Y: 1.0621, Z: 6.65}
+                        Rotation: {X: 0.0, Y: 0.034899, Z: 0.0, W: 0.999391}
                         Scale: {X: 0.72, Y: 0.72, Z: 0.72}
                         Children: {}
                     1371aa316dce5d4faa078150c0df0263: !ModelComponent
@@ -7821,6 +7974,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    4f1976c1127c58ef85e81446882205bf: !TooLate.StepSurface,TooLate.Game
+                        Id: e7d79afd-038b-5f0a-9d81-0cf77f01bfde
+                        Surface: Soft
         -   Entity:
                 Id: 55a504ba-8531-54e2-b927-43c3a50d487f
                 Name: Metal Rack L3 Shelf 2
@@ -7894,6 +8050,9 @@ Hierarchy:
                                 Size: {X: 0.462, Y: 0.361, Z: 0.34}
                                 LocalOffset: {X: 0.0, Y: 0.1805, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    498ad6386a04563998bcd582dd4f4112: !TooLate.StepSurface,TooLate.Game
+                        Id: 1d57993d-f7a7-5f0b-8e22-4790511949e9
+                        Surface: Paper
         -   Entity:
                 Id: 5746dd79-a03f-5b72-8892-c95fe0d750b9
                 Name: Hall Sideboard West Photo
@@ -7953,6 +8112,9 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 0.03, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 1.735, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    fbb106ba2d335067a04e145fb11ed984: !TooLate.StepSurface,TooLate.Game
+                        Id: 54d8b199-bbee-5b61-9567-9a03646a2787
+                        Surface: Metal
         -   Entity:
                 Id: 5777df8c-6104-54df-8018-b96c22d64019
                 Name: Table Candlestick
@@ -8111,6 +8273,9 @@ Hierarchy:
                         Id: e236b96b-16bc-5526-adbc-48c4e944c018
                         Model: 61f09b6f-de73-55b8-8aa8-8e3929aa0720:Downloaded/RugAlcoveSquares/RugAlcoveSquaresModel
                         Materials: {}
+                    02e6068a594c5c99847f90c49ef0ab74: !TooLate.StepSurface,TooLate.Game
+                        Id: 3f52a1f8-bd92-5a25-b9d6-d7f890e3117a
+                        Surface: Rug
         -   Entity:
                 Id: 5938a599-fd49-52aa-8379-f5b496894d22
                 Name: Stair Shelf DVD Case 2
@@ -8233,25 +8398,40 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            499723a26b0c55c9b3d0e9be4ab503b2: !BoxColliderShapeDesc
+                            9bbc5014d8135f3e84ccfbdf83c0b936: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 0.13, Y: 1.195, Z: 0.125}
                                 LocalOffset: {X: 0.0, Y: 0.6025, Z: -0.5475}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            49c746221375509eb0ae27e2a584f150: !BoxColliderShapeDesc
+                            05ba9c651d7e57d49f26e4b907c64ee8: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 0.1, Y: 1.075, Z: 0.32}
                                 LocalOffset: {X: 0.0, Y: 0.7125, Z: -0.32}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            faa31458573d5406b418070d32f9244c: !BoxColliderShapeDesc
+                            9c51042d5e425b3c936e6688c2681892: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.1, Y: 1.075, Z: 0.32}
-                                LocalOffset: {X: 0.0, Y: 0.8825, Z: 0.0}
+                                Size: {X: 0.1, Y: 1.075, Z: 0.025}
+                                LocalOffset: {X: 0.0, Y: 0.8825, Z: -0.08}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            29621799b380581a91d7cbe1cca45f35: !BoxColliderShapeDesc
+                            bdce2701909f515f9a7511fb412627e8: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.13, Y: 1.105, Z: 0.45}
-                                LocalOffset: {X: 0.0, Y: 1.0675, Z: 0.385}
+                                Size: {X: 0.1, Y: 1.075, Z: 0.025}
+                                LocalOffset: {X: 0.0, Y: 0.8825, Z: 0.08}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            b9f04b9013f75378ad0db32c73256c77: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 1.105, Z: 0.025}
+                                LocalOffset: {X: 0.0, Y: 1.0675, Z: 0.24}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            69ed1b0f60d55662a37501bd557f48dc: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.1, Y: 1.105, Z: 0.025}
+                                LocalOffset: {X: 0.0, Y: 1.0675, Z: 0.4}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            178a8abb84695ab29c0137b95a841933: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.13, Y: 1.105, Z: 0.125}
+                                LocalOffset: {X: 0.0, Y: 1.0675, Z: 0.5475}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: 5b0f2386-097d-5b89-a77e-7e40f61beef3
@@ -8401,8 +8581,8 @@ Hierarchy:
                 Components:
                     528ac2c966c05de09cd5961d55033d35: !TransformComponent
                         Id: 085840d7-1b2a-5303-a392-bc3f2e6588a5
-                        Position: {X: -9.0877, Y: 1.426, Z: 5.9377}
-                        Rotation: {X: -0.082334, Y: 0.731782, Z: 0.089852, W: 0.670554}
+                        Position: {X: -0.399838, Y: 1.426, Z: 3.081557}
+                        Rotation: {X: -0.056273, Y: 0.880399, Z: 0.1081, W: 0.458306}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     3829b1d4a78a55ea93a0916ec4ddf058: !ModelComponent
@@ -8444,7 +8624,7 @@ Hierarchy:
                 Components:
                     fa9bc7b4bf425d01b0169561d58ea5dc: !TransformComponent
                         Id: 32fa874c-cf16-5359-8ba6-8c763b08ace4
-                        Position: {X: -10.0, Y: 0.51, Z: 0.3}
+                        Position: {X: -10.76, Y: 0.51, Z: 0.25}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -8568,8 +8748,8 @@ Hierarchy:
                 Components:
                     028d25599b8a5023bbc4e9ddd5bec6dd: !TransformComponent
                         Id: 58d5b45e-1962-570a-b912-dad574ce8ca5
-                        Position: {X: -6.75, Y: 0.51, Z: 3.95}
-                        Rotation: {X: 0.0, Y: -0.45399, Z: 0.0, W: 0.891007}
+                        Position: {X: -9.86, Y: 0.522, Z: 5.47}
+                        Rotation: {X: 0.0, Y: 0.942642, Z: -0.0, W: 0.333807}
                         Scale: {X: 0.75, Y: 0.75, Z: 0.75}
                         Children: {}
                     11aa3aa1879c5877b1634da87b14f9ea: !ModelComponent
@@ -8592,14 +8772,17 @@ Hierarchy:
                                 Size: {X: 0.8846, Y: 0.6243, Z: 0.6211}
                                 LocalOffset: {X: 0.0, Y: 0.3122, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    2946ba82c8115cca881a79409db454c7: !TooLate.StepSurface,TooLate.Game
+                        Id: 16fec981-588b-5ad3-b5a3-a8e5a60d1f3f
+                        Surface: Soft
         -   Entity:
                 Id: 5e78f1bc-60aa-5e23-8cd1-f9313c5dd6b9
                 Name: Piano Music Stand
                 Components:
                     804e03145c365d79afb0305dfaa65152: !TransformComponent
                         Id: a48732fb-ef34-58b8-a898-c3ab8cd10729
-                        Position: {X: -7.95, Y: 0.51, Z: 4.55}
-                        Rotation: {X: 0.0, Y: 0.866025, Z: 0.0, W: 0.5}
+                        Position: {X: -2.480406, Y: 0.51, Z: 6.6181545}
+                        Rotation: {X: 0.0, Y: 0.9945219, Z: 0.0, W: 0.10452842}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     856731ccca445efab5fcbf199820f10e: !ModelComponent
@@ -9200,8 +9383,8 @@ Hierarchy:
                 Components:
                     37a918450fcc5fb69173db791070725c: !TransformComponent
                         Id: f2e9416d-f9ec-5b94-b44b-b60c8a21f0aa
-                        Position: {X: -1.15, Y: 0.51, Z: 4.43}
-                        Rotation: {X: 0.0, Y: 0.748956, Z: 0.0, W: 0.66262}
+                        Position: {X: -8.43, Y: 0.51, Z: 5.03}
+                        Rotation: {X: 0.0, Y: 0.99863, Z: 0.0, W: 0.052336}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     44f68d6f79ce5467814badcb77164a72: !ModelComponent
@@ -9224,6 +9407,9 @@ Hierarchy:
                                 Size: {X: 0.8484, Y: 1.0651, Z: 0.7658}
                                 LocalOffset: {X: 0.0, Y: 0.5325, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    c40efd9bac9e5806aa353c428470f686: !TooLate.StepSurface,TooLate.Game
+                        Id: 3b828b21-74a4-5b0b-a6af-39299c8fb31f
+                        Surface: Soft
         -   Entity:
                 Id: 63f4551e-bda5-5ad6-a48d-b5558523d431
                 Name: Drawer Cabinet R Box 1
@@ -9308,8 +9494,8 @@ Hierarchy:
                 Components:
                     b9c0b6fe71675e5b9d76a34192da806d: !TransformComponent
                         Id: 1c388ead-c032-574e-bbde-d34fac9d1009
-                        Position: {X: -9.75, Y: 2.26, Z: 6.994}
-                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
+                        Position: {X: -10.994, Y: 2.11, Z: 5.1}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     1fd21723b30150678658138202bb0b8a: !ModelComponent
@@ -9402,6 +9588,9 @@ Hierarchy:
                                 Size: {X: 8.68, Y: 0.3, Z: 16.81}
                                 LocalOffset: {X: 0.0, Y: -0.15, Z: -0.15}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    bbd906098798591bab420a99cc52cd31: !TooLate.StepSurface,TooLate.Game
+                        Id: 158af022-a14c-5050-a93b-f992a3711f98
+                        Surface: Parquet
         -   Entity:
                 Id: 659cd198-bf48-5b4b-b2f0-fb859639aa89
                 Name: Hall North Wall
@@ -9493,6 +9682,9 @@ Hierarchy:
                                 Size: {X: 0.191, Y: 0.197, Z: 0.452}
                                 LocalOffset: {X: 0.0, Y: 0.0985, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    946eb0dd51165d0bbf7ab2f603a9d71c: !TooLate.StepSurface,TooLate.Game
+                        Id: 320324b4-ec8c-5d80-86db-5c306301b18b
+                        Surface: Metal
         -   Entity:
                 Id: 65f08af1-9d65-5ea6-8cf7-bf353534dadc
                 Name: Shell Lounge Baseboard Front East
@@ -9777,8 +9969,8 @@ Hierarchy:
                 Components:
                     4b1b489035185b5e815fdd99c7795377: !TransformComponent
                         Id: 6693cf31-2242-59f2-8c1d-96374282d6e7
-                        Position: {X: -8.295116, Y: 0.5217407, Z: 6.5014653}
-                        Rotation: {X: 0.0, Y: 0.043619, Z: 0.0, W: 0.999048}
+                        Position: {X: 0.554, Y: 0.521741, Z: 3.181838}
+                        Rotation: {X: 0.0, Y: 0.300706, Z: 0.0, W: 0.953717}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     54732d2822a95e4facf6f8b2406ec679: !ModelComponent
@@ -9943,6 +10135,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    e146072698f657e48d1bc572f5405311: !TooLate.StepSurface,TooLate.Game
+                        Id: 4e51759c-d47d-521e-958f-dbd741f8eb8a
+                        Surface: Soft
         -   Entity:
                 Id: 68cead16-0828-5044-a3be-be233b4e2757
                 Name: Hall Bar Ewer
@@ -10094,13 +10289,16 @@ Hierarchy:
                                 Size: {X: 0.387, Y: 0.342, Z: 0.516}
                                 LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    b61e4d71d877525fa101637df6128e68: !TooLate.StepSurface,TooLate.Game
+                        Id: a6a7e3fd-f8e8-5674-bee7-70825e49650f
+                        Surface: Paper
         -   Entity:
                 Id: 6a0cdd17-b8c6-5a27-8b32-8bfc72c72972
                 Name: Lounge Desk Speaker Right
                 Components:
                     6619c0e577d356e99e06d34234c9e0c3: !TransformComponent
                         Id: 1da20229-a32f-5403-835f-c09f6d256013
-                        Position: {X: -6.95, Y: 1.2975, Z: 0.1378}
+                        Position: {X: -6.923957, Y: 1.2975, Z: 0.15441236}
                         Rotation: {X: 0.0, Y: -0.087156, Z: 0.0, W: 0.996195}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -10153,6 +10351,9 @@ Hierarchy:
                                 Size: {X: 0.387, Y: 0.342, Z: 0.516}
                                 LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    748878aa1dc45dfea0b1bc4636877aee: !TooLate.StepSurface,TooLate.Game
+                        Id: 2e16dbe4-5d78-536c-9241-3af3d7e90f6c
+                        Surface: Paper
         -   Entity:
                 Id: 6a76cca9-7173-529d-95f7-4d5a47eaec9a
                 Name: LED 14
@@ -10382,8 +10583,8 @@ Hierarchy:
                 Components:
                     7a50c3604d87504c83646bc00e57c30f: !TransformComponent
                         Id: ef3b1c7a-b6e6-50a1-9824-738a178ddd45
-                        Position: {X: -10.7403, Y: 0.5298, Z: 1.0104}
-                        Rotation: {X: 0.0, Y: 0.999048, Z: 0.0, W: 0.043619}
+                        Position: {X: -9.610765, Y: 0.5298, Z: 0.249371}
+                        Rotation: {X: 0.0, Y: 0.688354, Z: 0.0, W: 0.725374}
                         Scale: {X: 0.9, Y: 0.9, Z: 0.9}
                         Children: {}
                     7d7838f9aabb54f6a3ebfe78a286dd96: !ModelComponent
@@ -10396,7 +10597,7 @@ Hierarchy:
                 Components:
                     9b95a3e2a855585d8f426ded0e0ed48d: !TransformComponent
                         Id: 983ee2c3-7424-5087-85e4-9b430d50ead3
-                        Position: {X: -10.7053, Y: 1.113, Z: 0.3833}
+                        Position: {X: -10.29413, Y: 1.113, Z: 0.521827}
                         Rotation: {X: 0.0, Y: 0.173648, Z: 0.0, W: 0.984808}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -10530,8 +10731,8 @@ Hierarchy:
                 Components:
                     e59875c4318557378e61b128d9ac2e5b: !TransformComponent
                         Id: c1cceedd-cebd-5f95-b94c-c2666a42e8c9
-                        Position: {X: -9.8, Y: 0.51, Z: 6.0}
-                        Rotation: {X: 0.0, Y: 0.737277, Z: 0.0, W: 0.67559}
+                        Position: {X: -1.0, Y: 0.51, Z: 3.5}
+                        Rotation: {X: 0.0, Y: 0.887011, Z: 0.0, W: 0.461748}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     e251cf6b57a35cd7adda3351c0431c0d: !ModelComponent
@@ -10625,14 +10826,17 @@ Hierarchy:
                 Components:
                     a0dec7688dc157b2afaa148ffd52f359: !TransformComponent
                         Id: 72d0cc3c-112e-51b2-bcff-4c2c335c03e9
-                        Position: {X: -5.1, Y: 0.51, Z: 3.8}
-                        Rotation: {X: 0.0, Y: -0.461749, Z: 0.0, W: 0.887011}
+                        Position: {X: -10.22, Y: 0.51, Z: 5.98}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     f63f678e3d8d58adaec55b11ef1c0a43: !ModelComponent
                         Id: 63aaa0e5-eb5e-5c83-b613-9ec8cc20244e
                         Model: 6f752518-8b01-494a-9100-2b202d34a35c:DiningRoom/Models/Lounge/Dining Reading Rug
                         Materials: {}
+                    21a55b139ec15bd5bb89e2f305d17d01: !TooLate.StepSurface,TooLate.Game
+                        Id: af7675ea-9bca-5e7f-9042-5f5dcb8bd807
+                        Surface: Rug
         -   Entity:
                 Id: 6e26464d-4e4b-54e9-9488-95fbce2deff8
                 Name: Baseboard South Alcove B
@@ -10847,6 +11051,9 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 0.03, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 1.735, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    2d1e728599c85d32b01d40ff584991dd: !TooLate.StepSurface,TooLate.Game
+                        Id: 431f5ddd-3809-5f80-9645-5254b56243c3
+                        Surface: Metal
         -   Entity:
                 Id: 6fe003ba-b8c7-5110-8013-8def80573fd6
                 Name: Bookshelf R Shelf 1 Box 2
@@ -11041,7 +11248,7 @@ Hierarchy:
                 Components:
                     c71f63c5ffa350c38cb45945684513c1: !TransformComponent
                         Id: 5fdcc401-df77-5d84-9ba8-6f2e9c8161cd
-                        Position: {X: -10.7288, Y: 1.135, Z: 2.191}
+                        Position: {X: -10.7292, Y: 1.135, Z: 3.441}
                         Rotation: {X: 0.0, Y: 0.711787, Z: 0.0, W: 0.702395}
                         Scale: {X: 0.998041, Y: 0.998041, Z: 0.998041}
                         Children: {}
@@ -11080,6 +11287,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    505935e1334b5bada98e41fa57ed79e7: !TooLate.StepSurface,TooLate.Game
+                        Id: 05ad82eb-cae9-5242-b2f1-bfa6cf6c3a3d
+                        Surface: Paper
         -   Entity:
                 Id: 7447190e-57ba-58bf-8ad1-a16a3ba4754a
                 Name: Feast Goblet 3 East
@@ -11322,8 +11532,8 @@ Hierarchy:
                 Components:
                     96483d237286550cb326ce017192dd65: !TransformComponent
                         Id: f8e13e28-380b-5f4e-be39-c6defec41029
-                        Position: {X: -10.73, Y: 0.51, Z: 1.02}
-                        Rotation: {X: 0.0, Y: 0.71934, Z: 0.0, W: 0.694658}
+                        Position: {X: -9.62, Y: 0.51, Z: 0.26}
+                        Rotation: {X: 0.0, Y: 0.0349, Z: 0.0, W: 0.999391}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     3bf6d01aee3b5eb3b0275fe40ec2d549: !ModelComponent
@@ -11450,6 +11660,9 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 0.03, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 1.735, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    a048ef4b93005bbbafcdbc40a715b431: !TooLate.StepSurface,TooLate.Game
+                        Id: 7dc2d5c1-8e06-52d6-8ddf-1af841b0ff37
+                        Surface: Metal
         -   Entity:
                 Id: 76f46409-f805-55b7-ac82-440268e351b2
                 Name: Bookshelf Books D 04
@@ -11478,6 +11691,9 @@ Hierarchy:
                         Id: 8e359708-9287-5eb9-bb4a-0b4099d45caf
                         Model: 071edee3-087c-50d1-b86c-74bb1c8569d0:Downloaded/Doormat/DoormatModel
                         Materials: {}
+                    5b8694088431502ebd399d63263d8e8e: !TooLate.StepSurface,TooLate.Game
+                        Id: 02e6531a-3753-5545-9295-28f1d44e910d
+                        Surface: Rug
         -   Entity:
                 Id: 7788bc13-dfd1-5744-8592-c331b4c35ac3
                 Name: Armchair Side Table
@@ -11733,7 +11949,7 @@ Hierarchy:
                 Components:
                     21e097853d2e57ffb13db71b85ce67ee: !TransformComponent
                         Id: 3cde9c36-2304-57c9-993d-3c303c0f2699
-                        Position: {X: -10.7741, Y: 1.135, Z: 2.427}
+                        Position: {X: -10.7745, Y: 1.135, Z: 3.677}
                         Rotation: {X: 0.0, Y: 0.721639, Z: 0.0, W: 0.692269}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -11771,6 +11987,9 @@ Hierarchy:
                                 Size: {X: 0.4637, Y: 1.0215, Z: 0.5756}
                                 LocalOffset: {X: 0.0, Y: 0.5109, Z: 0.0004}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    ca800ce0feb65d79a8f379931d57a55c: !TooLate.StepSurface,TooLate.Game
+                        Id: ff942abc-d72c-5626-92ae-21d01f067673
+                        Surface: Soft
         -   Entity:
                 Id: 7abb978a-1e8f-52d2-a4aa-766e3e1c2cc3
                 Name: Credenza Photo Frame
@@ -12531,6 +12750,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    fc23038aaba757239e96fc2764cc3bd7: !TooLate.StepSurface,TooLate.Game
+                        Id: 10cc3c0f-f886-58f3-93ff-8137e0285f74
+                        Surface: Soft
         -   Entity:
                 Id: 82ed9001-e714-5238-94a5-ba7cb355c5d2
                 Name: Bookshelf Books B 04
@@ -12754,7 +12976,7 @@ Hierarchy:
                 Components:
                     9b450b9eede9513aa38deda1684f7490: !TransformComponent
                         Id: 039f46a4-76b9-594b-b74c-eb56797137df
-                        Position: {X: -6.95, Y: 1.2975, Z: 0.5878}
+                        Position: {X: -6.969628, Y: 1.2975, Z: 0.5419943}
                         Rotation: {X: 0.0, Y: 0.069756, Z: 0.0, W: 0.997564}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -12806,6 +13028,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    bab3960c47bc55bcaf2e6aa38125a72b: !TooLate.StepSurface,TooLate.Game
+                        Id: eac9a5db-1c8b-591e-9aa2-cdf04016fb74
+                        Surface: Paper
         -   Entity:
                 Id: 84c6e8d2-49a4-5086-9e67-0a9e8ec728b7
                 Name: Lounge West Music Wall
@@ -12892,8 +13117,8 @@ Hierarchy:
                 Components:
                     b32dc5dff5d2558b9f220efc2c232b56: !TransformComponent
                         Id: 315f3ead-6457-53d7-a657-0e2d5f2372ab
-                        Position: {X: -8.2616, Y: 1.1068, Z: 6.6142}
-                        Rotation: {X: 0.0, Y: 0.67559, Z: 0.0, W: 0.737277}
+                        Position: {X: 0.652419, Y: 1.1068, Z: 3.27301}
+                        Rotation: {X: 0.0, Y: 0.843391, Z: 0.0, W: 0.537299}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     12ce4b81701a514d979e0ce8e2e104d5: !ModelComponent
@@ -13044,8 +13269,8 @@ Hierarchy:
                 Components:
                     cb3329f78c8d56adb25a975f615ca334: !TransformComponent
                         Id: 54f2df4e-7550-584b-99e8-65add1cb6012
-                        Position: {X: -9.8, Y: 0.51, Z: 6.0}
-                        Rotation: {X: 0.0, Y: 0.737277, Z: 0.0, W: 0.67559}
+                        Position: {X: -1.0, Y: 0.51, Z: 3.5}
+                        Rotation: {X: 0.0, Y: 0.887011, Z: 0.0, W: 0.461748}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     b798d32596da57009cc0fa57033e628d: !ModelComponent
@@ -13083,6 +13308,9 @@ Hierarchy:
                                 Size: {X: 0.86, Y: 0.66, Z: 0.12}
                                 LocalOffset: {X: 0.0, Y: 0.33, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    96cf4db8813956e28f2a7c2720f58ceb: !TooLate.StepSurface,TooLate.Game
+                        Id: 3818974b-fc17-5fe1-b37a-7e78d11e68d6
+                        Surface: Metal
         -   Entity:
                 Id: 867d3d87-56e0-54d0-81e0-5c969d7eba9a
                 Name: Table Plate 2
@@ -13159,8 +13387,8 @@ Hierarchy:
                 Components:
                     26a07b35385250c6a501498a6ad10453: !TransformComponent
                         Id: 34fd9def-916b-52e9-aa95-b5fbfb10c658
-                        Position: {X: -9.85, Y: 0.51, Z: 1.5}
-                        Rotation: {X: 0.0, Y: 0.382683, Z: 0.0, W: 0.92388}
+                        Position: {X: -10.17, Y: 0.51, Z: 1.42}
+                        Rotation: {X: 0.0, Y: 0.559193, Z: 0.0, W: 0.829038}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     22f5dc34547e5bb7b300bf856b43223e: !ModelComponent
@@ -13183,6 +13411,9 @@ Hierarchy:
                                 Size: {X: 0.9078, Y: 1.0522, Z: 1.0713}
                                 LocalOffset: {X: 0.0, Y: 0.5261, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    af9cde6b06c05062bb2a032261c43e56: !TooLate.StepSurface,TooLate.Game
+                        Id: c34b49b4-6e1d-5876-ace3-93a78ff1ea34
+                        Surface: Soft
         -   Entity:
                 Id: 87747fe4-8a73-5c61-8ef0-b53d17382be0
                 Name: Switch Conduit
@@ -13555,13 +13786,16 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 0.03, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 1.735, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    4ef868da88d35a08bc8807a478d669bd: !TooLate.StepSurface,TooLate.Game
+                        Id: ab0b549a-9384-5199-80f5-0b3660159cba
+                        Surface: Metal
         -   Entity:
                 Id: 8c61c726-5ca8-5930-b406-402d2e714642
                 Name: Lounge Bookcase West Board 5 Frame 2
                 Components:
                     0ea56f77ea67553b8e8a08ad3f769760: !TransformComponent
                         Id: 93b8277a-2d06-55cc-9a6b-f986146f0413
-                        Position: {X: -10.7741, Y: 1.695, Z: 2.4205}
+                        Position: {X: -10.7745, Y: 1.695, Z: 3.6705}
                         Rotation: {X: 0.0, Y: 0.734382, Z: 0.0, W: 0.678737}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -13897,6 +14131,9 @@ Hierarchy:
                                 Size: {X: 0.905, Y: 0.84, Z: 0.06}
                                 LocalOffset: {X: 0.0, Y: 0.53, Z: 0.97}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    8940d15ac1e65aa18f3e2ead70d825f9: !TooLate.StepSurface,TooLate.Game
+                        Id: e04be13a-3b10-5226-ae24-33c4bc4ad228
+                        Surface: Soft
         -   Entity:
                 Id: 8e6d6bbc-0ae9-5556-b1b4-9ac387dd101f
                 Name: Lounge West Piano Corner
@@ -14301,6 +14538,9 @@ Hierarchy:
                                 Size: {X: 0.8, Y: 1.05, Z: 0.9}
                                 LocalOffset: {X: 0.0, Y: 0.525, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    b420f32a4bae5027be8f20800717262f: !TooLate.StepSurface,TooLate.Game
+                        Id: bf5be7f3-c04f-5766-81a7-c9521a154c6b
+                        Surface: Soft
         -   Entity:
                 Id: 8fffda55-2e12-5158-8dff-65d6d228f90e
                 Name: Stair School Backpack
@@ -14474,6 +14714,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    580233e1a5ba50af91ff6bc6555a0abb: !TooLate.StepSurface,TooLate.Game
+                        Id: 78f3dabe-7d7f-5b77-9e7a-72da656e1e56
+                        Surface: Soft
         -   Entity:
                 Id: 90e01a6f-5430-5bf6-a943-691ceae31cec
                 Name: Feast Chairs
@@ -14518,7 +14761,7 @@ Hierarchy:
                 Components:
                     d6a02ad85f1354a9878e8a9c58185bcd: !TransformComponent
                         Id: 321ddba3-37cc-50cc-b91d-90fdd4c26210
-                        Position: {X: 6.7392864, Y: 0.5287859, Z: 4.838894}
+                        Position: {X: 6.618608, Y: 0.5287859, Z: 5.000747}
                         Rotation: {X: 0.0, Y: 0.130526, Z: 0.0, W: 0.991445}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -14735,6 +14978,9 @@ Hierarchy:
                         Id: 16d194b3-d5b2-5dfe-8f96-ddce30634d41
                         Model: 8cad872c-06a8-540c-91e8-29d0b74691e7:Tutorial/Models/Damage/Hallway Plaster Debris
                         Materials: {}
+                    269c7d88eca2565abe2d9a702315d72a: !TooLate.StepSurface,TooLate.Game
+                        Id: 89a78e21-7ef0-524f-b261-efee431014a3
+                        Surface: Debris
         -   Entity:
                 Id: 934e06bb-0bd5-5466-9e31-9ebc66f86467
                 Name: Bookshelf R Shelf 4
@@ -14838,6 +15084,9 @@ Hierarchy:
                                 Size: {X: 16.0, Y: 0.3, Z: 12.0}
                                 LocalOffset: {X: 0.0, Y: 0.0, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    3973a32784c85d8f91ee4a271a8d0d14: !TooLate.StepSurface,TooLate.Game
+                        Id: 66b7d7d8-d8a4-5e8b-a51f-c45a5804653a
+                        Surface: OldWood
         -   Entity:
                 Id: 940e7a66-c50c-5788-8d98-c6c85b9475df
                 Name: Hutch Plate 3
@@ -15022,6 +15271,9 @@ Hierarchy:
                         Id: 6b009b18-f73d-5fb9-8638-46885ee2442a
                         Model: 42de2383-6e73-521a-b11e-450fa5f2e951:Downloaded/FamilyClutter/NewspaperModel
                         Materials: {}
+                    1038770993fb5efdb016d0c3c4ea757c: !TooLate.StepSurface,TooLate.Game
+                        Id: d35d337f-87f2-5d83-b832-31fe9aee2db7
+                        Surface: Paper
         -   Entity:
                 Id: 96d1d17d-e1c3-5824-94e5-bf54be7f7396
                 Name: Shelf D Books High 02
@@ -15056,8 +15308,8 @@ Hierarchy:
                 Components:
                     2858b5df9b2d55cb9053ea1056712ef3: !TransformComponent
                         Id: 9a393508-cde8-59e8-866b-73a6ca9369a6
-                        Position: {X: -4.525051, Y: 0.8894053, Z: 3.9238658}
-                        Rotation: {X: 0.0, Y: 0.642788, Z: 0.0, W: 0.766044}
+                        Position: {X: -6.912813, Y: 0.889405, Z: 3.241306}
+                        Rotation: {X: 0.0, Y: 0.522499, Z: 0.0, W: 0.85264}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     5e4e46a2572150e5bb0c11a34372d840: !ModelComponent
@@ -15320,6 +15572,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    b6dfb59263055130a0ab474b7283dbe6: !TooLate.StepSurface,TooLate.Game
+                        Id: 7dd88e02-c3e1-5f3b-85a4-fedb216b3b70
+                        Surface: Paper
         -   Entity:
                 Id: 98eb93b7-6bcc-5b9f-86af-946272dd73c9
                 Name: A4 Shoe Box
@@ -15526,6 +15781,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    16abca6209ae578eb10a99f7ecb72bdc: !TooLate.StepSurface,TooLate.Game
+                        Id: 4e0d3d25-67d7-5c30-a3ec-dfaa3abe343c
+                        Surface: Soft
         -   Entity:
                 Id: 9c2ccea9-6f2f-5a82-b9ee-46ae38b5b78f
                 Name: Metal Rack L3
@@ -15568,7 +15826,7 @@ Hierarchy:
                 Components:
                     d48e3376bae751569d301a40514cffcf: !TransformComponent
                         Id: 0635decf-2a93-5b84-9899-f9ea640208f7
-                        Position: {X: -10.7365, Y: 1.695, Z: 2.6878}
+                        Position: {X: -10.7369, Y: 1.695, Z: 3.9378}
                         Rotation: {X: 0.0, Y: 0.707828, Z: 0.0, W: 0.706384}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -15606,6 +15864,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    439ebb8f7f425dbdb6670800e6f19699: !TooLate.StepSurface,TooLate.Game
+                        Id: b85b339d-24eb-54c7-8b32-496b6810d424
+                        Surface: Paper
         -   Entity:
                 Id: 9d64f071-4756-5e12-b121-a077122f0447
                 Name: Dining Room Table
@@ -15819,6 +16080,9 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 1.75, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 0.875, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    f70c76408e0b59bb834469d7abc54385: !TooLate.StepSurface,TooLate.Game
+                        Id: dd2e5141-e838-5516-9d15-946b45d06b9b
+                        Surface: Metal
         -   Entity:
                 Id: 9fb2e72f-76b4-5b80-a27f-0a201f688dd5
                 Name: Dining Room Battery Spot 15
@@ -15925,8 +16189,8 @@ Hierarchy:
                 Components:
                     e28a12c2ea5753198164033b42a22d04: !TransformComponent
                         Id: 4264b58f-a381-58d4-b95c-bcd5f26ccf39
-                        Position: {X: 0.1963, Y: 1.1136, Z: 4.3446}
-                        Rotation: {X: 0.0, Y: 0.639036, Z: 0.0, W: 0.769177}
+                        Position: {X: -8.37389, Y: 1.1136, Z: 3.50328}
+                        Rotation: {X: 0.0, Y: 0.995396, Z: 0.0, W: 0.095847}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     da14baae9c0954b0a93bc3af429e2cfe: !ModelComponent
@@ -16011,7 +16275,7 @@ Hierarchy:
                 Components:
                     85305c86252a5d15952dbb1641369b3d: !TransformComponent
                         Id: 42e10f63-5154-587e-bac3-3dcc6049cafc
-                        Position: {X: 3.9197762, Y: 0.004, Z: -8.086043}
+                        Position: {X: 3.8720322, Y: 0.004, Z: -8.136865}
                         Rotation: {X: 0.0, Y: 0.601815, Z: 0.0, W: 0.798636}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -16094,6 +16358,9 @@ Hierarchy:
                                 Size: {X: 0.685, Y: 0.652, Z: 0.407}
                                 LocalOffset: {X: 0.0, Y: 0.326, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    abf3abcb37ef54baa46f1888be24c1c3: !TooLate.StepSurface,TooLate.Game
+                        Id: 9e599001-49b5-5c1e-b12d-7e37846fd3d3
+                        Surface: Metal
         -   Entity:
                 Id: a28b6664-dfef-5e73-8b3b-0ad2d6c0b438
                 Name: Cement Bag 2
@@ -16197,6 +16464,9 @@ Hierarchy:
                                 Size: {X: 0.2658, Y: 0.1325, Z: 0.2334}
                                 LocalOffset: {X: 0.0, Y: 0.0663, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    92bf6290aace5c098e51c18bbc2b0416: !TooLate.StepSurface,TooLate.Game
+                        Id: 1e3fce7d-f3cf-5554-8c1b-c82b8de53730
+                        Surface: Paper
         -   Entity:
                 Id: a312d9de-8b47-5804-8c6f-3d752f1cf0ad
                 Name: Desk Candlestick
@@ -16295,10 +16565,35 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            2888687542955b96a5d12ba15390f48a: !BoxColliderShapeDesc
+                            a9ea251c341a548a86ea57dc554766f8: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.71, Y: 0.92, Z: 0.48}
-                                LocalOffset: {X: 0.0, Y: 0.46, Z: -0.06}
+                                Size: {X: 1.62, Y: 0.38, Z: 0.48}
+                                LocalOffset: {X: 0.0, Y: 0.31, Z: -0.06}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            e727eb5216735621aa8643c995b17140: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.71, Y: 0.42, Z: 0.48}
+                                LocalOffset: {X: 0.0, Y: 0.71, Z: -0.06}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            324bd3c5d46454e9860f55ed142b07bd: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.105, Y: 0.12, Z: 0.035}
+                                LocalOffset: {X: -0.7575, Y: 0.06, Z: -0.3175}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            f0aa13f2a28b57eb9888609c4df3d234: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.105, Y: 0.12, Z: 0.035}
+                                LocalOffset: {X: -0.7575, Y: 0.06, Z: 0.1975}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            88d3b44e95d05b36bc744e5bcde11caa: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.105, Y: 0.12, Z: 0.035}
+                                LocalOffset: {X: 0.7575, Y: 0.06, Z: -0.3175}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            a35c5480d00854ecb846faa02fd99b58: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.105, Y: 0.12, Z: 0.035}
+                                LocalOffset: {X: 0.7575, Y: 0.06, Z: 0.1975}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: a40b7fa2-b23f-5493-a9c1-a0ac5a6f253f
@@ -16362,8 +16657,8 @@ Hierarchy:
                 Components:
                     9aa87357ef0052de9f03f61cbbe3f399: !TransformComponent
                         Id: 6c6f7985-ccd9-560c-bdf1-6ee04818ee3f
-                        Position: {X: -0.0567, Y: 1.1133, Z: 4.5745}
-                        Rotation: {X: 0.0, Y: 0.768507, Z: 0.0, W: 0.639841}
+                        Position: {X: -8.145941, Y: 1.1133, Z: 3.758038}
+                        Rotation: {X: 0.0, Y: 0.996194, Z: 0.0, W: -0.087156}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     d43aaeea52e85599adcbcdbfab4bb6aa: !ModelComponent
@@ -16463,6 +16758,9 @@ Hierarchy:
                                 Size: {X: 0.82, Y: 0.565, Z: 0.2}
                                 LocalOffset: {X: 0.0, Y: 0.7825, Z: -0.27}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    d5c49aa809e453c2ad09383e9f0d8426: !TooLate.StepSurface,TooLate.Game
+                        Id: b571c75a-31d6-518e-9442-33a09cf769a0
+                        Surface: Soft
         -   Entity:
                 Id: a58bdf43-83eb-5759-9189-bfe41f0b4584
                 Name: Feast Knife 5 East
@@ -16522,6 +16820,9 @@ Hierarchy:
                         Model: 7e16d2e0-0df8-5b12-8603-accdf47bd1aa:Downloaded/HomeFixtures/FloorRegisterModel
                         Materials:
                             ec5ffcc68a72583dab1044276d7a94ac~0: 82e5d923-a90e-527f-bfdc-578db549fec2:DiningRoom/Materials/Dining Shell Register Paint
+                    1bb80bdc5f5754c497187c8d92381a8b: !TooLate.StepSurface,TooLate.Game
+                        Id: 74d1c5a6-c7d0-52da-990a-b9a486ef6e7b
+                        Surface: Metal
         -   Entity:
                 Id: a6df6e39-0739-5b7c-a50c-9c30c2e4a9e8
                 Name: Battery Spot 31
@@ -16670,7 +16971,7 @@ Hierarchy:
                 Components:
                     68096014fb2d5e0dae4bffde91a8cae4: !TransformComponent
                         Id: 98338200-c8b7-5b7e-93b5-dca215806d2e
-                        Position: {X: -9.35, Y: 0.51, Z: 5.7}
+                        Position: {X: -0.4, Y: 0.51, Z: 3.42}
                         Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -16679,6 +16980,9 @@ Hierarchy:
                         Model: 6ca9642e-aa8c-4937-882b-a31a0e953595:DiningRoom/Models/Lounge/Dining Piano Rug
                         Materials:
                             610f2802cdf854d1a9c9a4e2b488fc73~0: 3ba5aae1-5711-5359-8689-82a19133e0ef:DiningRoom/Materials/Dining Mat Piano Rug Dull
+                    e61f2d9f6994547aa9358c607f169a07: !TooLate.StepSurface,TooLate.Game
+                        Id: a3b9f3a7-0e39-529a-8736-457a8ea9dfdd
+                        Surface: Rug
         -   Entity:
                 Id: a8852f69-789f-58d2-8fe5-939ecde88902
                 Name: Feast Salad Plate 2 West
@@ -16722,6 +17026,66 @@ Hierarchy:
                         Id: df587a54-4575-56dc-b94d-f03329b8f05e
                         Model: 88af3740-d86c-4e2f-a72d-d737f2ce3182:DiningRoom/Models/Tableware/Dining Salt Pepper Set
                         Materials: {}
+        -   Entity:
+                Id: a915e270-c912-5fed-8440-2632295e8860
+                Name: Apparition
+                Components:
+                    da6cac58108353009993f662d3038668: !TransformComponent
+                        Id: 8493b751-3a6d-5d7b-85a4-e955541e082d
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children: {}
+                    4706d317ba7353a7a6bd2b0325fcd43d: !ModelComponent
+                        Id: 6be3367c-a601-560b-85b1-389b3bff6ff2
+                        Model: 484e2153-5a42-52ed-9333-151484fbca8a:Creature/CreatureModel
+                        Materials: {}
+                    cbe80549c10751d9b7494d6faf589a18: !AnimationComponent
+                        Id: c410ccce-360c-5870-81fa-a7519cbd630c
+                        Animations:
+                            f310ad9c30105276a0344ebbc87f1576~Crawl: 6d9ebddb-9c0f-5492-a7e0-d6c435394700:Creature/Crawl
+                    5bf2da6c9e52575a8e65ce62c15a5cdc: !TooLate.DustDissolve,TooLate.Game
+                        Id: cab1b23c-33f9-5fb5-8a14-25127e91d8a4
+                        Priority: 40
+                        Duration: 2.5
+                        GrainCount: 150000
+                        WindSpeed: 1.0
+                    d88eec3825335dc8a9bc7c3ba0391e07: !TooLate.Apparition,TooLate.Game
+                        Id: c4f7482c-e26f-576a-ac50-1a8860e6c3b2
+                        Priority: 25
+                        TimeToLight: 10.0
+                        VisitsEasy: 5
+                        VisitsMedium: 5
+                        VisitsHard: 4
+                        FirstVisitMin: 16.0
+                        FirstVisitMax: 25.0
+                        FirstVisitSpread: 0.05
+                        QuietMin: 7.0
+                        QuietMax: 14.0
+                        QuietMinEasy: 9.0
+                        QuietMaxEasy: 40.0
+                        NearBatteryMin: 3.5
+                        NearBatteryMax: 6.0
+                        MinimumLight: 12.0
+                        EyeShare: 0.5
+                        StartMin: 4.0
+                        StartMax: 7.0
+                        ArmsReach: 0.9
+                        MaxSpeed: 3.0
+                        ModelYaw: 0.0
+                        HeadForward: 0.6
+                        HeadHeight: 0.42
+                        BodyLength: 1.35
+                        CrawlReferenceSpeed: 0.6
+                        LitTime: 0.5
+                        HoldMin: 0.35
+                        HoldMax: 0.6
+                        BreathingVolume: 0.75
+                        CrawlVolume: 0.6
+                        VanishVolume: 1.0
+                        AttackVolume: 0.9
+                        SoundDistanceScale: 0.5
+                        BehindVolume: 0.55
         -   Entity:
                 Id: a9175c18-5511-5cdc-a18b-317a74f98a02
                 Name: Hall Collage Frame BlackA
@@ -16831,10 +17195,20 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            0586880e49025aad8f458e993f183271: !BoxColliderShapeDesc
+                            e959650ddfd65e1db636d75c4ee0d612: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.45, Y: 0.5, Z: 0.45}
-                                LocalOffset: {X: 0.0, Y: 0.25, Z: 0.0}
+                                Size: {X: 0.31, Y: 0.43, Z: 0.31}
+                                LocalOffset: {X: 0.0, Y: 0.215, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            277ff199ab0856c28082ec3abc0ffcc8: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.42, Y: 0.43, Z: 0.17}
+                                LocalOffset: {X: 0.0, Y: 0.215, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            06529cc360e157b0a0482fd3d76dd7f4: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.17, Y: 0.43, Z: 0.42}
+                                LocalOffset: {X: 0.0, Y: 0.215, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: aa76b33c-051d-57df-8eb4-7f5fcb4131c3
@@ -17026,6 +17400,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    7bdc736a1c94553eb89b25ed008e1291: !TooLate.StepSurface,TooLate.Game
+                        Id: 575a1fb5-37af-53ba-888c-76c7e1d20787
+                        Surface: Soft
         -   Entity:
                 Id: abbca83f-1389-5968-9c05-192d36b61fc6
                 Name: Crate 2 Plastic Crate
@@ -17235,7 +17612,7 @@ Hierarchy:
                 Components:
                     3c7be9d221425139bb4600445d614041: !TransformComponent
                         Id: e4dd0f95-1136-5f42-a27a-f72ea3bbe61f
-                        Position: {X: -6.85, Y: 1.2975, Z: 0.6878}
+                        Position: {X: -6.9741015, Y: 1.2975, Z: 0.6685972}
                         Rotation: {X: 0.0, Y: -0.515038, Z: 0.0, W: 0.857167}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -17308,7 +17685,7 @@ Hierarchy:
                 Components:
                     c9f29888d80b5392a41e32dc038c6db7: !TransformComponent
                         Id: 056d34f1-1a19-50f9-bd79-ee1410bd04d1
-                        Position: {X: -10.8006, Y: 0.51, Z: 2.45}
+                        Position: {X: -10.801, Y: 0.51, Z: 3.7}
                         Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -17389,14 +17766,17 @@ Hierarchy:
                         Id: 29a05ddf-e782-505a-8c2f-0a4c3061b863
                         Model: af7b192f-7b06-5f55-9588-0b0506955447:Downloaded/RugLivingNavy/RugLivingNavyModel
                         Materials: {}
+                    f26aa29d3c2c54a9a0a36bfac191d4da: !TooLate.StepSurface,TooLate.Game
+                        Id: 267e1560-dbaa-559d-ac56-6472bc956453
+                        Surface: Rug
         -   Entity:
                 Id: b1ac102a-750e-51a1-b9bb-27dd14a5deac
                 Name: Piano Side Table Phone
                 Components:
                     83043c2dbe865e26a62934d826973190: !TransformComponent
                         Id: 88a232b0-cd06-5bbf-a943-479b3b5d3761
-                        Position: {X: -8.1845, Y: 1.1068, Z: 6.4382}
-                        Rotation: {X: 0.0, Y: -0.087156, Z: 0.0, W: 0.996195}
+                        Position: {X: 0.618164, Y: 1.1068, Z: 3.07174}
+                        Rotation: {X: 0.0, Y: 0.173648, Z: 0.0, W: 0.984808}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     775cc0771a585414bce6ed611c709b4a: !ModelComponent
@@ -17409,8 +17789,8 @@ Hierarchy:
                 Components:
                     b20211c945fd523ab3bb7daa57e7debf: !TransformComponent
                         Id: 57f8d82d-694f-5c45-ae05-31ef87994196
-                        Position: {X: 1.15, Y: 0.51, Z: 4.38}
-                        Rotation: {X: 0.0, Y: -0.743145, Z: 0.0, W: 0.669131}
+                        Position: {X: -8.45, Y: 0.51, Z: 2.5}
+                        Rotation: {X: 0.0, Y: 0.061049, Z: 0.0, W: 0.998135}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     d85388c2b1cb54fea4cf994dba7b0ca4: !ModelComponent
@@ -17433,6 +17813,9 @@ Hierarchy:
                                 Size: {X: 0.8484, Y: 1.0651, Z: 0.7658}
                                 LocalOffset: {X: 0.0, Y: 0.5325, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    e6ee9e7939e3534e805685588e0350bf: !TooLate.StepSurface,TooLate.Game
+                        Id: d49c747a-5a18-5315-9125-49894f709778
+                        Surface: Soft
         -   Entity:
                 Id: b1f2c467-2caa-5e45-9b2a-fac0a39f9847
                 Name: Wardrobe
@@ -17497,8 +17880,8 @@ Hierarchy:
                 Components:
                     aba935e201245a05911d42685160431d: !TransformComponent
                         Id: 1065d86c-082e-50ab-b017-7d5dc8ab47af
-                        Position: {X: -4.35, Y: 0.51, Z: 4.35}
-                        Rotation: {X: 0.0, Y: -0.594823, Z: 0.0, W: 0.803857}
+                        Position: {X: -6.87, Y: 0.51, Z: 3.7}
+                        Rotation: {X: 0.0, Y: -0.707107, Z: 0.0, W: 0.707107}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     8fd7b2e8014155a5889b57f00f23b67e: !ModelComponent
@@ -17536,6 +17919,9 @@ Hierarchy:
                                 Size: {X: 0.238, Y: 0.28, Z: 0.548}
                                 LocalOffset: {X: 0.739, Y: 0.5, Z: 0.114}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    a770f8bb103e5f0a846c60c84a1b77fb: !TooLate.StepSurface,TooLate.Game
+                        Id: e9794abf-84d4-5a7f-b812-938cb22cb8b5
+                        Surface: Soft
         -   Entity:
                 Id: b31d72a3-229f-59ad-8fc3-c5633d07edf3
                 Name: Battery Spot 28
@@ -17631,6 +18017,9 @@ Hierarchy:
                                 Size: {X: 0.634, Y: 0.93, Z: 0.639}
                                 LocalOffset: {X: 0.0, Y: 0.465, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    56835b6da93a51ae9c8689b293d71134: !TooLate.StepSurface,TooLate.Game
+                        Id: f7a90b6f-0ae9-5614-8df4-3a0677b31661
+                        Surface: Metal
         -   Entity:
                 Id: b3a53a1b-38c8-51ff-bfec-261c24f6d030
                 Name: B2 Mantel Clock
@@ -17675,6 +18064,9 @@ Hierarchy:
                                 Size: {X: 0.19, Y: 0.42, Z: 0.44}
                                 LocalOffset: {X: 0.0, Y: 0.21, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    56d37b5c85765b26b8fee40cf368cce9: !TooLate.StepSurface,TooLate.Game
+                        Id: 8aba6ccb-6a7b-5118-b7bc-3418b936cdfd
+                        Surface: Metal
         -   Entity:
                 Id: b44c7f5a-4e16-524b-ac9a-f5786b7458e1
                 Name: Shelf D Slim Vase
@@ -17724,7 +18116,7 @@ Hierarchy:
                 Components:
                     5a3d90098585557c9d922c4d7cebdb4d: !TransformComponent
                         Id: 79a54fcc-d542-5804-9a41-44b078f86947
-                        Position: {X: -10.7741, Y: 2.055, Z: 2.519}
+                        Position: {X: -10.7745, Y: 2.055, Z: 3.769}
                         Rotation: {X: 0.0, Y: 0.758692, Z: 0.0, W: 0.65145}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -17793,7 +18185,7 @@ Hierarchy:
                 Components:
                     023803373e1f5cfba06157ff9f85a4a2: !TransformComponent
                         Id: deb425f3-6d78-57ad-a44a-b1e4f6f0565f
-                        Position: {X: -7.55, Y: 1.2975, Z: 0.1478}
+                        Position: {X: -7.597388, Y: 1.2975, Z: 0.21356231}
                         Rotation: {X: 0.0, Y: 0.104528, Z: 0.0, W: 0.994522}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -17874,6 +18266,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    8e16d52ed6db5d4caf9c935958d1277b: !TooLate.StepSurface,TooLate.Game
+                        Id: 08e89f41-2daa-5bf3-aabf-d108f2f5cb56
+                        Surface: Paper
         -   Entity:
                 Id: b7a8d390-0e51-58f6-a092-97426cd67ad2
                 Name: Shell Lounge Dome Light
@@ -17963,8 +18358,8 @@ Hierarchy:
                 Components:
                     09650893fb5c58b2a5bc9fc1eecc8831: !TransformComponent
                         Id: 0b93f6a3-ff6b-58b7-9095-de87cf94d187
-                        Position: {X: -9.8, Y: 0.51, Z: 6.0}
-                        Rotation: {X: 0.0, Y: 0.737277, Z: 0.0, W: 0.67559}
+                        Position: {X: -1.0, Y: 0.51, Z: 3.5}
+                        Rotation: {X: 0.0, Y: 0.887011, Z: 0.0, W: 0.461748}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     696f40a997d65aa8b4751a86fee16f08: !ModelComponent
@@ -18132,6 +18527,9 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 0.03, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 1.735, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    1fbb014a1d0456a0b4c1069247fd5e69: !TooLate.StepSurface,TooLate.Game
+                        Id: 1e991392-34a2-574a-adfc-df192afcc004
+                        Surface: Metal
         -   Entity:
                 Id: bbaf8e99-20f8-58b0-b94b-2c81af98b7c0
                 Name: Bookshelf R Box 2
@@ -18245,14 +18643,17 @@ Hierarchy:
                 Components:
                     b068b266e1785d5493d8a5f3c2bee00f: !TransformComponent
                         Id: 298f8e5c-35f9-551c-9c37-50694f414dc5
-                        Position: {X: 0.0003, Y: 0.51, Z: 4.4}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Position: {X: -8.2, Y: 0.51, Z: 3.7}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
                         Scale: {X: 1.35, Y: 1.35, Z: 1.35}
                         Children: {}
                     d58219e86f6c5ea28e3f3ebeeac73e11: !ModelComponent
                         Id: b12345f8-bca2-5852-934d-f8c782d81aff
                         Model: af7b192f-7b06-5f55-9588-0b0506955447:Downloaded/RugLivingNavy/RugLivingNavyModel
                         Materials: {}
+                    a8ecdbfa7b6e53398368f14809597b1c: !TooLate.StepSurface,TooLate.Game
+                        Id: 798e7d8d-f2e7-57ce-a0fa-fdfaa328aeb3
+                        Surface: Rug
         -   Entity:
                 Id: bd77cdf3-05c1-5162-b197-99362812c41d
                 Name: Leaning Sledgehammer
@@ -18691,6 +19092,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    017d88f57edc547da0762429fd9d8094: !TooLate.StepSurface,TooLate.Game
+                        Id: 0268abf0-4fea-5ef8-9cf5-59b8ae60166e
+                        Surface: Paper
         -   Entity:
                 Id: c0a118b1-b2f4-510e-bb46-09285785b766
                 Name: Table Apple 2
@@ -18719,6 +19123,9 @@ Hierarchy:
                         Id: cbc98a0c-f6a9-559c-99ec-533ffaa34b2a
                         Model: 1577e0fc-9e46-585f-981e-7509d8ef1c9d:Downloaded/RugDiningRed/RugDiningRedModel
                         Materials: {}
+                    18b4ada39f5357b2ab82b707c9047f2c: !TooLate.StepSurface,TooLate.Game
+                        Id: 0c3edc65-2c52-503e-bc6b-56fa66bcd3b8
+                        Surface: Rug
         -   Entity:
                 Id: c0b85663-5b6a-5397-ab26-6f17aa012c31
                 Name: Shell Staircase West
@@ -18749,6 +19156,9 @@ Hierarchy:
                                 Size: {X: 1.55, Y: 0.03, Z: 1.0871}
                                 LocalOffset: {X: 0.0, Y: 0.2418, Z: -0.473}
                                 LocalRotation: {X: -0.241744, Y: 0.0, Z: 0.0, W: 0.97034}
+                    8f2ab0a566c550d793437788d16d09dd: !TooLate.StepSurface,TooLate.Game
+                        Id: 5775d373-6339-5321-a416-192d58668cb4
+                        Surface: Stairs
         -   Entity:
                 Id: c0d576f8-02ed-574c-beb3-103f2345ee40
                 Name: Dining Room Battery Spot 01
@@ -18814,8 +19224,8 @@ Hierarchy:
                 Components:
                     e647d8c196635bcca144a5a6178e8730: !TransformComponent
                         Id: 55e647e8-79d8-5c03-b56f-997e435768e9
-                        Position: {X: -9.2757, Y: 1.426, Z: 5.4522}
-                        Rotation: {X: 0.0, Y: 0.688355, Z: 0.0, W: 0.725374}
+                        Position: {X: -0.819843, Y: 1.426, Z: 2.76344}
+                        Rotation: {X: 0.0, Y: 0.852641, Z: 0.0, W: 0.522498}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     f6ffa392ff535d6abd1502f5cbcdfed2: !ModelComponent
@@ -18886,7 +19296,7 @@ Hierarchy:
                 Components:
                     6a5e5592f0a15c5d9277e4fdfc16bf80: !TransformComponent
                         Id: d471de9d-e656-5b51-a744-904261be2383
-                        Position: {X: -10.6485, Y: 0.5113, Z: 3.32}
+                        Position: {X: -10.649, Y: 0.5113, Z: 4.45}
                         Rotation: {X: -0.086175, Y: 0.701836, Z: 0.086175, W: 0.701836}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -18945,7 +19355,7 @@ Hierarchy:
                 Components:
                     04be09956c4a502180cdb6eff82ed719: !TransformComponent
                         Id: c7fed217-0623-5193-be33-307d93188edf
-                        Position: {X: -6.445586, Y: 0.51, Z: 0.16861105}
+                        Position: {X: -6.4639726, Y: 0.51, Z: 0.4372651}
                         Rotation: {X: 0.0, Y: 0.737277, Z: 0.0, W: 0.67559}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -19142,6 +19552,9 @@ Hierarchy:
                                 Size: {X: 0.76, Y: 0.42, Z: 0.76}
                                 LocalOffset: {X: 0.0, Y: 0.21, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    8b3f6d16352c5d6e8fb2f361ce1433f4: !TooLate.StepSurface,TooLate.Game
+                        Id: 997e5c56-fd56-5a5d-a368-7bf0fe917c3f
+                        Surface: Soft
         -   Entity:
                 Id: c3e2b1f2-b7c6-5e64-b79d-b8af81d5f290
                 Name: Rolled Mattress
@@ -19181,9 +19594,9 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            8865714b7c115b93a222d979d627e595: !BoxColliderShapeDesc
+                            7154dc250baf5e4cb8b4a344508e0e44: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.825, Y: 0.35, Z: 0.409}
+                                Size: {X: 0.704, Y: 0.35, Z: 0.409}
                                 LocalOffset: {X: 0.0, Y: 0.175, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
@@ -19416,8 +19829,8 @@ Hierarchy:
                 Components:
                     4ac95ca4dff757cb819c50039eb2b1c0: !TransformComponent
                         Id: a92e7573-8117-5e43-aa42-302f79904877
-                        Position: {X: -8.25, Y: 0.51, Z: 6.58}
-                        Rotation: {X: 0.0, Y: 0.130526, Z: 0.0, W: 0.991445}
+                        Position: {X: 0.63234, Y: 0.51, Z: 3.227293}
+                        Rotation: {X: 0.0, Y: 0.382684, Z: 0.0, W: 0.92388}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     b149a01200275fd0a09674e0509c1b77: !ModelComponent
@@ -19437,8 +19850,13 @@ Hierarchy:
                         ColliderShapes:
                             9e76d157f4435e6999034737a52e15bc: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.5414, Y: 0.5968, Z: 0.5414}
-                                LocalOffset: {X: 0.0, Y: 0.2984, Z: 0.0}
+                                Size: {X: 0.5414, Y: 0.0414, Z: 0.5414}
+                                LocalOffset: {X: 0.0, Y: 0.576, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            5b2f4c8e7a1d4f0c9e36d7a84c15be20: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.25, Y: 0.4, Z: 0.28}
+                                LocalOffset: {X: 0.0, Y: 0.355, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: c5f799a4-36cf-5ae1-aba7-eeae4bd1ed2e
@@ -19847,6 +20265,9 @@ Hierarchy:
                                 Size: {X: 0.36, Y: 0.5, Z: 0.171}
                                 LocalOffset: {X: 0.0, Y: 0.25, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    918058abbe8e5b3aa9ed44cb9bf2fa17: !TooLate.StepSurface,TooLate.Game
+                        Id: e0b70eff-bee2-5957-b7ea-57bf24acb669
+                        Surface: Metal
         -   Entity:
                 Id: ca30a501-1ea8-58dc-b7d6-c7e6accd42e0
                 Name: Metal Rack L3 Shelf 1 Box 1
@@ -20049,7 +20470,7 @@ Hierarchy:
                 Components:
                     9016277f47525a7f92553aa7857dea7a: !TransformComponent
                         Id: e4aace64-e18a-5bed-a470-5aaecee772c3
-                        Position: {X: -10.7397, Y: 1.405, Z: 2.5297}
+                        Position: {X: -10.7401, Y: 1.405, Z: 3.7797}
                         Rotation: {X: 0.0, Y: 0.707532, Z: 0.0, W: 0.706681}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -20063,8 +20484,8 @@ Hierarchy:
                 Components:
                     04e6888690625ee3a4d036f66c739133: !TransformComponent
                         Id: c87d83bd-2a8f-56c2-9295-fe8ae9d8c41e
-                        Position: {X: -8.4352, Y: 0.51, Z: 5.8806}
-                        Rotation: {X: 0.0, Y: 0.67559, Z: -0.0, W: -0.737277}
+                        Position: {X: 0.122252, Y: 0.51, Z: 2.714195}
+                        Rotation: {X: 0.0, Y: 0.461748, Z: 0.0, W: -0.887011}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     fe377e2ab7df571c8984d06b3cb7ab3d: !ModelComponent
@@ -20087,6 +20508,9 @@ Hierarchy:
                                 Size: {X: 0.6999, Y: 0.49, Z: 0.3999}
                                 LocalOffset: {X: -0.0001, Y: 0.245, Z: -0.0012}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    f681d567a7925c98b081c25664edf808: !TooLate.StepSurface,TooLate.Game
+                        Id: c7b8626e-b7fa-5b62-a76f-ad1c14452680
+                        Surface: Soft
         -   Entity:
                 Id: cc2c4521-76b4-5c5f-8a9f-60891c23828d
                 Name: Stair Shelf Carved Elephant
@@ -20151,8 +20575,8 @@ Hierarchy:
                 Components:
                     34fd4c3d6b1857978314aeef212c8401: !TransformComponent
                         Id: 67468c3b-1d4c-5ebc-bd74-fffbf30785b3
-                        Position: {X: -10.7289, Y: 1.405, Z: 2.1481}
-                        Rotation: {X: 0.0, Y: 0.707107, Z: -0.0, W: -0.707107}
+                        Position: {X: -10.7293, Y: 1.405, Z: 3.3981}
+                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: -0.707107}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     e27364d62187570dafaa632d4f90437f: !ModelComponent
@@ -20650,6 +21074,9 @@ Hierarchy:
                                 Size: {X: 0.62, Y: 0.6, Z: 0.1}
                                 LocalOffset: {X: 0.0, Y: 0.75, Z: -0.27}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    2cb88492a7945112bce6c1ea63be7840: !TooLate.StepSurface,TooLate.Game
+                        Id: 4ed15fa8-f52e-5a94-ba3a-b454713c26cd
+                        Surface: Soft
         -   Entity:
                 Id: d0e69a21-fb87-575e-91a2-02bfa1b507aa
                 Name: Dining Room Battery Spot 11
@@ -20719,6 +21146,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    9a928812b9f853a8b44ff0cac61e668d: !TooLate.StepSurface,TooLate.Game
+                        Id: 9eea3b26-1a90-5551-8224-6377eee43bd3
+                        Surface: Soft
         -   Entity:
                 Id: d1100727-81ab-5234-a82c-28b9eccfc83b
                 Name: Entrance Door
@@ -21195,7 +21625,7 @@ Hierarchy:
                 Components:
                     f1aa30434cbb5b58901a3eebc444b833: !TransformComponent
                         Id: 95d76bb7-de26-51f3-ab2c-2d681088a2c0
-                        Position: {X: -10.721699, Y: 0.522, Z: 6.6156325}
+                        Position: {X: -10.184216, Y: 1.109877, Z: 0.376229}
                         Rotation: {X: 0.0, Y: 0.5, Z: 0.0, W: 0.866025}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -21245,6 +21675,9 @@ Hierarchy:
                         Id: baeb82fb-4beb-5a14-a1c8-2f4232226abb
                         Model: dbd22d0e-e5b4-5abd-9e27-d294aefdde71:Downloaded/RugRockingDirty/RugRockingDirtyModel
                         Materials: {}
+                    566ef1883ff850ce85a8ceef4d27f58a: !TooLate.StepSurface,TooLate.Game
+                        Id: 26665c6f-3c44-5fcc-8c1d-cff1984fed5c
+                        Surface: Rug
         -   Entity:
                 Id: d6099852-c423-518d-8ddc-88e8fab8ae9c
                 Name: Bookshelf L Shelf 1
@@ -21313,7 +21746,7 @@ Hierarchy:
                 Components:
                     aae5989f88425e6298490fc53f55bb14: !TransformComponent
                         Id: 5576525d-2fde-5216-8646-f6523d516fb0
-                        Position: {X: -3.5263186, Y: 0.0, Z: -0.30413157}
+                        Position: {X: -3.5319512, Y: 0.0, Z: -0.28570637}
                         Rotation: {X: 0.0, Y: -0.300706, Z: 0.0, W: 0.953717}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -21681,13 +22114,16 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    7cfd39a8048351d68da918e89fae68bc: !TooLate.StepSurface,TooLate.Game
+                        Id: 6ee11f45-a2b1-5e6c-9447-9210a02a9dcc
+                        Surface: Paper
         -   Entity:
                 Id: d99febf1-2f5b-5dcc-90e2-70b634a7f321
                 Name: Loveseat Pillow Rust
                 Components:
                     aebdd93c4b08580c93c849a9bf7ddf23: !TransformComponent
                         Id: ebb6d0d4-0d93-5919-a2fd-edb7abb167ec
-                        Position: {X: 5.5242, Y: 1.0688, Z: 4.1045}
+                        Position: {X: 5.3728228, Y: 1.0688, Z: 3.997272}
                         Rotation: {X: 0.388464, Y: 0.587832, Z: 0.381743, W: -0.598182}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -21854,6 +22290,9 @@ Hierarchy:
                                 Size: {X: 0.387024, Y: 0.3418, Z: 0.51587}
                                 LocalOffset: {X: 0.0, Y: 0.1709, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    b09f55c2b563578ba828830067e7dd5b: !TooLate.StepSurface,TooLate.Game
+                        Id: 104a5c86-6300-5f5c-bfb6-f40f2c08e29f
+                        Surface: Paper
         -   Entity:
                 Id: db686d70-8768-5319-afd1-efad22671e43
                 Name: Coat Hook Rail
@@ -21965,26 +22404,29 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            ceeb3f91980751a088d8c5e0853f5bd0: !BoxColliderShapeDesc
+                            af6b1d67d6585089ac8a83e7e5bc4324: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 2.18, Y: 0.45, Z: 0.74}
+                                Size: {X: 1.86, Y: 0.45, Z: 0.74}
                                 LocalOffset: {X: 0.0, Y: 0.225, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            835a96a701245fdaad8f87c421df61f2: !BoxColliderShapeDesc
+                            933f5e7713c75f9f88c5f535ef43873c: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 2.18, Y: 0.44, Z: 0.22}
                                 LocalOffset: {X: 0.0, Y: 0.67, Z: -0.26}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            32e01f7010ba553995ecf8ba7bcebc9d: !BoxColliderShapeDesc
+                            bfe5f44bc57257c799187b83316e3477: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 0.29, Y: 0.2, Z: 0.52}
                                 LocalOffset: {X: -0.945, Y: 0.55, Z: 0.11}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            bd7be7515fee563b96481c3b811d2979: !BoxColliderShapeDesc
+                            23942d000dce5db19c566dcc8f1ae43f: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 0.29, Y: 0.2, Z: 0.52}
                                 LocalOffset: {X: 0.945, Y: 0.55, Z: 0.11}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    03b5def2bee35ae6abd2545809b6a2f4: !TooLate.StepSurface,TooLate.Game
+                        Id: e4bd7110-da15-5fea-8b33-5230dfc3286a
+                        Surface: Soft
         -   Entity:
                 Id: dc725ba8-ef03-5bbc-8a68-f5571157345f
                 Name: Shelf Aisle Bulb
@@ -22102,14 +22544,17 @@ Hierarchy:
                                 Size: {X: 0.528, Y: 0.575, Z: 0.463}
                                 LocalOffset: {X: 0.0, Y: 0.2875, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    dd78ff34f6415b569a229ae96b28315f: !TooLate.StepSurface,TooLate.Game
+                        Id: 08319e84-ab2b-5c2e-8992-abf0ecbd1aad
+                        Surface: Soft
         -   Entity:
                 Id: df0b40ef-4a82-5273-8543-cb4226ae289b
                 Name: Dining Room Battery Spot 25
                 Components:
                     1ce8e519396c58e1b812314eae44fffd: !TransformComponent
                         Id: 3b10816d-1ca7-5c98-94e1-2b9c343b6e2d
-                        Position: {X: -6.9109674, Y: 0.51231587, Z: 3.733032}
-                        Rotation: {X: 0.0, Y: 0.21644, Z: 0.0, W: 0.976296}
+                        Position: {X: -9.648362, Y: 0.524316, Z: 5.637914}
+                        Rotation: {X: 0.0, Y: 0.939693, Z: 0.0, W: -0.34202}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     25990b03a0ff5de68d665af9069de471: !ModelComponent
@@ -22122,8 +22567,8 @@ Hierarchy:
                 Components:
                     6f8a4cef25865205bf203a9310c207ea: !TransformComponent
                         Id: 83656000-535a-5da1-9bb2-c17113796e57
-                        Position: {X: -9.437875, Y: 1.3125, Z: 5.8874874}
-                        Rotation: {X: 0.0, Y: 0.737277, Z: 0.0, W: 0.67559}
+                        Position: {X: -0.742647, Y: 1.3125, Z: 3.221498}
+                        Rotation: {X: 0.0, Y: 0.887011, Z: 0.0, W: 0.461748}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     7e51306911275e6fa098e5c9a7b8738c: !ModelComponent
@@ -22150,8 +22595,8 @@ Hierarchy:
                 Components:
                     19c6e9a23005515183e8449d6105112b: !TransformComponent
                         Id: f6aa4771-e2aa-5c93-8fcd-d19305475631
-                        Position: {X: -5.7, Y: 0.51, Z: 3.0}
-                        Rotation: {X: 0.0, Y: -0.45399, Z: 0.0, W: 0.891007}
+                        Position: {X: -10.3, Y: 0.522, Z: 6.15}
+                        Rotation: {X: 0.0, Y: 0.953717, Z: -0.0, W: 0.300706}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     3f56baf847ce5955a7885cae4789e4f6: !ModelComponent
@@ -22174,6 +22619,9 @@ Hierarchy:
                                 Size: {X: 0.8203, Y: 1.0229, Z: 0.9866}
                                 LocalOffset: {X: 0.0, Y: 0.5114, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    3763fc18a549569fb6140b3dfbb1ca75: !TooLate.StepSurface,TooLate.Game
+                        Id: c1c6e064-1acb-57ee-8478-4ae0830e9106
+                        Surface: Soft
         -   Entity:
                 Id: dfe77d63-9888-59b9-acfb-7395755f3568
                 Name: Lounge Desk CRT Monitor
@@ -22272,10 +22720,20 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            1827ed4947f45bf2864669aa44abbbf0: !BoxColliderShapeDesc
+                            0f7709fa336051f5acef16d52188bc0d: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.2437, Y: 0.8999, Z: 0.2437}
-                                LocalOffset: {X: 0.0, Y: 0.4499, Z: 0.0}
+                                Size: {X: 0.18, Y: 0.25, Z: 0.18}
+                                LocalOffset: {X: 0.0, Y: 0.125, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            e52de689382959bfa1843c9f7af40a0a: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.21, Y: 0.25, Z: 0.21}
+                                LocalOffset: {X: 0.0, Y: 0.375, Z: 0.0}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            95d3887f2272558f9f5a337bd46857e5: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.24, Y: 0.4, Z: 0.24}
+                                LocalOffset: {X: 0.0, Y: 0.7, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: e080a022-bdf2-5181-916e-57383c6ad425
@@ -22311,7 +22769,7 @@ Hierarchy:
                 Components:
                     1aa47332609959b0ac97cc886a8e5601: !TransformComponent
                         Id: 3da38d97-6eb0-520f-a639-51b9b94ccd7e
-                        Position: {X: 10.551758, Y: 0.84420234, Z: 6.5380774}
+                        Position: {X: 10.573259, Y: 0.8542467, Z: 6.5267987}
                         Rotation: {X: 0.0, Y: 0.382683, Z: 0.0, W: 0.92388}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -22421,6 +22879,47 @@ Hierarchy:
                         Model: 9ae25985-7426-5b53-a253-01b86c4fcf24:Downloaded/Baseboards/Baseboard1mModel
                         Materials: {}
         -   Entity:
+                Id: e222acba-259a-4e77-8211-d9d744c701f4
+                Name: Floating Eye
+                Components:
+                    40f2a09d3707498386343534243d1abf: !TransformComponent
+                        Id: 75f634a3-3e3b-4833-a9fd-e676fdd5443f
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 0.85, Y: 0.85, Z: 0.85}
+                        Children: {}
+                    2a8cdc01884c4431906c68a8303c4f9e: !ModelComponent
+                        Id: 2939bb53-ff63-42bd-a951-3a4e7d3e9671
+                        Model: c8800e14-1eb9-4e6f-b33f-9848ce0b0e89:Eyeball/EyeballModel
+                        Materials: {}
+                    8a86e10931e04515adba251bf0f24a77: !TooLate.DustDissolve,TooLate.Game
+                        Id: 5d6c1fed-7dd1-46f2-9012-8739f2f87ac8
+                        Priority: 40
+                        Duration: 2.5
+                        GrainCount: 60000
+                        WindSpeed: 1.0
+                    dc31f4879b5b4b999aa05a7fb0296e78: !TooLate.FloatingEye,TooLate.Game
+                        Id: b16bfa84-4e52-4636-b260-bfead14ffcbe
+                        Priority: 24
+                        TimeToLight: 10.0
+                        Radius: 0.17
+                        AboveShare: 0.5
+                        DistanceMin: 1.3
+                        DistanceMax: 2.0
+                        AboveMin: 42.0
+                        AboveMax: 60.0
+                        BehindMin: 0.0
+                        BehindMax: 25.0
+                        BehindSpread: 45.0
+                        LitTime: 0.15
+                        HoldMin: 0.45
+                        HoldMax: 0.7
+                        GroanVolume: 0.5
+                        BehindVolume: 0.7
+                        GroanPauseMin: 2.8
+                        GroanPauseMax: 4.2
+                        DeathVolume: 1.0
+        -   Entity:
                 Id: e24d5d06-f442-59ff-8da5-1fae1ebe26e3
                 Name: Shelf Book Stack
                 Components:
@@ -22492,6 +22991,9 @@ Hierarchy:
                                 Size: {X: 22.6, Y: 0.81, Z: 7.3}
                                 LocalOffset: {X: 0.0, Y: -0.405, Z: 0.15}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    3b700c6a1c295164b17a211fd2395c27: !TooLate.StepSurface,TooLate.Game
+                        Id: 69ee555b-b8ba-5e5e-8ed5-d4abc05a14a2
+                        Surface: Carpet
         -   Entity:
                 Id: e2df16d8-a82e-5353-a29a-51f054267ccb
                 Name: Feast Charger 1 East
@@ -22536,6 +23038,9 @@ Hierarchy:
                                 Size: {X: 0.539, Y: 0.434, Z: 0.471}
                                 LocalOffset: {X: 0.0, Y: 0.217, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    aea8157fb26e552db5bdeee47fa4c23c: !TooLate.StepSurface,TooLate.Game
+                        Id: 39a13047-9c5d-5f79-afc7-0d0676fcbb68
+                        Surface: Soft
         -   Entity:
                 Id: e2ef046a-8326-59e1-be21-51c3988fcfe9
                 Name: Shelf Bottle 1
@@ -22590,26 +23095,29 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            1a4f4809b3ff56d990780d8794d84583: !BoxColliderShapeDesc
+                            e3cdde3a2865510fa112c8d4b8c828ab: !BoxColliderShapeDesc
                                 Is2D: false
                                 Size: {X: 1.58, Y: 0.38, Z: 0.53}
                                 LocalOffset: {X: 0.0, Y: 0.19, Z: 0.067}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            504df7569f205d0cb7fce9d38663c74b: !BoxColliderShapeDesc
+                            cc3896c100c3546bbcf96f7c22f35643: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.58, Y: 0.6, Z: 0.2}
-                                LocalOffset: {X: 0.0, Y: 0.5, Z: -0.228}
+                                Size: {X: 1.36, Y: 0.6, Z: 0.182}
+                                LocalOffset: {X: 0.0, Y: 0.5, Z: -0.219}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            d8b5c2bfb5705996816d92307f960b32: !BoxColliderShapeDesc
+                            61d4a30ca54f5ec290ebd58791f45a3c: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.12, Y: 0.4, Z: 0.66}
-                                LocalOffset: {X: -0.73, Y: 0.4, Z: 0.002}
+                                Size: {X: 0.12, Y: 0.35, Z: 0.552}
+                                LocalOffset: {X: -0.73, Y: 0.375, Z: 0.056}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                            a9ab29846ffd5046a49ecf6415fb614f: !BoxColliderShapeDesc
+                            9d3b5c32d72152a78832829a5e2d1189: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.12, Y: 0.4, Z: 0.66}
-                                LocalOffset: {X: 0.73, Y: 0.4, Z: 0.002}
+                                Size: {X: 0.12, Y: 0.35, Z: 0.552}
+                                LocalOffset: {X: 0.73, Y: 0.375, Z: 0.056}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    506fcf8b48cb5637afcb416e193120f6: !TooLate.StepSurface,TooLate.Game
+                        Id: ded6e4fb-b91e-5e26-b59b-4035edc9ee19
+                        Surface: Soft
         -   Entity:
                 Id: e358db40-6fdc-56c7-aa1f-2013df92b9fa
                 Name: Lounge Desk Eraser
@@ -22695,8 +23203,8 @@ Hierarchy:
                 Components:
                     87426b8f219453e79c054577f4fdc75b: !TransformComponent
                         Id: d7033c91-69de-536d-ace9-c36930796cf5
-                        Position: {X: -10.994, Y: 2.11, Z: 5.99}
-                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Position: {X: -9.54, Y: 2.11, Z: 6.994}
+                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     b982b384e63b5859bbda7969eda39c8c: !ModelComponent
@@ -22812,8 +23320,8 @@ Hierarchy:
                 Components:
                     6b7e868e376b52ce9f5dcc25317d9f90: !TransformComponent
                         Id: 32f2beb9-4b8b-5fa6-9b9d-ac529f81e5f2
-                        Position: {X: -10.994, Y: 2.11, Z: 6.63}
-                        Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
+                        Position: {X: -10.18, Y: 2.11, Z: 6.994}
+                        Rotation: {X: 0.0, Y: 1.0, Z: 0.0, W: 0.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     b095a7028fd050908e872c29a270b77d: !ModelComponent
@@ -23233,7 +23741,7 @@ Hierarchy:
                 Components:
                     ea8841b3fb8150e2902470c764caaa35: !TransformComponent
                         Id: 3400cfcc-44b0-5460-a298-ead39da714ec
-                        Position: {X: -10.994, Y: 2.11, Z: 4.12}
+                        Position: {X: -10.994, Y: 2.11, Z: 2.43}
                         Rotation: {X: 0.0, Y: 0.707107, Z: 0.0, W: 0.707107}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -23517,6 +24025,9 @@ Hierarchy:
                         Id: b221afd1-a61e-5295-98b6-d5a4dc5de5a5
                         Model: 7e16d2e0-0df8-5b12-8603-accdf47bd1aa:Downloaded/HomeFixtures/FloorRegisterModel
                         Materials: {}
+                    f6fcb114dced503ba943f840db7b1e7a: !TooLate.StepSurface,TooLate.Game
+                        Id: 3bc6f816-bae0-592e-bf08-0c58043d4299
+                        Surface: Metal
         -   Entity:
                 Id: ee838e68-b0b2-538a-b2bb-2100ad37dcdb
                 Name: Battery Spot 12
@@ -23771,6 +24282,9 @@ Hierarchy:
                         Model: 7e16d2e0-0df8-5b12-8603-accdf47bd1aa:Downloaded/HomeFixtures/FloorRegisterModel
                         Materials:
                             526997ffe6f1554eb78b9bf1698cd13b~0: 82e5d923-a90e-527f-bfdc-578db549fec2:DiningRoom/Materials/Dining Shell Register Paint
+                    f3954ec13d4559ab8a320cbc8c123c0c: !TooLate.StepSurface,TooLate.Game
+                        Id: 55aad767-0f8b-54e3-a0b6-74de122bf2d4
+                        Surface: Metal
         -   Entity:
                 Id: f311b9e7-bc4d-5732-8daf-528d52dbbdbe
                 Name: Radiator Stool
@@ -23865,8 +24379,8 @@ Hierarchy:
                 Components:
                     122b7942e60359399001cb453f0e92e0: !TransformComponent
                         Id: a6af5408-2959-5b3b-bd82-c1e5ddb1cfff
-                        Position: {X: -0.2017, Y: 1.1136, Z: 4.3856}
-                        Rotation: {X: 0.0, Y: -0.466078, Z: 0.0, W: 0.884744}
+                        Position: {X: -8.335949, Y: 1.1136, Z: 3.901583}
+                        Rotation: {X: 0.0, Y: 0.292371, Z: 0.0, W: 0.956305}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
                     5a4c7a9c22c257ddacb52cf1e8dc7bcd: !ModelComponent
@@ -24032,6 +24546,9 @@ Hierarchy:
                                 Size: {X: 0.462, Y: 0.18, Z: 0.7}
                                 LocalOffset: {X: 0.0, Y: 0.09, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    6d3c004852bd582191bef89d66f65553: !TooLate.StepSurface,TooLate.Game
+                        Id: 3a404126-375e-515e-b953-4aff5c4f6bc9
+                        Surface: Soft
         -   Entity:
                 Id: f4c06d66-8fb6-5cd7-bc81-657640ae8262
                 Name: Hall Collage Frame NickelE
@@ -24193,6 +24710,9 @@ Hierarchy:
                                 Size: {X: 1.16, Y: 1.75, Z: 0.4}
                                 LocalOffset: {X: 0.0, Y: 0.875, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    c15c18d1e781504491c563bb358d4f3d: !TooLate.StepSurface,TooLate.Game
+                        Id: 0bf06f0e-54d9-5039-bf5d-feba0a9cb76f
+                        Surface: Metal
         -   Entity:
                 Id: f6045ac6-8ab2-515b-ae0c-493866605084
                 Name: LED 13
@@ -24256,7 +24776,7 @@ Hierarchy:
                 Components:
                     76238cc213e55ecd8caa5813d6665ebe: !TransformComponent
                         Id: 8a9d5518-0427-52ed-b85d-7475bed8a8f0
-                        Position: {X: -10.7741, Y: 2.055, Z: 2.732}
+                        Position: {X: -10.7745, Y: 2.055, Z: 3.982}
                         Rotation: {X: 0.0, Y: 0.687829, Z: 0.0, W: 0.725873}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -24278,6 +24798,9 @@ Hierarchy:
                         Id: 799adacc-f147-5031-aad1-05474f59b27f
                         Model: 70263b5d-62cb-417c-8269-3d12d01f27ed:DiningRoom/Models/Lounge/Dining Lounge Rug
                         Materials: {}
+                    60c6cf48fbc1591ea4679c375b70abe5: !TooLate.StepSurface,TooLate.Game
+                        Id: fc5231d6-b32e-5d2a-bc34-6ea01f0e1c2d
+                        Surface: Rug
         -   Entity:
                 Id: f734b9d1-3991-5beb-9a47-a7476538421f
                 Name: Dining Chair 5 East
@@ -24333,6 +24856,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.416, Z: 0.045}
                                 LocalOffset: {X: 0.182, Y: 0.208, Z: 0.238}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    97c26d77d92a5cbaa1117ae755841555: !TooLate.StepSurface,TooLate.Game
+                        Id: fdff5fd5-4a3e-5151-afee-d3598145ec9b
+                        Surface: Soft
         -   Entity:
                 Id: f745028a-14ef-5df9-b38d-feb07f8fec83
                 Name: Wooden Shelf R2 Shelf 1 Box 1
@@ -24391,6 +24917,9 @@ Hierarchy:
                                 Size: {X: 0.539, Y: 0.434, Z: 0.471}
                                 LocalOffset: {X: 0.0, Y: 0.217, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    7339d1d246a050568a8a696f3ead9805: !TooLate.StepSurface,TooLate.Game
+                        Id: fac8f0c5-ccc2-54bf-a73c-17bca9ddca81
+                        Surface: Soft
         -   Entity:
                 Id: f7a43860-befe-50e4-9496-d2a3a3e00aa1
                 Name: East Wall Art
@@ -24571,7 +25100,7 @@ Hierarchy:
                 Components:
                     a110480836775081bf3fb0c93c11e214: !TransformComponent
                         Id: f5a37bc1-b7cf-5ee9-b021-54b70bfe16db
-                        Position: {X: -10.7352, Y: 1.135, Z: 2.686}
+                        Position: {X: -10.7356, Y: 1.135, Z: 3.936}
                         Rotation: {X: 0.0, Y: 0.708149, Z: 0.0, W: 0.706063}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -24619,11 +25148,19 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            80a82d8bcf565d6d88b07e9607623a3d: !BoxColliderShapeDesc
+                            365661d76196544297bf02be992aac60: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 0.387, Y: 0.342, Z: 0.516}
-                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.0}
+                                Size: {X: 0.38, Y: 0.342, Z: 0.428}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: 0.044}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            8ab302c36ac35464b2b1aaf62fb44c7e: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.3, Y: 0.342, Z: 0.085}
+                                LocalOffset: {X: 0.0, Y: 0.171, Z: -0.2125}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    8f72647cf98252db916fa1de56e4cf21: !TooLate.StepSurface,TooLate.Game
+                        Id: 164bb184-fb63-5bff-887b-b61ea6bef193
+                        Surface: Paper
         -   Entity:
                 Id: f9b7baf4-fa63-5088-a152-a8d59e6b8133
                 Name: Hall Bar Cabinet
@@ -24649,10 +25186,35 @@ Hierarchy:
                         IsTrigger: false
                         AlwaysUpdateNaviMeshCache: false
                         ColliderShapes:
-                            757b723e55b155fe9df7b44e61670046: !BoxColliderShapeDesc
+                            3eb24af63bdc578783fbd2d2d746433f: !BoxColliderShapeDesc
                                 Is2D: false
-                                Size: {X: 1.1, Y: 1.51, Z: 0.42}
-                                LocalOffset: {X: 0.0, Y: 0.755, Z: -0.05}
+                                Size: {X: 1.04, Y: 0.39, Z: 0.42}
+                                LocalOffset: {X: 0.0, Y: 0.305, Z: -0.05}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            e8ae02b0f865535d926fb9829d2b38b4: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 1.1, Y: 1.01, Z: 0.42}
+                                LocalOffset: {X: 0.0, Y: 1.005, Z: -0.05}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            450dac340c165a9d85531839e4a7b1d0: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.11, Z: 0.035}
+                                LocalOffset: {X: -0.485, Y: 0.055, Z: -0.2625}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            707facb880ae5316a50bac9bfc61db36: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.11, Z: 0.035}
+                                LocalOffset: {X: -0.485, Y: 0.055, Z: 0.1625}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            db9e250ba19a59f9a2ca332fd3551977: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.11, Z: 0.035}
+                                LocalOffset: {X: 0.485, Y: 0.055, Z: -0.2625}
+                                LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                            1bb52f99e8675c1497da34acf8978418: !BoxColliderShapeDesc
+                                Is2D: false
+                                Size: {X: 0.07, Y: 0.11, Z: 0.035}
+                                LocalOffset: {X: 0.485, Y: 0.055, Z: 0.1625}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
         -   Entity:
                 Id: fa112d14-8b54-5d53-aace-d1b04d153f8e
@@ -24799,6 +25361,76 @@ Hierarchy:
                         Model: 73c4ce00-9f4a-4b1f-89c2-3bb10b0acd04:DiningRoom/Models/Tableware/Dining Pillar Candle
                         Materials: {}
         -   Entity:
+                Id: fbd84723-26ae-50c7-8fa2-43f88bfd68d4
+                Name: First Room
+                Components:
+                    f0498fddf79958d188038228cbb1b454: !TransformComponent
+                        Id: 475bdf24-d470-53ff-a1ed-8b6dbdd1b784
+                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
+                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
+                        Children:
+                            6ff6d21891c058848a3fe4a36cd44d4d: ref!! 1d74566a-77bd-55ab-bd1c-26509741f2b3
+                            7b10f6eca4345a2eacac7e34dace58e4: ref!! 9f7ff8bc-6320-524d-b610-bb65ce9df122
+                            b134794fd03e54d7a3075442e442475f: ref!! 3ef7155d-673e-5e78-b8ac-b4bc42e02b72
+                            3c7f76b77cbd59dcbf01d4e80811820a: ref!! e13789a7-3742-50e1-9f83-237ab8740bab
+                            746f2fe5559a5e6e9ec888391e7e2164: ref!! f174e9f0-c879-5665-8ba8-be08e0fc1a64
+                            1269a3a355c757658b863c57dd51b712: ref!! 19b5848f-9b43-5532-9fdf-634982711e70
+                            792dad5cff3c5ac3833e40de89ab15f9: ref!! 2348d6eb-08a2-5856-b5f1-71147288dee8
+                            31f5c7519799536590ae801202eab90d: ref!! 24c83c35-141c-5d99-9e69-b13a3d20bd58
+                            d6a5ba89093b5beb8e3fef7861559101: ref!! efa1c94e-729f-5c60-87ea-f3840ab60408
+                            e8df3adedcb15d8c93ca697157411e60: ref!! c75bf173-88df-5eaa-8e58-3c81170a84b0
+                            2c3696644db358718411cd9ef247a323: ref!! 2558dd1d-67e6-55f0-bb32-9eb917642864
+                            fabe245ea5ca59f0b25838997cf7826a: ref!! 445f8167-a45a-5561-afb7-14a76f70da1e
+                            b9797c6b429e5d4f92c1c5d8846629a5: ref!! ff7e4ae1-8c57-5e14-8c79-9189ba582bab
+                            8668759f019b52d1ab5da2bf22e8bc7b: ref!! 9bca646e-ebfc-5f07-ae0b-1d4fb734c378
+                            3fd0f39a457854fc9017017dcbef0314: ref!! 1e8e2e62-6ef5-56cb-bac8-55fc22dd6e48
+                            f99d0e257449543baf55f12aa1e0d9e4: ref!! 5c7cf132-d6fb-581c-9e7c-e552fa15ae12
+                            808b46fa430c5b53975c5874318bcf04: ref!! e389032c-5d4f-5284-8e4e-a6f64703b8a9
+                            716ba39030d55241987330ea14f580b3: ref!! e8d65f0c-7239-5660-8dd8-2538356de443
+                            5ea928b5344259da9beaf3829c27e0b9: ref!! bb2902bd-8cb6-5a21-991c-89a8596c5be5
+                            17817eaa2a00585b910ef9114a726662: ref!! bf5e6dda-a4e2-5e0c-a7ba-c5664be4e2a0
+                            b77465163a7b5f2ca261ab5971bf5870: ref!! 617950c9-5bac-5d33-b5cb-96b88d8f6fa6
+                            df3d343df3da504498fc980e7a57ba35: ref!! 6978a03d-9541-503e-8d74-8e0ecebf7809
+                            572bd46e987f5b44a158f22063547b42: ref!! cf13a979-a741-5469-b45c-d96c0d77ed9c
+                            3d95ac1f7a385c669c74a964bf70c213: ref!! b8566bae-aa79-5be8-962b-e2dc6ca6d0c8
+                            26525804e99d56f9b2cc5ab82caaf684: ref!! 4bc1053a-1e7d-5546-b7e7-84e7baa7f296
+                            4aad2395d59c5e6894fb6bd34847d846: ref!! ed4740c5-17d7-5f05-b195-709d2b4de7c7
+                            c04d2d36a68657d7b45f5d48bbdf22bd: ref!! 712481f9-fb94-5015-a579-266e1442ea6e
+                            48b647c4601052af8e31e9d89314481e: ref!! 047a4ade-3357-59f7-a25e-155b0c43cfa2
+                            7fedb71d34c659aeb95c043f80815524: ref!! 6f0afcc2-df07-5e9e-a8ae-ca8da7ee520b
+                            97ae73aa5989518e8e6e5120b12a2de2: ref!! 1cdacce0-9ad5-56e6-b648-6d41b43724f5
+                            7e4cb250cc495ce3849539fc5641aecd: ref!! 784f6909-a4dc-546d-9f18-27a9124928bb
+                            3e78256176d55b27977b31c19234d94f: ref!! edc28725-1652-5289-a797-7232ea13c76c
+                            7fc56cc19a4f5bc3a73a0f61d6cc1d23: ref!! 70789dbc-0872-5537-a17f-d035e1a713b0
+                            289380aee2a953aa9a8731d245df6abd: ref!! 8ee901b1-ede0-5c48-8e7f-cab3147b493f
+                            3ce6286803f15509ab0e45cc49b806ff: ref!! 66d2ee94-d5b2-5827-9486-dff086a5a8c1
+                            ced48f19637d51749285fe4dbf5fcfc1: ref!! ace7cc65-bac5-583a-bc9a-f44ab6e93461
+                            884dc6dc35ba5d13a00701a9d3fbb2cc: ref!! 4b71c4f4-ab57-5992-9fb5-a524eb74affb
+                            c0619d866323549dab5b4a33711ea413: ref!! 70c604f7-fec9-52e8-bbaf-f1d2ea1bbde3
+                            e2099840df1c5c3abeca865706317c2f: ref!! 06714cbe-792c-5e5d-9e27-94b93e209c82
+                            86f8f06a86d852aba1ff0164486bb8ff: ref!! 364b1cb4-70be-5f70-8e39-4a4b218712ba
+                            d7a2b2bc89b25807b9fd4c3f9b1e9e97: ref!! 9bf6ba8c-b7e4-59a9-b205-0e5ab84ca4bf
+                            e755008ebfdc5651a49132c162163873: ref!! ebb3f064-ba78-53e7-848f-4a0115a03be6
+                            7129455fccb75065a0d5266ab52a8f70: ref!! cc279f03-829d-5408-8e9a-5287a7525cbc
+                            9d38d4b467ba5770ae334394dc7ea112: ref!! e81272f2-6b32-5ac2-b0fd-a8df653524b9
+                            df2dd567080b5e98a98ac19f45f2cae3: ref!! 28f6891d-d14d-5fe5-a150-85e53f0bb953
+                            d60b91c062425285bb0ea871633ff6bb: ref!! df660e30-8d88-5258-92d3-b4cf1f249ea4
+                            c418c25e8bed5eb7bfcc7dfc4e1efa62: ref!! f999b4eb-b314-5753-96eb-d96b3a75a354
+                            d3f88b20567c5bfb9144b21767f265eb: ref!! f4bdb74f-5d0f-5b51-8a0e-898a0707bed9
+                            a190474a42a3536f8a65bc348da3b614: ref!! e2e25315-5f17-5131-90fa-70c0aa2d2169
+                            e37ee8634d5f51339668c72dfc2112f8: ref!! 9cd1d2f5-75df-51dd-9516-d9415f318d82
+                            64e37dc012635f08967e5099d825402b: ref!! f5a8ec9c-5b19-52ea-8de4-1a0630aa83ef
+                            f980c54a55b45a0dac29c5d1e36380ac: ref!! e05d90db-5b08-55b8-b484-18632e695777
+                            6139baa73c9f5e87afe7aaf9ff2f4212: ref!! 1a2a1b9b-8751-5a4e-ba4c-e2a0dd0f922f
+                            2d162075aaa45fac8a6e8d6faad6afbf: ref!! f48e0510-2219-59fb-8201-c5d11de2b049
+                            67eebddb6478549a8ba7b5dcd44d980d: ref!! a3651757-15b8-5e0f-af93-ef015dc970cd
+                            444532c813595bedb29a52e21ab68a3f: ref!! 00a87851-fd62-5dad-ab96-740eb17f659a
+                            2536d2c183325a8ea8cb2e8b4292990b: ref!! 7e1cb5f1-f2f0-5c7e-8cfa-6e664468d523
+                            8da79a3e74b75fdb99f7280087d1862c: ref!! 99dc2bd7-8270-570d-ab9e-c596bd073ec2
+                            3c70e53c132c51fca4dea0a2eefd614d: ref!! 4a5f8012-c613-580d-99ec-1a26b4122f5d
+                            eae34c7684105208b3498562120c03f0: ref!! 202221d9-4440-58b4-a3fa-499254aa5593
+        -   Entity:
                 Id: fbe23378-3947-505a-926f-56a6231284c3
                 Name: Bookshelf L Shelf 1 Box 2
                 Components:
@@ -24833,7 +25465,7 @@ Hierarchy:
                 Components:
                     312ca6890f7951d396676b36935a17d0: !TransformComponent
                         Id: b9e47c39-7ea3-53de-9c2e-06618dcaae70
-                        Position: {X: -10.6, Y: 0.51, Z: 4.72}
+                        Position: {X: -10.7, Y: 0.522, Z: 6.7}
                         Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
                         Scale: {X: 1.0, Y: 1.0, Z: 1.0}
                         Children: {}
@@ -24885,6 +25517,9 @@ Hierarchy:
                         Id: aa0cf055-c215-50a6-8aeb-f1b3a0e6febd
                         Model: 071edee3-087c-50d1-b86c-74bb1c8569d0:Downloaded/Doormat/DoormatModel
                         Materials: {}
+                    0d5c163c3b7a55ddb73c72e2c459ca70: !TooLate.StepSurface,TooLate.Game
+                        Id: fef43683-1966-5d30-81b9-eb6ac8f5c63a
+                        Surface: Rug
         -   Entity:
                 Id: fd62e647-2592-51c2-b357-b297267328bc
                 Name: Battery Spot 17
@@ -25128,6 +25763,9 @@ Hierarchy:
                                 Size: {X: 0.045, Y: 0.428, Z: 0.045}
                                 LocalOffset: {X: 0.374, Y: 0.214, Z: 0.333}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
+                    7a53de1d4e4c5365bce3b9f18f734d01: !TooLate.StepSurface,TooLate.Game
+                        Id: 237503e2-1e1e-59b6-b640-6f163f1e5899
+                        Surface: Soft
         -   Entity:
                 Id: ff34124c-4d24-5d86-ac7d-08db91aaa309
                 Name: Stair Shelf Pocket Watch
@@ -25244,73 +25882,3 @@ Hierarchy:
                                 Size: {X: 0.708128, Y: 0.994928, Z: 0.833482}
                                 LocalOffset: {X: 0.0, Y: 0.497464, Z: 0.0}
                                 LocalRotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-        -   Entity:
-                Id: fbd84723-26ae-50c7-8fa2-43f88bfd68d4
-                Name: First Room
-                Components:
-                    f0498fddf79958d188038228cbb1b454: !TransformComponent
-                        Id: 475bdf24-d470-53ff-a1ed-8b6dbdd1b784
-                        Position: {X: 0.0, Y: 0.0, Z: 0.0}
-                        Rotation: {X: 0.0, Y: 0.0, Z: 0.0, W: 1.0}
-                        Scale: {X: 1.0, Y: 1.0, Z: 1.0}
-                        Children:
-                            6ff6d21891c058848a3fe4a36cd44d4d: ref!! 1d74566a-77bd-55ab-bd1c-26509741f2b3
-                            7b10f6eca4345a2eacac7e34dace58e4: ref!! 9f7ff8bc-6320-524d-b610-bb65ce9df122
-                            b134794fd03e54d7a3075442e442475f: ref!! 3ef7155d-673e-5e78-b8ac-b4bc42e02b72
-                            3c7f76b77cbd59dcbf01d4e80811820a: ref!! e13789a7-3742-50e1-9f83-237ab8740bab
-                            746f2fe5559a5e6e9ec888391e7e2164: ref!! f174e9f0-c879-5665-8ba8-be08e0fc1a64
-                            1269a3a355c757658b863c57dd51b712: ref!! 19b5848f-9b43-5532-9fdf-634982711e70
-                            792dad5cff3c5ac3833e40de89ab15f9: ref!! 2348d6eb-08a2-5856-b5f1-71147288dee8
-                            31f5c7519799536590ae801202eab90d: ref!! 24c83c35-141c-5d99-9e69-b13a3d20bd58
-                            d6a5ba89093b5beb8e3fef7861559101: ref!! efa1c94e-729f-5c60-87ea-f3840ab60408
-                            e8df3adedcb15d8c93ca697157411e60: ref!! c75bf173-88df-5eaa-8e58-3c81170a84b0
-                            2c3696644db358718411cd9ef247a323: ref!! 2558dd1d-67e6-55f0-bb32-9eb917642864
-                            fabe245ea5ca59f0b25838997cf7826a: ref!! 445f8167-a45a-5561-afb7-14a76f70da1e
-                            b9797c6b429e5d4f92c1c5d8846629a5: ref!! ff7e4ae1-8c57-5e14-8c79-9189ba582bab
-                            8668759f019b52d1ab5da2bf22e8bc7b: ref!! 9bca646e-ebfc-5f07-ae0b-1d4fb734c378
-                            3fd0f39a457854fc9017017dcbef0314: ref!! 1e8e2e62-6ef5-56cb-bac8-55fc22dd6e48
-                            f99d0e257449543baf55f12aa1e0d9e4: ref!! 5c7cf132-d6fb-581c-9e7c-e552fa15ae12
-                            808b46fa430c5b53975c5874318bcf04: ref!! e389032c-5d4f-5284-8e4e-a6f64703b8a9
-                            716ba39030d55241987330ea14f580b3: ref!! e8d65f0c-7239-5660-8dd8-2538356de443
-                            5ea928b5344259da9beaf3829c27e0b9: ref!! bb2902bd-8cb6-5a21-991c-89a8596c5be5
-                            17817eaa2a00585b910ef9114a726662: ref!! bf5e6dda-a4e2-5e0c-a7ba-c5664be4e2a0
-                            b77465163a7b5f2ca261ab5971bf5870: ref!! 617950c9-5bac-5d33-b5cb-96b88d8f6fa6
-                            df3d343df3da504498fc980e7a57ba35: ref!! 6978a03d-9541-503e-8d74-8e0ecebf7809
-                            572bd46e987f5b44a158f22063547b42: ref!! cf13a979-a741-5469-b45c-d96c0d77ed9c
-                            3d95ac1f7a385c669c74a964bf70c213: ref!! b8566bae-aa79-5be8-962b-e2dc6ca6d0c8
-                            26525804e99d56f9b2cc5ab82caaf684: ref!! 4bc1053a-1e7d-5546-b7e7-84e7baa7f296
-                            4aad2395d59c5e6894fb6bd34847d846: ref!! ed4740c5-17d7-5f05-b195-709d2b4de7c7
-                            c04d2d36a68657d7b45f5d48bbdf22bd: ref!! 712481f9-fb94-5015-a579-266e1442ea6e
-                            48b647c4601052af8e31e9d89314481e: ref!! 047a4ade-3357-59f7-a25e-155b0c43cfa2
-                            7fedb71d34c659aeb95c043f80815524: ref!! 6f0afcc2-df07-5e9e-a8ae-ca8da7ee520b
-                            97ae73aa5989518e8e6e5120b12a2de2: ref!! 1cdacce0-9ad5-56e6-b648-6d41b43724f5
-                            7e4cb250cc495ce3849539fc5641aecd: ref!! 784f6909-a4dc-546d-9f18-27a9124928bb
-                            3e78256176d55b27977b31c19234d94f: ref!! edc28725-1652-5289-a797-7232ea13c76c
-                            7fc56cc19a4f5bc3a73a0f61d6cc1d23: ref!! 70789dbc-0872-5537-a17f-d035e1a713b0
-                            289380aee2a953aa9a8731d245df6abd: ref!! 8ee901b1-ede0-5c48-8e7f-cab3147b493f
-                            3ce6286803f15509ab0e45cc49b806ff: ref!! 66d2ee94-d5b2-5827-9486-dff086a5a8c1
-                            ced48f19637d51749285fe4dbf5fcfc1: ref!! ace7cc65-bac5-583a-bc9a-f44ab6e93461
-                            884dc6dc35ba5d13a00701a9d3fbb2cc: ref!! 4b71c4f4-ab57-5992-9fb5-a524eb74affb
-                            c0619d866323549dab5b4a33711ea413: ref!! 70c604f7-fec9-52e8-bbaf-f1d2ea1bbde3
-                            e2099840df1c5c3abeca865706317c2f: ref!! 06714cbe-792c-5e5d-9e27-94b93e209c82
-                            86f8f06a86d852aba1ff0164486bb8ff: ref!! 364b1cb4-70be-5f70-8e39-4a4b218712ba
-                            d7a2b2bc89b25807b9fd4c3f9b1e9e97: ref!! 9bf6ba8c-b7e4-59a9-b205-0e5ab84ca4bf
-                            e755008ebfdc5651a49132c162163873: ref!! ebb3f064-ba78-53e7-848f-4a0115a03be6
-                            7129455fccb75065a0d5266ab52a8f70: ref!! cc279f03-829d-5408-8e9a-5287a7525cbc
-                            9d38d4b467ba5770ae334394dc7ea112: ref!! e81272f2-6b32-5ac2-b0fd-a8df653524b9
-                            df2dd567080b5e98a98ac19f45f2cae3: ref!! 28f6891d-d14d-5fe5-a150-85e53f0bb953
-                            d60b91c062425285bb0ea871633ff6bb: ref!! df660e30-8d88-5258-92d3-b4cf1f249ea4
-                            c418c25e8bed5eb7bfcc7dfc4e1efa62: ref!! f999b4eb-b314-5753-96eb-d96b3a75a354
-                            d3f88b20567c5bfb9144b21767f265eb: ref!! f4bdb74f-5d0f-5b51-8a0e-898a0707bed9
-                            a190474a42a3536f8a65bc348da3b614: ref!! e2e25315-5f17-5131-90fa-70c0aa2d2169
-                            e37ee8634d5f51339668c72dfc2112f8: ref!! 9cd1d2f5-75df-51dd-9516-d9415f318d82
-                            64e37dc012635f08967e5099d825402b: ref!! f5a8ec9c-5b19-52ea-8de4-1a0630aa83ef
-                            f980c54a55b45a0dac29c5d1e36380ac: ref!! e05d90db-5b08-55b8-b484-18632e695777
-                            6139baa73c9f5e87afe7aaf9ff2f4212: ref!! 1a2a1b9b-8751-5a4e-ba4c-e2a0dd0f922f
-                            2d162075aaa45fac8a6e8d6faad6afbf: ref!! f48e0510-2219-59fb-8201-c5d11de2b049
-                            67eebddb6478549a8ba7b5dcd44d980d: ref!! a3651757-15b8-5e0f-af93-ef015dc970cd
-                            444532c813595bedb29a52e21ab68a3f: ref!! 00a87851-fd62-5dad-ab96-740eb17f659a
-                            2536d2c183325a8ea8cb2e8b4292990b: ref!! 7e1cb5f1-f2f0-5c7e-8cfa-6e664468d523
-                            8da79a3e74b75fdb99f7280087d1862c: ref!! 99dc2bd7-8270-570d-ab9e-c596bd073ec2
-                            3c70e53c132c51fca4dea0a2eefd614d: ref!! 4a5f8012-c613-580d-99ec-1a26b4122f5d
-                            eae34c7684105208b3498562120c03f0: ref!! 202221d9-4440-58b4-a3fa-499254aa5593

@@ -178,6 +178,19 @@ public class TvStatic : SyncScript
     }
 
     /// <summary>
+    /// Behind a loading screen: the picture and its light are drawn, silent and still, so their shaders are ready
+    /// (<see cref="LoadingTour"/>). Does nothing while the TV is on.
+    /// </summary>
+    internal bool ShownForLoading
+    {
+        set
+        {
+            if (texture == null || IsOn) return;
+            screen.Enabled = light.Enabled = value;
+        }
+    }
+
+    /// <summary>
     /// Switches the TV on for <paramref name="seconds"/>, then it switches itself off. While it is already on, the time
     /// starts over.
     /// </summary>

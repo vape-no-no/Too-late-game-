@@ -1,0 +1,7 @@
+!Texture
+Id: df520bc0-b831-405a-826d-ff5890385348
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Eyeball/textures/Eyeball_nor_gl_2k.png
+Type: !NormalMapTextureType
+    InvertY: true

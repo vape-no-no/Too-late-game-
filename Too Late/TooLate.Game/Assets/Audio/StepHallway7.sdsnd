@@ -1,0 +1,7 @@
+!Sound
+Id: adf24204-4b55-512b-8504-1067d2876039
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepHallway7.ogg
+StreamFromDisk: false
+Spatialized: false

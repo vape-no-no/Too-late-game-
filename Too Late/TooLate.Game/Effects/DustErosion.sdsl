@@ -1,0 +1,98 @@
+/// <summary>
+/// Shared by the figure and its dust (see DustDissolve.cs): when each spot of the surface turns to dust, so a grain
+/// leaves exactly where and when the figure loses that spot.
+/// </summary>
+shader DustErosion
+{
+    cbuffer PerMaterial
+    {
+        // Seconds since the figure started to dissolve; negative while it is whole.
+        stage float DustTime;
+        // Seconds from the first grain to the last.
+        stage float DustDuration;
+        // Direction the dust blows (xyz) and its speed in m/s (w).
+        stage float4 DustWind;
+        // Position of the windward side along the wind (x), 1 / depth of the figure along the wind (y),
+        // height of the floor (z).
+        stage float4 DustFront;
+        // Vertex position to pattern position (meters, moves with the surface).
+        stage float4x4 DustPattern;
+        // The poses: float4s per pose (x), first one of this mesh (y).
+        stage int2 DustPoseLayout;
+        // Seconds between two poses.
+        stage float DustPoseStep;
+    }
+
+    rgroup PerMaterial
+    {
+        // World matrices of the bones over time, the first pose is the one the figure had when it started to dissolve.
+        stage Buffer<float4> DustPoses;
+    }
+
+    // The bones of a vertex: the mesh's own indices and weights under names of their own (DustDissolve.cs).
+    stage stream uint4 DustBones : DUSTBONES;
+    stage stream float4 DustWeights : DUSTWEIGHTS;
+
+    // From the vertices to the pixels. The figure: where the spot was when the figure started to dissolve, and in the pattern.
+    stage stream float3 DustBegin;
+    stage stream float3 DustPatternPosition;
+    // A grain: position in its disc (xy), opacity (z), brightness (w).
+    stage stream float4 DustSprite;
+
+    // Share of the duration in which one spot crumbles away, grain by grain.
+    static const float CrumbleShare = 0.14;
+
+    // World matrix of a vertex in one of the poses.
+    float3x4 DustPose(uint pose, uint4 bones, float4 weights)
+    {
+        int first = int(pose) * DustPoseLayout.x + DustPoseLayout.y;
+        float3x4 blended = 0;
+        for (int i = 0; i < 4; i++)
+        {
+            int bone = first + int(bones[i]) * 3;
+            blended[0] += DustPoses.Load(bone) * weights[i];
+            blended[1] += DustPoses.Load(bone + 1) * weights[i];
+            blended[2] += DustPoses.Load(bone + 2) * weights[i];
+        }
+        return blended;
+    }
+
+    // The color a surface dries to as it turns to dust: paler, more like ash.
+    float3 DustAsh(float3 color, float amount)
+    {
+        float gray = dot(color, float3(0.3, 0.5, 0.2));
+        return lerp(color, gray, amount);
+    }
+
+    float DustHash(int3 cell)
+    {
+        uint h = (uint(cell.x) * 73856093u) ^ (uint(cell.y) * 19349663u) ^ (uint(cell.z) * 83492791u);
+        h = (h ^ (h >> 13)) * 1274126177u;
+        h = (h ^ (h >> 16)) * 2246822519u;
+        h = h ^ (h >> 13);
+        return float(h & 0xFFFFFFu) / 16777215.0;
+    }
+
+    // Smooth random values 0..1, one per unit.
+    float DustNoise(float3 p)
+    {
+        float3 cell = floor(p);
+        float3 f = p - cell;
+        f = f * f * f * (f * (f * 6.0 - 15.0) + 10.0);
+        int3 c = int3(cell);
+        float x00 = lerp(DustHash(c), DustHash(c + int3(1, 0, 0)), f.x);
+        float x10 = lerp(DustHash(c + int3(0, 1, 0)), DustHash(c + int3(1, 1, 0)), f.x);
+        float x01 = lerp(DustHash(c + int3(0, 0, 1)), DustHash(c + int3(1, 0, 1)), f.x);
+        float x11 = lerp(DustHash(c + int3(0, 1, 1)), DustHash(c + int3(1, 1, 1)), f.x);
+        return lerp(lerp(x00, x10, f.y), lerp(x01, x11, f.y), f.z);
+    }
+
+    // Seconds after the start at which the surface begins to crumble: windward side first, in patches.
+    float DustErodeTime(float3 begin, float3 pattern)
+    {
+        float windward = saturate((dot(begin, DustWind.xyz) - DustFront.x) * DustFront.y);
+        float patches = DustNoise(pattern * 6.0) * 0.55 + DustNoise(pattern * 15.0) * 0.3 + DustNoise(pattern * 41.0) * 0.15;
+        patches = saturate((patches - 0.22) / 0.56);
+        return DustDuration * (0.06 + (0.94 - CrumbleShare) * saturate(0.66 * windward + 0.52 * patches - 0.06));
+    }
+};

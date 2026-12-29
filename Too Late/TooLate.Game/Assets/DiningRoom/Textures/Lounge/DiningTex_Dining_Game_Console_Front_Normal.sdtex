@@ -5,3 +5,4 @@ Tags: []
 Source: !file ../../../../Resources/DiningRoom/Lounge/textures/Dining_Game_Console_Front_Normal.jpg
 Type: !NormalMapTextureType
     InvertY: true
+IsStreamable: false

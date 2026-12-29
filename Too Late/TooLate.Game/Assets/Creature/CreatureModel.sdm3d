@@ -1,0 +1,15 @@
+!Model
+Id: 484e2153-5a42-52ed-9333-151484fbca8a
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Creature/Creature.fbx
+Skeleton: bd0b158c-ac4e-5bd3-a029-c1f4f1a7dd4d:Creature/CreatureSkeleton
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Materials:
+    d20cc07f351e514b9a34031c5928b582:
+        Name: Creature
+        MaterialInstance:
+            Material: be56db32-bb6d-55ac-8ee8-ec8450816ec9:Creature/CreatureSkin
+Modifiers: {}
+~SourceHashes:
+    5c2f9f55b8da525e8effc1104d1e7833~../../Resources/Creature/Creature.fbx: df70fcb437aba77d5068f6b6386d83b9

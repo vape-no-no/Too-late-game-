@@ -1,0 +1,7 @@
+!Sound
+Id: f0de8267-e733-5a77-b6ae-4950c21387a6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepRug6.ogg
+StreamFromDisk: false
+Spatialized: false

@@ -1,0 +1,7 @@
+!Sound
+Id: 0399ab8f-ed34-519c-9907-9e9402ae8b11
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepParquet4.ogg
+StreamFromDisk: false
+Spatialized: false

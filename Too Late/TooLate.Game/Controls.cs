@@ -5,7 +5,7 @@ namespace TooLate;
 
 /// <summary>
 /// Player actions that can be bound to a key in Settings > Keybinds (stored in <see cref="GameOptions"/>).
-/// Esc is not rebindable: it always pauses the game, goes back in the menus and cancels a key capture.
+/// Esc is not rebindable: it always pauses the game, and cancels a key capture. The menus only have buttons.
 /// </summary>
 public enum GameAction
 {
@@ -17,7 +17,6 @@ public enum GameAction
     Jump,
     Crouch,
     PickUp,
-    Restart,
     ModMenu, // Mod menu
 }
 
@@ -35,7 +34,6 @@ public static class Controls
         (GameAction.Jump, "Jump", Keys.Space),
         (GameAction.Crouch, "Crouch", Keys.LeftCtrl),
         (GameAction.PickUp, "Pick up the battery", Keys.E),
-        (GameAction.Restart, "New round (end screen)", Keys.R),
         (GameAction.ModMenu, "Mod menu (dev)", Keys.F1), // Mod menu
     };
 

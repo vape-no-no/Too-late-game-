@@ -1,0 +1,7 @@
+!Sound
+Id: d693bad4-f5e9-530b-9464-d36a20d882a6
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepCarpet10.ogg
+StreamFromDisk: false
+Spatialized: false

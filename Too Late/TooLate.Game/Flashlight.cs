@@ -155,8 +155,25 @@ public class Flashlight : SyncScript
     /// <summary>True while it lies on the floor for the main menu (<see cref="LayOnFloor"/>).</summary>
     [DataMemberIgnore]
     public bool IsOnFloor => onFloor;
+    /// <summary>The flashlight is not drawn and gives no light, wherever it lies (<see cref="BatteryReveal"/>).</summary>
+    internal bool Hidden
+    {
+        set
+        {
+            hidden = value;
+            foreach (var part in flashlight.Transform.Children)
+                if (part.Entity.Get<ModelComponent>() is { } model) model.Enabled = !value;
+            UpdateLight(0f);
+        }
+    }
     /// <summary>Root entity of the flashlight's model (PlayerController leaves it out of its death proxies).</summary>
     internal Entity ModelRoot => flashlight;
+    /// <summary>Where the beam comes from this frame (world position), for the <see cref="Apparition"/>.</summary>
+    internal Vector3 BeamOrigin => flashlight.Transform.Position + Vector3.Transform(new Vector3(0f, 0f, LensZ), flashlight.Transform.Rotation);
+    /// <summary>Where the beam points this frame (world direction).</summary>
+    internal Vector3 BeamDirection => Vector3.Transform(-Vector3.UnitZ, flashlight.Transform.Rotation);
+    /// <summary>Brightness of the beam right now, flicker included: 1 = <see cref="Intensity"/>, 0 = dark.</summary>
+    internal float BeamBrightness => light.Enabled ? light.Intensity / Intensity : 0f;
 
     /// <summary>
     /// Graphics quality (Settings menu): flashlight shadow resolution and softness, light shafts and ambient occlusion.
@@ -228,6 +245,10 @@ public class Flashlight : SyncScript
 
     // On the floor (main menu)
     private bool onFloor;
+    private Vector3 floorPosition;
+    private Quaternion floorRotation;
+
+    private bool hidden;
 
     public Flashlight()
     {
@@ -369,8 +390,8 @@ public class Flashlight : SyncScript
         if (dropped) ReleaseDropBody();
         onFloor = true;
         burstTimer = 0f;
-        flashlight.Transform.Position = position;
-        flashlight.Transform.Rotation = rotation;
+        flashlight.Transform.Position = floorPosition = position;
+        flashlight.Transform.Rotation = floorRotation = rotation;
     }
 
     /// <summary>Back in the hand after <see cref="LayOnFloor"/>.</summary>
@@ -552,7 +573,8 @@ public class Flashlight : SyncScript
         time += dt;
         flickerCrackle = flickerUnsteadiness = 0f;
         float level;
-        if (dropped) level = DroppedLevel(dt);
+        if (hidden) level = 0f;
+        else if (dropped) level = DroppedLevel(dt);
         else if (onFloor) level = FloorIntensity * Flicker(FloorFlicker, dt);
         else level = IsDepleted ? 0f : BatteryLevel(dt);
         var inHand = !dropped && !onFloor;
@@ -574,7 +596,7 @@ public class Flashlight : SyncScript
         // Dead battery: the eyes adjust to the dark over a few seconds, then lose it again as VisionScale drops.
         darkTime = IsDepleted ? darkTime + dt : 0f;
         var adjust = DarkVisionFadeIn > 0f ? MathUtil.Clamp((darkTime - DarkVisionDelay) / DarkVisionFadeIn, 0f, 1f) : (darkTime > DarkVisionDelay ? 1f : 0f);
-        adjust = MathUtil.SmoothStep(adjust) * MathUtil.Clamp(VisionScale, 0f, 1f);
+        adjust = hidden ? 0f : MathUtil.SmoothStep(adjust) * MathUtil.Clamp(VisionScale, 0f, 1f);
         darkVision.Enabled = adjust > 0f;
         darkVision.Intensity = DarkVisionIntensity * adjust;
         if (darkVision.Enabled)
@@ -592,6 +614,38 @@ public class Flashlight : SyncScript
             ? 1f - MathUtil.Clamp((dropTime - DroppedLightTime) / DroppedFadeTime, 0f, 1f)
             : dropTime < DroppedLightTime ? 1f : 0f;
         return fade > 0f ? DroppedIntensity * fade * Flicker(0.65f, dt) : 0f;
+    }
+
+    /// <summary>
+    /// Behind a loading screen: shines from <paramref name="position"/> along <paramref name="rotation"/> with the light the
+    /// <see cref="LoadingTour"/> asks for, for this frame. <see cref="EndShowForLoading"/> ends it.
+    /// </summary>
+    internal void ShowForLoading(Vector3 position, Quaternion rotation, LoadingLight shown)
+    {
+        flashlight.Transform.Position = position;
+        flashlight.Transform.Rotation = rotation;
+        spot.AngleOuter = shown == LoadingLight.Everything ? 90f : AngleOuter;
+        spot.Range = shown == LoadingLight.Everything ? 100f : 0.1f;
+        var dark = shown == LoadingLight.Dark;
+        light.Enabled = handFill.Enabled = !dark;
+        if (lightShaft != null) lightShaft.Enabled = !dark && lightShaftsAllowed;
+        darkVision.Enabled = dark;
+        darkVision.Intensity = DarkVisionIntensity;
+        darkVision.Entity.Transform.Position = position;
+    }
+
+    /// <summary>Back where it was, in the hand or on the floor, with its own light.</summary>
+    internal void EndShowForLoading()
+    {
+        spot.AngleOuter = AngleOuter;
+        spot.Range = Range;
+        if (onFloor)
+        {
+            flashlight.Transform.Position = floorPosition;
+            flashlight.Transform.Rotation = floorRotation;
+        }
+        else PlaceFlashlight();
+        UpdateLight(0f);
     }
 
     private void ApplyQuality()

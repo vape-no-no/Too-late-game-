@@ -27,6 +27,10 @@ namespace TooLate;
 /// <see cref="GameManager"/> hides the screen once everything is in (and for the rounds, shows it again while it puts
 /// the player in place, see <see cref="Show"/>).
 /// </para>
+/// <para>
+/// Before a round it ends with a second of nothing but a volume icon and a tip on black (<see cref="ShowVolumeIcon"/>): the player
+/// has to hear what is behind him.
+/// </para>
 /// </summary>
 public sealed class LoadingScreen : GameSystemBase
 {
@@ -34,6 +38,8 @@ public sealed class LoadingScreen : GameSystemBase
 
     private const string FontUrl = "UI/HudFont";
     private const string TitleUrl = "UI/MenuTitle";
+    private const string VolumeIconUrl = "UI/VolumeUp";
+    private const string VolumeTip = "Tip: Turn Volume Up";
     /// <summary>Seconds to cover the screen, and to uncover it.</summary>
     private const float FadeInTime = 0.15f;
     private const float FadeOutTime = 0.45f;
@@ -43,6 +49,13 @@ public sealed class LoadingScreen : GameSystemBase
     private const float UiHeight = 720f;
     private const float TitleWidth = 720f;
     private const float LineWidth = 300f;
+    private const float VolumeIconSize = 170f;
+    /// <summary>
+    /// Seconds the volume icon is fully there, and for each fade: the loading screen's own things go, the icon comes, and
+    /// after that second it goes.
+    /// </summary>
+    private const float VolumeIconTime = 1f, VolumeFadeTime = 0.2f;
+    private const float VolumeEnd = VolumeIconTime + 3f * VolumeFadeTime;
 
     // The menu's colors (GameMenu).
     private static readonly Color Dim = new(150, 144, 132);
@@ -56,6 +69,7 @@ public sealed class LoadingScreen : GameSystemBase
     private SpriteFont font;
     private MenuTitle title;
     private Texture titleTexture;
+    private Texture volumeIcon;
     private EffectCompilerCache shaders;
 
     private Task<Scene> sceneTask;
@@ -64,7 +78,9 @@ public sealed class LoadingScreen : GameSystemBase
     private bool showing = true;
     private float opacity = 1f; // startup begins covered
     private float shownProgress;
+    private int mostShaders; // most shaders left at once since the screen came up
     private string status = "Loading";
+    private float volumeTime = -1f; // since ShowVolumeIcon; negative before it
 
     private LoadingScreen(IServiceRegistry services, string sceneUrl) : base(services)
     {
@@ -99,21 +115,24 @@ public sealed class LoadingScreen : GameSystemBase
     /// Shaders are being compiled. Stride compiles them in the background the first time something is drawn and
     /// shows a plain stand-in look meanwhile (only after shader changes; they are cached on disk).
     /// </summary>
-    public bool CompilingShaders
+    public bool CompilingShaders => ShadersLeft > 0;
+
+    /// <summary>Shaders being compiled or waiting for it.</summary>
+    private int ShadersLeft
     {
         get
         {
-            if (shaders == null) return false;
+            if (shaders == null) return 0;
             try
             {
                 var compiling = CompilingShaderTasks(shaders);
-                lock (compiling) return compiling.Count > 0;
+                lock (compiling) return compiling.Count;
             }
             catch (MissingMemberException e)
             {
                 Log.Error($"LoadingScreen: can't see Stride's shader compiling any more ({e.Message}); not waiting for it.");
                 shaders = null;
-                return false;
+                return 0;
             }
         }
     }
@@ -129,7 +148,15 @@ public sealed class LoadingScreen : GameSystemBase
         showing = true;
         status = text;
         shownProgress = 0f;
+        mostShaders = 0;
+        volumeTime = -1f;
     }
+
+    /// <summary>Loading is done: a big volume icon and a tip alone on the black screen for a second, so the player turns his sound up.</summary>
+    public void ShowVolumeIcon() => volumeTime = 0f;
+
+    /// <summary>The volume icon has not had its second yet. After it the screen stays black until <see cref="Hide"/>.</summary>
+    public bool IsShowingVolumeIcon => volumeTime >= 0f && volumeTime < VolumeEnd;
 
     /// <summary>Fades the loading screen out.</summary>
     public void Hide() => showing = false;
@@ -148,6 +175,7 @@ public sealed class LoadingScreen : GameSystemBase
         title = new MenuTitle(GraphicsDevice, Game.GraphicsContext, mask);
         content.Unload(mask);
         titleTexture = ((SpriteFromTexture)((ImageElement)title.Element).Source).Texture;
+        volumeIcon = content.Load<Texture>(VolumeIconUrl, ContentManagerLoaderSettings.StreamingDisabled);
 
         if (sceneUrl != null) sceneTask = content.LoadAsync<Scene>(sceneUrl);
     }
@@ -171,19 +199,21 @@ public sealed class LoadingScreen : GameSystemBase
         textures.Fast = showing;
         if (opacity <= 0f) return;
 
+        if (volumeTime >= 0f) volumeTime += Math.Min(dt, 0.05f); // a long frame doesn't swallow it
         title.Update(dt);
         // The line never runs backwards and glides to the real value instead of jumping.
-        var progress = Progress();
-        shownProgress = Math.Min(progress, shownProgress + dt * 2.5f);
+        shownProgress = Math.Max(shownProgress, Math.Min(Progress(), shownProgress + dt * 2.5f));
     }
 
     /// <summary>Real loading progress, 0 to 1.</summary>
     private float Progress()
     {
-        if (!startup) return textures.Progress;
         // The scene loads in one piece: a line that creeps on while it does.
         if (sceneTask != null) return SceneShare * (1f - MathF.Exp(-sceneTime / 1.5f));
-        return SceneShare + (1f - SceneShare) * textures.Progress;
+        var left = ShadersLeft;
+        mostShaders = Math.Max(mostShaders, left);
+        var progress = Math.Min(textures.Progress, mostShaders > 0 ? 1f - left / (float)mostShaders : 1f);
+        return startup ? SceneShare + (1f - SceneShare) * progress : progress;
     }
 
     public override void Draw(GameTime gameTime)
@@ -201,6 +231,16 @@ public sealed class LoadingScreen : GameSystemBase
         batch.Draw(white, new RectangleF(0, 0, width, height), new Color4(0f, 0f, 0f, fade));
 
         // Colors are premultiplied: scale all four channels to fade.
+        if (volumeTime >= 0f)
+        {
+            var shown = MathUtil.Clamp(Math.Min(volumeTime - VolumeFadeTime, VolumeEnd - volumeTime) / VolumeFadeTime, 0f, 1f);
+            var iconSize = VolumeIconSize * scale;
+            batch.Draw(volumeIcon, new RectangleF((width - iconSize) * 0.5f, (height - iconSize) * 0.5f, iconSize, iconSize), Bone.ToColor4() * (fade * shown));
+            var tipSize = 26f * scale;
+            var tipWidth = font.MeasureString(VolumeTip, tipSize).X;
+            batch.DrawString(font, VolumeTip, tipSize, new Vector2((width - tipWidth) * 0.5f, (height + iconSize) * 0.5f), Bone.ToColor4() * (fade * shown));
+            fade *= MathUtil.Clamp(1f - volumeTime / VolumeFadeTime, 0f, 1f);
+        }
         var titleSize = new Vector2(TitleWidth, TitleWidth * titleTexture.Height / titleTexture.Width) * scale;
         var titleAt = new Vector2((width - titleSize.X) * 0.5f, height * 0.5f - titleSize.Y * 0.75f);
         batch.Draw(titleTexture, new RectangleF(titleAt.X, titleAt.Y, titleSize.X, titleSize.Y), new Color4(fade));

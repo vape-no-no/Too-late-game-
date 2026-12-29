@@ -1,0 +1,7 @@
+!Sound
+Id: 72f29a0e-fe3e-51b2-b7bd-e40dd69a306e
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepStairs9.ogg
+StreamFromDisk: false
+Spatialized: false

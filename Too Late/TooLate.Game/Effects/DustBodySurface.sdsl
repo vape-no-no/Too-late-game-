@@ -1,0 +1,33 @@
+using Stride.Rendering.Materials;
+
+/// <summary>
+/// Pixel layer of a figure that can turn to dust, before its shading: drops the grains that have left. The surface
+/// around them dries out (matte, a little darker) as it crumbles.
+/// </summary>
+shader DustBodySurface : IMaterialSurfacePixel, DustErosion
+{
+    // One random value per grain; two grids turned against each other hide the cells' edges.
+    float GrainOrder(float3 p)
+    {
+        float coarse = DustHash(int3(floor(float3(dot(p, float3(0.36, 0.48, -0.8)), dot(p, float3(-0.8, 0.6, 0.0)), dot(p, float3(0.48, 0.64, 0.6))) * 210.0)));
+        float fine = DustHash(int3(floor(float3(dot(p, float3(0.6, 0.0, 0.8)), dot(p, float3(0.64, 0.6, -0.48)), dot(p, float3(-0.48, 0.8, 0.36))) * 430.0)));
+        return coarse * 0.55 + fine * 0.45;
+    }
+
+    override void Compute()
+    {
+        if (DustTime >= 0.0)
+        {
+            float crumble = DustDuration * CrumbleShare;
+            float start = DustErodeTime(streams.DustBegin, streams.DustPatternPosition);
+            float gone = (DustTime - start) / crumble; // 0..1 while this spot crumbles
+            if (gone > GrainOrder(streams.DustPatternPosition))
+                discard;
+
+            float dry = smoothstep(-0.8, 0.5, gone);
+            streams.matGlossiness *= 1.0 - dry;
+            streams.matSpecular *= 1.0 - dry;
+            streams.matDiffuse.rgb = DustAsh(streams.matDiffuse.rgb, 0.35 * dry) * (1.0 - 0.4 * dry);
+        }
+    }
+};

@@ -41,7 +41,6 @@ internal sealed class GameHud
     private readonly Border endScreen;
     private readonly TextBlock endTitle;
     private readonly TextBlock endSubtitle;
-    private readonly TextBlock endHint;
     private readonly TextBlock fpsText;
     private readonly FilamentTitle deathTitle;
 
@@ -125,9 +124,6 @@ internal sealed class GameHud
         endSubtitle = Text(font, "", 26, Bone);
         endSubtitle.HorizontalAlignment = HorizontalAlignment.Center;
         endSubtitle.Margin = new Thickness(0, 6, 0, 0);
-        endHint = Text(font, "", 22, Dim);
-        endHint.HorizontalAlignment = HorizontalAlignment.Center;
-        endHint.Margin = new Thickness(0, 56, 0, 0);
         endScreen = new Border
         {
             BackgroundColor = Color.Black,
@@ -137,7 +133,8 @@ internal sealed class GameHud
                 Orientation = Orientation.Vertical,
                 HorizontalAlignment = HorizontalAlignment.Center,
                 VerticalAlignment = VerticalAlignment.Center,
-                Children = { endTitle, deathTitle.Element, endSubtitle, endHint },
+                Margin = new Thickness(0, 0, 0, 90), // room for GameMenu's buttons below
+                Children = { endTitle, deathTitle.Element, endSubtitle },
             },
         };
 
@@ -269,11 +266,13 @@ internal sealed class GameHud
 
     public void HideEnd() => endScreen.Visibility = Visibility.Collapsed;
 
-    /// <summary>The intro's controls line and the end screens' "Press ... to start another round" with the current keys.</summary>
-    public void SetControls(string introLine, string restartKey)
+    /// <summary>The end screen again as it was before <see cref="HideEnd"/>, without fading in.</summary>
+    public void ReturnToEnd() => endScreen.Visibility = Visibility.Visible;
+
+    /// <summary>The intro's controls line, with the current keys.</summary>
+    public string IntroControls
     {
-        introControls.Text = introLine;
-        endHint.Text = $"Press {restartKey} to start another round, Esc for the main menu";
+        set => introControls.Text = value;
     }
 
     public static string FormatTime(float seconds)

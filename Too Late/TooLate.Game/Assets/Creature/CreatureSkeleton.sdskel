@@ -1,0 +1,77 @@
+!Skeleton
+Id: bd0b158c-ac4e-5bd3-a029-c1f4f1a7dd4d
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Creature/Creature.fbx
+PivotPosition: {X: 0.0, Y: 0.0, Z: 0.0}
+Nodes:
+    7e61a85663fe5cc3bf68a3bb7d659218: {Name: RootNode, Depth: 0}
+    5aeed311fd525786acf10d9e563d4dfd: {Name: CreatureRig, Depth: 1}
+    ef95fd8be8c358a19742153c9d0920d0: {Name: CreatureMesh, Depth: 2}
+    9ac28ad44999537f840d5f98a5b8b07b: {Name: root, Depth: 2}
+    31532d7954b65a50949be064a8656df7: {Name: pelvis, Depth: 3}
+    62fb728178bd50fe95e632faf66ef08f: {Name: spine_01, Depth: 4}
+    c638a645ec85559b815eff4c57d55c9a: {Name: spine_02, Depth: 5}
+    1562bef02d3e5a84a9ccc40f7c836376: {Name: spine_03, Depth: 6}
+    b0a533f57c705ea697bf5395becd80d3: {Name: neck_01, Depth: 7}
+    9b4f3496b299545cb986cc1b3a0e20c9: {Name: neck_02, Depth: 8}
+    3e98f3b0ac7b58eabcf258f9a7b63293: {Name: head, Depth: 9}
+    8defaf9a434e52498cf9b84129b356f5: {Name: jaw, Depth: 10}
+    a9cf0562fe8e533a836a143feb2cdadd: {Name: clavicle_l, Depth: 7}
+    d97759aa26345d5ea7d842ac6bf48a59: {Name: upperarm_l, Depth: 8}
+    3e9dcf69a8595314a94f2b102efe5446: {Name: lowerarm_l, Depth: 9}
+    4bd053adadb25029babbbb9d6e640101: {Name: hand_l, Depth: 10}
+    a4b0e7be32f5543c86110673a0378cbd: {Name: thumb_01_l, Depth: 11}
+    4898229d1416559ea2efe52a38aff4e6: {Name: thumb_02_l, Depth: 12}
+    5e5754f63f08575da9fa95da78a852ab: {Name: thumb_03_l, Depth: 13}
+    a222adfec44b505d9aec4776741a2425: {Name: index_01_l, Depth: 11}
+    4baa9769eade5516b80a01125cdb852f: {Name: index_02_l, Depth: 12}
+    83feee4db59b514896f5e3a553551cf4: {Name: index_03_l, Depth: 13}
+    35e67f2a460358f7a40f7763371691bd: {Name: middle_01_l, Depth: 11}
+    c4d89c7ed5fe5e7ba4c9683555148ae6: {Name: middle_02_l, Depth: 12}
+    33d8502edbd55bf5b14b3ce4fdbc9508: {Name: middle_03_l, Depth: 13}
+    c7b2437816f158cf8932d77d2533a6a3: {Name: ring_01_l, Depth: 11}
+    23e6480e9bf55a75b690195ae90cbfce: {Name: ring_02_l, Depth: 12}
+    de6c46f6dd94564fa03427f79fd6d09d: {Name: ring_03_l, Depth: 13}
+    04a468f544cd526d93bc11569e331915: {Name: pinky_01_l, Depth: 11}
+    82316528bece565aa7f425bb8b25f9e4: {Name: pinky_02_l, Depth: 12}
+    08f7e2d8b3d4538a9bd566efb2637c94: {Name: pinky_03_l, Depth: 13}
+    a0aa2ea1ac5a55c7a384e0b29c80c305: {Name: lowerarm_twist_01_l, Depth: 10}
+    4f1cf63917e85a7e8d566c4e26975dce: {Name: lowerarm_twist_02_l, Depth: 10}
+    8f377bb5b6e553258f6a468a2a091344: {Name: upperarm_twist_l, Depth: 9}
+    65e9497553255881b7267b52591a7e6c: {Name: scapula_l, Depth: 7}
+    e2fc353f6b165e28a9a341e9b44511f3: {Name: clavicle_r, Depth: 7}
+    9f4685e2157a51818c59eaec5e21c1cb: {Name: upperarm_r, Depth: 8}
+    3b3df55057ba538dbab1acde6bea9040: {Name: lowerarm_r, Depth: 9}
+    490ab6e461d454398176379806b8f3f8: {Name: hand_r, Depth: 10}
+    e5aae29474eb5844b09404af9055fba8: {Name: thumb_01_r, Depth: 11}
+    de71675b75225f2aad607954f32d20cf: {Name: thumb_02_r, Depth: 12}
+    86519053be4559eb91b4abaf2968d2ae: {Name: thumb_03_r, Depth: 13}
+    37a04bd0ffba50998c8b06bf6b7758aa: {Name: index_01_r, Depth: 11}
+    dfc72dd7257257ac9efdff010b2f62a8: {Name: index_02_r, Depth: 12}
+    810a82a11e985d728f64dd069d91b3e9: {Name: index_03_r, Depth: 13}
+    11e707979d5d51d49cb197ac5232cf8b: {Name: middle_01_r, Depth: 11}
+    3a57f9e85b275926a93d6a3275b4d62f: {Name: middle_02_r, Depth: 12}
+    1989b95bbbf75ce18eb26dddeb5df47e: {Name: middle_03_r, Depth: 13}
+    f3f2a544949e53b9b3feb897ca73486a: {Name: ring_01_r, Depth: 11}
+    1f30861e19985122b3246ff67d8e294b: {Name: ring_02_r, Depth: 12}
+    2089d4d8e98150b0b9e2b2e4a2667f64: {Name: ring_03_r, Depth: 13}
+    bcd163a35ab75404828a32d641583875: {Name: pinky_01_r, Depth: 11}
+    c76512915de653a89224dcc4dd43ac13: {Name: pinky_02_r, Depth: 12}
+    537c824bea585a8fa4ce40408bcd8597: {Name: pinky_03_r, Depth: 13}
+    f239d19fd3d95bc1907e4509ff28e1ff: {Name: lowerarm_twist_01_r, Depth: 10}
+    7ec31268ca7659f29a89c7ec17aa4971: {Name: lowerarm_twist_02_r, Depth: 10}
+    492b144a3a27556f9592b16629d709c7: {Name: upperarm_twist_r, Depth: 9}
+    5958033120ad5b0faf773fa96f99c542: {Name: scapula_r, Depth: 7}
+    12046a8363c55f2a89e24a03ab85f2c6: {Name: thigh_l, Depth: 4}
+    6208c37cd472529b9ea83beed6d34edc: {Name: calf_l, Depth: 5}
+    3bb3711d364a51e19cdcdd6aa9d31aaa: {Name: foot_l, Depth: 6}
+    c8d63fe31af653eea73db0338309b890: {Name: ball_l, Depth: 7}
+    b6498293f14458b683703938c1fa0e3e: {Name: thigh_twist_l, Depth: 5}
+    fab2b4e9a76e5e0a9bb1f7519c96cc8f: {Name: thigh_r, Depth: 4}
+    81c9eea8c7c25aa9894ac9d04b54702b: {Name: calf_r, Depth: 5}
+    7b33e6abf71e503293d2853f408e391a: {Name: foot_r, Depth: 6}
+    05460e96008a5cfeb0587be3f07085e5: {Name: ball_r, Depth: 7}
+    40e74019ed0d5f258ddb3d799f8f81d3: {Name: thigh_twist_r, Depth: 5}
+~SourceHashes:
+    5c2f9f55b8da525e8effc1104d1e7833~../../Resources/Creature/Creature.fbx: df70fcb437aba77d5068f6b6386d83b9

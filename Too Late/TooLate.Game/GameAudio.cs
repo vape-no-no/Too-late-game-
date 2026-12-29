@@ -9,13 +9,39 @@ using Stride.UI.Events;
 
 namespace TooLate;
 
+/// <summary>What the player steps on (see <see cref="StepSurface"/>); each has its own footsteps.</summary>
+public enum FloorSurface
+{
+    /// <summary>Old wooden boards; also wooden furniture.</summary>
+    OldWood,
+    /// <summary>Glued herringbone wood.</summary>
+    Parquet,
+    /// <summary>Hollow wooden stairs.</summary>
+    Stairs,
+    /// <summary>Fitted carpet.</summary>
+    Carpet,
+    /// <summary>A rug or mat on a hard floor.</summary>
+    Rug,
+    /// <summary>The tutorial hallway's floor.</summary>
+    Hallway,
+    /// <summary>Newspaper, sheets, cardboard.</summary>
+    Paper,
+    /// <summary>Crumbled plaster and grit.</summary>
+    Debris,
+    /// <summary>Cushions, mattresses, sacks.</summary>
+    Soft,
+    /// <summary>Sheet metal and grates.</summary>
+    Metal,
+}
+
 /// <summary>
 /// The game's sounds (assets in Assets/Audio, root assets of the package, see CREDITS.md). <see cref="GameManager"/>
 /// puts it on the camera entity, which becomes the audio listener. The game code calls the static methods at the
 /// moment something happens, so every sound follows what is shown:
 ///  - UI: hovering and clicking menu controls (<see cref="AddUiSounds"/>);
-///  - player: footsteps on the gait (the walk/run bob and the crouch-walk cycle), jump take-off and landing, crouching
-///    down and getting up, the death fall (knees, toppling, body on the floor);
+///  - player: footsteps on the gait (the walk/run bob and the crouch-walk cycle), jump take-off and landing, each with the
+///    sounds of the <see cref="FloorSurface"/> under the feet, crouching down and getting up, the death fall (knees,
+///    toppling, body on the floor);
 ///  - heart: the dark-time "lub-dub" beats of <see cref="DeathEffects"/> and the heavy hit when the player dies;
 ///  - flashlight (3D, at the flashlight): a crackle and buzz that follow its flicker wherever it is (in the hand, on
 ///    the floor after death or in the menu backdrop), and the impacts of the dropped flashlight.
@@ -26,13 +52,17 @@ public class GameAudio : SyncScript
     // Mix (sound instance volumes, 0..1)
     private const float UiHoverVolume = 0.17f;
     private const float UiClickVolume = 0.3f;
-    private const float WalkStepVolume = 0.26f;
-    private const float RunStepVolume = 0.42f;
-    private const float CrouchStepVolume = 0.12f;
-    private const float JumpVolume = 0.4f;
-    private const float LandVolume = 0.3f;
+    // Steps stay moderate, and nearly silent crouched: what comes closer in the dark must be heard over them.
+    private const float WalkStepVolume = 0.2f;
+    private const float RunStepVolume = 0.36f;
+    private const float CrouchStepVolume = 0.035f;
+    private const float JumpStepVolume = 0.24f;
+    private const float LandStepVolume = 0.32f;
+    private const float JumpClothVolume = 0.24f;
+    private const float LandThudVolume = 0.3f;
     private const float CrouchClothVolume = 0.22f;
-    private const float CreakVolume = 0.12f;
+    private const float CreakVolume = 0.06f;
+    private const float StepCreakVolume = 0.03f;
     private const float HeartbeatVolume = 0.95f;
     private const float HeartHitVolume = 1f;
     private const float KneesVolume = 0.65f;
@@ -40,6 +70,36 @@ public class GameAudio : SyncScript
     private const float FlashlightHitVolume = 0.95f;
     private const float CrackleVolume = 0.7f;
     private const float BuzzVolume = 0.12f;
+
+    /// <summary>
+    /// Footsteps of every <see cref="FloorSurface"/>, in its order: how many recordings there are
+    /// ("Audio/Step&lt;Surface&gt;1", 2, ...), their level next to the other surfaces, and how much of the landing thud
+    /// comes through (cushions swallow it).
+    /// </summary>
+    private static readonly StepSound[] StepSounds =
+    {
+        new(FloorSurface.OldWood, 12, 1f, 1f),
+        new(FloorSurface.Parquet, 10, 0.8f, 0.8f),
+        new(FloorSurface.Stairs, 10, 1f, 1f),
+        new(FloorSurface.Carpet, 10, 0.9f, 0.5f),
+        new(FloorSurface.Rug, 10, 0.9f, 0.6f),
+        new(FloorSurface.Hallway, 10, 1f, 0.8f),
+        new(FloorSurface.Paper, 8, 0.8f, 0.7f),
+        new(FloorSurface.Debris, 10, 0.9f, 0.8f),
+        new(FloorSurface.Soft, 6, 1f, 0.3f),
+        new(FloorSurface.Metal, 8, 0.6f, 0.7f),
+    };
+
+    private readonly record struct StepSound(FloorSurface Surface, int Variations, float Volume, float Thud);
+
+    /// <summary>Up to this speed (m/s) a step is slow enough for old boards to creak under it.</summary>
+    private const float SlowStep = 2.5f;
+    /// <summary>
+    /// Odds of an extra creak under a slow step on old boards, and the least time (seconds) between two. Very rare: some
+    /// of the recorded steps already creak a little.
+    /// </summary>
+    private const double StepCreakChance = 0.01;
+    private const float StepCreakPause = 30f;
 
     /// <summary>Speed change (m/s) in one frame, beyond gravity, that counts as the dropped flashlight hitting something.</summary>
     private const float ImpactThreshold = 0.3f;
@@ -56,7 +116,8 @@ public class GameAudio : SyncScript
     public static Vector3? ListenerPosition => current?.Entity.Transform.WorldMatrix.TranslationVector;
 
     private readonly Random random = new();
-    private SoundSet uiHover, uiClick, footsteps, land, cloth, creak, heartbeat, heartBoom, bodyHit, floorThud;
+    private readonly SoundSet[] steps = new SoundSet[StepSounds.Length]; // by FloorSurface
+    private SoundSet uiHover, uiClick, land, cloth, creak, heartbeat, heartBoom, bodyHit, floorThud;
     private EmitterSet flashlightHit, flashlightTap, flickerClick;
     private AudioEmitterSoundController crackleLoop, buzzLoop;
     private Entity flashlightSound;
@@ -64,8 +125,7 @@ public class GameAudio : SyncScript
     // Sounds waiting for their moment (the heart's "dub", the second knee)
     private readonly Pending[] pending = new Pending[8];
 
-    // Footsteps: the left and right foot alternate a little in the stereo image
-    private float stepSide = 1f;
+    private float nextStepCreakTime;
 
     // A click that opens another screen puts the cursor over a new control: no hover sound right on top of the click.
     private float lastUiClickTime = -1f;
@@ -98,7 +158,7 @@ public class GameAudio : SyncScript
 
         uiHover = Load("UiHover");
         uiClick = Load("UiClick");
-        footsteps = Load("Footstep", 5);
+        foreach (var step in StepSounds) steps[(int)step.Surface] = Load($"Step{step.Surface}", step.Variations);
         land = Load("Land", 3);
         cloth = Load("Cloth", 4);
         creak = Load("Creak", 3);
@@ -191,44 +251,59 @@ public class GameAudio : SyncScript
         a.Play(a.uiClick, UiClickVolume * a.Vary(0.1f), a.Vary(0.03f));
     }
 
-    /// <summary>A foot comes down. <paramref name="speed"/> in m/s, <paramref name="crouch"/> 0 standing .. 1 crouched.</summary>
-    public static void Footstep(float speed, float crouch)
+    /// <summary>
+    /// A foot comes down on <paramref name="surface"/>. <paramref name="speed"/> in m/s, <paramref name="crouch"/> 0 standing
+    /// .. 1 crouched (set down softly: quieter and duller), <paramref name="side"/> -1 for the left foot, 1 for the right
+    /// (a little to that side in the stereo image).
+    /// </summary>
+    public static void Footstep(float speed, float crouch, FloorSurface surface, float side = 0f)
     {
         var a = current;
         if (a == null || Paused) return;
+        crouch = MathUtil.Clamp(crouch, 0f, 1f);
         var run = MathUtil.Clamp((speed - 2f) / 2.5f, 0f, 1f);
-        var volume = MathUtil.Lerp(MathUtil.Lerp(WalkStepVolume, RunStepVolume, run), CrouchStepVolume, MathUtil.Clamp(crouch, 0f, 1f));
-        a.stepSide = -a.stepSide;
-        a.Play(a.footsteps, volume * a.Vary(0.15f), a.Vary(0.05f) - 0.04f * run, 0.12f * a.stepSide);
+        var volume = MathUtil.Lerp(MathUtil.Lerp(WalkStepVolume, RunStepVolume, run), CrouchStepVolume, crouch);
+        a.Play(a.steps[(int)surface], volume * StepSounds[(int)surface].Volume * a.Vary(0.15f), a.Vary(0.05f) - 0.04f * run - 0.08f * crouch,
+            0.12f * side);
+
+        if (surface != FloorSurface.OldWood || speed > SlowStep || a.Time < a.nextStepCreakTime || a.random.NextDouble() >= StepCreakChance) return;
+        a.nextStepCreakTime = a.Time + StepCreakPause;
+        a.Schedule(a.creak, 0.06f, StepCreakVolume * MathUtil.Lerp(1f, 0.5f, crouch) * a.Vary(0.3f), a.Vary(0.08f));
     }
 
-    /// <summary>The feet push off the floor.</summary>
-    public static void Jump()
+    /// <summary>The feet push off <paramref name="surface"/>.</summary>
+    public static void Jump(FloorSurface surface)
     {
         var a = current;
         if (a == null || Paused) return;
-        a.Play(a.footsteps, JumpVolume * a.Vary(0.1f), 0.95f * a.Vary(0.04f));
-        a.Play(a.cloth, JumpVolume * 0.6f * a.Vary(0.15f), a.Vary(0.05f));
+        a.Play(a.steps[(int)surface], JumpStepVolume * StepSounds[(int)surface].Volume * a.Vary(0.1f), 0.95f * a.Vary(0.04f));
+        a.Play(a.cloth, JumpClothVolume * a.Vary(0.15f), a.Vary(0.05f));
     }
 
-    /// <summary>Back on the floor after a jump or a step off something.</summary>
-    public static void Land()
+    /// <summary>Back on <paramref name="surface"/> after a jump or a step off something: a thud, one foot and right after it the other.</summary>
+    public static void Land(FloorSurface surface)
     {
         var a = current;
         if (a == null || Paused) return;
-        a.Play(a.land, LandVolume * a.Vary(0.1f), 0.9f * a.Vary(0.05f));
-        a.Play(a.footsteps, LandVolume * 0.8f * a.Vary(0.1f), 0.92f * a.Vary(0.04f));
-        a.Schedule(a.footsteps, 0.05f, LandVolume * 0.5f, 0.95f);
+        var feet = a.steps[(int)surface];
+        var volume = LandStepVolume * StepSounds[(int)surface].Volume;
+        a.Play(a.land, LandThudVolume * StepSounds[(int)surface].Thud * a.Vary(0.1f), 0.9f * a.Vary(0.05f));
+        a.Play(feet, volume * a.Vary(0.1f), 0.92f * a.Vary(0.04f));
+        a.Schedule(feet, 0.05f, volume * 0.6f, 0.95f);
     }
 
-    /// <summary>Starts crouching down (<paramref name="down"/>) or getting up; <paramref name="amount"/> 0..1 of the full move.</summary>
-    public static void Crouch(bool down, float amount)
+    /// <summary>
+    /// Starts crouching down (<paramref name="down"/>) or getting up on <paramref name="surface"/>;
+    /// <paramref name="amount"/> 0..1 of the full move.
+    /// </summary>
+    public static void Crouch(bool down, float amount, FloorSurface surface)
     {
         var a = current;
         if (a == null || Paused) return;
         var volume = CrouchClothVolume * MathUtil.Lerp(0.5f, 1f, MathUtil.Clamp(amount, 0f, 1f));
         a.Play(a.cloth, volume * a.Vary(0.15f), (down ? 0.95f : 1.05f) * a.Vary(0.05f));
-        // The old floor gives under the shifting weight now and then.
+        // Old boards give under the shifting weight now and then.
+        if (surface is not (FloorSurface.OldWood or FloorSurface.Hallway or FloorSurface.Stairs)) return;
         if (a.random.NextDouble() < (down ? 0.6 : 0.35)) a.Schedule(a.creak, down ? 0.12f : 0.05f, CreakVolume * a.Vary(0.3f), a.Vary(0.08f));
     }
 

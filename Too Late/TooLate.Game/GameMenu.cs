@@ -12,12 +12,14 @@ using Stride.UI.Panels;
 namespace TooLate;
 
 /// <summary>
-/// Main menu, pause overlay and settings panel, built in code and shown on top of <see cref="GameHud"/>.
-/// <see cref="GameManager"/> decides which screen is visible and reacts to the button callbacks.
+/// Main menu, pause overlay, settings panel and the buttons after a round, built in code and shown on top of
+/// <see cref="GameHud"/>.
+/// <see cref="GameManager"/> decides which screen is visible and reacts to the button callbacks. Every way from one screen
+/// to another is a button; the keyboard is only read to bind a key.
 /// </summary>
 internal sealed class GameMenu
 {
-    public enum Screen { None, Main, Levels, Difficulty, Pause, Settings, Keybinds, TutorialDone }
+    public enum Screen { None, Main, Levels, Difficulty, Pause, Settings, Keybinds, TutorialDone, Won, Lost, Reveal }
 
     private const float SliderWidth = 620f;
     private const float ThumbWidth = 10f;
@@ -67,7 +69,7 @@ internal sealed class GameMenu
         public Func<bool> IsOn;
     }
 
-    /// <summary>The box showing an action's key on the keybinds screen; click it, then press the new key.</summary>
+    /// <summary>The box showing an action's key on the keybinds screen; click it, then press the new key (or click it again).</summary>
     private sealed class KeyBox
     {
         public GameAction Action;
@@ -92,6 +94,10 @@ internal sealed class GameMenu
     private readonly Border keybindsPanel;
     private readonly Border difficultyPanel;
     private readonly Border tutorialDonePanel;
+    private readonly StackPanel endPanel;
+    private readonly Button showBattery;
+    private readonly Button chooseLevel;
+    private readonly StackPanel revealPanel;
     private readonly Grid levelsPanel;
     private readonly List<LevelCard> levelCards = new();
 
@@ -125,13 +131,18 @@ internal sealed class GameMenu
     /// <param name="onStart">
     /// Starts a round of the given level (1 = the first room) at the difficulty just picked (<see cref="GameOptions.Difficulty"/>).
     /// </param>
+    /// <param name="onPlayAgain">After a round: starts another one of the same level and difficulty.</param>
+    /// <param name="onChooseLevel">After a won round: opens the level path.</param>
     /// <param name="onHowToPlay">Starts the "How to play" hallway.</param>
+    /// <param name="onShowBattery">After a death: shows where the battery was.</param>
+    /// <param name="onHideBattery">Back from there to the game over screen.</param>
     /// <param name="optionsChanged">Called after the player changed a setting in <paramref name="options"/>.</param>
     /// <param name="titleTag">Plain text shown right of the title (e.g. "DEMO"); null or empty shows none.</param>
     /// <param name="version">Small text always shown in the bottom right corner (menus and rounds); null or empty shows none.</param>
     public GameMenu(SpriteFont font, SpriteFont titleFont, MenuTitle title, Texture levelPath,
-        IReadOnlyList<Texture> levelCardImages, GameOptions options, Action<int> onStart, Action onHowToPlay,
-        Action onResume, Action onMainMenu, Action onQuit, Action optionsChanged, string titleTag, string version)
+        IReadOnlyList<Texture> levelCardImages, GameOptions options, Action<int> onStart, Action onPlayAgain, Action onChooseLevel, Action onHowToPlay,
+        Action onResume, Action onMainMenu, Action onQuit, Action onShowBattery, Action onHideBattery, Action optionsChanged,
+        string titleTag, string version)
     {
         this.font = font;
         this.options = options;
@@ -186,7 +197,7 @@ internal sealed class GameMenu
                 onStart(chosenLevel);
             }, () => options.Difficulty == choice));
         }
-        var difficultyBack = MainButton("Back", 26, () => Back());
+        var difficultyBack = MainButton("Back", 26, () => Show(difficultyFromLevels ? Screen.Levels : Screen.Main));
         difficultyBack.Margin = new Thickness(0, 12, 0, 0);
         difficultyContent.Children.Add(difficultyBack);
         difficultyPanel = Panel(560, difficultyContent);
@@ -257,6 +268,27 @@ internal sealed class GameMenu
             Orientation = Orientation.Vertical,
             Children = { doneTitle, doneText, MainButton("Back to the main menu", 26, onMainMenu) },
         });
+
+        // ---- After a round: the buttons under the end screen's text; and under the view of where the battery was ----
+        showBattery = MainButton("Show me the battery", 26, onShowBattery);
+        chooseLevel = MainButton("Choose a level", 26, onChooseLevel);
+        endPanel = new StackPanel
+        {
+            Orientation = Orientation.Vertical,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Bottom,
+            Margin = new Thickness(0, 0, 0, 84), // above the buttons of revealPanel: a double click on Back hits nothing here
+            Children = { MainButton("Play again", 26, onPlayAgain), showBattery, chooseLevel, MainButton("Main Menu", 26, onMainMenu) },
+        };
+        revealPanel = new StackPanel
+        {
+            Orientation = Orientation.Horizontal,
+            HorizontalAlignment = HorizontalAlignment.Center,
+            VerticalAlignment = VerticalAlignment.Bottom,
+            Margin = new Thickness(0, 0, 0, 28),
+            BackgroundColor = new Color(8, 8, 10, 200), // readable on a moonlit floor
+            Children = { MainButton("Back", 26, onHideBattery), MainButton("Play again", 26, onPlayAgain) },
+        };
 
         // ---- Pause overlay: centered panel, the game stays visible (slightly dimmed) around it ----
         pauseDim = new Border { BackgroundColor = new Color(0, 0, 0, 110), Visibility = Visibility.Collapsed };
@@ -362,7 +394,7 @@ internal sealed class GameMenu
         // ---- Keybinds: a key box per action, the crouch mode under them ----
         var keybindsTitle = Text(titleFont, "KEYBINDS", 40, Bone);
         keybindsTitle.HorizontalAlignment = HorizontalAlignment.Center;
-        var keybindsHint = Text(font, "Click a box, then press the new key. Esc cancels, and always pauses the game.", 17, Faint);
+        var keybindsHint = Text(font, "Click a box, then press the new key. Click it again to cancel. Esc always pauses the game.", 17, Faint);
         keybindsHint.HorizontalAlignment = HorizontalAlignment.Center;
         keybindsHint.Margin = new Thickness(0, 2, 0, 14);
         var keybindsContent = new StackPanel
@@ -391,14 +423,14 @@ internal sealed class GameMenu
 
         Root = new Grid
         {
-            Children = { mainContent, pauseDim, levelsPanel, pausePanel, settingsPanel, keybindsPanel, difficultyPanel, tutorialDonePanel, versionLabel },
+            Children = { mainContent, pauseDim, levelsPanel, pausePanel, settingsPanel, keybindsPanel, difficultyPanel, tutorialDonePanel, endPanel, revealPanel, versionLabel },
         };
         Show(Screen.None);
     }
 
     /// <summary>
     /// Shows the main menu, the level path, the difficulty choice, the pause overlay, the end of the "How to play"
-    /// hallway or nothing (settings: <see cref="ShowSettings"/>).
+    /// hallway, the buttons after a round or nothing (settings: <see cref="ShowSettings"/>).
     /// </summary>
     public void Show(Screen screen)
     {
@@ -415,6 +447,10 @@ internal sealed class GameMenu
         SetVisible(keybindsPanel, false);
         SetVisible(difficultyPanel, screen == Screen.Difficulty);
         SetVisible(tutorialDonePanel, screen == Screen.TutorialDone);
+        SetVisible(endPanel, screen is Screen.Won or Screen.Lost);
+        SetVisible(showBattery, screen == Screen.Lost);
+        SetVisible(chooseLevel, screen == Screen.Won); // winning level 01 opened the next one, so there is a choice
+        SetVisible(revealPanel, screen == Screen.Reveal);
     }
 
     public void ShowSettings(bool fromPause)
@@ -460,38 +496,6 @@ internal sealed class GameMenu
         }
         chosenLevel = 1;
         Show(Screen.Difficulty);
-    }
-
-    /// <summary>
-    /// Esc in the menus: cancels a key capture, or goes back one screen (keybinds → settings → main menu / pause,
-    /// difficulty → level path or main menu, level path → main menu). False when there is nothing to go back from (the
-    /// main menu or the pause overlay itself).
-    /// </summary>
-    public bool Back()
-    {
-        if (capturing != null)
-        {
-            capturing = null;
-            RefreshKeyBoxes();
-            return true;
-        }
-        switch (Current)
-        {
-            case Screen.Keybinds:
-                ShowSettings(SettingsFromPause);
-                return true;
-            case Screen.Difficulty:
-                Show(difficultyFromLevels ? Screen.Levels : Screen.Main);
-                return true;
-            case Screen.Levels:
-                Show(Screen.Main);
-                return true;
-            case Screen.Settings:
-                CloseSettings();
-                return true;
-            default:
-                return false;
-        }
     }
 
     /// <summary>
@@ -543,13 +547,13 @@ internal sealed class GameMenu
 
         if (Current == Screen.Keybinds)
         {
-            // Waiting for a key: the first key pressed (Esc excepted, it cancels via Back) becomes the action's key.
+            // Waiting for a key: the first key pressed becomes the action's key (Esc can't: it cancels, like another click).
             if (capturing is { } action && input.HasPressedKeys)
             {
                 foreach (var key in input.PressedKeys)
                 {
-                    if (key is Keys.Escape or Keys.None) continue;
-                    options.Bind(action, key);
+                    if (key == Keys.None) continue;
+                    if (key != Keys.Escape) options.Bind(action, key);
                     capturing = null;
                     RefreshKeyBoxes();
                     optionsChanged();
@@ -790,7 +794,7 @@ internal sealed class GameMenu
         };
         button.Click += (_, _) =>
         {
-            capturing = action;
+            capturing = capturing == action ? null : action;
             RefreshKeyBoxes();
         };
         GameAudio.AddUiSounds(button);

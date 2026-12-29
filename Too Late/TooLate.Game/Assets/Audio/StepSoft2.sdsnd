@@ -1,0 +1,7 @@
+!Sound
+Id: 8a9952c9-ba45-515d-874f-ae4735725285
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepSoft2.ogg
+StreamFromDisk: false
+Spatialized: false

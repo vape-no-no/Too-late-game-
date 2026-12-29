@@ -1,0 +1,7 @@
+!Sound
+Id: 8dc0b27f-8652-5889-a0ff-1543936d9fcb
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/CreatureAttack1.ogg
+StreamFromDisk: false
+Spatialized: true

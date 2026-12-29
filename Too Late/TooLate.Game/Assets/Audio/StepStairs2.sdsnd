@@ -1,0 +1,7 @@
+!Sound
+Id: 45023101-e19f-5be9-bf91-0396589ccd78
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepStairs2.ogg
+StreamFromDisk: false
+Spatialized: false

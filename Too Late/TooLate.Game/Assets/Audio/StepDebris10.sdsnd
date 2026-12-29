@@ -1,0 +1,7 @@
+!Sound
+Id: decc7a9e-fd83-57df-940c-9a2a0727fa13
+SerializedVersion: {Stride: 2.0.0.0}
+Tags: []
+Source: !file ../../Resources/Audio/StepDebris10.ogg
+StreamFromDisk: false
+Spatialized: false
